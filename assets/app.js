@@ -506,18 +506,13 @@
   window.addEventListener("scroll", function(){ if(pTick) return; pTick = true; requestAnimationFrame(function(){ pTick = false; parallax(); }); }, {passive:true});
 
   /* ---------------- chrome ---------------- */
-  /* Uniroad brand mark: a white "U" (university, the road) under a gold graduation cap, on the violet brand gradient */
-  var MKN = 0;
+  /* Uniroad brand mark (brandbook v1.0): shield outline (trust), the letter U (university) and an academic cap.
+     Drawn in currentColor, so it is Deep Navy on light backgrounds and white on dark ones; no gradient or shadow. */
   function markSVG(){
-    var n = ++MKN, b = "mkb" + n, h = "mkh" + n, g = "mkg" + n;
-    return '<svg class="mark still" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs>' +
-      '<linearGradient id="' + b + '" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4338CA"/><stop offset=".55" stop-color="#6D3BF5"/><stop offset="1" stop-color="#C026D3"/></linearGradient>' +
-      '<linearGradient id="' + h + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>' +
-      '<linearGradient id="' + g + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE38A"/><stop offset="1" stop-color="#F7B731"/></linearGradient></defs>' +
-      '<rect width="64" height="64" rx="16" fill="url(#' + b + ')"/><rect width="64" height="64" rx="16" fill="url(#' + h + ')"/>' +
-      '<path d="M20.5 28.5 V38.5 a11.5 11.5 0 0 0 23 0 V28.5" fill="none" stroke="#fff" stroke-width="7.8" stroke-linecap="round"/>' +
-      '<g class="ur-cap"><path d="M23.5 21.5 V26.8 Q32 31 40.5 26.8 V21.5 Z" fill="#E09A12"/><path d="M32 10.5 L50.5 18.4 L32 26.3 L13.5 18.4 Z" fill="url(#' + g + ')"/>' +
-      '<path d="M46.6 20 V28.6" stroke="#F7B731" stroke-width="1.9" stroke-linecap="round"/><rect x="44.8" y="27.6" width="3.6" height="5.6" rx="1.6" fill="#FFE38A"/></g></svg>';
+    return '<svg class="mark" viewBox="0 0 100 120" aria-hidden="true" focusable="false">' +
+      '<path d="M50 5 L93 20.5 V58 C93 85 74 103 50 115 C26 103 7 85 7 58 V20.5 Z" fill="none" stroke="currentColor" stroke-width="6.5"/>' +
+      '<path d="M50 35 L73 45.5 L50 55 L27 45.5 Z" fill="currentColor"/>' +
+      '<path d="M29.5 51.5 L40.5 56 V75 A9.5 9.5 0 0 0 59.5 75 V56 L70.5 51.5 V75 A20.5 20.5 0 0 1 29.5 75 Z" fill="currentColor"/></svg>';
   }
   function logo(h){
     var c = el("span", "logo-b"); c.style.setProperty("--h", h + "px"); c.setAttribute("role", "img"); c.setAttribute("aria-label", "Uniroad");

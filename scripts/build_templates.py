@@ -7,7 +7,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "media", "shablonlar")
-NAVY = RGBColor(0x37, 0x30, 0xA3)
+NAVY = RGBColor(0x14, 0x28, 0x3F)
 NOTE = "Uniroad shabloni · [ ] ichidagilarni o'zingiznikiga almashtiring · @Uniroad_Admin"
 
 # Each template: (file, title, uz_intro, blocks). block = ("h", text) | ("p", text) | ("ul", [..]) | ("table", [[..],..]) | ("sign", text)
@@ -263,9 +263,9 @@ T_TR = [
 def docx_build(fn, title, intro, blocks, note=NOTE):
     d = Document()
     for s in d.sections: s.left_margin = s.right_margin = Cm(2); s.top_margin = s.bottom_margin = Cm(1.8)
-    st = d.styles["Normal"]; st.font.name = "Calibri"; st.font.size = Pt(11)
+    st = d.styles["Normal"]; st.font.name = "Lato"; st.font.size = Pt(11)
     h = d.add_paragraph(); r = h.add_run(title); r.bold = True; r.font.size = Pt(18); r.font.color.rgb = NAVY
-    p = d.add_paragraph(); r = p.add_run(intro); r.italic = True; r.font.size = Pt(9.5); r.font.color.rgb = RGBColor(0x5C, 0x64, 0x79)
+    p = d.add_paragraph(); r = p.add_run(intro); r.italic = True; r.font.size = Pt(9.5); r.font.color.rgb = RGBColor(0x56, 0x66, 0x7A)
     for kind, val in blocks:
         if kind == "h":
             p = d.add_paragraph(); r = p.add_run(val); r.bold = True; r.font.size = Pt(15); r.font.color.rgb = NAVY
@@ -296,19 +296,25 @@ def html_build(fn, title, intro, blocks, note=NOTE, lang="uz", tag="Shablon"):
         elif kind == "ul": b.append("<ul>" + "".join(f"<li>{e(i)}</li>" for i in val) + "</ul>")
         elif kind == "table": b.append("<table>" + "".join("<tr>" + "".join((f"<th>{e(c)}</th>" if i == 0 else f"<td>{e(c)}</td>") for c in row) + "</tr>" for i, row in enumerate(val)) + "</table>")
         elif kind == "sign": b.append(f"<p class='sign'>{e(val)}</p>")
-    return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Instrument+Sans:wght@400;600;700&display=block" rel="stylesheet"><style>
-@page{{size:A4;margin:16mm 17mm}} body{{font:11pt/1.5 'Instrument Sans',system-ui,sans-serif;color:#14122E}}
-.top{{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #F2B233;padding-bottom:8px;margin-bottom:10px}}
-.brand{{display:flex;align-items:center;gap:8px;font:800 17pt 'Bricolage Grotesque',system-ui;color:#1E1A4D;letter-spacing:-.035em}} .brand svg{{width:26px;height:26px}} .brand i{{font-style:normal;background:linear-gradient(90deg,#5B45E8,#8B3CF0 55%,#C026D3);-webkit-background-clip:text;background-clip:text;color:transparent}}
-h1{{font:800 19pt system-ui;color:#3730A3;margin:6px 0}} .intro{{background:#FCF0D4;border-radius:8px;padding:8px 12px;font-size:9.5pt;color:#5C4A10}}
-h2.big{{font:800 15pt system-ui;color:#3730A3;margin:16px 0 6px}} h3{{font:700 12pt system-ui;color:#3730A3;margin:14px 0 4px;border-bottom:1px solid #E5E2EF;padding-bottom:3px}}
+    return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><style>
+@font-face{{font-family:'Lato';font-weight:400;src:url(../fonts/lato-latin-400-normal.woff2) format('woff2')}}
+@font-face{{font-family:'Lato';font-weight:400;src:url(../fonts/lato-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20C0,U+A720-A7FF}}
+@font-face{{font-family:'Lato';font-weight:700;src:url(../fonts/lato-latin-700-normal.woff2) format('woff2')}}
+@font-face{{font-family:'Lato';font-weight:700;src:url(../fonts/lato-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20C0,U+A720-A7FF}}
+@font-face{{font-family:'Lato';font-weight:900;src:url(../fonts/lato-latin-900-normal.woff2) format('woff2')}}
+@font-face{{font-family:'Lato';font-weight:900;src:url(../fonts/lato-latin-ext-900-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20C0,U+A720-A7FF}}
+@page{{size:A4;margin:16mm 17mm}} body{{font:11pt/1.5 'Lato',system-ui,sans-serif;color:#14283F}}
+.top{{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #007F78;padding-bottom:8px;margin-bottom:10px}}
+.brand{{display:flex;align-items:center;gap:9px;font:900 18pt 'Lato',system-ui;color:#14283F}} .brand svg{{width:22px;height:27px}}
+h1{{font:900 19pt 'Lato',system-ui;color:#14283F;margin:6px 0}} .intro{{background:#F4F6F5;border-left:4px solid #007F78;padding:8px 12px;font-size:9.5pt;color:#2C3E52}}
+h2.big{{font:900 15pt 'Lato',system-ui;color:#14283F;margin:16px 0 6px}} h3{{font:700 12pt 'Lato',system-ui;color:#14283F;margin:14px 0 4px;border-bottom:1px solid #E0E6E5;padding-bottom:3px}}
 p{{margin:4px 0}} ul{{margin:4px 0 4px 18px;padding:0}} li{{margin:3px 0}}
-table{{width:100%;border-collapse:collapse;margin:10px 0;font-size:10pt}} th,td{{border:1px solid #D5D1E4;padding:6px 8px;text-align:left}} th{{background:#3730A3;color:#fff}}
-.sign{{margin-top:28px}} .foot{{margin-top:18px;text-align:center;font-size:8pt;color:#999}}
-</style></head><body><div class="top"><span class="brand">{MARK}Uni<i>road</i></span><span style="font-size:9pt;color:#5C6479">{tag}</span></div>
+table{{width:100%;border-collapse:collapse;margin:10px 0;font-size:10pt}} th,td{{border:1px solid #CBD4D3;padding:6px 8px;text-align:left}} th{{background:#14283F;color:#fff}}
+.sign{{margin-top:28px}} .foot{{margin-top:18px;text-align:center;font-size:8pt;color:#56667A}}
+</style></head><body><div class="top"><span class="brand">{MARK}Uniroad</span><span style="font-size:9pt;color:#56667A">{tag}</span></div>
 <h1>{e(title)}</h1><div class="intro">{e(intro)}</div>{''.join(b)}<div class="foot">{e(note)}</div></body></html>"""
 
-MARK = open(os.path.join(ROOT, "media", "favicon.svg"), encoding="utf-8").read().strip()
+MARK = open(os.path.join(ROOT, "media", "brand", "uniroad-mark-navy.svg"), encoding="utf-8").read().strip()
 os.makedirs(OUT, exist_ok=True)
 manifest = []
 for sets, sfx, note, lang, tag in [(T, "", NOTE, "uz", "Shablon"), (T_KK, "-kk", NOTE_KK, "kk", "Үлгі"), (T_TG, "-tg", NOTE_TG, "tg", "Намуна"), (T_TR, "-tr", NOTE_TR, "tr", "Şablon")]:

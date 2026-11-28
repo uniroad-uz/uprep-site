@@ -48,8 +48,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 2. Fonts (media/fonts/) — SIL Open Font License 1.1
-   Bricolage Grotesque: media/fonts/OFL-BricolageGrotesque.txt
-   Instrument Sans: media/fonts/OFL-InstrumentSans.txt
+   Lato (Łukasz Dziedzic): media/fonts/OFL-Lato.txt
 
 3. Hero photo (media/hero-rome*) — Diliff, Wikimedia Commons, CC BY-SA 2.5
    https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg

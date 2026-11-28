@@ -49,7 +49,7 @@ Viza summasi, uning yili va SSN to'lovi `content/site.json` ichidagi `facts` bo'
 Foydalanuvchining rejasi, profil tahlili, saqlangan universitetlar va sozlamalari brauzerda bitta `uniroad_state` yozuvida saqlanadi. Sobiq nom ostida saqlangan yozuvlar birinchi ochilishda avtomatik ko'chiriladi.
 
 ## Brend: Uniroad
-Belgi: binafsha gradientli kvadrat ichida oq "U" va uning ustida oltin talaba qalpoqchasi (`media/favicon.svg`, `assets/app.js` dagi `markSVG`). Ranglar: #4338CA → #6D3BF5 → #C026D3, aksent oltin #FDE68A / #F2B233. Logotip yozuvi: Bricolage Grotesque 800, `Uni` to'q indigo + `road` brend gradientida.
+Belgi (Uniroad brandbook v1.0): qalqon ichida "U" harfi va akademik qalpoq. Ranglar: Deep Navy #14283F, Guidance Teal #007F78, Soft White #F4F6F5; shrift Lato (`media/favicon.svg`, `assets/app.js` dagi `markSVG`). Ranglar: #4338CA → #6D3BF5 → #C026D3, aksent oltin #FDE68A / #F2B233. Logotip yozuvi: Bricolage Grotesque 800, `Uni` to'q indigo + `road` brend gradientida.
 Brauzer kalitlari `uniroad-*` / `uniroad_state`; sobiq nom ostidagi ma'lumotlar avtomatik ko'chiriladi. Telegram: `@Uniroad_Admin` (`content/site.json` → `telegram`). Repozitoriy nomi (`uprep-site`) faqat vaqtinchalik github.io manzilida ko'rinadi.
 
 ## Bildirishnomalar va kalendar obunasi
