@@ -384,6 +384,7 @@
   function uniById(id){ return S.unis.filter(function(u){ return u.id === id; })[0] || null; }
   /* number of English-taught programmes: the listed programmes win over the summary figure, so a page never shows two different counts */
   function enN(u){ var n = arr(u && u.programmes).length; return n || (u && u.enCount) || 0; }
+  function progTotal(){ return S.unis.reduce(function(s, u){ return s + arr(u.programmes).filter(function(p){ return !p.online; }).length; }, 0); }
 
   /* ---------------- routing ---------------- */
   var ALIAS = { "pul-kalkulyatori":"kalkulyator", "hujjatlar":"hujjatlarim", "taqvim":"kalendar", "muddatlar":"kalendar", "stipendiyalar":"stipendiya", "dsu":"stipendiya", "universitet":"universitetlar", "unis":"universitetlar", "settings":"sozlamalar", "profil-tahlili":"profil", "motivatsion-xat":"xat", "tarif":"tariflar", "narxlar":"tariflar", "haqimizda":"biz-haqimizda", "qadamlar":"qollanma", "fikr-bildirish":"xabar", "muammo":"xabar", "feedback":"xabar", "eslatmalar":"bildirishnomalar", "notifications":"bildirishnomalar", "obuna":"bildirishnomalar", "privacy":"maxfiylik", "maxfiylik-siyosati":"maxfiylik", "home":"", "bosh-sahifa":"" };
@@ -1090,7 +1091,7 @@
     var H = hero({cls:"compact", scene:"rome", image:S.site.heroImage, narrow:true});
     H.appendChild(kicker("star", "1 daqiqalik test"));
     H.appendChild(heroTitle("Menga mos universitet"));
-    H.appendChild(el("p", "lead", "6 ta savolga javob bering: Italiya ta'lim vazirligi bazasidagi " + S.unis.reduce(function(s, u){ return s + enN(u); }, 0) + " ta ingliz tilidagi dastur ichidan sizga moslarini topamiz."));
+    H.appendChild(el("p", "lead", "6 ta savolga javob bering: Italiya ta'lim vazirligi bazasidagi " + progTotal() + " ta ingliz tilidagi dastur ichidan sizga moslarini topamiz."));
     var box = el("div", "quiz"); main.appendChild(box);
     function draw(){
       box.textContent = "";
@@ -1941,7 +1942,7 @@
     H.appendChild(heroTitle("Motivatsion xat konstruktori"));
     H.appendChild(el("p", "lead", "Savollarga ingliz tilida javob bering: sayt ularni to'g'ri tuzilmadagi xatga yig'adi. Keyin xatni o'zingiz tahrirlaysiz va boyitasiz."));
     var lay = el("div", "split xat-split"), colA = el("div", "split-main"), colB = el("aside", "split-side"); lay.appendChild(colA); lay.appendChild(colB); main.appendChild(lay);
-    var f = el("section", "card"); f.appendChild(el("h3", null, "Savollar")); f.appendChild(el("p", "note", "Javoblar faqat shu qurilmada saqlanadi. O'zbekcha yozsangiz ham bo'ladi, keyin tarjima qilasiz."));
+    var f = el("section", "card"); f.appendChild(el("h2", "card-t", "Savollar")); f.appendChild(el("p", "note", "Javoblar faqat shu qurilmada saqlanadi. O'zbekcha yozsangiz ham bo'ladi, keyin tarjima qilasiz."));
     var form = el("div", "form");
     var out = el("textarea", "xat-out"); out.rows = 22; out.setAttribute("aria-label", "Xat qoralamasi");
     var wc = el("p", "note");
@@ -1953,7 +1954,7 @@
       l.appendChild(i); form.appendChild(l);
     });
     f.appendChild(form); colA.appendChild(f);
-    var o = el("section", "card"); o.appendChild(el("h3", null, "Xat qoralamasi")); o.appendChild(out); o.appendChild(wc);
+    var o = el("section", "card"); o.appendChild(el("h2", "card-t", "Xat qoralamasi")); o.appendChild(out); o.appendChild(wc);
     var bx = el("div", "ic-btns");
     var cp = btn("navy", "doc", "Nusxalash", null, function(){ copyText(out.value).then(function(){ toast("Xat nusxalandi."); }); }); bx.appendChild(cp);
     var dl = btn("line", "download", "Word'da yuklab olish", null, function(){
@@ -3000,7 +3001,7 @@
   var KIND = { video:["play","Video"], file:["file","Fayl"], link:["link","Havola"], image:["image","Rasm"] };
   function kindOf(m){ var k = str(m.kind); return KIND[k] ? k : (m.file ? "file" : m.image ? "image" : "link"); }
   function mediaCard(m, i){
-    var k = kindOf(m), b = el("a", "mcard"); b.href = "#m-" + i;
+    var k = kindOf(m), b = el("a", "mcard" + (safeUrl(m.image) ? "" : " noimg")); b.href = "#m-" + i;
     var th = el("span", "thumb" + (k === "video" ? " v" : k === "file" ? " g" : ""));
     var img = safeUrl(m.image);
     if(img){ var im = el("img"); im.src = img; im.alt = ""; im.loading = "lazy"; th.appendChild(im); } else th.appendChild(ic(KIND[k][0]));
@@ -3069,8 +3070,9 @@
       var L = S.calendar.filter(function(c){
         var n = c._d ? daysLeft(c._d) : null;
         if(CF.f === "past"){ if(n == null || n >= 0) return false; }
-        else if(CF.f === "soon"){ if(n == null || n < 0 || n > 60) return false; }
-        else if(CF.f){ if(calKind(c) !== CF.f) return false; }
+        else if(n != null && n < 0) return false; // passed dates live under "O'tganlar" so lists start with what is still ahead
+        if(CF.f === "soon"){ if(n == null || n < 0 || n > 60) return false; }
+        else if(CF.f && CF.f !== "past"){ if(calKind(c) !== CF.f) return false; }
         return !q || norm(c.tag + " " + c.text + " " + c.date).indexOf(q) >= 0;
       });
       if(CF.f === "past") L = L.slice().reverse();

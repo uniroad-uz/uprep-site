@@ -15,7 +15,7 @@
   --navy:#14283F; --navy-2:#1D3A5A; --navy-3:#24496E;
   --gold:#007F78; --gold-2:#5CCFC3; --gold-h:#006A64; --gold-ink:#00605A; --gold-soft:#E1F2F0;
   --green:#2F7A52; --green-soft:#E2F1E8; --red:#C0462E; --red-soft:#FBE7E1; --blue-soft:#E4EDF0;
-  --accent:#007F78;
+  --accent:#00706A; /* Guidance Teal for text: #007F78 is 4.49:1 on Soft White, this shade is >=5:1 (WCAG AA) */
   --sh-1:0 1px 2px rgba(20,40,63,.05);
   --sh-2:0 1px 2px rgba(20,40,63,.04), 0 10px 28px -14px rgba(20,40,63,.18);
   --sh-3:0 2px 4px rgba(20,40,63,.05), 0 24px 48px -20px rgba(20,40,63,.28);
@@ -243,7 +243,7 @@ main.narrow{max-width:800px}
 /* ---------- surfaces ---------- */
 .card,.list,.facts,.progs,.price,.gsearch,.fold,.acc,.lockcard,.auth,.upsell,.pagecard,.stagehead,.pc,.level,.media,.board,.pass,.unicard,.hubtile,.mcard,.country,.ccard,.stat,.faq{border-radius:var(--r-lg)}
 .card{padding:20px;background:var(--surface);box-shadow:0 0 0 1px var(--line), var(--sh-1)}
-.card h3{margin:0 0 12px;font:700 18px/1.25 var(--display)}
+.card h3,.card h2.card-t{margin:0 0 12px;font:700 18px/1.25 var(--display)}
 .card .note{margin:12px 0 0;font-size:14px;color:var(--muted)}
 .card.status{display:flex;gap:14px;align-items:center}
 .card.status b{display:block;font-size:17px}
@@ -353,7 +353,7 @@ main.narrow{max-width:800px}
 .go{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:9px 12px 9px 20px;border-radius:10px;background:var(--gold);color:#fff;text-decoration:none;transition:transform .15s var(--ease), background .15s;box-shadow:0 10px 24px -12px rgba(0,127,120,.8)}
 .go:hover{background:var(--gold-h)}
 .go:active{transform:scale(.98)}
-.go small{display:block;font-size:12.5px;font-weight:600;opacity:.75}
+.go small{display:block;font-size:12.5px;font-weight:600}
 .go .t{display:block;font-weight:800;font-size:16px;line-height:1.25}
 .go > svg{flex:none;width:36px;height:36px;padding:9px;border-radius:12px;background:rgba(27,19,0,.1)}
 .go.wide{width:100%}
@@ -695,6 +695,9 @@ main > .card,main > .list,main > .links,main > .proscons{margin-top:14px}
 .mcard .kind{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 .mcard b{font:700 16.5px/1.3 var(--display)}
 .mcard small{font-size:14px;color:var(--muted)}
+.mcard.noimg{display:grid;grid-template-columns:48px 1fr;column-gap:14px;row-gap:2px;align-items:start}
+.mcard.noimg .thumb{grid-row:1 / span 3;width:48px;height:48px;aspect-ratio:auto;margin:0;border-radius:12px}
+.mcard.noimg .thumb svg{width:24px;height:24px}
 
 /* ================= ACCOUNT ================= */
 .auth{max-width:460px;margin:12px auto 0;padding:26px;background:var(--surface);box-shadow:0 0 0 1px var(--line), var(--sh-3)}
@@ -854,7 +857,7 @@ a.ov:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--line-2), var(--
 .dsu-card .ic-note{margin:0}
 .dsu-card .btn{margin-top:auto;height:44px;font-size:14px;align-self:flex-start;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:600px){ .sec-head{flex-direction:column;align-items:flex-start;gap:8px} }
-.prog .prog-link{margin:0 16px 16px}
+.prog .prog-link{margin:0 16px 10px;min-height:40px;padding:6px 0}
 .prog summary small .tag{height:22px;font-size:11.5px}
 /* quiz */
 .quiz{scroll-margin-top:84px}
@@ -1587,3 +1590,9 @@ html[lang="ru"] .tab,html[lang="kk"] .tab,html[lang="tg"] .tab{font-size:9.5px;l
 /* dark mode: keep the navy contact button visible against the dark page */
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .tg-fab.big, :root:not([data-theme="light"]) .tg-card{box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 14px 30px -12px rgba(0,0,0,.6)} }
 :root[data-theme="dark"] .tg-fab.big, :root[data-theme="dark"] .tg-card{box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 14px 30px -12px rgba(0,0,0,.6)}
+
+/* phones: the contact button stays a round icon (label hidden) so it never covers page text */
+@media (max-width:719px){ .tg-fab.big{gap:0;padding:5px} .tg-fab.big .tg-fab-t{max-width:0;opacity:0} }
+/* dark mode: numbers drawn in navy need a light tone on the dark surface */
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .about-stats b, :root:not([data-theme="light"]) .ev-when b{color:#8DB4D9} }
+:root[data-theme="dark"] .about-stats b, :root[data-theme="dark"] .ev-when b{color:#8DB4D9}
