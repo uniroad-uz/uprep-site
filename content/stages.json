@@ -7,6 +7,7 @@
     "free": true,
     "when": "Ariza ochilishidan 2–3 oy oldin",
     "intro": "Birinchi qadam: qaysi darajaga, qaysi yo'nalishga va qaysi universitetga topshirishingizni aniqlaysiz. Shu qaror keyingi hamma hujjatlarni belgilaydi.",
+    "inOne": "Qaysi darajaga (bakalavr yoki magistratura), qaysi yo'nalishga va qaysi 3–5 universitetga topshirishingizni tanlaysiz.",
     "blocks": [
       {
         "type": "list",
@@ -47,6 +48,7 @@
     "icon": "send",
     "when": "Odatda noyabr – aprel (har universitetda boshqacha)",
     "intro": "Pre-acceptance universitetning «sizni olishga tayyormiz» degan javobi. Har bir universitetning o'z ariza portali va muddati bor (DreamApply, MoveIn, Apply@... va boshqalar). Hujjatlaringizni yuklaysiz, komissiya ko'rib chiqadi va o'tsangiz, pre-acceptance xati keladi. Shu xat bilan keyingi bosqichlar boshlanadi.",
+    "inOne": "Pre-acceptance: universitetning «sizni olishga tayyormiz» degan javobi; usiz keyingi qadamlar boshlanmaydi.",
     "blocks": [
       {
         "type": "button",
@@ -146,6 +148,7 @@
     "icon": "stamp",
     "when": "Pre-acceptance'dan keyin darhol: vizaga kerak",
     "intro": "Italiya diplomingiz nimaga teng ekanini bilishi kerak. Buning ikki yo'li bor: elchixona beradigan Dichiarazione di Valore (DoV) yoki CIMEA'ning onlayn sertifikati. Qaysi biri kerakligini universitetingiz aytadi.",
+    "inOne": "DoV yoki CIMEA: diplomingiz Italiyada nimaga teng ekanini ko'rsatadigan hujjat; usiz viza hujjatlari to'liq bo'lmaydi.",
     "blocks": [
       {
         "type": "cards",
@@ -248,6 +251,7 @@
     "icon": "laptop",
     "when": "Universitet muddatigacha (odatda bahor – yoz)",
     "intro": "Universitaly Italiya vazirligining yagona portali. Bu yerda tanlagan dasturingizga pre-enrollment arizasini berasiz. Universitet uni tasdiqlaydi va ariza elchixonaga o'tadi. Tasdiqlangan pre-enrollment'siz vizaga topshirib bo'lmaydi.",
+    "inOne": "Pre-enrollment: vazirlikning Universitaly saytidagi ariza; universitet uni tasdiqlamaguncha vizaga topshirib bo'lmaydi.",
     "blocks": [
       {
         "type": "button",
@@ -322,6 +326,7 @@
     "icon": "passport",
     "when": "Safardan 6 oy oldin – 15 kun oldin; 2026/27: 30.11.2026, 2027/28: 31.10.2027 gacha",
     "intro": "Toshkentdagi Italiya elchixonasining konsullik bo'limiga topshiriladi. Bu D toifadagi milliy viza: 91 kundan 365 kungacha, ko'p martalik. Ko'rib chiqish 90 kungacha davom etadi va shu vaqt pasportingiz elchixonada turadi.",
+    "inOne": "Italiyada bir yildan ortiq o'qish uchun talaba vizasi (D toifa) kerak; uni Toshkentdagi Italiya elchixonasiga topshirasiz.",
     "blocks": [
       {
         "type": "stats",
@@ -442,6 +447,7 @@
     "icon": "coin",
     "when": "Ariza odatda iyun – sentyabr (viloyatga qarab)",
     "intro": "Italiyada stipendiyani universitet joylashgan viloyatning idorasi beradi (Lazio'da DiSCo, Toskanada DSU Toscana va hokazo). U oila daromadiga qarab beriladi. Ariza siz hali O'zbekistondaligingizda, yozda topshiriladi, shuning uchun oila hujjatlarini jo'nab ketishdan oldin tayyorlaysiz. Quyida Lazio (Sapienza, Tor Vergata, Roma Tre) misolida tushuntirilgan.",
+    "inOne": "Oila daromadi past talabalarga viloyat pul, ovqat va yotoqxona beradi; ariza yozda, hali O'zbekistondaligingizda beriladi.",
     "blocks": [
       {
         "type": "callout",
@@ -523,6 +529,7 @@
     "icon": "plane",
     "when": "Uy: kelishdan oldin. Permesso: kelgandan keyin 8 ish kuni ichida",
     "intro": "Viza sizni Italiyaga kiritadi, yashash huquqini esa permesso di soggiorno beradi. Quyida hamma ish bajariladigan tartibda: avval uy, keyin birinchi kunlardagi ishlar, eng oxirida full enrollment.",
+    "inOne": "Kelgach 8 kun ichida yashash ruxsatnomasi (permesso) uchun ariza berasiz, soliq raqami va bank hisobini ochasiz.",
     "blocks": [
       {
         "type": "callout",
@@ -593,6 +600,7 @@
     "icon": "cap",
     "when": "Italiyaga kelgandan keyin, universitet belgilagan muddatda",
     "intro": "Oxirgi qadam: asl hujjatlarni universitetning xalqaro talabalar (yoki chet el diplomlari) bo'limiga topshirasiz va to'liq ro'yxatdan o'tasiz. Ko'p universitetlar buni kelgandan keyin bir oy ichida so'raydi (masalan Ferrara).",
+    "inOne": "Full enrollment: asl hujjatlarni universitetga topshirib, rasmiy talaba bo'lasiz.",
     "blocks": [
       {
         "type": "list",
