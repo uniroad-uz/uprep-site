@@ -68,7 +68,7 @@ T = [
              ["Boshqa ko'chmas mulk (bo'lsa)", "Kadastr", "☐", "☐", "☐"],
              ["Bank hisoblari va jamg'armalar (31.12 holatiga)", "Bank", "☐", "☐", "☐"],
              ["Ijara shartnomasi (oila ijarada yashasa)", "Notarius", "☐", "☐", "☐"]]),
-  ("ul", ["O'zingiz yozgan ariza va affidavit odatda qabul qilinmaydi", "Oilaning umumiy daromadi nol bo'la olmaydi", "Tarjima elchixona yoki idora tan olgan tarjimonda qilinsin"]),
+  ("ul", ["O'zingiz yozgan ariza va affidavit odatda qabul qilinmaydi", "Oilaning umumiy daromadi nol bo'la olmaydi", "Hujjatlarga apostil qo'yiladi va italyan tiliga tarjima qilinadi"]),
  ]),
 ]
 
@@ -130,7 +130,7 @@ T_KK = [
              ["Басқа жылжымайтын мүлік (болса)", "eGov / ХҚКО", "☐", "☐", "☐"],
              ["Банк шоттары мен жинақтар (31.12 жағдайы бойынша)", "Банк", "☐", "☐", "☐"],
              ["Жалдау шарты (отбасы жалдап тұрса)", "Нотариус", "☐", "☐", "☐"]]),
-  ("ul", ["Өзіңіз жазған өтініш пен affidavit әдетте қабылданбайды", "Отбасының жалпы табысы нөл бола алмайды", "Аударманы елшілік немесе агенттік мойындаған аудармашыға жасатыңыз"]),
+  ("ul", ["Өзіңіз жазған өтініш пен affidavit әдетте қабылданбайды", "Отбасының жалпы табысы нөл бола алмайды", "Құжаттарға апостиль қойылып, итальян тіліне аударылады"]),
  ]),
 ]
 
@@ -192,7 +192,7 @@ T_TG = [
              ["Дигар амволи ғайриманқул (агар бошад)", "Мақомоти бақайдгирии амвол", "☐", "☐", "☐"],
              ["Ҳисобҳои бонкӣ ва пасандозҳо (то 31.12)", "Бонк", "☐", "☐", "☐"],
              ["Шартномаи иҷора (агар оила дар иҷора зиндагӣ кунад)", "Нотариус", "☐", "☐", "☐"]]),
-  ("ul", ["Аризаи худнавишта ва affidavit одатан қабул намешаванд", "Даромади умумии оила наметавонад сифр бошад", "Тарҷумаро назди тарҷумоне кунонед, ки сафорат ё идора эътироф мекунад"]),
+  ("ul", ["Аризаи худнавишта ва affidavit одатан қабул намешаванд", "Даромади умумии оила наметавонад сифр бошад", "Ба ҳуҷҷатҳо апостил гузошта, ба забони итолиёвӣ тарҷума мекунанд"]),
  ]),
 ]
 
@@ -256,7 +256,7 @@ T_TR = [
              ["Diğer taşınmazlar (varsa)", "Tapu Müdürlüğü / e-Devlet", "☐", "☐", "☐"],
              ["Banka hesapları ve birikimler (31.12 itibarıyla)", "Banka", "☐", "☐", "☐"],
              ["Kira sözleşmesi (aile kirada oturuyorsa)", "Ev sahibi / noter", "☐", "☐", "☐"]]),
-  ("ul", ["Kendi yazdığınız dilekçe ve affidavit genellikle kabul edilmez", "Ailenin toplam geliri sıfır olamaz", "Tercümeyi yeminli tercümana yaptırın; kurumun istediği onay sırasını önceden sorun"]),
+  ("ul", ["Kendi yazdığınız dilekçe ve affidavit genellikle kabul edilmez", "Ailenin toplam geliri sıfır olamaz", "Belgelere apostil yapılır ve İtalyancaya çevrilir"]),
  ]),
 ]
 

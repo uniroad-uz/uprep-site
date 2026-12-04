@@ -1596,3 +1596,14 @@ html[lang="ru"] .tab,html[lang="kk"] .tab,html[lang="tg"] .tab{font-size:9.5px;l
 /* dark mode: numbers drawn in navy need a light tone on the dark surface */
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .about-stats b, :root:not([data-theme="light"]) .ev-when b{color:#8DB4D9} }
 :root[data-theme="dark"] .about-stats b, :root[data-theme="dark"] .ev-when b{color:#8DB4D9}
+
+/* manual dark theme (Settings → Qorong'i): the same overrides as the system dark media queries above */
+:root[data-theme="dark"] .scene i{opacity:.32}
+  :root[data-theme="dark"] .scene i:nth-child(1){background:radial-gradient(circle,#173A5A,transparent 68%)}
+  :root[data-theme="dark"] .scene i:nth-child(2){background:radial-gradient(circle,#0E4A48,transparent 66%)}
+  :root[data-theme="dark"] .scene i:nth-child(3){background:radial-gradient(circle,#123C32,transparent 66%)}
+  :root[data-theme="dark"] .scene::after{background-image:radial-gradient(rgba(255,255,255,.05) 1px, transparent 1.2px)}
+:root[data-theme="dark"] .tab.on{color:#fff}
+:root[data-theme="dark"] .stat b{color:var(--gold-2)}
+:root[data-theme="dark"] .bg-cost{color:var(--gold-2)}
+:root[data-theme="dark"] .gloss dt{color:var(--gold-2)}
