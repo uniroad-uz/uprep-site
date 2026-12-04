@@ -3019,7 +3019,7 @@
       if(d && n >= 0 && !done) w.appendChild(el("span", "left" + (n <= 7 ? " soon" : ""), leftLabel(n)));
       head.appendChild(w);
     }
-    if(s.inOne){ var one = el("aside", "inone"); var oi = el("span", "ic"); oi.appendChild(ic("bulb")); one.appendChild(oi); var ot = el("div"); ot.appendChild(el("b", null, "1 gapda")); ot.appendChild(el("p", null, s.inOne)); one.appendChild(ot); head.appendChild(one); }
+    if(s.inOne){ var one = el("div", "inone"); one.setAttribute("role", "note"); var oi = el("span", "ic"); oi.appendChild(ic("bulb")); one.appendChild(oi); var ot = el("div"); ot.appendChild(el("b", null, "1 gapda")); ot.appendChild(el("p", null, s.inOne)); one.appendChild(ot); head.appendChild(one); }
     if(s.intro) head.appendChild(el("p", "intro", s.intro));
     main.appendChild(head);
 
