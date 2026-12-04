@@ -53,4 +53,5 @@ SOFTWARE.
 3. Hero photo (media/hero-rome*) — Diliff, Wikimedia Commons, CC BY-SA 2.5
    https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg
    https://creativecommons.org/licenses/by-sa/2.5/
-   Changes: resized, cropped for the page header and converted to WebP.
+   Changes: resized, cropped for the page header, a small cross on the entrance plaque
+   retouched out, converted to WebP. The edited photo is shared under the same licence (CC BY-SA 2.5).
