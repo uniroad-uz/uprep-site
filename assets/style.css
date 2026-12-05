@@ -1628,3 +1628,19 @@ html[lang="ru"] .tab,html[lang="kk"] .tab,html[lang="tg"] .tab{font-size:9.5px;l
 .res-more{margin:4px 0 10px}
 .res-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--accent)}
 .res-more .res-list{margin-top:8px}
+/* public site: course advert (a sentence, not a price, in the big slot) */
+.course-ad .price-v{font-size:clamp(24px,6vw,32px);line-height:1.15;white-space:normal}
+/* app: personal code screen */
+.login-gate{padding-top:48px;padding-bottom:48px}
+.gate{max-width:440px;margin:0 auto;padding:24px;background:var(--surface);border-radius:var(--r-lg);box-shadow:0 0 0 1px var(--line),var(--sh-2)}
+.gate h1{margin:18px 0 8px;font:900 28px/1.2 var(--display)}
+.gate > p{margin:0;color:var(--ink-2)}
+.gate .form{display:block;margin-top:18px}
+.gate .field{display:block;margin:0 0 12px}
+.gate .field span{display:block;margin-bottom:6px;font-size:14px;font-weight:700}
+.gate input{width:100%;height:52px;padding:0 14px;border-radius:10px;border:1px solid var(--line-2);background:var(--surface-2);color:var(--ink);font:700 18px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase}
+.gate input::placeholder{color:var(--muted);font-weight:400}
+.gate .btn{width:100%}
+.gate .formmsg{margin:10px 0 0;font-size:14px;color:var(--ink-2)}
+.gate .formmsg.err{color:var(--red)}
+.gate .res-link{margin-top:14px}

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'self'">
+<title>Uniroad kodlari</title>
+<style>
+:root{--bg:#F4F6F5;--sf:#fff;--ink:#14283F;--mut:#56667A;--ln:#E0E6E5;--tl:#007F78;--tx:#00706A;--red:#A3321C;--redb:#FBE7E1;--ok:#E1F2F0}
+@media (prefers-color-scheme:dark){:root{--bg:#0B1622;--sf:#112233;--ink:#EAF0F2;--mut:#93A3B0;--ln:#1F3549;--tx:#5CCFC3;--red:#F08A70;--redb:#3A1E19;--ok:#0E2F33}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Lato,system-ui,-apple-system,"Segoe UI",sans-serif}
+.w{max-width:980px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:28px;margin:0 0 4px}
+p.sub{color:var(--mut);margin:0 0 20px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:16px;margin:0 0 16px}
+label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
+input{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--ln);border-radius:8px;padding:10px 12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.row > div{flex:1;min-width:140px}
+button{font:inherit;font-weight:700;border:0;border-radius:8px;padding:10px 16px;background:var(--tl);color:#fff;cursor:pointer}
+button.line{background:transparent;color:var(--tx);border:1px solid var(--ln);padding:6px 10px;font-size:13.5px}
+button.danger{color:var(--red)}
+.msg{min-height:1.4em;margin:8px 0 0;font-size:14px}
+.msg.err{color:var(--red)}
+.new{background:var(--ok);border-radius:8px;padding:10px 12px;margin-top:10px;font-family:ui-monospace,monospace;white-space:pre-wrap}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--ln);vertical-align:top}
+th{color:var(--mut);font-weight:700}
+td.code{font-family:ui-monospace,monospace;font-weight:700;white-space:nowrap}
+.st{font-size:12.5px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--ok);color:var(--tx);white-space:nowrap}
+.st.off{background:var(--redb);color:var(--red)}
+.st.free{background:transparent;border:1px solid var(--ln);color:var(--mut)}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="w">
+  <h1>Uniroad kodlari</h1>
+  <p class="sub">Kurs ilovasi uchun shaxsiy kodlar. Kod birinchi kirgan Telegram akkauntga bog'lanadi.</p>
+
+  <section class="card" id="keybox">
+    <label for="k">Admin kaliti</label>
+    <div class="row"><div><input id="k" type="password" autocomplete="current-password" placeholder="Cloudflare'dagi ADMIN_KEY"></div><button id="kgo" type="button">Kirish</button></div>
+    <p class="msg" id="kmsg" role="status"></p>
+  </section>
+
+  <div id="main" hidden>
+    <section class="card">
+      <div class="row">
+        <div><label for="note">Izoh (kim uchun)</label><input id="note" placeholder="Masalan: Aziz, Telegram @aziz, 05.12"></div>
+        <div style="max-width:120px"><label for="n">Soni</label><input id="n" type="number" min="1" max="50" value="1"></div>
+        <button id="mk" type="button">Kod yaratish</button>
+      </div>
+      <div id="made" class="new" hidden></div>
+      <p class="msg" id="mmsg" role="status"></p>
+    </section>
+    <section class="card">
+      <div class="row" style="justify-content:space-between;align-items:center;margin-bottom:8px"><b id="cnt">Kodlar</b><button class="line" id="rf" type="button">Yangilash</button></div>
+      <div class="tbl"><table><thead><tr><th>Kod</th><th>Izoh</th><th>Holat</th><th>Kimga bog'langan</th><th>Yaratilgan</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
+    </section>
+  </div>
+</div>
+<script>
+(function(){
+  var K = "";
+  try{ K = sessionStorage.getItem("ur-admin") || ""; }catch(e){}
+  var $ = function(id){ return document.getElementById(id); };
+  function api(path, body){
+    return fetch("/api/admin/" + path, {method: body ? "POST" : "GET", headers: Object.assign({"X-Admin-Key": K}, body ? {"Content-Type": "application/json"} : {}), body: body ? JSON.stringify(body) : undefined})
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(d){ d._status = r.status; return d; }); });
+  }
+  function td(t, cls){ var c = document.createElement("td"); if(cls) c.className = cls; c.textContent = t == null ? "" : t; return c; }
+  function day(s){ if(!s) return ""; var d = new Date(s); return isNaN(d) ? "" : d.toLocaleDateString("uz-UZ") + " " + d.toLocaleTimeString("uz-UZ", {hour:"2-digit", minute:"2-digit"}); }
+  function load(){
+    return api("codes").then(function(d){
+      if(d._status === 401){ $("main").hidden = true; $("keybox").hidden = false; $("kmsg").className = "msg err"; $("kmsg").textContent = "Kalit noto'g'ri."; return; }
+      if(!d.ok){ $("kmsg").className = "msg err"; $("kmsg").textContent = "Xato: " + (d.error || d._status); return; }
+      $("keybox").hidden = true; $("main").hidden = false;
+      var tb = $("tb"); tb.textContent = "";
+      $("cnt").textContent = "Kodlar: " + d.codes.length + " ta (" + d.codes.filter(function(c){ return c.bound && !c.revoked; }).length + " ta faol)";
+      d.codes.forEach(function(c){
+        var tr = document.createElement("tr");
+        tr.appendChild(td(c.code, "code")); tr.appendChild(td(c.note));
+        var st = document.createElement("td"), sp = document.createElement("span");
+        sp.className = "st" + (c.revoked ? " off" : c.bound ? "" : " free"); sp.textContent = c.revoked ? "Bekor qilingan" : c.bound ? "Ishlatilmoqda" : "Bo'sh"; st.appendChild(sp); tr.appendChild(st);
+        tr.appendChild(td(c.bound ? (c.boundName || c.bound) + (c.boundAt ? " · " + day(c.boundAt) : "") : "—"));
+        tr.appendChild(td(day(c.created)));
+        var a = document.createElement("td"), box = document.createElement("div"); box.className = "acts";
+        function act(label, op, cls, ask){ var b = document.createElement("button"); b.className = "line" + (cls ? " " + cls : ""); b.type = "button"; b.textContent = label;
+          b.onclick = function(){ if(ask && !confirm(ask)) return; api(op, {code: c.code}).then(load); }; box.appendChild(b); }
+        var cp = document.createElement("button"); cp.className = "line"; cp.type = "button"; cp.textContent = "Nusxa";
+        cp.onclick = function(){ try{ navigator.clipboard.writeText(c.code); cp.textContent = "Nusxalandi"; setTimeout(function(){ cp.textContent = "Nusxa"; }, 1200); }catch(e){} }; box.appendChild(cp);
+        if(c.revoked) act("Tiklash", "restore"); else act("Bekor qilish", "revoke", "danger", c.code + " kodini bekor qilasizmi? Shu odam kursga kira olmaydi.");
+        if(c.bound) act("Akkauntdan ajratish", "unbind", "", "Kodni hozirgi Telegram akkauntdan ajratasizmi? Keyingi kirgan akkauntga bog'lanadi.");
+        act("O'chirish", "delete", "danger", c.code + " kodini butunlay o'chirasizmi?");
+        a.appendChild(box); tr.appendChild(a); tb.appendChild(tr);
+      });
+    }).catch(function(){ $("kmsg").className = "msg err"; $("kmsg").textContent = "Internet yo'q."; });
+  }
+  $("kgo").onclick = function(){ K = $("k").value.trim(); try{ sessionStorage.setItem("ur-admin", K); }catch(e){} $("kmsg").className = "msg"; $("kmsg").textContent = "Tekshirilmoqda…"; load(); };
+  $("k").addEventListener("keydown", function(e){ if(e.key === "Enter") $("kgo").click(); });
+  $("rf").onclick = load;
+  $("mk").onclick = function(){
+    $("mmsg").className = "msg"; $("mmsg").textContent = "Yaratilmoqda…";
+    api("create", {count: Number($("n").value) || 1, note: $("note").value}).then(function(d){
+      if(!d.ok){ $("mmsg").className = "msg err"; $("mmsg").textContent = "Xato: " + (d.error || d._status); return; }
+      $("mmsg").textContent = "Tayyor. Kodni xaridorga yuboring:"; $("made").hidden = false; $("made").textContent = d.codes.join("\n"); $("note").value = ""; load();
+    });
+  };
+  if(K) load();
+})();
+</script>
+</body>
+</html>
