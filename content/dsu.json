@@ -9,6 +9,41 @@
     "source": "MUR, Decreto Direttoriale n. 175 va 176 (2026)",
     "sourceUrl": "https://www.mur.gov.it/it/atti-e-normativa/decreto-direttoriale-n-175-del-10-02-2026"
   },
+  "statInfo": {
+    "stip": {
+      "title": "{{stip}}: fuori sede talaba",
+      "lines": [
+        "Kimga: oilasi boshqa shahar yoki davlatda yashaydigan talabaga. Chet ellik talabalar odatda shu guruhga kiradi.",
+        "Asosiy shart: universitet shahrida kamida 10 oylik, ro'yxatdan o'tgan va pul to'lanadigan ijara shartnomasi (yoki stipendiya idorasining yotoqxonasi).",
+        "Bu davlat belgilagan eng kam summa: viloyat ko'proq berishi mumkin (2026/27 da 8 248 € gacha).",
+        "Oila ISEE'si chegaraga yaqin bo'lsa, summa yarmigacha kamayadi. Ba'zi viloyatlarda yotoqxona va ovqat shu puldan ushlab qolinadi."
+      ]
+    },
+    "pend": {
+      "title": "{{pend}}: pendolare (qatnovchi) talaba",
+      "lines": [
+        "Kimga: oilasi bilan yashab, universitetga har kuni qatnaydigan talabaga.",
+        "Chet ellik talaba uchun muhim: ijara shartnomasi bo'lmasa yoki 10 oydan qisqa bo'lsa, viloyat sizni fuori sede emas, pendolare deb hisoblaydi va kamroq pul beradi.",
+        "Shuning uchun uyni rasmiy, ro'yxatdan o'tgan shartnoma bilan ijaraga oling: farq yiliga taxminan 3 000 €."
+      ]
+    },
+    "limit": {
+      "title": "ISEE chegarasi: {{isee}}",
+      "lines": [
+        "ISEE: oilangiz daromadi va mulkidan hisoblanadigan bitta raqam (oila a'zolari soniga qarab kamayadi). Uni Italiyada CAF hisoblaydi.",
+        "ISEE shu summadan oshsa, davlat stipendiyasi berilmaydi. Ko'p viloyatlarda chegara pastroq (masalan Bolonyada 25 000 €). Oila mulki ko'rsatkichi (ISPE) ham {{ispe}} dan oshmasligi kerak.",
+        "ISEE qancha past bo'lsa, summa shuncha katta. Taxminiy ISEE'ni pul kalkulyatorida hisoblang."
+      ]
+    },
+    "free": {
+      "title": "0 €: o'qish to'lovi",
+      "lines": [
+        "Stipendiya g'olibi davlat universitetida o'qish to'lovidan to'liq ozod bo'ladi.",
+        "Odatda faqat viloyat solig'i (ko'p viloyatlarda 140 €) va 16 € marka to'lanadi; ba'zi viloyatlar soliqni ham qaytaradi.",
+        "Ikkinchi yildan boshlab stipendiyani saqlab qolish uchun yetarli kredit (CFU) to'plash kerak."
+      ]
+    }
+  },
   "agencies": [
     {
       "id": "adsu-aq",

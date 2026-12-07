@@ -1644,3 +1644,16 @@ html[lang="ru"] .tab,html[lang="kk"] .tab,html[lang="tg"] .tab{font-size:9.5px;l
 .gate .formmsg{margin:10px 0 0;font-size:14px;color:var(--ink-2)}
 .gate .formmsg.err{color:var(--red)}
 .gate .res-link{margin-top:14px}
+/* scholarship figures: tappable tiles that explain who gets the amount and why */
+.hero-stats .hs-info{position:relative;display:block;width:100%;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);backdrop-filter:blur(8px);color:#fff;text-align:left;cursor:pointer;transition:background .15s,box-shadow .15s}
+.hero-stats .hs-info:hover,.hero-stats .hs-info[aria-expanded="true"]{background:rgba(255,255,255,.14);box-shadow:inset 0 0 0 1.5px var(--gold-2)}
+.hero-stats .hs-info small{text-decoration:underline dotted rgba(255,255,255,.6);text-underline-offset:3px}
+.hs-i{position:absolute;bottom:9px;right:9px;display:grid;place-items:center;width:20px;height:20px;color:var(--gold-2)}
+.hs-i svg{width:18px;height:18px}
+.hs-hint{margin:10px 0 0;font-size:13.5px;color:rgba(255,255,255,.78)}
+.termpop.wide{max-width:min(380px,calc(100vw - 32px))}
+.termpop ul{margin:4px 0 0;padding-left:18px;color:var(--ink-2)}
+.termpop li{margin:5px 0}
+
+.hero-stats .hs-info small{padding-right:22px}
+.hero-stats:has(.hs-info){max-width:760px}

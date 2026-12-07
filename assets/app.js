@@ -172,7 +172,10 @@
     h._in = inn; HZ.appendChild(h); return inn;
   }
   function heroTitle(t, cls){ t = T(str(t)); var h = el("h1", cls), i = t.lastIndexOf(" "); if(i > 0){ h.appendChild(document.createTextNode(t.slice(0, i + 1))); h.appendChild(el("em", null, t.slice(i + 1))); } else h.textContent = t; return h; }
-  function heroStats(list){ var g = el("div", "hero-stats"); list.forEach(function(x){ if(!x || !str(x[0])) return; var d = el("div"); d.appendChild(el("b", null, String(x[0]))); d.appendChild(el("small", null, x[1])); g.appendChild(d); }); return g; }
+  function heroStats(list){ var g = el("div", "hero-stats"); list.forEach(function(x){ if(!x || !str(x[0])) return;
+      var inf = x[2] && str(x[2].title) ? x[2] : null, d = el(inf ? "button" : "div", inf ? "hs-info" : null);
+      if(inf){ d.type = "button"; d.setAttribute("aria-expanded", "false"); d.dataset.term = str(inf.title); d.dataset.lines = JSON.stringify(arr(inf.lines).map(str)); var ii = el("span", "hs-i"); ii.appendChild(ic("info")); d.appendChild(ii); }
+      d.appendChild(el("b", null, String(x[0]))); d.appendChild(el("small", null, x[1])); g.appendChild(d); }); return g; }
   function btn(cls, icon, label, href, fn){ var b = el(href ? "a" : "button", "btn " + cls); if(href){ b.href = href; if(/^https:/.test(href)){ b.target = "_blank"; b.rel = "noopener"; } } else { b.type = "button"; b.onclick = fn; } b.appendChild(el("span", null, label)); if(icon) b.appendChild(ic(icon)); return b; }
   function kicker(icon, text, href){ var k = el(href ? "a" : "span", "kicker"); if(href) k.href = href; if(icon === "flag") k.appendChild(el("span", "flag")); else if(icon) k.appendChild(ic(icon)); k.appendChild(document.createTextNode(text)); return k; }
   function sceneFor(cityId){ return cityId === "roma" ? "rome" : "town"; }
@@ -348,7 +351,7 @@
   function buildFX(){
     var f = S.site.facts || {}, N = (S.dsu || {}).national || {};
     FX = { viza:str(f.viza) || "10 179,85 €", vizaYil:str(f.vizaYil) || "2026/27", ssn:str(f.ssn) || "700 €",
-      isee:str(N.isee) || "28 339,88 €", ispe:str(N.ispe) || "61 608,48 €", stip:str(N.fuoriSede) || "7 171,11 €", dsuYil:str(N.year) || "2026/27" };
+      isee:str(N.isee) || "28 339,88 €", ispe:str(N.ispe) || "61 608,48 €", stip:str(N.fuoriSede) || "7 171,11 €", pend:str(N.pendolare) || "4 190,71 €", dsuYil:str(N.year) || "2026/27" };
   }
   function F(k){ return FX[k] || ""; }
   function fxv(o){
@@ -556,14 +559,16 @@
   function openTerm(b){
     var same = TERMBTN === b; closeTerm(); if(same) return;
     var pop = el("div", "termpop"); pop.id = "termpop"; pop.setAttribute("role", "tooltip");
-    pop.appendChild(el("b", null, b.dataset.term)); pop.appendChild(el("p", null, b.dataset.def));
+    pop.appendChild(el("b", null, b.dataset.term));
+    if(b.dataset.lines){ var ul = el("ul"); try{ JSON.parse(b.dataset.lines).forEach(function(t){ ul.appendChild(el("li", null, t)); }); }catch(e){} pop.appendChild(ul); pop.classList.add("wide"); }
+    else pop.appendChild(el("p", null, b.dataset.def));
     document.body.appendChild(pop); b.setAttribute("aria-expanded", "true"); b.setAttribute("aria-describedby", "termpop"); TERMPOP = pop; TERMBTN = b;
     var r = b.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight, vw = document.documentElement.clientWidth;
     var left = Math.max(16, Math.min(r.left + r.width / 2 - pw / 2, vw - pw - 16)), top = r.bottom + 8;
     if(top + ph > window.innerHeight - 90) top = Math.max(12, r.top - ph - 8);
     pop.style.left = left + "px"; pop.style.top = top + "px";
   }
-  document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest(".term"); if(b){ e.preventDefault(); openTerm(b); } else if(TERMPOP && !e.target.closest(".termpop")) closeTerm(); });
+  document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest(".term, .hs-info"); if(b){ e.preventDefault(); openTerm(b); } else if(TERMPOP && !e.target.closest(".termpop")) closeTerm(); });
   document.addEventListener("keydown", function(e){ if(e.key === "Escape" && TERMPOP){ var b = TERMBTN; closeTerm(); if(b) b.focus(); } });
   window.addEventListener("scroll", function(){ if(TERMPOP) closeTerm(); }, {passive:true});
   window.addEventListener("hashchange", closeTerm);
@@ -1098,7 +1103,9 @@
     H.appendChild(kicker("coin", "Italiya · 20 viloyat · " + (N.year || "2026/27")));
     H.appendChild(heroTitle("Viloyatlar bo'yicha stipendiyalar"));
     H.appendChild(el("p", "lead", "Italiyada stipendiyani universitet emas, viloyatning idorasi beradi (ba'zi viloyatlarda universitetning o'zi). Universitetingiz qaysi viloyatda bo'lsa, ariza o'sha idoraga beriladi."));
-    H.appendChild(heroStats([[N.fuoriSede, "fuori sede, minimal summa"], [N.pendolare, "pendolare (qatnovchi)"], [N.isee, "ISEE: davlat maksimumi (viloyatlarda pastroq)"], ["0 €", "g'oliblar uchun o'qish to'lovi"]]));
+    var SI = D.statInfo || {};
+    H.appendChild(heroStats([[N.fuoriSede, "fuori sede, minimal summa", SI.stip], [N.pendolare, "pendolare (qatnovchi)", SI.pend], [N.isee, "ISEE: davlat maksimumi (viloyatlarda pastroq)", SI.limit], ["0 €", "g'oliblar uchun o'qish to'lovi", SI.free]]));
+    if(SI.stip) H.appendChild(el("p", "hs-hint", "Raqamni bosing: kim oladi, qanday shart bilan va nega summa farq qiladi."));
 
     main.appendChild(qlinks([["wallet","Imkoniyatimni hisoblash","kalkulyator"],["doc","Kerakli oila hujjatlari","s5"],["star","Profil tahlili","profil"]]));
     var how = el("ol", "how");
