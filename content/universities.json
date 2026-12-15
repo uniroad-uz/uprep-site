@@ -1380,11 +1380,27 @@
     "fee": "Dasturga qarab (masalan International Management 50 €)",
     "deadlines": [
       {
+        "label": "Magistratura 2027/28: 1-oqim (faqat non-EU, Artificial Intelligence'dan tashqari)",
+        "date": "noyabr oxiri 2026 – 12.01.2027"
+      },
+      {
+        "label": "Magistratura 2027/28: 3-oqim tugaydi",
+        "date": "08.04.2027"
+      },
+      {
+        "label": "Magistratura 2027/28: 4-oqim tugaydi",
+        "date": "18.05.2027"
+      },
+      {
+        "label": "Magistratura 2027/28: 5-oqim tugaydi",
+        "date": "01.07.2027"
+      },
+      {
         "label": "2026/27 (o'tgan yil, mo'ljal uchun)",
         "date": "16.04.2026"
       }
     ],
-    "deadlineNote": "2027/28 chaqiriqlari hali e'lon qilinmagan. 2026/27 da non-EU talabalar uchun oxirgi kun 16.04.2026 edi; har dasturning «How to enrol» sahifasida o'z muddati bor.",
+    "deadlineNote": "Magistratura 2027/28: 5 ta oqim. 1-oqim (12.01.2027, soat 13:00 gacha) faqat non-EU nomzodlar uchun; 2–5-oqimlar EU va non-EU uchun (ba'zi dasturlarda keyingi oqimlar faqat EU uchun). Bakalavr diplomini 31.12.2027 gacha olish kerak. Har dasturning o'z muddati bo'lishi mumkin. Bakalavr 2027/28 sanalari hali e'lon qilinmagan.",
     "levels": [
       {
         "name": "Bakalavr",
@@ -1417,6 +1433,10 @@
       {
         "label": "Unibo – Non-EU first cycle enrolment",
         "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/enrolling-in-first-cycle-and-single-cycle-degree-programmes/enrolling-in-a-first-cycle-or-single-cycle-degree-programme-if-you-come-from-a-non-eu-country"
+      },
+      {
+        "label": "Bolonya: magistratura qabul e'loni 2027/28 (PDF)",
+        "url": "https://corsi.unibo.it/s/3387/p/en/enrolling-new/call-for-admissions-2026-27.pdf/@@download/file/Call%20for%20admissions%202027-28.pdf"
       }
     ],
     "type": "Davlat",
@@ -2177,7 +2197,7 @@
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "tuition": "Yashash ruxsatnomasi bilan o'qiydigan talaba uchun kamida 700 € / yil; 157,04 € qat'iy qism + daromadga bog'liq qism (2026/27)",
-    "admUpdated": "26.11.2026"
+    "admUpdated": "15.12.2026"
   },
   {
     "id": "unife",
@@ -9146,7 +9166,7 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "50 € (qaytarilmaydi)",
-    "deadlineNote": "2027/28 chaqiriqlari hali e'lon qilinmagan. Odatda yiliga 2 ta chaqiriq: birinchisi dekabrda, ikkinchisi martda ochiladi, har biri taxminan 1 oy. Matematik muhandislik magistraturasi 2027/28 uchun chet ellik talabalarga 3 ta stipendiya e'lon qilgan.",
+    "deadlineNote": "2027/28 chaqiriqlari tayyorlanmoqda. Muhim: 2027/28 dan Politecnico di Torino CISIA konsorsiumiga qo'shilib, CISIA kirish testlarini qo'llaydi. Odatda yiliga 2 ta chaqiriq: birinchisi dekabrda, ikkinchisi martda ochiladi, har biri taxminan 1 oy. Matematik muhandislik magistraturasi 2027/28 uchun chet ellik talabalarga 3 ta stipendiya e'lon qilgan.",
     "deadlines": [
       {
         "label": "Magistratura 2026/27: Universitaly, 1-chaqiriq (o'tgan yil)",
@@ -9161,9 +9181,13 @@
       {
         "label": "Qabul ma'lumoti (rasmiy sahifa)",
         "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification"
+      },
+      {
+        "label": "PoliTo: bakalavr chaqiriqlari va qoidalari",
+        "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/calls-for-application-regulations-and-ranking-lists"
       }
     ],
-    "admUpdated": "26.11.2026"
+    "admUpdated": "15.12.2026"
   },
   {
     "id": "uniupo",
@@ -11467,6 +11491,14 @@
     "fee": "Har dastur uchun alohida (masalan Economics and Management 49,90 €), yiliga 3 tagacha dastur; qaytarilmaydi",
     "deadlines": [
       {
+        "label": "Economics (magistratura) 2027/28: oldindan muddat",
+        "date": "13.01.2027"
+      },
+      {
+        "label": "Economics (magistratura) 2027/28: ariza muddati",
+        "date": "05.05.2027"
+      },
+      {
         "label": "Magistratura, non-EU viza, 2026/27 (o'tgan yil)",
         "date": "06.05.2026"
       },
@@ -11520,6 +11552,10 @@
       {
         "label": "Qabul ma'lumoti (rasmiy sahifa)",
         "url": "https://apply.unisi.it/contents/content/44-admission-and-enrollment-fees"
+      },
+      {
+        "label": "Siena: Economics magistraturasi (apply.unisi.it)",
+        "url": "https://apply.unisi.it/courses/course/38-m-economics"
       }
     ],
     "type": "Davlat",
@@ -11720,7 +11756,7 @@
       }
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
-    "admUpdated": "26.11.2026"
+    "admUpdated": "15.12.2026"
   },
   {
     "id": "unistrasi",
@@ -12946,10 +12982,26 @@
       {
         "label": "Ca' Foscari: pre-enrollment va viza",
         "url": "https://www.unive.it/pag/40813/"
+      },
+      {
+        "label": "Ca' Foscari: Foundation Year arizalari",
+        "url": "https://www.unive.it/web/en/15351/applications"
       }
     ],
-    "admUpdated": "26.11.2026",
+    "admUpdated": "15.12.2026",
     "deadlines": [
+      {
+        "label": "Foundation Year 2027/28: fevral oqimi",
+        "date": "12.02 – 26.02.2027"
+      },
+      {
+        "label": "Foundation Year 2027/28: mart oqimi",
+        "date": "12.03 – 26.03.2027"
+      },
+      {
+        "label": "Foundation Year 2027/28: Universitaly orqali viza so'rovi",
+        "date": "31.07.2027"
+      },
       {
         "label": "Universitaly pre-enrollment (vizaga muhtojlar), 2026/27 (o'tgan yil)",
         "date": "30.09.2026"

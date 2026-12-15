@@ -8,4 +8,74 @@ X-WR-CALDESC:Ca' Foscari: ariza muddatlari. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:8c696ae4b19b524ae108@uniroad
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: fevral oqimi
+DESCRIPTION:Foundation Year 2027/28: fevral oqimi (12.02 – 26.02.2027)\nA
+ riza: https://apply.unive.it/\n\nTalablar va hujjatlar: https://uniroad-uz
+ .github.io/uprep-site/#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Ca' Foscari: Foundation Year 2027/28: fevral oqi
+ mi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Ca' Foscari: Foundation Year 2027/28: fevral oqimi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:52ab563dec878ed2f6e8@uniroad
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: mart oqimi
+DESCRIPTION:Foundation Year 2027/28: mart oqimi (12.03 – 26.03.2027)\nAri
+ za: https://apply.unive.it/\n\nTalablar va hujjatlar: https://uniroad-uz.g
+ ithub.io/uprep-site/#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Ca' Foscari: Foundation Year 2027/28: mart oqimi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Ca' Foscari: Foundation Year 2027/28: mart oqimi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3f71c4446fe20cbc9369@uniroad
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: Universitaly orqali viza so'r
+ ovi
+DESCRIPTION:Foundation Year 2027/28: Universitaly orqali viza so'rovi (31.0
+ 7.2027)\nAriza: https://apply.unive.it/\n\nTalablar va hujjatlar: https://
+ uniroad-uz.github.io/uprep-site/#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Ca' Foscari: Foundation Year 2027/28: Universita
+ ly orqali viza so'rovi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Ca' Foscari: Foundation Year 2027/28: Universitaly orqa
+ li viza so'rovi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
