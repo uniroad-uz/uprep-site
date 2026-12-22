@@ -508,7 +508,11 @@
       "carrier": "Davlat",
       "web": "https://www.uni-hohenheim.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Universität Hohenheim"
+      "official": "Universität Hohenheim",
+      "deadline": "Qishki semestr: ko'p dasturlarda 15-iyul; Agricultural Sciences, Agricultural Biology, Biobased Products and Bioenergy uchun 30-sentyabr (Studienkolleg kerak bo'lsa 15-iyul). Yozgi semestr: 15-yanvar; yuqoridagi uch dastur uchun 31-mart.",
+      "apply": "HohCampus portali orqali; 2022/23 dan beri uni-assist kerak emas. Baden-Vyurtembergda bakalavrga kirish uchun yo'nalish testi (orientation test) topshirilgan bo'lishi kerak.",
+      "src": "https://www.uni-hohenheim.de/en/apply-non-eu-citizens",
+      "checked": "22.12.2026"
     },
     {
       "id": "kit",
@@ -597,7 +601,11 @@
       "web": "https://www.uni-ulm.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
       "ua": true,
-      "official": "Universität Ulm"
+      "official": "Universität Ulm",
+      "deadline": "Bakalavrga faqat qishki semestrdan kiriladi: ariza 1.06–15.07 (qat'iy sana). Hujjatlarni taxminan 6 hafta oldin yuklash tavsiya qilinadi.",
+      "apply": "uni-assist orqali (birinchi dastur 75 €, har bir keyingisi 30 €). Cheklovsiz dasturlarda talablarga javob bergan har bir abituriyent joy oladi.",
+      "src": "https://www.uni-ulm.de/en/study/application-and-enrolment/1st-semester-foreign-applicants/grundstaendige-studiengaenge-1fachsemester/uni-assist/",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-augsburg",
@@ -608,7 +616,10 @@
       "web": "https://www.uni-augsburg.de/de",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
       "ua": true,
-      "official": "Universität Augsburg"
+      "official": "Universität Augsburg",
+      "deadline": "Cheklovli (NC) dasturlar: qishki 15-iyul, yozgi 15-yanvar. Ariza shu sanagacha universitetga yetib kelgan bo'lishi kerak (pochta muhri hisobga olinmaydi).",
+      "src": "https://www.uni-augsburg.de/en/studium/bewerbung/bewerbung/verfahrensablauf/zulassungsbeschraenkt/",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-bamberg",
@@ -618,7 +629,11 @@
       "carrier": "Davlat",
       "web": "https://www.uni-bamberg.de",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
-      "official": "Otto-Friedrich-Universität Bamberg"
+      "official": "Otto-Friedrich-Universität Bamberg",
+      "deadline": "Qishki semestr: may o'rtasi–15.07. Yozgi semestr: noyabr o'rtasi–15.01. Bu muddatlardan oldin berilgan arizalar ko'rilmaydi.",
+      "apply": "Universitet portali orqali. 2026/27 qishki semestridan Yevropa Ittifoqidan tashqaridagilar uchun ariza to'lovi 60 €.",
+      "src": "https://www.uni-bamberg.de/en/studies/non-exchange-students-undergraduate/how-do-i-apply/",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-bayreuth",
@@ -629,7 +644,11 @@
       "web": "https://www.uni-bayreuth.de",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
       "ua": true,
-      "official": "Universität Bayreuth"
+      "official": "Universität Bayreuth",
+      "deadline": "Yevropa Ittifoqidan tashqaridagilar uchun ko'p dasturlarda: qishki 15.04–15.07, yozgi (bor bo'lsa) 15.10–15.01. Ko'p dasturlarga yozda kirib bo'lmaydi; har bir dastur jadvalda alohida.",
+      "apply": "Chet el attestati bilan avval uni-assist'dan VPD.",
+      "src": "https://www.studierendenkanzlei.uni-bayreuth.de/en/prospective-students/international-applicants/degree-students/periods-and-deadlines/periods-and-deadlines-for-bachelors/index.php",
+      "checked": "22.12.2026"
     },
     {
       "id": "ku",
@@ -710,7 +729,11 @@
       "web": "https://www.uni-passau.de",
       "fee": "Kontrakt yo'q. 2026/27 dan xorijliklar uchun ariza to'lovi kutilmoqda",
       "ua": true,
-      "official": "Universität Passau"
+      "official": "Universität Passau",
+      "apply": "uni-assist orqali: onlayn ariza, hujjatlar skaner qilib yuklanadi, to'lov (75 €, har bir keyingi universitet 30 €) o'sha kuni to'lanishi tavsiya qilinadi. To'lov tushmaguncha ariza ko'rilmaydi.",
+      "src": "https://www.uni-passau.de/en/apply/apply-with-intl-qualifications",
+      "checked": "22.12.2026",
+      "deadline": "Barcha bakalavr dasturlari: qishki 15-iyul, yozgi 15-yanvar. Ariza ham, uni-assist to'lovi ham shu sanagacha yetib borishi kerak."
     },
     {
       "id": "uni-regensburg",
@@ -772,7 +795,11 @@
       "short": "HU Berlin",
       "founded": "1810",
       "ua": true,
-      "official": "Humboldt-Universität zu Berlin"
+      "official": "Humboldt-Universität zu Berlin",
+      "deadline": "Chet el attestati bilan (uni-assist orqali), cheklovli va cheklovsiz bakalavr: qishki 1.06–15.07, yozgi 1.12.2026–15.01.2027. Oxirgi sana qat'iy.",
+      "apply": "Chet el attestati bilan uni-assist orqali.",
+      "src": "https://www.hu-berlin.de/en/study/before-your-studies/apply/deadlines",
+      "checked": "22.12.2026"
     },
     {
       "id": "tu-berlin",
@@ -837,7 +864,11 @@
       "short": "Potsdam",
       "founded": "1991",
       "ua": true,
-      "official": "Universität Potsdam"
+      "official": "Universität Potsdam",
+      "deadline": "Yozgi semestr 2027: universitet cheklovli (NC) dasturlari 15.01.2027 gacha (ariza taxminan 1.12.2026 dan). Cheklovsiz dasturlarga yozilish 15.02–15.03.2027. Chet el attestatini baholash uchun kamida 5 hafta oldin harakat qiling.",
+      "apply": "Cheklovli (NC) dasturlarda yozilish muddati PULS portalida va qabul xatida ko'rsatiladi.",
+      "src": "https://www.uni-potsdam.de/de/studium/termine/bewerbung-immatrikulation",
+      "checked": "22.12.2026"
     },
     {
       "id": "bremen",
@@ -954,7 +985,11 @@
       "web": "https://www.uni-giessen.de/index.html",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Justus-Liebig-Universität Gießen"
+      "official": "Justus-Liebig-Universität Gießen",
+      "deadline": "Yozgi semestr 2027, bakalavr: cheklovsiz dasturlar — chet el attestati bilan 1.12.2026–28.02.2027; cheklovli (NC) dasturlar — 15.01.2027. Qishki semestr 2027/28 muddatlari 2027-yil bahorida e'lon qilinadi.",
+      "apply": "Chet el attestati bilan xalqaro sahifadagi tartib bo'yicha (asosan uni-assist orqali).",
+      "src": "https://www.uni-giessen.de/en/study/application/deadlines",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-kassel",
@@ -965,7 +1000,11 @@
       "web": "https://www.uni-kassel.de/uni",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Universität Kassel"
+      "official": "Universität Kassel",
+      "deadline": "Chet el attestati bilan odatda: yozgi semestr 1.09–15.01, qishki semestr 1.03–15.07. Ayrim dasturlarda muddat boshqacha — dastur sahifasini tekshiring.",
+      "apply": "uni-assist orqali; butun jarayon onlayn. Bakalavr dasturlari nemis tilida.",
+      "src": "https://www.uni-kassel.de/hochschulverwaltung/en/themen/toolbox-studierendenmarketing-und-student-life-cycle-management/prozesswissen-student-life-cycle/bewerbungsphase/bewerbungsphase-und-internationale.html",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-marburg",
@@ -976,7 +1015,11 @@
       "web": "https://www.uni-marburg.de/de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Philipps-Universität Marburg"
+      "official": "Philipps-Universität Marburg",
+      "deadline": "Chet el attestati bilan: cheklovsiz dasturlar — qishki 1.05–15.08, yozgi 1.11–15.02; cheklovli (NC) — qishki 1.05–15.07, yozgi 1.11–15.01; Studienkolleg — qishki 1.03–15.04, yozgi 1.09–15.10. Ba'zi dasturlarda istisnolar bor.",
+      "apply": "Ko'p hollarda uni-assist orqali.",
+      "src": "https://www.uni-marburg.de/en/studying/admissions/deadlines",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-greifswald",
@@ -987,7 +1030,11 @@
       "web": "https://www.uni-greifswald.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Universität Greifswald"
+      "official": "Universität Greifswald",
+      "deadline": "Chet el attestati bilan: qishki semestr 15-iyul, yozgi semestr 15-yanvar. Ijodiy yo'nalishlardagi qobiliyat testi va portfolio ham shu muddatgacha topshirilgan bo'lishi kerak.",
+      "apply": "uni-assist orqali. Tibbiyot va stomatologiyaga nemis tili C2, farmatsevtikaga C1 kerak.",
+      "src": "https://www.uni-greifswald.de/en/study/prior-to-studies/dates-and-deadlines/",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-rostock",
@@ -998,7 +1045,11 @@
       "web": "https://www.uni-rostock.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Universität Rostock"
+      "official": "Universität Rostock",
+      "deadline": "Bakalavr va davlat imtihoni (tibbiyot, stomatologiya ham): qishki 1.05–15.07. Yozgi semestrda ko'p bakalavr dasturlariga qabul yo'q. Informatika va elektrotexnika fakulteti dasturlarida muddat boshqacha.",
+      "apply": "Faqat uni-assist orqali.",
+      "src": "https://www.uni-rostock.de/en/study/international-students/degree-students/application-for-non-german-prospective-students-via-uni-assist/",
+      "checked": "22.12.2026"
     },
     {
       "id": "tu-braunschweig",
@@ -1010,7 +1061,11 @@
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "short": "TU Braunschweig",
       "founded": "1745",
-      "official": "Technische Universität Braunschweig"
+      "official": "Technische Universität Braunschweig",
+      "deadline": "Yevropa Ittifoqidan tashqaridagilar uchun bakalavr: qishki 1.06–15.07, yozgi 1.12–15.01. Ko'p bakalavr dasturlari faqat qishki semestrda boshlanadi.",
+      "apply": "Universitetning onlayn arizasi orqali; hujjatlar bitta PDF qilib yuklanadi. Chet el attestatini baholash uchun 75 € to'lanadi.",
+      "src": "https://www.tu-braunschweig.de/en/international-students/application",
+      "checked": "22.12.2026"
     },
     {
       "id": "tu-clausthal",
@@ -1108,7 +1163,11 @@
       "web": "https://uol.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Carl von Ossietzky Universität Oldenburg"
+      "official": "Carl von Ossietzky Universität Oldenburg",
+      "deadline": "Bakalavr muddatlari dasturga qarab turadi (universitet jadvalida \"Nicht-EU\" ustuni). Nemis tili tayyorlov kursi yoki Studienkolleg kerak bo'lsa: qishki 15-iyul, yozgi 15-yanvar. Viza kerak bo'lsa, muddatdan 3 oy oldin topshirish tavsiya qilinadi.",
+      "apply": "Chet el attestati bilan uni-assist orqali; qabul qarori taxminan 3 haftada chiqadi.",
+      "src": "https://uol.de/en/application/international-students/bachelor",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-osnabrueck",
@@ -1156,7 +1215,11 @@
       "web": "https://www.uni-bielefeld.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Universität Bielefeld"
+      "official": "Universität Bielefeld",
+      "deadline": "Bakalavr, NC dasturlar: qishki 1.06–15.07, yozgi 1.12.2026–15.01.2027. NC bo'lmagan dasturlar: qishki 1.06–15.11, yozgi 1.12.2026–15.05.2027. Bo'sh qolgan joylar uchun qur'a (lotereya): 1.03–15.03.2027.",
+      "apply": "Bakalavrga har doim avval uni-assist'dan VPD kerak, keyin universitet portali.",
+      "src": "https://www.uni-bielefeld.de/international/come-in/studium/studium-mit-abschluss/fristen/",
+      "checked": "22.12.2026"
     },
     {
       "id": "ruhr-uni-bochum",
@@ -1219,7 +1282,11 @@
       "web": "https://www.hhu.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Heinrich-Heine-Universität Düsseldorf"
+      "official": "Heinrich-Heine-Universität Düsseldorf",
+      "deadline": "Cheklovli dasturlar: yozgi 15-yanvar, qishki 15-iyul. Cheklovsiz dasturlar muddati universitetning alohida sahifasida.",
+      "apply": "Yevropa Ittifoqidan tashqaridagilar Düsseldorf uchun berilgan uni-assist VPD'si bilan topshiradi; uni-assist'ga kamida 8 hafta oldin murojaat qiling.",
+      "src": "https://www.hhu.de/en/studies/translate-to-english-bewerbung-und-einschreibung/application-of-prospective-students-from-abroad/application-as-a-foreign-student",
+      "checked": "22.12.2026"
     },
     {
       "id": "fernuni-hagen",
@@ -1283,7 +1350,11 @@
       "web": "https://www.uni-paderborn.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Universität Paderborn"
+      "official": "Universität Paderborn",
+      "deadline": "uni-assist orqali nemis tilidagi dasturlar: qishki semestr 31-maygacha, yozgi semestr 15-yanvargacha.",
+      "apply": "Ba'zi dasturlarga uni-assist orqali (ro'yxat \"applicant groups\" sahifasida), keyin universitet portali.",
+      "src": "https://www.uni-paderborn.de/en/studies/international-office/degree-students/application-for-admission-terms/application-deadlines",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-siegen",
@@ -1383,7 +1454,11 @@
       "web": "https://www.uni-saarland.de/start.html",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Universität des Saarlandes"
+      "official": "Universität des Saarlandes",
+      "deadline": "Yozgi semestr: cheklovli bakalavr dasturlari 15-yanvar; cheklovsiz dasturlarga yozilish dekabr boshidan mart oxirigacha. Psixologiya, biologiya, tibbiyot, stomatologiya va farmatsevtikaga yozda faqat yuqori kurslarga qabul.",
+      "apply": "Universitetning onlayn arizasi (SIM portali) orqali; yozgi semestr uchun portal noyabr oxiri–dekabr boshida ochiladi.",
+      "src": "https://www.uni-saarland.de/en/study/application/deadlines-summer.html",
+      "checked": "22.12.2026"
     },
     {
       "id": "tu-chemnitz",
@@ -1394,7 +1469,11 @@
       "web": "https://www.tu-chemnitz.de/index.html",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Technische Universität Chemnitz"
+      "official": "Technische Universität Chemnitz",
+      "deadline": "Yozgi semestr 15-yanvar, qishki semestr 15-iyul; barcha hujjatlar shu sanagacha uni-assist'ga yoki EduApplication portaliga yetib borishi kerak. Yozgi semestr uchun ariza 1-oktyabrdan, qishki uchun 1-apreldan.",
+      "apply": "Chet el attestati bilan uni-assist (yoki EduApplication portali) orqali; ko'pi bilan 4 ta dastur tanlash mumkin.",
+      "src": "https://www.tu-chemnitz.de/studierendenservice/studserv/bewerbung/bew_bamala.php.en",
+      "checked": "22.12.2026"
     },
     {
       "id": "tu-dresden",
@@ -1452,7 +1531,11 @@
       "web": "https://www.uni-halle.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Martin-Luther-Universität Halle-Wittenberg"
+      "official": "Martin-Luther-Universität Halle-Wittenberg",
+      "deadline": "Bakalavr: qishki 15-iyul, yozgi 15-yanvar. Studienkolleg va DSH: 15-iyul va 15-yanvar. Hujjatlar va to'lov muddatgacha uni-assist'ga yetishi shart.",
+      "apply": "Faqat uni-assist orqali (onlayn). Cheklovli dasturlarda TestAS'ning ikkala qismidan 81% va undan yuqori natija bahoga 0,2 ball bonus beradi.",
+      "src": "https://www.uni-halle.de/ssc/bewerbungsinformationen/ba-ma-studium/?lang=en",
+      "checked": "22.12.2026"
     },
     {
       "id": "magdeburg",
@@ -1465,7 +1548,11 @@
       "short": "OVGU",
       "founded": "1993",
       "ua": true,
-      "official": "Otto-von-Guericke-Universität Magdeburg"
+      "official": "Otto-von-Guericke-Universität Magdeburg",
+      "deadline": "Dastur sahifalarida (masalan, International Management bakalavri): chet el attestati bilan uni-assist orqali 15-iyul. Har bir dastur sahifasini alohida tekshiring.",
+      "apply": "Chet el attestati bilan uni-assist orqali.",
+      "src": "https://ovgu.de/unimagdeburg/en/Study/Study+Programmes/Bachelor/International+Management-p-17643.html",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-flensburg",
