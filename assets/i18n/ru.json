@@ -1015,9 +1015,94 @@
 "Bepul ochiq bo'limlar": "Бесплатные открытые разделы",
 "Universitet sahifasi": "Страница университета",
 "Ota-onalar": "Родителям",
-"Raqamni bosing: kim oladi, qanday shart bilan va nega summa farq qiladi.": "Нажмите на число: кто получает, на каких условиях и почему суммы разные."
+"Raqamni bosing: kim oladi, qanday shart bilan va nega summa farq qiladi.": "Нажмите на число: кто получает, на каких условиях и почему суммы разные.",
+"Raqamni bosing: shartlar va izoh ochiladi.": "Нажмите на цифру: откроются условия и пояснение.",
+"Qaysi yo'l sizga mos": "Какой путь вам подходит",
+"Yo'llar": "Пути",
+"Davlatingiz bo'yicha qoida": "Правило для вашей страны",
+"Davlatingiz bo'yicha: kim tavsiya beradi": "По вашей стране: кто даёт рекомендацию",
+"Sizning holatingiz": "Ваш случай",
+"Siz uchun": "Для вас",
+"Bilishingiz kerak": "Что нужно знать",
+"Bu qadam to'liq kursda": "Этот шаг в полном курсе",
+"Nima beradi": "Что даёт",
+"Kimga": "Кому",
+"Qachon": "Когда",
+"Qaysi davlatda o'qimoqchisiz?": "В какой стране хотите учиться?",
+"Davlatlar": "Страны",
+"Germaniya": "Германия",
+"Vengriya": "Венгрия",
+"Universitetlar, viloyat stipendiyasi, viza: to'liq qo'llanma": "Университеты, региональная стипендия, виза: полный гид",
+"Kontraktsiz universitetlar, Studienkolleg, bloklangan hisob": "Бесплатные университеты, Studienkolleg, блокированный счёт",
+"Stipendium Hungaricum: 2027/28 arizasi 15-yanvargacha": "Stipendium Hungaricum: заявки на 2027/28 до 15 января",
+"Qadamlar": "Шаги",
+"Davlat bo'yicha qo'llanma": "Гид по стране",
+"Bo'limlar": "Разделы",
+"Eng ko'p uchraydigan xatolar": "Самые частые ошибки",
+"Har bir qadam batafsil, hujjatlar ro'yxati va shablonlar. Kirish shaxsiy kod bilan.": "Каждый шаг подробно, списки документов и шаблоны. Вход по личному коду.",
+"ISEE chegarasi": "Порог ISEE",
+"ISPE chegarasi": "Порог ISPE",
+"Ichida": "Внутри",
+"Italiyada o'qish": "Учёба в Италии",
+"Italiyada stipendiya (DSU)": "Стипендия в Италии (DSU)",
+"Kod olish": "Получить код",
+"Kuchli yo'nalishlar": "Сильные направления",
+"Lug'at": "Словарь",
+"Ma'lumotlar yangilangan sana": "Дата обновления данных",
+"O'quv yili": "Учебный год",
+"Oiladan uzoqda yashovchi (fuori sede)": "Живущий вдали от семьи (fuori sede)",
+"Qancha pul kerak": "Сколько нужно денег",
+"Qatnab o'qiydigan (pendolare)": "Приезжающий на учёбу (pendolare)",
+"Saytda ochish": "Открыть на сайте",
+"Shaharda yashovchi (in sede)": "Живущий в городе (in sede)",
+"Sizga qaysi daraja mos?": "Какой уровень вам подходит?",
+"To'liq kurs: Telegram ilovasi": "Полный курс: приложение в Telegram",
+"To'liq nomi": "Полное название",
+"Universitet sayti": "Сайт университета",
+"qadamlar, universitetlar, stipendiyalar": "шаги, университеты, стипендии",
+"universitetlar, stipendiya, viza": "университеты, стипендия, виза"
 },
 "p": [
+[
+"^(@\\w+) ga savol$",
+"Вопрос $1"
+],
+[
+"^(.+) bo'limlari$",
+"Разделы: $1"
+],
+[
+"^Rasmiy sahifa: (.+)$",
+"Официальная страница: $1"
+],
+[
+"^Ma'lumot yangilangan sana: (.+)$",
+"Дата обновления: $1"
+],
+[
+"^Kuchli yo'nalishlar: (.+)$",
+"Сильные направления: $1"
+],
+[
+"^To'lov: (.+)$",
+"Оплата: $1"
+],
+[
+"^Ichida: (.+)$",
+"Внутри: $1"
+],
+[
+"^Qadamma-qadam yo'l: (\\d+) qadam$",
+"Пошаговый путь: $1 {1|шаг|шага|шагов}"
+],
+[
+"^Universitetlar \\((\\d+)\\)$",
+"Университеты ($1)"
+],
+[
+"^Qadamlar \\((\\d+)\\)$",
+"Шаги ($1)"
+],
 [
 "^Kurs odatiy emas: 1 € ≈ (.+) atrofida\\. Bank kursini tekshiring\\.$",
 "Необычный курс: 1 € ≈ $1. Проверьте курс банка."

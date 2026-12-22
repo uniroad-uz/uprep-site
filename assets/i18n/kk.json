@@ -1019,9 +1019,94 @@
 "Bepul ochiq bo'limlar": "Тегін ашық бөлімдер",
 "Universitet sahifasi": "Университет беті",
 "Ota-onalar": "Ата-аналар",
-"Raqamni bosing: kim oladi, qanday shart bilan va nega summa farq qiladi.": "Санды басыңыз: кім алады, қандай шартпен және неге сома әртүрлі."
+"Raqamni bosing: kim oladi, qanday shart bilan va nega summa farq qiladi.": "Санды басыңыз: кім алады, қандай шартпен және неге сома әртүрлі.",
+"Raqamni bosing: shartlar va izoh ochiladi.": "Санды басыңыз: шарттар мен түсініктеме ашылады.",
+"Qaysi yo'l sizga mos": "Сізге қай жол сай",
+"Yo'llar": "Жолдар",
+"Davlatingiz bo'yicha qoida": "Еліңіз бойынша ереже",
+"Davlatingiz bo'yicha: kim tavsiya beradi": "Еліңіз бойынша: кім ұсыным береді",
+"Sizning holatingiz": "Сіздің жағдайыңыз",
+"Siz uchun": "Сіз үшін",
+"Bilishingiz kerak": "Білуіңіз керек",
+"Bu qadam to'liq kursda": "Бұл қадам толық курста",
+"Nima beradi": "Не береді",
+"Kimga": "Кімге",
+"Qachon": "Қашан",
+"Qaysi davlatda o'qimoqchisiz?": "Қай елде оқығыңыз келеді?",
+"Davlatlar": "Елдер",
+"Germaniya": "Германия",
+"Vengriya": "Венгрия",
+"Universitetlar, viloyat stipendiyasi, viza: to'liq qo'llanma": "Университеттер, өңірлік стипендия, виза: толық нұсқаулық",
+"Kontraktsiz universitetlar, Studienkolleg, bloklangan hisob": "Оқу ақысыз университеттер, Studienkolleg, бұғатталған шот",
+"Stipendium Hungaricum: 2027/28 arizasi 15-yanvargacha": "Stipendium Hungaricum: 2027/28 өтінімі 15 қаңтарға дейін",
+"Qadamlar": "Қадамдар",
+"Davlat bo'yicha qo'llanma": "Ел бойынша нұсқаулық",
+"Bo'limlar": "Бөлімдер",
+"Eng ko'p uchraydigan xatolar": "Ең жиі кездесетін қателер",
+"Har bir qadam batafsil, hujjatlar ro'yxati va shablonlar. Kirish shaxsiy kod bilan.": "Әр қадам толық, құжаттар тізімі мен үлгілер. Кіру жеке кодпен.",
+"ISEE chegarasi": "ISEE шегі",
+"ISPE chegarasi": "ISPE шегі",
+"Ichida": "Ішінде",
+"Italiyada o'qish": "Италияда оқу",
+"Italiyada stipendiya (DSU)": "Италиядағы стипендия (DSU)",
+"Kod olish": "Код алу",
+"Kuchli yo'nalishlar": "Мықты бағыттар",
+"Lug'at": "Сөздік",
+"Ma'lumotlar yangilangan sana": "Деректер жаңартылған күні",
+"O'quv yili": "Оқу жылы",
+"Oiladan uzoqda yashovchi (fuori sede)": "Отбасынан алыста тұратын (fuori sede)",
+"Qancha pul kerak": "Қанша ақша керек",
+"Qatnab o'qiydigan (pendolare)": "Қатынап оқитын (pendolare)",
+"Saytda ochish": "Сайтта ашу",
+"Shaharda yashovchi (in sede)": "Қалада тұратын (in sede)",
+"Sizga qaysi daraja mos?": "Сізге қай деңгей сай?",
+"To'liq kurs: Telegram ilovasi": "Толық курс: Telegram қосымшасы",
+"To'liq nomi": "Толық атауы",
+"Universitet sayti": "Университет сайты",
+"qadamlar, universitetlar, stipendiyalar": "қадамдар, университеттер, стипендиялар",
+"universitetlar, stipendiya, viza": "университеттер, стипендия, виза"
 },
 "p": [
+[
+"^(@\\w+) ga savol$",
+"$1-ге сұрақ"
+],
+[
+"^(.+) bo'limlari$",
+"$1 бөлімдері"
+],
+[
+"^Rasmiy sahifa: (.+)$",
+"Ресми бет: $1"
+],
+[
+"^Ma'lumot yangilangan sana: (.+)$",
+"Жаңартылған күні: $1"
+],
+[
+"^Kuchli yo'nalishlar: (.+)$",
+"Мықты бағыттар: $1"
+],
+[
+"^To'lov: (.+)$",
+"Төлем: $1"
+],
+[
+"^Ichida: (.+)$",
+"Ішінде: $1"
+],
+[
+"^Qadamma-qadam yo'l: (\\d+) qadam$",
+"Қадамдық жол: $1 қадам"
+],
+[
+"^Universitetlar \\((\\d+)\\)$",
+"Университеттер ($1)"
+],
+[
+"^Qadamlar \\((\\d+)\\)$",
+"Қадамдар ($1)"
+],
 [
 "^Kurs odatiy emas: 1 € ≈ (.+) atrofida\\. Bank kursini tekshiring\\.$",
 "Бағам әдеттегі емес: 1 € ≈ $1 шамасында. Банк бағамын тексеріңіз."

@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { spawnSync } from "node:child_process";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const which = process.argv[2];
@@ -31,7 +32,7 @@ function copy(src, dst, skip) {
 }
 
 // ---------------- what the open site keeps ----------------
-const PUBLIC_FILES = new Set(["site", "stages", "cities", "universities", "news", "guide", "about", "parents", "privacy", "italy", "countries", "dsu"]);
+const PUBLIC_FILES = new Set(["site", "stages", "cities", "universities", "news", "guide", "about", "parents", "privacy", "italy", "countries", "dsu", "germany", "hungary"]);
 const pick = (o, keys) => Object.fromEntries(Object.entries(o || {}).filter(([k]) => keys.includes(k)));
 const UNI_KEYS = ["id", "short", "name", "city", "type", "founded", "rank", "enCount", "web", "intro", "levels", "english"];
 const CITY_KEYS = ["id", "name", "region", "image", "intro"];
@@ -54,7 +55,23 @@ const TRIM = {
     return p;
   }),
   dsu: d => ({ national: (d || {}).national || {} }),
+  // country guides: overview, universities and scholarships stay; only the free step keeps its full text
+  germany: (d, base) => countryTrim(d, base),
+  hungary: (d, base) => countryTrim(d, base),
 };
+function countryTrim(d, base) {
+  if (!d || typeof d !== "object") return d;
+  const src = base || d;
+  const out = { ...d };
+  if (Array.isArray(d.steps)) out.steps = d.steps.map(s => {
+    const free = (src.steps || []).find(x => x.id === s.id)?.free;
+    if (free) return s;
+    const p = pick(s, ["id", "title", "sub", "when", "free"]);
+    if (Array.isArray(s.blocks)) p.blocks = s.blocks.map(b => b && typeof b === "object" ? pick(b, ["title"]) : null);
+    return p;
+  });
+  return out;
+}
 
 function writeJSON(f, v) { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(v)); }
 
@@ -98,5 +115,18 @@ if (which === "app") {
   html = html.replace("script-src 'self' https://cdn.jsdelivr.net", "script-src 'self' https://cdn.jsdelivr.net https://telegram.org")
     .replace('<script src="assets/boot.js', '<script src="https://telegram.org/js/telegram-web-app.js"></script>\n<script src="assets/boot.js');
 }
+if (which === "public") {
+  // the open site is the one Google may index: drop the noindex tags and name its address (SITE_URL)
+  const SITE_URL = (process.env.SITE_URL || "").replace(/\/?$/, "/");
+  html = html.replace(/<meta name="(robots|googlebot|bingbot)"[^>]*>\n?/g, "")
+    .replace('<meta name="viewport"', '<meta name="robots" content="index, follow, max-image-preview:large">\n<meta name="viewport"');
+  if (process.env.SITE_URL) html = html.replace("</title>", `</title>\n<link rel="canonical" href="${SITE_URL}">`)
+    .replace('content="media/hero-rome.jpg"', `content="${SITE_URL}media/hero-rome.jpg"`);
+}
 fs.writeFileSync(idx, html);
+if (which === "public") {
+  // static pages for Google, sitemap.xml and robots.txt (scripts/build_seo.py, uses SITE_URL)
+  const r = spawnSync("python3", [path.join(ROOT, "scripts", "build_seo.py"), OUT], { stdio: "inherit", env: process.env });
+  if (r.status !== 0) { console.error("build_seo.py failed"); process.exit(1); }
+}
 console.log(`built ${path.relative(ROOT, OUT)}`);

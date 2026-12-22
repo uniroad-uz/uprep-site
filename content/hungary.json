@@ -1,0 +1,538 @@
+{
+  "title": "Vengriyada o'qish",
+  "lead": "Vengriya hukumatining Stipendium Hungaricum dasturi kontraktni to'liq yopadi, oylik stipendiya, yotoqxona yoki ijara puli va tibbiy sug'urta beradi. O'zbekiston, Qozog'iston, Tojikiston va Turkiya fuqarolari ariza bera oladi. 2027/28 o'quv yili uchun ariza 15-yanvar 2027 gacha.",
+  "updated": "22.12.2026",
+  "inOne": "Stipendium Hungaricum'ga 15-yanvar 2027 gacha onlayn ariza berasiz va o'z davlatingiz vazirligidan tavsiya (nominatsiya) olasiz; bahorda universitet imtihoni yoki suhbati bo'ladi, natija 15-iyulgacha, o'qish sentyabrda.",
+  "stats": [
+    {
+      "big": "0 €",
+      "small": "Stipendium Hungaricum g'oliblari uchun kontrakt",
+      "info": {
+        "title": "Stipendium Hungaricum nimani qoplaydi",
+        "lines": [
+          "Kontrakt to'liq bepul, ariza berish ham bepul.",
+          "Bakalavr va magistratura uchun oylik stipendiya: 43 700 Ft (taxminan 120 €), yiliga 12 oy.",
+          "Yotoqxonada bepul joy yoki ijara uchun oyiga 40 000 Ft (taxminan 110 €). Budapeshtda bu ijaraning hammasini yopmaydi.",
+          "Tibbiy xizmat va yiliga 65 000 Ft gacha qo'shimcha sug'urta.",
+          "Yo'l puli va kitoblar qoplanmaydi: o'z pulingiz ham kerak bo'ladi."
+        ]
+      }
+    },
+    {
+      "big": "43 700 Ft",
+      "small": "oylik stipendiya (bakalavr va magistratura)",
+      "info": {
+        "title": "Oylik stipendiya",
+        "lines": [
+          "Bakalavr, magistratura va uzluksiz magistratura (masalan, tibbiyot): oyiga 43 700 Ft, yiliga 12 oy. Rasmiy hujjatdagi kurs bo'yicha taxminan 120 €.",
+          "Doktorantura: dastlabki 4 semestrda oyiga 140 000 Ft, keyingi 4 semestrda 180 000 Ft.",
+          "Rasmiy hujjatning o'zida yozilgan: bu yashash xarajatiga faqat hissa, uni to'liq yopmaydi."
+        ]
+      }
+    },
+    {
+      "big": "15-yanvar",
+      "small": "2027/28 uchun ariza muddati (14:00, Markaziy Yevropa vaqti)",
+      "info": {
+        "title": "2027/28 ariza jadvali",
+        "lines": [
+          "15-yanvar 2027, 14:00 CET: ariza Tempus fondi tizimiga va davlatingizdagi yuboruvchi tashkilotga topshiriladi.",
+          "28-fevral: texnik tekshiruv va davlatingiz vazirligining nominatsiyasi.",
+          "Mart o'rtasidan may oxirigacha: universitet imtihoni yoki suhbati (odatda onlayn).",
+          "31-may: universitet qabul qarori. 15-iyul: natija e'lon qilinadi.",
+          "31-avgust: viza arizasi. 30-sentyabr: Vengriyaga kelish."
+        ]
+      }
+    },
+    {
+      "big": "30 soat",
+      "small": "o'qish davrida haftasiga ishlash mumkin",
+      "info": {
+        "title": "O'qish paytida ishlash",
+        "lines": [
+          "O'qish maqsadidagi yashash ruxsatnomasi bilan o'quv davrida haftasiga 30 soatgacha ishlash mumkin.",
+          "Ta'tillarda yiliga 90 kun yoki 66 ish kunigacha to'liq ishlash mumkin.",
+          "Stipendium Hungaricum talabalari ham ishlay oladi, lekin o'qish birinchi o'rinda."
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "title": "Stipendium Hungaricum (stipendiya bilan)",
+      "text": "Hukumat stipendiyasi: kontrakt bepul va oylik to'lov bor. Bitta arizada 2 ta dasturni afzallik tartibida tanlaysiz. Ariza Tempus fondining tizimiga va o'z davlatingizdagi yuboruvchi tashkilotga beriladi. Raqobat bor, shuning uchun hujjatlar va motivatsion xatni puxta tayyorlang."
+    },
+    {
+      "title": "O'z hisobidan (kontrakt bilan)",
+      "text": "Universitetga to'g'ridan-to'g'ri hujjat topshirasiz: har bir universitetning o'z portali, muddati va ariza to'lovi bor. Kontrakt dasturga qarab farq qiladi, tibbiyot eng qimmati. Qabul xati olgach, viza va yashash ruxsatnomasiga hujjat topshirasiz."
+    }
+  ],
+  "partners": [
+    {
+      "country": "O'zbekiston",
+      "body": "Oliy ta'lim, fan va innovatsiyalar vazirligi (edu.uz)",
+      "note": "Bakalavr: huquq, sport, san'at va san'at ta'limi yo'nalishlaridan tashqari barcha yo'nalishlar. Magistratura, uzluksiz magistratura (tibbiyot ham) va doktorantura: barcha yo'nalishlar.",
+      "code": "UZ"
+    },
+    {
+      "country": "Qozog'iston",
+      "body": "\"Bolashak\" xalqaro dasturlar markazi (bolashak.gov.kz)",
+      "note": "Bakalavr, magistratura, uzluksiz magistratura va doktorantura: istalgan yo'nalish.",
+      "code": "KZ"
+    },
+    {
+      "country": "Tojikiston",
+      "body": "Tojikiston Respublikasi Ta'lim vazirligi (maorif.tj)",
+      "note": "Bakalavr, magistratura, uzluksiz magistratura va doktorantura: dasturda mavjud yo'nalishlar.",
+      "code": "TJ"
+    },
+    {
+      "country": "Turkiya",
+      "body": "Milliy ta'lim vazirligining Yevropa Ittifoqi va tashqi aloqalar bosh boshqarmasi (abdigm.meb.gov.tr)",
+      "note": "Vazirlikka ariza basvuru.meb.gov.tr orqali, e-Devlet bilan kirib topshiriladi; muddat 15-yanvar 2027, 17:00 (Turkiya vaqti). Uzluksiz magistratura faqat tibbiyot va sog'liqni saqlash yo'nalishida.",
+      "code": "TR"
+    }
+  ],
+  "partnersNote": "Manba: stipendiumhungaricum.hu, yuboruvchi tashkilotlar sahifasi (22.12.2026 holati). Har bir tashkilotning o'z qo'shimcha talablari va muddati bo'lishi mumkin: ularning saytini albatta tekshiring.",
+  "steps": [
+    {
+      "id": "hu1",
+      "title": "Yo'lni tanlang",
+      "sub": "Stipendiya yoki o'z hisobidan",
+      "when": "Hozir: 2027/28 uchun ariza 15-yanvargacha",
+      "free": true,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Kim ariza bera oladi",
+          "style": "bullets",
+          "items": [
+            "O'zbekiston, Qozog'iston, Tojikiston va Turkiya fuqarolari: hammasi 2027/28 chaqiruvidagi yuboruvchi davlatlar ro'yxatida bor.",
+            "31-avgust 2027 holatiga 18 yoshga to'lgan bo'lish kerak. Dasturda yuqori yosh chegarasi yo'q, lekin davlatingiz vazirligi o'z chegarasini qo'yishi mumkin.",
+            "Bakalavr uchun maktab hujjati (attestat yoki unga teng) kerak. Magistratura uchun bakalavr diplomi.",
+            "Vengriya fuqaroligi yoki ikki fuqarolik bo'lsa, ariza bera olmaysiz."
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "warn",
+          "text": "Agentlik orqali topshirish shart emas: ariza bepul va to'g'ridan-to'g'ri onlayn beriladi. Rasmiy chaqiruv ham agentliklar orqali topshirmaslikni maslahat beradi."
+        }
+      ]
+    },
+    {
+      "id": "hu2",
+      "title": "Dastur tanlang",
+      "sub": "Ko'pi bilan 2 ta, afzallik tartibida",
+      "when": "Dekabr–yanvar",
+      "free": true,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Qanday tanlanadi",
+          "style": "steps",
+          "items": [
+            "stipendiumhungaricum.hu saytidagi Study Finder'da daraja, yo'nalish va tilni tanlang.",
+            "Faqat davlatingiz bilan kelishuvda bor yo'nalishlarni tanlash mumkin (yuqoridagi \"Davlatingiz bo'yicha\" qismiga qarang).",
+            "Dastur sahifasida kirish talablari, til darajasi va imtihon turini o'qing.",
+            "2 ta dasturni afzallik tartibida tanlaysiz: ikkalasi bitta universitetda ham, turli universitetlarda ham bo'lishi mumkin."
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "tip",
+          "text": "Ikkinchi tanlovni bo'sh qoldirmang: rasmiy hujjat 2 ta dastur tanlash imkoniyatni oshiradi deb yozadi. Dasturlarni 15-yanvargacha o'zgartirish mumkin, keyin mumkin emas."
+        }
+      ]
+    },
+    {
+      "id": "hu3",
+      "title": "Hujjatlarni tayyorlang",
+      "sub": "Hammasi onlayn yuklanadi",
+      "when": "15-yanvargacha",
+      "free": false,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Majburiy hujjatlar (2027/28 chaqiruvi)",
+          "style": "checklist",
+          "items": [
+            "Onlayn ariza formasi, ingliz tilida, so'nggi 2 yildagi rasm bilan",
+            "Motivatsion xat: kamida 1 sahifa, Times New Roman 12, dastur tilida yoki venger tilida",
+            "Til bilish sertifikati (darajani universitet belgilaydi) va kerak bo'lsa tarjimasi",
+            "Bakalavr uchun: attestat va tarjimasi. Magistratura uchun: bakalavr diplomi va tarjimasi",
+            "Oldingi o'qishdagi barcha yillar baholar varaqasi va tarjimasi",
+            "Pasportning ma'lumot sahifasi (pasport bo'lmasa, ID karta)",
+            "Onlayn tizimdagi \"Statement for Application\"ni qabul qilish"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Keyinroq yuklash mumkin bo'lganlar (1-avgust 2027 gacha)",
+          "style": "bullets",
+          "items": [
+            "Attestat: agar hozir maktabning oxirgi yilida o'qiyotgan bo'lsangiz.",
+            "Bakalavr diplomi: agar oxirgi semestrda bo'lsangiz (attestatni hozir yuklaysiz).",
+            "Til sertifikati: agar natijani kutayotgan bo'lsangiz.",
+            "Pasport: agar hali tayyorlanayotgan bo'lsa (ID karta nusxasini hozir yuklaysiz).",
+            "Har birida 15-yanvargacha o'zingiz yozib imzolagan bayonot yuklanadi."
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "info",
+          "text": "IELTS majburiy emas: universitet qabul qiladigan, nazorat ostida o'tkazilgan istalgan til imtihoni bo'ladi. Oldingi o'qishingiz shu tilda bo'lgan bo'lsa, buni tasdiqlovchi hujjat ham yuklanishi mumkin. Tibbiy ma'lumotnoma faqat g'oliblarga kerak: 1-noyabr 2026 dan keyin berilgan bo'lishi va Vengriyaga olib kelinishi kerak."
+        }
+      ]
+    },
+    {
+      "id": "hu4",
+      "title": "Ariza bering va nominatsiya oling",
+      "sub": "Tempus fondi + davlatingiz vazirligi",
+      "when": "15-yanvar 2027, 14:00 CET gacha",
+      "free": false,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Ikki joyga topshiriladi",
+          "style": "steps",
+          "items": [
+            "apply.stipendiumhungaricum.hu tizimida ro'yxatdan o'ting, hujjatlarni yuklang va \"Submit\" tugmasini bosing. Faqat saqlangan (yuborilmagan) ariza ko'rib chiqilmaydi.",
+            "Davlatingizdagi yuboruvchi tashkilotning talablariga ko'ra ularga ham topshiring (Turkiyada basvuru.meb.gov.tr orqali, 15-yanvar 17:00 gacha).",
+            "28-fevralgacha vazirlik nominatsiya qiladi: nominatsiyasiz ariza keyingi bosqichga o'tmaydi."
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "warn",
+          "text": "Muddatdan keyin hech qanday ariza qabul qilinmaydi. Har bir fayl 4 MB dan oshmasligi kerak: skanerlashda buni hisobga oling."
+        }
+      ]
+    },
+    {
+      "id": "hu5",
+      "title": "Imtihon yoki suhbatdan o'ting",
+      "sub": "Universitet baholaydi",
+      "when": "Mart o'rtasi – may oxiri 2027",
+      "free": false,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Nima bo'ladi",
+          "style": "bullets",
+          "items": [
+            "Universitet hujjatlaringizni ko'rib chiqadi va odatda onlayn imtihon yoki suhbat o'tkazadi.",
+            "Tibbiyot, stomatologiya, farmatsiya: ko'pincha yozma va og'zaki imtihon (masalan, Debretsen universitetida biologiya majburiy).",
+            "Magistratura: ko'pincha professor bilan og'zaki suhbat.",
+            "31-maygacha universitet qabul qarorini chiqaradi."
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "tip",
+          "text": "Suhbatga motivatsion xatingizni qayta o'qib boring: ko'p savollar aynan shundan beriladi. Internet va kamerani oldindan tekshiring."
+        }
+      ]
+    },
+    {
+      "id": "hu6",
+      "title": "Natijani qabul qiling",
+      "sub": "Stipendiyani tasdiqlash",
+      "when": "15-iyul 2027 gacha",
+      "free": false,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Natijadan keyin",
+          "style": "steps",
+          "items": [
+            "Natija 15-iyulgacha e'lon qilinadi.",
+            "Tizimda stipendiyani qabul qilganingizni tasdiqlaysiz.",
+            "Universitetdan qabul xati (acceptance letter) olasiz: u viza uchun kerak.",
+            "Kechikkan hujjatlaringiz bo'lsa (attestat, til sertifikati, pasport), ularni 1-avgustgacha yuklang."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hu7",
+      "title": "Viza va yashash ruxsatnomasi",
+      "sub": "O'qish maqsadidagi D viza",
+      "when": "31-avgust 2027 gacha",
+      "free": false,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "O'zbekistondan",
+          "style": "bullets",
+          "items": [
+            "Vengriyaning Toshkentdagi elchixonasi 2025 yil 3-martdan viza arizalarini VFS Global markazi orqali qabul qiladi: navbatni VFS saytida olasiz.",
+            "Elchixona saytida ko'rib chiqish taxminan 15 kun deb yozilgan; qarorni Vengriya chet elliklar politsiyasi bosh boshqarmasi chiqaradi.",
+            "Hujjatlarni uchishdan ko'pi bilan 6 oy va kamida 15 ish kuni oldin topshirish mumkin.",
+            "Stipendium Hungaricum g'oliblari uchun viza bepul."
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Odatiy hujjatlar (Toshkent elchixonasi ro'yxati)",
+          "style": "checklist",
+          "items": [
+            "Biometrik pasport: so'nggi 10 yilda berilgan, Shengendan chiqishdan keyin kamida 3 oy amal qiladi, kamida 2 bo'sh sahifa",
+            "Imzolangan ariza formasi (o'qish maqsadidagi yashash ruxsatnomasi)",
+            "2 ta rangli rasm, 3,5×4,5 sm, oq fonda, so'nggi 6 oyda olingan",
+            "Universitetning qabul xati (darslar boshlanishi, pullik bo'lsa to'lov ma'lumoti bilan)",
+            "Yashash joyi: yotoqxona bo'lsa qabul xatida yoziladi, ijara bo'lsa shartnoma va mulk hujjati",
+            "Moliyaviy kafolat: 3 oylik bank ko'chirmasi, ota-ona homiylik xati va ularning ish joyi ma'lumotnomasi (inglizcha notarial tarjima bilan) yoki stipendiya tasdig'i",
+            "Butun Shengen hududida amal qiladigan, kamida 30 000 € lik tibbiy sug'urta",
+            "18 yoshgacha bo'lsangiz: ikkala ota-onaning notarial ruxsatnomasi"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Vengriyaga kelgach",
+          "style": "bullets",
+          "items": [
+            "Ruxsat berilsa, 30 kunlik bir martalik kirish vizasi olasiz.",
+            "Vengriyada 30 kun ichida chet elliklar politsiyasining mahalliy bo'limida yashash ruxsatnomasi kartasini olasiz.",
+            "Qozog'iston, Tojikiston va Turkiyadan: Vengriyaning sizning davlatingizdagi elchixonasi yoki konsulligi sahifasidagi tartib bo'yicha topshirasiz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hu8",
+      "title": "Vengriyada o'qish",
+      "sub": "Birinchi kunlar va qoidalar",
+      "when": "Sentyabr 2027",
+      "free": false,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Bilib qo'ying",
+          "style": "bullets",
+          "items": [
+            "Stipendium Hungaricum bakalavr va magistratura talabalari uchun venger tili kursi majburiy: 2 semestr, bepul.",
+            "O'quv davrida haftasiga 30 soatgacha, ta'tilda yiliga 90 kun (66 ish kuni) gacha ishlash mumkin.",
+            "Stipendiya va ijara puli xarajatlarning hammasini yopmaydi: oyiga qancha o'z pulingiz kerakligini shahar bo'yicha oldindan hisoblang.",
+            "Stipendiyani saqlab qolish uchun o'qishda muvaffaqiyatli bo'lishingiz kerak: universitet qoidalarini birinchi haftada o'qing."
+          ]
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "pul",
+      "title": "Pul: stipendiya bilan va o'z hisobidan",
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Stipendium Hungaricum bilan",
+          "style": "bullets",
+          "items": [
+            "Kontrakt: 0.",
+            "Oyiga 43 700 Ft stipendiya va yotoqxona yoki oyiga 40 000 Ft ijara puli.",
+            "Ovqat, transport va telefon uchun o'z pulingiz kerak bo'ladi; Budapeshtda xarajat boshqa shaharlardan yuqori."
+          ]
+        },
+        {
+          "type": "list",
+          "title": "O'z hisobidan",
+          "style": "bullets",
+          "items": [
+            "Kontrakt har bir dasturda alohida: universitet sahifasida tekshiring. Tibbiyot va stomatologiya eng qimmat yo'nalishlar.",
+            "Ko'p universitetlar ariza va kirish imtihoni uchun alohida to'lov oladi.",
+            "Viza uchun butun davr xarajatlarini qoplashingizni ko'rsatasiz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "savol",
+      "title": "Ko'p beriladigan savollar",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Venger tilini bilish shartmi?",
+          "body": "Yo'q. Stipendium Hungaricum dasturlarining ko'pi ingliz tilida. Venger tilida o'qimoqchi bo'lsangiz, avval 1 yillik til tayyorlov kursiga ariza berish mumkin."
+        },
+        {
+          "type": "text",
+          "title": "Nechta dasturga ariza bersam bo'ladi?",
+          "body": "Bitta arizada ko'pi bilan 2 ta dasturni afzallik tartibida tanlaysiz. Ular bitta universitetda yoki turli universitetlarda bo'lishi mumkin."
+        },
+        {
+          "type": "text",
+          "title": "Hozir 11-sinfdaman, attestatim yo'q. Ariza bersam bo'ladimi?",
+          "body": "Ha. Agar maktabning oxirgi yilida bo'lsangiz, 15-yanvargacha attestatni keyinroq yuklashingiz haqida o'zingiz yozgan bayonotni yuklaysiz, attestatni esa 1-avgust 2027 gacha yuklaysiz."
+        },
+        {
+          "type": "text",
+          "title": "Stipendiya yashashga yetadimi?",
+          "body": "Yo'q, to'liq yetmaydi. Rasmiy chaqiruvda ham bu faqat yashash xarajatlariga hissa ekani yozilgan. Oila yordami yoki qisman ish bilan qo'shimcha pul rejalashtiring."
+        }
+      ]
+    }
+  ],
+  "scholarships": [
+    {
+      "name": "Stipendium Hungaricum",
+      "amount": "Kontrakt 0, oyiga 43 700 Ft, yotoqxona yoki oyiga 40 000 Ft, tibbiy sug'urta",
+      "who": "Bakalavr, magistratura, uzluksiz magistratura, doktorantura; davlatingiz vazirligining nominatsiyasi bilan",
+      "when": "2027/28 uchun: 15-yanvar 2027, 14:00 CET gacha",
+      "url": "https://stipendiumhungaricum.hu/apply/"
+    },
+    {
+      "name": "Universitetning o'z chegirmalari",
+      "amount": "Dasturga qarab",
+      "who": "O'z hisobidan o'qiydiganlar; ba'zi universitetlar a'lochilarga kontraktdan chegirma beradi",
+      "when": "Har bir universitet sahifasida",
+      "url": "https://www.studyinhungary.hu"
+    }
+  ],
+  "unis": [
+    {
+      "id": "semmelweis",
+      "short": "Semmelweis",
+      "name": "Semmelweis University",
+      "town": "Budapesht",
+      "category": "Tibbiyot universiteti",
+      "founded": "1769",
+      "web": "https://semmelweis.hu",
+      "focus": "Tibbiyot, stomatologiya, farmatsiya, sog'liqni saqlash"
+    },
+    {
+      "id": "elte",
+      "short": "ELTE",
+      "name": "Eötvös Loránd University",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "founded": "1635",
+      "web": "https://www.elte.hu",
+      "focus": "Stipendium Hungaricum'da keng tanlov: informatika, tabiiy va ijtimoiy fanlar"
+    },
+    {
+      "id": "bme",
+      "short": "BME",
+      "name": "Budapest University of Technology and Economics",
+      "town": "Budapesht",
+      "category": "Texnika universiteti",
+      "founded": "1782",
+      "web": "https://www.bme.hu",
+      "focus": "Muhandislik, arxitektura, informatika"
+    },
+    {
+      "id": "corvinus",
+      "short": "Corvinus",
+      "name": "Corvinus University of Budapest",
+      "town": "Budapesht",
+      "category": "Iqtisodiyot universiteti",
+      "founded": "1920",
+      "web": "https://www.uni-corvinus.hu",
+      "focus": "Iqtisodiyot, biznes, xalqaro munosabatlar"
+    },
+    {
+      "id": "debrecen",
+      "short": "Debrecen",
+      "name": "University of Debrecen",
+      "town": "Debretsen",
+      "category": "Universitet",
+      "founded": "1912",
+      "web": "https://unideb.hu",
+      "focus": "Tibbiyot, muhandislik, qishloq xo'jaligi va boshqa ko'p yo'nalishlar"
+    },
+    {
+      "id": "szeged",
+      "short": "Szeged",
+      "name": "University of Szeged",
+      "town": "Seged",
+      "category": "Universitet",
+      "founded": "1872",
+      "web": "https://u-szeged.hu",
+      "focus": "Tibbiyot, farmatsiya, tabiiy fanlar, informatika"
+    },
+    {
+      "id": "pecs",
+      "short": "PTE",
+      "name": "University of Pécs",
+      "town": "Pech",
+      "category": "Universitet",
+      "founded": "1367",
+      "web": "https://pte.hu",
+      "focus": "Tibbiyot, stomatologiya, biznes, muhandislik"
+    },
+    {
+      "id": "mate",
+      "short": "MATE",
+      "name": "Hungarian University of Agriculture and Life Sciences",
+      "town": "Gyodyollyo",
+      "category": "Universitet",
+      "founded": "2021",
+      "web": "https://uni-mate.hu",
+      "focus": "Qishloq xo'jaligi, oziq-ovqat va atrof-muhit fanlari"
+    },
+    {
+      "id": "obuda",
+      "short": "Óbuda",
+      "name": "Óbuda University",
+      "town": "Budapesht",
+      "category": "Texnika universiteti",
+      "founded": "2010",
+      "web": "https://uni-obuda.hu",
+      "focus": "Muhandislik, informatika"
+    },
+    {
+      "id": "sze",
+      "short": "SZE",
+      "name": "Széchenyi István University",
+      "town": "Dyor",
+      "category": "Universitet",
+      "founded": "1968",
+      "web": "https://sze.hu",
+      "focus": "Avtomobilsozlik va muhandislik, biznes"
+    },
+    {
+      "id": "miskolc",
+      "short": "Miskolc",
+      "name": "University of Miskolc",
+      "town": "Mishkolts",
+      "category": "Universitet",
+      "founded": "1735",
+      "web": "https://www.uni-miskolc.hu",
+      "focus": "Muhandislik, materialshunoslik, iqtisodiyot"
+    },
+    {
+      "id": "pannon",
+      "short": "Pannonia",
+      "name": "University of Pannonia",
+      "town": "Veszprem",
+      "category": "Universitet",
+      "founded": "1949",
+      "web": "https://www.uni-pannon.hu",
+      "focus": "Kimyo muhandisligi, informatika, iqtisodiyot"
+    }
+  ],
+  "uniNote": "Stipendium Hungaricum'da qaysi dastur borligini stipendiumhungaricum.hu saytidagi Study Finder'da tekshiring: davlatingiz uchun ochiq yo'nalishlargina chiqadi.",
+  "sources": [
+    {
+      "label": "Stipendium Hungaricum: ariza berish (2027/28)",
+      "url": "https://stipendiumhungaricum.hu/apply/"
+    },
+    {
+      "label": "Stipendium Hungaricum onlayn ariza tizimi",
+      "url": "https://apply.stipendiumhungaricum.hu"
+    },
+    {
+      "label": "Yuboruvchi tashkilotlar va yo'nalishlar",
+      "url": "https://stipendiumhungaricum.hu/partners/"
+    },
+    {
+      "label": "Vengriyaning Toshkentdagi elchixonasi: ta'lim vizasi",
+      "url": "https://taskent.mfa.gov.hu/en/education"
+    },
+    {
+      "label": "Study in Hungary",
+      "url": "https://www.studyinhungary.hu"
+    }
+  ]
+}

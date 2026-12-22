@@ -23,6 +23,7 @@ Workers & Pages → Create → **Pages** → **Connect to Git** → `uniroad-uz/
 - Build command: `node scripts/build_dist.mjs public`
 - Build output directory: `dist/public`
 - Environment variables: `UNIROAD_APP_LINK` = botingizning ilova havolasi (masalan `https://t.me/Uniroad_uz_bot/guide`)
+- Environment variables: `SITE_URL` = ochiq saytning manzili (masalan `https://uniroad.pages.dev/`). Google sahifalari, sitemap.xml va robots.txt shu manzil bilan yoziladi.
 
 ## 3. Cloudflare: kurs ilovasi
 Yana bir Pages loyihasi, xuddi shu repodan:
@@ -57,3 +58,11 @@ Workers & Pages → `uniroad-feedback` worker → Settings → Variables → `AL
 Ikkala sayt ishlayotganiga ishonch hosil qilgach: GitHub → repo → Settings → General → Danger Zone → **Change visibility → Private**.
 Shundan keyin `uniroad-uz.github.io/uprep-site` ishlamay qoladi; hamma havolalarni yangi manzillarga almashtiring.
 Har bir `main` push'ida Cloudflare ikkala saytni o'zi qayta yig'adi (haftalik avtomatik tekshiruv ham shunday ishlaydi).
+
+## Google (faqat ochiq sayt)
+Ochiq sayt build paytida o'zi tayyorlaydi: 6 tilda statik sahifalar (Italiya, Germaniya, Vengriya, universitetlar, qo'llanma, ota-onalar, stipendiya), `sitemap.xml`, `robots.txt`, canonical, hreflang va schema.org belgilari. Pullik qadamlar u yerga chiqmaydi. GitHub Pages'dagi to'liq nusxa yopiqligicha (noindex) qoladi.
+1. https://search.google.com/search-console → **Add property** → **URL prefix** → `SITE_URL` dagi manzil.
+2. Tasdiqlash: **HTML tag** usuli. `index.html` dagi `google-site-verification` tegi allaqachon bor; Search Console boshqa kod bersa, shu tegdagi kodni almashtiring.
+3. **Sitemaps** bo'limi → `sitemap.xml` ni yozib **Submit** bosing.
+4. **URL inspection** → `.../germaniya/` va `.../vengriya/` ni kiritib **Request indexing** bosing.
+Google sahifalarni odatda bir necha kundan bir necha haftagacha qo'shadi.

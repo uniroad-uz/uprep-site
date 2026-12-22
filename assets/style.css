@@ -1657,3 +1657,29 @@ html[lang="ru"] .tab,html[lang="kk"] .tab,html[lang="tg"] .tab{font-size:9.5px;l
 
 .hero-stats .hs-info small{padding-right:22px}
 .hero-stats:has(.hs-info){max-width:760px}
+
+/* country guides: Germany, Hungary */
+.ctry-hub .code{flex:none;width:46px;height:34px;border-radius:8px;color:transparent;font-size:0;box-shadow:0 0 0 1px var(--line)}
+.ctry-hub .c-it{background:linear-gradient(90deg,#1F8F4E 33.3%,#fff 33.3% 66.6%,#D6403A 66.6%)}
+.ctry-hub .c-de{background:linear-gradient(180deg,#1b1b1b 33.3%,#DD2B2B 33.3% 66.6%,#F2C230 66.6%)}
+.ctry-hub .c-hu{background:linear-gradient(180deg,#CE2939 33.3%,#fff 33.3% 66.6%,#477050 66.6%)}
+.blocks.ctry{display:block}
+.blocks.ctry > * + *{margin-top:14px}
+.blocks.ctry .sec-head{margin-top:28px}
+.ctry-paths,.ctry-rules{display:grid;gap:12px}
+@media (min-width:720px){ .ctry-paths{grid-template-columns:repeat(3,minmax(0,1fr))} .ctry-rules{grid-template-columns:repeat(2,minmax(0,1fr))} }
+.ctry-paths .card,.ctry-rules .card{margin:0;padding:16px 18px;background:var(--surface);box-shadow:0 0 0 1px var(--line)}
+.ctry-paths .card h3,.ctry-rules .card h3{margin:0 0 6px;font-size:17px}
+.ctry-rules .card h3{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ctry-rules .card.mine{box-shadow:0 0 0 2px var(--gold)}
+.ctry-rules .prose{margin:4px 0 0}
+.ctry-rules .prose.b{font-weight:700;color:var(--ink)}
+.blocks.ctry .note,.blocks.ctry .upd{font-size:13.5px;color:var(--muted);margin:8px 0 0}
+.ctry-steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.ctry-steps .when{margin:0 0 4px;font-weight:700;color:var(--accent)}
+.lockmini{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:var(--r-md);background:var(--surface-2);color:var(--ink-2)}
+.lockmini svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--muted)}
+.lockmini b{display:block}
+.lockmini small{display:block;margin-top:2px;color:var(--muted)}
+.lrow.uni .fee{display:block;margin-top:4px;color:var(--ink-2)}
+.srcs{margin-top:18px}

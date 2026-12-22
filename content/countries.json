@@ -7,11 +7,11 @@
     "blurb": "To'liq qo'llanma: universitetlar, stipendiya, viza"
   },
   {
-    "id": "de",
+    "id": "germaniya",
     "name": "Germaniya",
     "code": "DE",
-    "status": "soon",
-    "blurb": ""
+    "status": "open",
+    "blurb": "Kontraktsiz universitetlar, Studienkolleg, bloklangan hisob"
   },
   {
     "id": "fr",
@@ -42,11 +42,11 @@
     "blurb": ""
   },
   {
-    "id": "hu",
+    "id": "vengriya",
     "name": "Vengriya",
     "code": "HU",
-    "status": "soon",
-    "blurb": ""
+    "status": "open",
+    "blurb": "Stipendium Hungaricum: kontrakt bepul, oylik stipendiya"
   },
   {
     "id": "pl",

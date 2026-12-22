@@ -1019,9 +1019,94 @@
 "Bepul ochiq bo'limlar": "Бахшҳои ройгони кушода",
 "Universitet sahifasi": "Саҳифаи донишгоҳ",
 "Ota-onalar": "Падару модарон",
-"Raqamni bosing: kim oladi, qanday shart bilan va nega summa farq qiladi.": "Ба рақам пахш кунед: кӣ мегирад, бо кадом шарт ва чаро маблағ фарқ мекунад."
+"Raqamni bosing: kim oladi, qanday shart bilan va nega summa farq qiladi.": "Ба рақам пахш кунед: кӣ мегирад, бо кадом шарт ва чаро маблағ фарқ мекунад.",
+"Raqamni bosing: shartlar va izoh ochiladi.": "Рақамро пахш кунед: шартҳо ва шарҳ кушода мешаванд.",
+"Qaysi yo'l sizga mos": "Кадом роҳ ба шумо мувофиқ аст",
+"Yo'llar": "Роҳҳо",
+"Davlatingiz bo'yicha qoida": "Қоида барои кишвари шумо",
+"Davlatingiz bo'yicha: kim tavsiya beradi": "Аз рӯи кишвари шумо: кӣ тавсия медиҳад",
+"Sizning holatingiz": "Ҳолати шумо",
+"Siz uchun": "Барои шумо",
+"Bilishingiz kerak": "Бояд донед",
+"Bu qadam to'liq kursda": "Ин қадам дар курси пурра",
+"Nima beradi": "Чӣ медиҳад",
+"Kimga": "Ба кӣ",
+"Qachon": "Кай",
+"Qaysi davlatda o'qimoqchisiz?": "Дар кадом кишвар хондан мехоҳед?",
+"Davlatlar": "Кишварҳо",
+"Germaniya": "Олмон",
+"Vengriya": "Маҷористон",
+"Universitetlar, viloyat stipendiyasi, viza: to'liq qo'llanma": "Донишгоҳҳо, стипендияи минтақавӣ, раводид: роҳнамои пурра",
+"Kontraktsiz universitetlar, Studienkolleg, bloklangan hisob": "Донишгоҳҳои бе пули таҳсил, Studienkolleg, ҳисоби басташуда",
+"Stipendium Hungaricum: 2027/28 arizasi 15-yanvargacha": "Stipendium Hungaricum: аризаи 2027/28 то 15 январ",
+"Qadamlar": "Қадамҳо",
+"Davlat bo'yicha qo'llanma": "Роҳнамои кишвар",
+"Bo'limlar": "Бахшҳо",
+"Eng ko'p uchraydigan xatolar": "Хатоҳои аз ҳама маъмул",
+"Har bir qadam batafsil, hujjatlar ro'yxati va shablonlar. Kirish shaxsiy kod bilan.": "Ҳар қадам муфассал, рӯйхати ҳуҷҷатҳо ва намунаҳо. Воридшавӣ бо рамзи шахсӣ.",
+"ISEE chegarasi": "Ҳадди ISEE",
+"ISPE chegarasi": "Ҳадди ISPE",
+"Ichida": "Дар дохил",
+"Italiyada o'qish": "Таҳсил дар Италия",
+"Italiyada stipendiya (DSU)": "Стипендия дар Италия (DSU)",
+"Kod olish": "Гирифтани рамз",
+"Kuchli yo'nalishlar": "Самтҳои қавӣ",
+"Lug'at": "Луғат",
+"Ma'lumotlar yangilangan sana": "Санаи навсозии маълумот",
+"O'quv yili": "Соли таҳсил",
+"Oiladan uzoqda yashovchi (fuori sede)": "Дур аз оила зиндагӣкунанда (fuori sede)",
+"Qancha pul kerak": "Чӣ қадар пул лозим",
+"Qatnab o'qiydigan (pendolare)": "Омадурафткунанда (pendolare)",
+"Saytda ochish": "Дар сомона кушодан",
+"Shaharda yashovchi (in sede)": "Дар шаҳр зиндагӣкунанда (in sede)",
+"Sizga qaysi daraja mos?": "Ба шумо кадом дараҷа мувофиқ аст?",
+"To'liq kurs: Telegram ilovasi": "Курси пурра: барномаи Telegram",
+"To'liq nomi": "Номи пурра",
+"Universitet sayti": "Сомонаи донишгоҳ",
+"qadamlar, universitetlar, stipendiyalar": "қадамҳо, донишгоҳҳо, стипендияҳо",
+"universitetlar, stipendiya, viza": "донишгоҳҳо, стипендия, раводид"
 },
 "p": [
+[
+"^(@\\w+) ga savol$",
+"Савол ба $1"
+],
+[
+"^(.+) bo'limlari$",
+"Бахшҳои $1"
+],
+[
+"^Rasmiy sahifa: (.+)$",
+"Саҳифаи расмӣ: $1"
+],
+[
+"^Ma'lumot yangilangan sana: (.+)$",
+"Санаи навсозӣ: $1"
+],
+[
+"^Kuchli yo'nalishlar: (.+)$",
+"Самтҳои қавӣ: $1"
+],
+[
+"^To'lov: (.+)$",
+"Пардохт: $1"
+],
+[
+"^Ichida: (.+)$",
+"Дар дохил: $1"
+],
+[
+"^Qadamma-qadam yo'l: (\\d+) qadam$",
+"Роҳи қадам ба қадам: $1 қадам"
+],
+[
+"^Universitetlar \\((\\d+)\\)$",
+"Донишгоҳҳо ($1)"
+],
+[
+"^Qadamlar \\((\\d+)\\)$",
+"Қадамҳо ($1)"
+],
 [
 "^Kurs odatiy emas: 1 € ≈ (.+) atrofida\\. Bank kursini tekshiring\\.$",
 "Қурб одатӣ нест: 1 € ≈ тақрибан $1. Қурби бонкро санҷед."

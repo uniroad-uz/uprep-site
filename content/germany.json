@@ -1,0 +1,833 @@
+{
+  "title": "Germaniyada o'qish",
+  "lead": "Davlat universitetlarida ko'pincha kontrakt yo'q, diplom butun dunyoda tan olinadi, o'qishdan keyin ish qidirish uchun 18 oy beriladi. Biz yo'lni attestatdan Germaniyadagi birinchi haftagacha oddiy tilda tushuntiramiz.",
+  "updated": "22.12.2026",
+  "inOne": "Attestat bilan avval Studienkolleg (1 yillik tayyorlov) o'qiysiz yoki vataningizda 1 yil universitetda o'qib, to'g'ridan-to'g'ri universitetga kirasiz; keyin bloklangan hisobga 11 904 € qo'yib, talaba vizasini olasiz.",
+  "stats": [
+    {
+      "big": "0 €",
+      "small": "kontrakt: ko'pchilik davlat universitetlarida",
+      "info": {
+        "title": "Kontrakt: qayerda bepul, qayerda pullik",
+        "lines": [
+          "Ko'pchilik federal yerlarda davlat universitetlari xorijliklardan ham kontrakt olmaydi. Faqat semestr to'lovi bor: odatda 100–450 €, ko'pincha ichida butun mamlakat bo'ylab yuradigan transport chiptasi bo'ladi.",
+          "Baden-Vyurtemberg (Geydelberg, KIT, Frayburg, Tyubingen, Shtutgart, Mannheym): Yevropa Ittifoqidan tashqari talabalar semestriga 1 500 € to'laydi.",
+          "Myunxen Texnika universiteti (TUM) 2024/25 dan xorijliklardan kontrakt oladi: bakalavr semestriga 2 000 yoki 3 000 €, magistratura 4 000 yoki 6 000 €. 2027/28 dan yangi kelganlar uchun 2 300/3 400 € va 4 600/6 800 €.",
+          "Shuning uchun har bir dasturning sahifasida \"Tuition fees\" yoki \"Studiengebühren\" qismini albatta tekshiring."
+        ]
+      }
+    },
+    {
+      "big": "11 904 €",
+      "small": "viza uchun bloklangan hisob, 1 yilga",
+      "info": {
+        "title": "Bloklangan hisob (Sperrkonto)",
+        "lines": [
+          "Viza berilishi uchun bir yillik yashash pulingiz borligini ko'rsatasiz: oyiga 992 €, ya'ni bir yilga 11 904 € (2026 yildagi miqdor).",
+          "Pul maxsus bloklangan hisobga qo'yiladi. Germaniyaga kelganingizdan keyin har oyi faqat 992 € yechib olasiz, qolgani turadi.",
+          "Bu sizning o'z pulingiz: u xarajat emas, yil davomida o'zingizga qaytadi.",
+          "Stipendiya olsangiz, oylik stipendiya summasi shu miqdordan ayriladi. Miqdor o'zgarishi mumkin, to'lashdan oldin elchixona sahifasini tekshiring."
+        ]
+      }
+    },
+    {
+      "big": "140 kun",
+      "small": "yiliga to'liq ish kuni (yoki 280 yarim kun)",
+      "info": {
+        "title": "O'qish paytida ishlash",
+        "lines": [
+          "Talaba yashash ruxsatnomasi bilan yiliga 140 to'liq yoki 280 yarim kun ishlash mumkin.",
+          "Universitet ichidagi talaba ishlari (masalan, kafedrada yordamchi) bunga qo'shimcha ravishda ruxsat etiladi.",
+          "2026 yilda eng kam ish haqi soatiga 13,90 €. Oyiga 603 € gacha bo'lgan kichik ish (minijob) soliqsiz.",
+          "Ish pulini o'qish uchun asosiy manba deb rejalashtirmang: viza bloklangan hisob yoki stipendiya bilan beriladi."
+        ]
+      }
+    },
+    {
+      "big": "18 oy",
+      "small": "o'qishdan keyin ish qidirish ruxsatnomasi",
+      "info": {
+        "title": "O'qishdan keyin",
+        "lines": [
+          "Germaniyada diplom olgach, ish qidirish uchun 18 oygacha yashash ruxsatnomasi berilishi mumkin.",
+          "Shu vaqt ichida istalgan ishda ishlash mumkin.",
+          "Mutaxassisligingiz bo'yicha ish topsangiz, malakali mutaxassis ruxsatnomasi yoki Yevropa Ittifoqining Moviy kartasiga (EU Blue Card) o'tasiz."
+        ]
+      }
+    }
+  ],
+  "notice": "DAAD sayti (daad.de) 17-dekabrdagi kiberhujumdan keyin vaqtincha o'chirilgan (DAAD xabari, 21.12.2026 holati). Dasturlar va stipendiyalar bazasi qayta ochilganda havolalar avvalgidek ishlaydi.",
+  "paths": [
+    {
+      "title": "Attestatdan keyin: Studienkolleg",
+      "text": "Maktabni bitirib, to'g'ridan-to'g'ri Germaniyaga borsangiz, avval Studienkolleg o'qiysiz: universitetga tayyorlaydigan 1 yillik (2 semestr) kurs. Unga kirish imtihoni bor va odatda nemis tili B1–B2 darajasi so'raladi. Oxirida Feststellungsprüfung imtihonini topshirib, o'sha yo'nalishdagi bakalavrga hujjat topshirasiz. Davlat Studienkolleglari bepul (faqat semestr to'lovi)."
+    },
+    {
+      "title": "Vatanda 1 yil o'qib, to'g'ridan-to'g'ri bakalavrga",
+      "text": "O'zbekiston va Qozog'istonda davlat yoki davlat tan olgan universitetda 1 yilni muvaffaqiyatli tugatsangiz, Germaniyada shu va unga yaqin yo'nalishdagi bakalavrga to'g'ridan-to'g'ri hujjat topshirish mumkin (Tojikiston uchun 2 yil). Bu yo'l Studienkollegsiz va odatda tezroq."
+    },
+    {
+      "title": "Bakalavrdan keyin: magistratura",
+      "text": "Bakalavr diplomingiz bo'lsa, magistraturaga to'g'ridan-to'g'ri hujjat topshirasiz. Inglizcha magistratura dasturlari juda ko'p. Universitet diplomingizni va fanlaringizni o'z dasturi bilan solishtiradi, ba'zilari uni-assist orqali VPD (dastlabki baholash) so'raydi."
+    }
+  ],
+  "access": [
+    {
+      "country": "O'zbekiston",
+      "rule": "Attestat yoki akademik litsey diplomi: Studienkolleg (Feststellungsprüfung) orqali, barcha yo'nalishlarga. Davlat yoki davlat tan olgan universitetda 1 yil muvaffaqiyatli o'qisangiz: shu va unga yaqin yo'nalishga to'g'ridan-to'g'ri.",
+      "code": "UZ"
+    },
+    {
+      "country": "Qozog'iston",
+      "rule": "2015 yildan keyingi attestat: Studienkolleg orqali, barcha yo'nalishlarga. Davlat universitetida yoki akkreditatsiyadan o'tgan xususiy universitet dasturida 1 yil o'qisangiz: shu va unga yaqin yo'nalishga to'g'ridan-to'g'ri. 2018 yilgacha olingan attestatda 11 yil o'qiganingizni shaxsiy ish varaqasi bilan isbotlaysiz.",
+      "code": "KZ"
+    },
+    {
+      "country": "Tojikiston",
+      "rule": "Faqat attestat bilan odatda kirib bo'lmaydi (chuqurlashtirilgan nemis tili maktabini bitirganlar bundan mustasno: ular Studienkollegga kira oladi). 1 yil universitetda o'qisangiz: o'sha yo'nalishdagi Studienkollegga. 2 yil o'qisangiz: shu va unga yaqin yo'nalishga to'g'ridan-to'g'ri.",
+      "code": "TJ"
+    },
+    {
+      "country": "Turkiya",
+      "rule": "12 yillik Lise Diploması va YKS natijasi: SAY, SÖZ, EA yoki DİL bo'yicha 180 dan ortiq ball (2020 yilda 170) hamda 4 yillik kunduzgi bakalavrga joylashtirilgan bo'lsangiz, joylashtirilgan va unga yaqin yo'nalishga to'g'ridan-to'g'ri. Ball past bo'lsa yoki joylashtirilmagan bo'lsangiz, shartlar boshqacha: anabin'da tekshiring.",
+      "code": "TR"
+    }
+  ],
+  "accessNote": "Manba: Germaniya Ta'lim vazirlari konferensiyasining anabin bazasi (anabin.kmk.org, 22.12.2026 holati). Yakuniy qarorni universitet yoki uni-assist chiqaradi.",
+  "steps": [
+    {
+      "id": "de1",
+      "title": "Yo'lingizni aniqlang",
+      "sub": "Studienkolleg, to'g'ridan-to'g'ri yoki magistratura",
+      "when": "Boshlanishidan 12–18 oy oldin",
+      "free": true,
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Asosiy savol: hujjatingiz nimaga yetadi",
+          "body": "Germaniyada universitetga kirish huquqini maktab hujjati beradi. O'zbekiston, Qozog'iston va Tojikiston attestati nemis Abiturdan qisqa (11 yil), shuning uchun u to'g'ridan-to'g'ri bakalavrga yetmaydi.\n\nYuqoridagi \"Davlatingiz bo'yicha qoida\" qismida o'z holatingizni toping. Keyin aniq javobni anabin.kmk.org saytidagi \"Schulabschlüsse mit Hochschulzugang\" bo'limida tekshiring: davlatingizni tanlab, hujjatingiz nomini bosasiz."
+        },
+        {
+          "type": "list",
+          "title": "Qaysi yo'l sizga mos",
+          "style": "bullets",
+          "items": [
+            "Hozir 11-sinfda bo'lsangiz va nemis tilini o'rganishga tayyor bo'lsangiz: Studienkolleg yo'li.",
+            "Vatandagi universitetda o'qiyotgan bo'lsangiz: 1-kursni (Tojikistonda 2-kursni) yaxshi tugatib, bakalavrga to'g'ridan-to'g'ri hujjat topshiring.",
+            "Bakalavr diplomingiz bo'lsa: magistratura, ko'pincha ingliz tilida.",
+            "Turkiyadan: YKS natijangizni va joylashtirilgan yo'nalishingizni tekshiring."
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "tip",
+          "text": "Studienkolleg yo'li uzunroq, lekin nemis tilini yaxshi o'rganasiz va Germaniyada yashashga ko'nikasiz. Vatanda 1 yil o'qish yo'li tezroq, faqat fanlaringiz Germaniyadagi yo'nalishga yaqin bo'lishi kerak."
+        }
+      ]
+    },
+    {
+      "id": "de2",
+      "title": "Tilni tayyorlang",
+      "sub": "Nemis yoki ingliz tili sertifikati",
+      "when": "10–14 oy oldin",
+      "free": true,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Nemis tilida o'qish uchun",
+          "style": "bullets",
+          "items": [
+            "Studienkollegga kirish imtihoni uchun odatda B1–B2 daraja kerak (aniq talab har bir Studienkolleg sahifasida).",
+            "Nemischa bakalavr yoki magistratura uchun C1 darajasidagi sertifikatlar: TestDaF (to'rt qismning hammasidan 4), DSH-2, Goethe-Zertifikat C2 yoki telc Deutsch C1 Hochschule.",
+            "Imtihon sanalari tez to'lib qoladi: joyni 2–3 oy oldin band qiling."
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Ingliz tilida o'qish uchun",
+          "style": "bullets",
+          "items": [
+            "Ko'p dasturlar IELTS Academic yoki TOEFL iBT so'raydi; kerakli ball har bir dasturda boshqacha.",
+            "Inglizcha dasturda o'qisangiz ham, kundalik hayot va ish uchun nemis tili A2–B1 juda foydali bo'ladi."
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "warn",
+          "text": "Til sertifikatisiz ariza ko'pincha ko'rib chiqilmaydi. Sertifikatning amal qilish muddatini ham tekshiring: IELTS va TOEFL odatda 2 yil amal qiladi."
+        }
+      ]
+    },
+    {
+      "id": "de3",
+      "title": "Universitet va dastur tanlang",
+      "sub": "Universitet, texnika universiteti yoki amaliy fanlar universiteti",
+      "when": "9–12 oy oldin",
+      "free": false,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Universitet turlari",
+          "style": "bullets",
+          "items": [
+            "Universitet: nazariya va ilmiy ish ko'proq, tibbiyot, huquq, fundamental fanlar shu yerda.",
+            "Texnika universiteti (TU): muhandislik va texnika, kuchli ilmiy markazlar.",
+            "Amaliy fanlar universiteti (Hochschule, FH): amaliyot va korxonalar bilan ishlash ko'proq, o'qish odatda sentyabrda boshlanadi."
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Qayerdan qidirish",
+          "style": "steps",
+          "items": [
+            "DAAD xalqaro dasturlar bazasi (daad.de) va Hochschulkompass (hochschulkompass.de): til, daraja, shahar bo'yicha qidiring.",
+            "Tanlagan dasturingiz sahifasida qabul talablari, muddat, ariza usuli (uni-assist yoki universitet portali) va kontraktni yozib oling.",
+            "Cheklangan joyli (NC) yo'nalishlarda o'tish bali har yili o'zgaradi: 3–5 ta dasturga hujjat topshiring."
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "info",
+          "text": "Tibbiyot, stomatologiya va farmatsiya: joy juda kam va deyarli faqat nemis tilida. Bu yo'nalishlar uchun alohida, uzoq tayyorgarlik kerak."
+        }
+      ]
+    },
+    {
+      "id": "de4",
+      "title": "Hujjatlarni tayyorlang",
+      "sub": "Tarjima, tasdiqlangan nusxa, motivatsion xat",
+      "when": "7–10 oy oldin",
+      "free": false,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Odatiy hujjatlar ro'yxati",
+          "style": "checklist",
+          "items": [
+            "# Asosiy",
+            "Attestat va baholar varaqasi (yoki diplom va ilova)",
+            "Universitetda o'qigan bo'lsangiz: o'qilgan yillar haqida akademik ma'lumotnoma",
+            "Pasport",
+            "Til sertifikati",
+            "# Ariza uchun",
+            "Tarjimai hol (CV, Lebenslauf)",
+            "Motivatsion xat",
+            "Tavsiyanomalar (ko'pincha magistratura uchun)"
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Tarjima qoidasi (uni-assist talablari)",
+          "style": "bullets",
+          "items": [
+            "O'zbekiston: tarjima tarjimonning imzosi va shaxsi o'zbek notariusi tomonidan tasdiqlangan bo'lsa qabul qilinadi.",
+            "Qozog'iston va Tojikiston: xuddi shunday, o'z davlatingiz notariusi tarjimonning imzosini tasdiqlaydi.",
+            "Turkiya: faqat qasamyod qilgan tarjimon (yeminli tercüman) tarjimasi.",
+            "Hujjat asl tilida ham, nemis yoki ingliz tilidagi tarjimasi ham yuboriladi."
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "tip",
+          "text": "Motivatsion xatda nima uchun aynan shu dastur va shu universitet ekanini 2–3 aniq misol bilan yozing. Hamma universitetga bir xil xat yubormang."
+        }
+      ]
+    },
+    {
+      "id": "de5",
+      "title": "Ariza topshiring",
+      "sub": "uni-assist yoki universitet portali",
+      "when": "Qishki semestr uchun ko'pincha 15-iyulgacha",
+      "free": false,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Qanday topshiriladi",
+          "style": "steps",
+          "items": [
+            "Dastur sahifasida ariza qayerga berilishini ko'ring: uni-assist.de yoki universitetning o'z portali.",
+            "uni-assist orqali bo'lsa, ro'yxatdan o'tib, hujjatlarni yuklaysiz va xizmat to'lovini to'laysiz.",
+            "Javob: qabul xati (Zulassungsbescheid) yoki rad javobi. Studienkolleg uchun avval kirish imtihoniga taklif keladi."
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Muddatlar",
+          "style": "bullets",
+          "items": [
+            "Ko'p universitetlarda xorijliklar uchun: qishki semestr (oktyabrda boshlanadi) uchun 15-iyul, yozgi semestr (aprelda) uchun 15-yanvar.",
+            "Inglizcha magistratura dasturlarining ko'pi ancha erta yopiladi: noyabrdan maygacha.",
+            "Studienkolleglarning muddatlari ham alohida: o'zi o'qimoqchi bo'lgan Studienkolleg sahifasidan tekshiring."
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "warn",
+          "text": "uni-assist hujjatlarni tekshirishga bir necha hafta sarflaydi. Muddatning oxirgi kunini kutmang: kamida 6–8 hafta oldin topshiring."
+        }
+      ]
+    },
+    {
+      "id": "de6",
+      "title": "Pul va sug'urtani tayyorlang",
+      "sub": "Bloklangan hisob, tibbiy sug'urta",
+      "when": "Qabul xatidan keyin darhol",
+      "free": false,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Moliyaviy kafolat",
+          "style": "bullets",
+          "items": [
+            "Eng ko'p ishlatiladigan usul: bloklangan hisob (Sperrkonto). 2026 yilda oyiga 992 €, bir yilga 11 904 €.",
+            "Bloklangan hisob ochadigan provayderlar ro'yxati Germaniya Tashqi ishlar vazirligi sahifasida bor. Ochish va oylik xizmat to'lovi provayderga qarab farq qiladi.",
+            "Boshqa usullar: Germaniyada yashaydigan odamning kafillik xati (Verpflichtungserklärung) yoki stipendiya tasdig'i."
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Tibbiy sug'urta",
+          "style": "bullets",
+          "items": [
+            "Viza uchun: Germaniyaga kelgan kundan boshlab amal qiladigan sug'urta.",
+            "Universitetga yozilganingizdan keyin: davlat talaba sug'urtasi. 2026 yilda TK misolida farzandsiz talaba uchun 23 yoshgacha oyiga 141,16 €, 23 yoshdan 146,29 €.",
+            "Studienkolleg va til kursi davrida odatda xususiy sug'urta olinadi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de7",
+      "title": "Talaba vizasini oling",
+      "sub": "Milliy D toifa viza",
+      "when": "Kelishdan 2–4 oy oldin",
+      "free": false,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Qayerda topshiriladi",
+          "style": "bullets",
+          "items": [
+            "O'zbekiston: Germaniyaning Toshkentdagi elchixonasi. Ariza onlayn Auslandsportal (digital.diplo.de) orqali beriladi; 2025 yil 1-iyuldan hujjatlarni TLScontact markazi qabul qiladi.",
+            "Qozog'iston: Germaniyaning Ostonadagi elchixonasi yoki Olmaotadagi bosh konsulligi.",
+            "Tojikiston: Germaniyaning Dushanbedagi elchixonasi. 2026 yil 20-sentyabrdan talaba vizasi faqat Auslandsportal orqali.",
+            "Turkiya: yashash joyingizga qarab Germaniya elchixonasi yoki bosh konsulligi."
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Odatiy hujjatlar",
+          "style": "checklist",
+          "items": [
+            "Pasport",
+            "Viza arizasi (Auslandsportal'da)",
+            "Qabul xati yoki Studienkollegga taklif",
+            "Bloklangan hisob tasdig'i yoki boshqa moliyaviy kafolat",
+            "Tibbiy sug'urta",
+            "Attestat yoki diplom va ularning tasdiqlangan tarjimasi",
+            "Til sertifikati",
+            "Tarjimai hol va motivatsion xat"
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "warn",
+          "text": "Navbat va ko'rib chiqish bir necha hafta, ba'zan oylab davom etadi. Qabul xatini olishingiz bilan ariza bering. Ro'yxat elchixonaga qarab farq qiladi: topshirishdan oldin o'z elchixonangiz sahifasini tekshiring."
+        }
+      ]
+    },
+    {
+      "id": "de8",
+      "title": "Germaniyaga kelgach",
+      "sub": "Manzil, bank, universitetga yozilish, yashash ruxsatnomasi",
+      "when": "Birinchi 2–8 hafta",
+      "free": false,
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Birinchi ishlar",
+          "style": "steps",
+          "items": [
+            "Manzilni ro'yxatdan o'tkazing (Anmeldung): ko'chib kelganingizdan keyin 2 hafta ichida, shahar hokimiyatida (Bürgeramt).",
+            "Bloklangan hisobni faollashtiring va oddiy bank hisobi oching.",
+            "Davlat sug'urtasiga yoziling va universitetga rasman yoziling (Immatrikulation).",
+            "Viza muddati tugashidan oldin chet elliklar idorasida (Ausländerbehörde) yashash ruxsatnomasini oling.",
+            "Soliq raqamingiz (Steuer-ID) pochta orqali keladi: uni saqlab qo'ying, ishlashda kerak bo'ladi."
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "info",
+          "text": "Har bir xonadon radio-televideniye to'lovini (Rundfunkbeitrag) to'laydi: oyiga taxminan 18 €. Talabalar uyida (WG) bu to'lov bitta, hamma bo'lishib to'laydi."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "pul",
+      "title": "Oylik xarajatlar",
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Taxminiy oylik byudjet",
+          "style": "bullets",
+          "items": [
+            "Rasmiy eng kam miqdor: oyiga 992 € (viza uchun hisoblangan summa).",
+            "Xona: talabalar uyida yoki umumiy kvartirada (WG) shaharga qarab taxminan 300–700 €. Eng qimmatlari Myunxen, Frankfurt, Gamburg, Kyoln.",
+            "Tibbiy sug'urta: taxminan 141–146 € (2026, davlat talaba sug'urtasi).",
+            "Semestr to'lovi: semestriga odatda 100–450 €, ko'pincha transport chiptasi bilan."
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "tip",
+          "text": "Talabalar yotoqxonasiga (Studierendenwerk) joyni qabul xatini olishingiz bilan so'rang: navbat uzun bo'ladi."
+        }
+      ]
+    },
+    {
+      "id": "ish",
+      "title": "Ishlash va o'qishdan keyin",
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Qoidalar",
+          "style": "bullets",
+          "items": [
+            "O'qish paytida: yiliga 140 to'liq yoki 280 yarim kun, bundan tashqari universitet ichidagi talaba ishlari.",
+            "Eng kam ish haqi 2026 yilda soatiga 13,90 €.",
+            "Diplomdan keyin: ish qidirish uchun 18 oygacha yashash ruxsatnomasi.",
+            "Mutaxassislik bo'yicha ish topsangiz: malakali mutaxassis ruxsatnomasi yoki EU Blue Card."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "savol",
+      "title": "Ko'p beriladigan savollar",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Nemis tilini bilmasdan o'qish mumkinmi?",
+          "body": "Ha, inglizcha dasturlar bor, ayniqsa magistraturada. Lekin bakalavr bosqichida inglizcha dasturlar kam va Studienkolleg nemis tilida o'tadi. Kundalik hayot va ish uchun nemis tili baribir kerak bo'ladi."
+        },
+        {
+          "type": "text",
+          "title": "Bloklangan hisobdagi pul yo'qolib ketmaydimi?",
+          "body": "Yo'q. Bu sizning pulingiz: Germaniyada har oyi 992 € dan yechib olasiz. Viza berilmasa, provayder shartlariga ko'ra pul qaytariladi; shartlarni hisob ochishdan oldin o'qing."
+        },
+        {
+          "type": "text",
+          "title": "Studienkolleg pullikmi?",
+          "body": "Davlat Studienkolleglarida kontrakt yo'q, faqat semestr to'lovi to'lanadi. Xususiy Studienkolleglar pullik. Davlat Studienkollegiga kirish imtihonidan o'tish kerak."
+        },
+        {
+          "type": "text",
+          "title": "Ota-onam pulini ko'rsatsa bo'ladimi?",
+          "body": "Bloklangan hisobni ota-onangiz to'ldirishi mumkin. Germaniyada yashaydigan qarindosh yoki tanish bo'lsa, u kafillik xati (Verpflichtungserklärung) bera oladi. Oddiy bank ma'lumotnomasi viza uchun odatda yetmaydi."
+        }
+      ]
+    }
+  ],
+  "scholarships": [
+    {
+      "name": "DAAD stipendiyalari",
+      "amount": "Oylik stipendiya, sug'urta, yo'l puli (summa dasturga qarab)",
+      "who": "Asosan bakalavrni tugatganlar: magistratura va doktorantura. Ba'zi dasturlar 2 yillik ish tajribasini so'raydi (masalan, EPOS).",
+      "when": "Ko'pincha o'qishdan bir yil oldin, kuzda",
+      "url": "https://www.daad.de"
+    },
+    {
+      "name": "Deutschlandstipendium",
+      "amount": "Oyiga 300 €",
+      "who": "Germaniyadagi universitetda o'qiyotgan har qanday millatdagi talaba; baholar va faollikka qarab beriladi.",
+      "when": "Universitetga yozilgandan keyin, odatda yozda yoki kuzda",
+      "url": "https://www.deutschlandstipendium.de"
+    },
+    {
+      "name": "Universitetning o'z grantlari",
+      "amount": "Masalan, TUM'da semestriga 500–1 800 €",
+      "who": "Ko'pincha kontrakt to'laydigan yoki moliyaviy qiyinchiligi bor xorijiy talabalar uchun.",
+      "when": "Har semestr, universitet sahifasida",
+      "url": "https://www.tum.de/en/studies/fees/tuition"
+    },
+    {
+      "name": "Siyosiy va diniy fondlar",
+      "amount": "Oylik stipendiya va seminarlar",
+      "who": "Konrad Adenauer, Friedrich Ebert, Heinrich Böll va boshqa fondlar; odatda Germaniyada o'qiyotgan yoki magistraturaga kirgan talabalar uchun.",
+      "when": "Har fondning o'z muddati",
+      "url": "https://www.make-it-in-germany.com/en/study-vocational-training/studies-in-germany"
+    }
+  ],
+  "unis": [
+    {
+      "id": "tum",
+      "short": "TUM",
+      "name": "Technische Universität München",
+      "town": "Myunxen",
+      "land": "Bavariya",
+      "category": "Texnika universiteti",
+      "founded": "1868",
+      "web": "https://www.tum.de",
+      "fee": "Xorijliklar uchun kontrakt: bakalavr semestriga 2 000 yoki 3 000 €, magistratura 4 000 yoki 6 000 € (2027/28 dan oshadi)"
+    },
+    {
+      "id": "lmu",
+      "short": "LMU",
+      "name": "Ludwig-Maximilians-Universität München",
+      "town": "Myunxen",
+      "land": "Bavariya",
+      "category": "Universitet",
+      "founded": "1472",
+      "web": "https://www.lmu.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "heidelberg",
+      "short": "Heidelberg",
+      "name": "Universität Heidelberg",
+      "town": "Geydelberg",
+      "land": "Baden-Vyurtemberg",
+      "category": "Universitet",
+      "founded": "1386",
+      "web": "https://www.uni-heidelberg.de",
+      "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi"
+    },
+    {
+      "id": "kit",
+      "short": "KIT",
+      "name": "Karlsruher Institut für Technologie",
+      "town": "Karlsruhe",
+      "land": "Baden-Vyurtemberg",
+      "category": "Texnika universiteti",
+      "founded": "1825",
+      "web": "https://www.kit.edu",
+      "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi"
+    },
+    {
+      "id": "rwth",
+      "short": "RWTH Aachen",
+      "name": "RWTH Aachen University",
+      "town": "Axen",
+      "land": "Shimoliy Reyn-Vestfaliya",
+      "category": "Texnika universiteti",
+      "founded": "1870",
+      "web": "https://www.rwth-aachen.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "hu-berlin",
+      "short": "HU Berlin",
+      "name": "Humboldt-Universität zu Berlin",
+      "town": "Berlin",
+      "land": "Berlin",
+      "category": "Universitet",
+      "founded": "1810",
+      "web": "https://www.hu-berlin.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "fu-berlin",
+      "short": "FU Berlin",
+      "name": "Freie Universität Berlin",
+      "town": "Berlin",
+      "land": "Berlin",
+      "category": "Universitet",
+      "founded": "1948",
+      "web": "https://www.fu-berlin.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "tu-berlin",
+      "short": "TU Berlin",
+      "name": "Technische Universität Berlin",
+      "town": "Berlin",
+      "land": "Berlin",
+      "category": "Texnika universiteti",
+      "founded": "1879",
+      "web": "https://www.tu.berlin",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "freiburg",
+      "short": "Freiburg",
+      "name": "Albert-Ludwigs-Universität Freiburg",
+      "town": "Frayburg",
+      "land": "Baden-Vyurtemberg",
+      "category": "Universitet",
+      "founded": "1457",
+      "web": "https://uni-freiburg.de",
+      "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi"
+    },
+    {
+      "id": "tuebingen",
+      "short": "Tübingen",
+      "name": "Eberhard Karls Universität Tübingen",
+      "town": "Tyubingen",
+      "land": "Baden-Vyurtemberg",
+      "category": "Universitet",
+      "founded": "1477",
+      "web": "https://uni-tuebingen.de",
+      "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi"
+    },
+    {
+      "id": "stuttgart",
+      "short": "Stuttgart",
+      "name": "Universität Stuttgart",
+      "town": "Shtutgart",
+      "land": "Baden-Vyurtemberg",
+      "category": "Texnika universiteti",
+      "founded": "1829",
+      "web": "https://www.uni-stuttgart.de",
+      "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi"
+    },
+    {
+      "id": "mannheim",
+      "short": "Mannheim",
+      "name": "Universität Mannheim",
+      "town": "Mannheym",
+      "land": "Baden-Vyurtemberg",
+      "category": "Universitet",
+      "founded": "1967",
+      "web": "https://www.uni-mannheim.de",
+      "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi"
+    },
+    {
+      "id": "goettingen",
+      "short": "Göttingen",
+      "name": "Georg-August-Universität Göttingen",
+      "town": "Gyottingen",
+      "land": "Quyi Saksoniya",
+      "category": "Universitet",
+      "founded": "1737",
+      "web": "https://www.uni-goettingen.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "hamburg",
+      "short": "Hamburg",
+      "name": "Universität Hamburg",
+      "town": "Gamburg",
+      "land": "Gamburg",
+      "category": "Universitet",
+      "founded": "1919",
+      "web": "https://www.uni-hamburg.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "bonn",
+      "short": "Bonn",
+      "name": "Rheinische Friedrich-Wilhelms-Universität Bonn",
+      "town": "Bonn",
+      "land": "Shimoliy Reyn-Vestfaliya",
+      "category": "Universitet",
+      "founded": "1818",
+      "web": "https://www.uni-bonn.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "koeln",
+      "short": "Köln",
+      "name": "Universität zu Köln",
+      "town": "Kyoln",
+      "land": "Shimoliy Reyn-Vestfaliya",
+      "category": "Universitet",
+      "founded": "1388",
+      "web": "https://www.uni-koeln.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "muenster",
+      "short": "Münster",
+      "name": "Universität Münster",
+      "town": "Myunster",
+      "land": "Shimoliy Reyn-Vestfaliya",
+      "category": "Universitet",
+      "founded": "1780",
+      "web": "https://www.uni-muenster.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "frankfurt",
+      "short": "Goethe-Uni",
+      "name": "Goethe-Universität Frankfurt am Main",
+      "town": "Frankfurt",
+      "land": "Gessen",
+      "category": "Universitet",
+      "founded": "1914",
+      "web": "https://www.goethe-university-frankfurt.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "tu-darmstadt",
+      "short": "TU Darmstadt",
+      "name": "Technische Universität Darmstadt",
+      "town": "Darmshtadt",
+      "land": "Gessen",
+      "category": "Texnika universiteti",
+      "founded": "1877",
+      "web": "https://www.tu-darmstadt.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "tu-dresden",
+      "short": "TU Dresden",
+      "name": "Technische Universität Dresden",
+      "town": "Drezden",
+      "land": "Saksoniya",
+      "category": "Texnika universiteti",
+      "founded": "1828",
+      "web": "https://tu-dresden.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "leipzig",
+      "short": "Leipzig",
+      "name": "Universität Leipzig",
+      "town": "Leyptsig",
+      "land": "Saksoniya",
+      "category": "Universitet",
+      "founded": "1409",
+      "web": "https://www.uni-leipzig.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "fau",
+      "short": "FAU",
+      "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "town": "Erlangen va Nyurnberg",
+      "land": "Bavariya",
+      "category": "Universitet",
+      "founded": "1743",
+      "web": "https://www.fau.eu",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "jena",
+      "short": "Jena",
+      "name": "Friedrich-Schiller-Universität Jena",
+      "town": "Yena",
+      "land": "Tyuringiya",
+      "category": "Universitet",
+      "founded": "1558",
+      "web": "https://www.uni-jena.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "hannover",
+      "short": "Leibniz Uni",
+      "name": "Leibniz Universität Hannover",
+      "town": "Gannover",
+      "land": "Quyi Saksoniya",
+      "category": "Universitet",
+      "founded": "1831",
+      "web": "https://www.uni-hannover.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "mainz",
+      "short": "JGU Mainz",
+      "name": "Johannes Gutenberg-Universität Mainz",
+      "town": "Mayns",
+      "land": "Reynland-Pfals",
+      "category": "Universitet",
+      "founded": "1477",
+      "web": "https://www.uni-mainz.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "wuerzburg",
+      "short": "Würzburg",
+      "name": "Julius-Maximilians-Universität Würzburg",
+      "town": "Vyursburg",
+      "land": "Bavariya",
+      "category": "Universitet",
+      "founded": "1402",
+      "web": "https://www.uni-wuerzburg.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "kiel",
+      "short": "Kiel",
+      "name": "Christian-Albrechts-Universität zu Kiel",
+      "town": "Kil",
+      "land": "Shlezvig-Golshteyn",
+      "category": "Universitet",
+      "founded": "1665",
+      "web": "https://www.uni-kiel.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "bremen",
+      "short": "Bremen",
+      "name": "Universität Bremen",
+      "town": "Bremen",
+      "land": "Bremen",
+      "category": "Universitet",
+      "founded": "1971",
+      "web": "https://www.uni-bremen.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "tu-braunschweig",
+      "short": "TU Braunschweig",
+      "name": "Technische Universität Braunschweig",
+      "town": "Braunshveyg",
+      "land": "Quyi Saksoniya",
+      "category": "Texnika universiteti",
+      "founded": "1745",
+      "web": "https://www.tu-braunschweig.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "magdeburg",
+      "short": "OVGU",
+      "name": "Otto-von-Guericke-Universität Magdeburg",
+      "town": "Magdeburg",
+      "land": "Saksoniya-Anhalt",
+      "category": "Universitet",
+      "founded": "1993",
+      "web": "https://www.ovgu.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    },
+    {
+      "id": "potsdam",
+      "short": "Potsdam",
+      "name": "Universität Potsdam",
+      "town": "Potsdam",
+      "land": "Brandenburg",
+      "category": "Universitet",
+      "founded": "1991",
+      "web": "https://www.uni-potsdam.de",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi"
+    }
+  ],
+  "uniNote": "Kontrakt qoidasi universitetga yangi yozilayotgan, Yevropa Ittifoqidan tashqari talabalar uchun. Semestr to'lovi har bir universitetda alohida. Yo'nalishingiz sahifasida aniq summani tekshiring.",
+  "sources": [
+    {
+      "label": "anabin: maktab hujjatlari bilan oliy ta'limga kirish",
+      "url": "https://anabin.kmk.org/db/schulabschluesse-mit-hochschulzugang"
+    },
+    {
+      "label": "uni-assist: davlatlar bo'yicha hujjat talablari",
+      "url": "https://www.uni-assist.de/en/"
+    },
+    {
+      "label": "Germaniya Tashqi ishlar vazirligining viza portali",
+      "url": "https://digital.diplo.de/visa"
+    },
+    {
+      "label": "TUM: xorijliklar uchun kontrakt",
+      "url": "https://www.tum.de/en/studies/fees/tuition"
+    },
+    {
+      "label": "Make it in Germany: Germaniyada o'qish",
+      "url": "https://www.make-it-in-germany.com/en/study-vocational-training/studies-in-germany"
+    },
+    {
+      "label": "TestDaF",
+      "url": "https://www.testdaf.de"
+    }
+  ]
+}

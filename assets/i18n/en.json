@@ -1013,9 +1013,94 @@
 "Bepul ochiq bo'limlar": "Free open sections",
 "Universitet sahifasi": "University page",
 "Ota-onalar": "Parents",
-"Raqamni bosing: kim oladi, qanday shart bilan va nega summa farq qiladi.": "Tap a figure: who gets it, on what conditions and why the amounts differ."
+"Raqamni bosing: kim oladi, qanday shart bilan va nega summa farq qiladi.": "Tap a figure: who gets it, on what conditions and why the amounts differ.",
+"Raqamni bosing: shartlar va izoh ochiladi.": "Tap a figure to see the conditions and an explanation.",
+"Qaysi yo'l sizga mos": "Which road suits you",
+"Yo'llar": "Roads",
+"Davlatingiz bo'yicha qoida": "Rule for your country",
+"Davlatingiz bo'yicha: kim tavsiya beradi": "By your country: who nominates you",
+"Sizning holatingiz": "Your case",
+"Siz uchun": "For you",
+"Bilishingiz kerak": "Good to know",
+"Bu qadam to'liq kursda": "This step is in the full course",
+"Nima beradi": "What it gives",
+"Kimga": "Who for",
+"Qachon": "When",
+"Qaysi davlatda o'qimoqchisiz?": "Which country do you want to study in?",
+"Davlatlar": "Countries",
+"Germaniya": "Germany",
+"Vengriya": "Hungary",
+"Universitetlar, viloyat stipendiyasi, viza: to'liq qo'llanma": "Universities, regional scholarship, visa: the full guide",
+"Kontraktsiz universitetlar, Studienkolleg, bloklangan hisob": "Tuition-free universities, Studienkolleg, blocked account",
+"Stipendium Hungaricum: 2027/28 arizasi 15-yanvargacha": "Stipendium Hungaricum: 2027/28 applications close 15 January",
+"Qadamlar": "Steps",
+"Davlat bo'yicha qo'llanma": "Country guide",
+"Bo'limlar": "Sections",
+"Eng ko'p uchraydigan xatolar": "Most common mistakes",
+"Har bir qadam batafsil, hujjatlar ro'yxati va shablonlar. Kirish shaxsiy kod bilan.": "Every step in detail, document lists and templates. Access with a personal code.",
+"ISEE chegarasi": "ISEE limit",
+"ISPE chegarasi": "ISPE limit",
+"Ichida": "Inside",
+"Italiyada o'qish": "Studying in Italy",
+"Italiyada stipendiya (DSU)": "Scholarship in Italy (DSU)",
+"Kod olish": "Get a code",
+"Kuchli yo'nalishlar": "Strong fields",
+"Lug'at": "Glossary",
+"Ma'lumotlar yangilangan sana": "Information updated",
+"O'quv yili": "Academic year",
+"Oiladan uzoqda yashovchi (fuori sede)": "Living away from family (fuori sede)",
+"Qancha pul kerak": "How much money you need",
+"Qatnab o'qiydigan (pendolare)": "Commuting student (pendolare)",
+"Saytda ochish": "Open on the site",
+"Shaharda yashovchi (in sede)": "Living in the city (in sede)",
+"Sizga qaysi daraja mos?": "Which level suits you?",
+"To'liq kurs: Telegram ilovasi": "Full course: Telegram app",
+"To'liq nomi": "Full name",
+"Universitet sayti": "University website",
+"qadamlar, universitetlar, stipendiyalar": "steps, universities, scholarships",
+"universitetlar, stipendiya, viza": "universities, scholarship, visa"
 },
 "p": [
+[
+"^(@\\w+) ga savol$",
+"Ask $1"
+],
+[
+"^(.+) bo'limlari$",
+"$1 sections"
+],
+[
+"^Rasmiy sahifa: (.+)$",
+"Official page: $1"
+],
+[
+"^Ma'lumot yangilangan sana: (.+)$",
+"Last updated: $1"
+],
+[
+"^Kuchli yo'nalishlar: (.+)$",
+"Strong fields: $1"
+],
+[
+"^To'lov: (.+)$",
+"Fees: $1"
+],
+[
+"^Ichida: (.+)$",
+"Inside: $1"
+],
+[
+"^Qadamma-qadam yo'l: (\\d+) qadam$",
+"Step-by-step road: $1 {1|step|steps|steps}"
+],
+[
+"^Universitetlar \\((\\d+)\\)$",
+"Universities ($1)"
+],
+[
+"^Qadamlar \\((\\d+)\\)$",
+"Steps ($1)"
+],
 [
 "^Kurs odatiy emas: 1 € ≈ (.+) atrofida\\. Bank kursini tekshiring\\.$",
 "Unusual rate: 1 € ≈ $1. Check the bank rate."
