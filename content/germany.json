@@ -659,7 +659,14 @@
       "web": "https://www.ku.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
       "ua": true,
-      "official": "Katholische Universität Eichstätt-Ingolstadt"
+      "official": "Katholische Universität Eichstätt-Ingolstadt",
+      "deadline": "Muddat dasturga qarab belgilanadi; masalan Psychology (B.Sc.): qishki 1.05–15.07 (cheklovli, nemis tili DSH-2).",
+      "apply": "YeI/YeIH dan tashqaridagi attestat bilan ba'zi dasturlarga uni-assist orqali (qaysi dastur ekani — uning sahifasida). Bunda faqat uni-assist portali orqali topshiriladi, KU portalida alohida ro'yxatdan o'tish shart emas. uni-assist tekshiruvi taxminan 4–6 hafta.",
+      "src": [
+        "https://www.ku.de/en/study-at-the-ku/application-enrollment/interested-prospective-students/application-and-admission/international-students-with-foreign-university-entrance-qualification",
+        "https://www.ku.de/en/study-offer/psychology-bsc"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "fau",
@@ -717,8 +724,14 @@
       "category": "Universitet",
       "carrier": "Davlat",
       "web": "https://www.unibw.de/home",
-      "fee": "Oddiy talabalar qabul qilinmaydi: faqat Germaniya harbiylari uchun",
-      "official": "Universität der Bundeswehr München"
+      "fee": "Talabaning o'zi to'lay olmaydi: kontraktni hamkor tashkilot to'laydi",
+      "official": "Universität der Bundeswehr München",
+      "deadline": "Ochiq ariza muddati yo'q: fuqarolik talabalari faqat hamkor tashkilotlar orqali tanlanadi.",
+      "apply": "Asosan Germaniya harbiylari uchun. Fuqarolik o'rinlariga ariza va tanlov faqat hamkor kompaniya yoki davlat tashkiloti orqali o'tadi.",
+      "src": [
+        "https://www.unibw.de/studium/studieninformation/ziviles-studium"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-passau",
@@ -829,7 +842,13 @@
       "web": "https://mul-ct.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Medizinische Universität Lausitz"
+      "official": "Medizinische Universität Lausitz",
+      "deadline": "Humanmedizin (model dastur): qishki semestr — attestat 16 yanvardan oldin olingan bo'lsa 31 may, aks holda 15 iyul; yozgi semestr — 15 yanvar. Muddatlar qat'iy.",
+      "apply": "YeI/YeIH dan tashqaridagilar uni-assist orqali; tanlov attestat bahosiga qarab o'tkaziladi. Boshqalar odatda hochschulstart.de orqali.",
+      "src": [
+        "https://studium.mul-ct.de/dein-weg-zu-uns"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "b-tu",
@@ -854,7 +873,13 @@
       "web": "https://www.europa-uni.de/de/index.html",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Europa-Universität Viadrina Frankfurt (Oder)"
+      "official": "Europa-Universität Viadrina Frankfurt (Oder)",
+      "deadline": "Cheklovli (NC) bakalavr: qishki 1.06–15.07, yozgi 1.12–15.01. Cheklovsiz bakalavr: qishki 1.06–15.09, yozgi 1.12–15.03. Har bir dasturga yozgi semestrda kirib bo'lmaydi.",
+      "apply": "Chet el attestati bilan chet el fuqarolari doim uni-assist orqali (cheklovsiz dasturlarga ham). Istisno: German-Polish Law — viaCAMPUS portali orqali.",
+      "src": [
+        "https://www.europa-uni.de/en/studium/informieren-orientieren/faq/index.html"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "potsdam",
@@ -898,7 +923,13 @@
       "carrier": "Xususiy",
       "web": "https://constructor.university",
       "fee": "Xususiy oliygoh: kontrakt dasturga qarab, saytdan tekshiring",
-      "official": "Constructor University Bremen"
+      "official": "Constructor University Bremen",
+      "deadline": "Bakalavr, 2027 kuzgi semestr: Early Action 1.10.2026–1.02.2027; keyin rolling qabul (vizali va vizasiz) 2.02–31.07.2027. Qaror odatda 2–4 haftada.",
+      "apply": "Universitetning ariza portali orqali; ingliz tilini bilish shart (masalan Duolingo 110 yoki PTE Academic 58). SAT/ACT baholash uchun shart emas, lekin attestat Germaniya talabiga teng bo'lmasa, o'qishga yozilishda talab qilinishi mumkin.",
+      "src": [
+        "https://constructor.university/admission-aid/application-information-undergraduate"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hcu-hamburg",
@@ -909,7 +940,14 @@
       "web": "https://www.hcu-hamburg.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "HafenCity Universität Hamburg"
+      "official": "HafenCity Universität Hamburg",
+      "deadline": "Bakalavr 1-kurs faqat qishki semestrdan: ahoi portalida 1.06–15.07, uni-assist arizasi 1.03–15.07. Yozgi semestrda qabul yo'q. Muddat qat'iy.",
+      "apply": "Avval hochschulstart.de (Applicant ID va BAN), keyin uni-assist (boshqa universitetlar uchun olingan VPD qabul qilinmaydi) va ahoi portali — ikkalasi ham muddatgacha tugallangan bo'lishi shart. Har semestrda faqat bitta dasturga ariza beriladi.",
+      "src": [
+        "https://www.hcu-hamburg.de/en/student-services/for-prospective-students/application-dates",
+        "https://www.hcu-hamburg.de/en/student-services/for-prospective-students/international-prospective-students/application-bachelor-degree"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hsu-hh",
@@ -918,8 +956,14 @@
       "category": "Universitet",
       "carrier": "Davlat",
       "web": "https://www.hsu-hh.de",
-      "fee": "Oddiy talabalar qabul qilinmaydi: faqat Germaniya harbiylari uchun",
-      "official": "Helmut-Schmidt-Universität/Universität der Bundeswehr Hamburg"
+      "fee": "Talabaning o'zi to'lay olmaydi: kontraktni hamkor tashkilot to'laydi",
+      "official": "Helmut-Schmidt-Universität/Universität der Bundeswehr Hamburg",
+      "deadline": "Ochiq ariza muddati yo'q: fuqarolik talabalari faqat hamkor tashkilotlar orqali tanlanadi.",
+      "apply": "Asosan Germaniya harbiylari uchun. Fuqarolar faqat hamkor kompaniya yoki tashkilot yuborsa va kontraktni to'lasa o'qiy oladi; o'zi to'lab o'qish mumkin emas, kerakli dasturda bo'sh o'rin ham bo'lishi shart.",
+      "src": [
+        "https://www.hsu-hh.de/hsm/ziviles-studium/zulassungsvoraussetzungen"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hamburg",
@@ -1113,7 +1157,13 @@
       "web": "https://www.tiho-hannover.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Tierärztliche Hochschule Hannover"
+      "official": "Tierärztliche Hochschule Hannover",
+      "deadline": "Veterinariya, 1-kurs: sahifada hozircha 2026/27 qishki semestr muddati turibdi — 1.05–15.07.2026.",
+      "apply": "YeI dan tashqaridagilar uni-assist orqali (birinchi tanlov 75 €, keyingi har biri 30 €). Asl hujjatlar emas, rasmiy tasdiqlangan nusxalar va nemischa tarjima yuboriladi; nemis tili isboti kerak.",
+      "src": [
+        "https://www.tiho-hannover.de/en/studies-education/for-prospective-students/veterinary-medicine/foreign-applicants-no-eu-country-application-for-the-1st-semester"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "mhh",
@@ -1152,7 +1202,13 @@
       "web": "https://www.uni-hildesheim.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Universität Hildesheim"
+      "official": "Universität Hildesheim",
+      "deadline": "Bakalavr: odatda har yili 15 iyul (qishki semestr). Yozgi semestrga (15 yanvar) faqat yuqori kurslar uchun ariza beriladi.",
+      "apply": "Attestatni chet elda olganlar uni-assist orqali; uni-assist tekshiruvi 4–6 hafta oladi, muddatdan keyin hujjat qo'shib bo'lmaydi. Psychology bakalavri uchun avval hochschulstart.de (BID va BAN).",
+      "src": [
+        "https://www.uni-hildesheim.de/en/international/incoming/international-prospective-students/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "leuphana",
@@ -1163,7 +1219,13 @@
       "web": "https://www.leuphana.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Leuphana Universität Lüneburg"
+      "official": "Leuphana Universität Lüneburg",
+      "deadline": "Bakalavr faqat qishki semestrdan (oktyabr): ariza may o'rtasi–15.07. Yozgi semestrda 1-kursga qabul yo'q.",
+      "apply": "YeI/YeIH dan tashqaridagi attestat bilan uni-assist orqali (VPD ishlatilmaydi). Leuphana College'ga faqat bitta bakalavr arizasi topshiriladi; hujjatlarni muddatdan 6 hafta oldin yuborish tavsiya etiladi.",
+      "src": [
+        "https://www.leuphana.de/en/college/application/international-applications/online-application/applying-with-non-eu-eea-certificates.html"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "uol",
@@ -1189,7 +1251,13 @@
       "web": "https://www.uni-osnabrueck.de/startseite",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Universität Osnabrück"
+      "official": "Universität Osnabrück",
+      "deadline": "YeI/YeIH dan tashqaridagilar, uni-assist orqali: cheklovli bakalavr va huquq (davlat imtihoni) — qishki semestrga 15 iyun; cheklovsiz bakalavr — 15 avgust. Bakalavr uchun faqat qishki semestr muddati ko'rsatilgan. 2027/28 qishki semestr arizasi 2027-yil mart/aprelda ochiladi.",
+      "apply": "Chet el attestati bilan uni-assist orqali. Noto'g'ri portalga topshirilgan ariza tanlovda qatnashmaydi.",
+      "src": [
+        "https://www.uni-osnabrueck.de/en/studying/application-and-start-of-studies/application-admission-and-enrollment/application-information-for-international-students/application-via-uni-assist-ev"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-osnabrueck-2",
@@ -1197,9 +1265,15 @@
       "land": "Quyi Saksoniya",
       "category": "Universitet",
       "carrier": "Davlat",
-      "web": "https://www.uni-osnabrueck.de/startseite",
+      "web": "https://www.uni-vechta.de/",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Universität Vechta"
+      "official": "Universität Vechta",
+      "deadline": "Ko'pchilik dasturlar uchun ariza muddati 30 sentyabr; qishki semestr uchun portal iyun boshida ochiladi. Viza va uy-joyga vaqt qolishi uchun erta topshirish tavsiya etiladi.",
+      "apply": "To'g'ridan-to'g'ri universitetning onlayn portali orqali. Hujjatlar nemis yoki ingliz tilida bo'lmasa, tarjimasi kerak.",
+      "src": [
+        "https://www.uni-vechta.de/en/international-office/coming-to-vechta/study-in-germany-step-by-step"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "rwth",
@@ -1282,7 +1356,14 @@
       "web": "https://www.uni-due.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Universität Duisburg-Essen"
+      "official": "Universität Duisburg-Essen",
+      "deadline": "YeI dan tashqaridagilar: cheklovli (NC) dasturlar — qishki 1.05–15.06, yozgi 1.11–15.12; cheklovsiz dasturlar — qishki 1.05–31.07, yozgi 1.11–31.01.",
+      "apply": "Bakalavr dasturlariga (tibbiyot ham) ariza uni-assist portali orqali topshiriladi.",
+      "src": [
+        "https://www.uni-due.de/international/international-admissions-en.php",
+        "https://www.uni-due.de/studierendensekretariat/bewerbungsfristen.php"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hhu",
@@ -1307,7 +1388,13 @@
       "carrier": "Davlat",
       "web": "https://www.fernuni-hagen.de/index.shtml",
       "fee": "Masofaviy universitet: talaba vizasi uchun mos emas",
-      "official": "FernUniversität in Hagen"
+      "official": "FernUniversität in Hagen",
+      "deadline": "Ro'yxatga olish (Einschreibung): qishki 1.06–31.07, yozgi 1.12–31.01.",
+      "apply": "Chet el attestati uchun alohida tartib yo'q — hamma bir xil ariza bilan yoziladi. Barcha dasturlar faqat nemis tilida; ro'yxatga olishda tan olingan nemis tili sertifikati kerak. Bu masofaviy (Fernstudium) universitet.",
+      "src": [
+        "https://www.fernuni-hagen.de/studium/fernuni_fuer_alle/auslandsamt.shtml"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "koeln",
@@ -1334,7 +1421,14 @@
       "carrier": "Davlat",
       "web": "https://www.dshs-koeln.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Deutsche Sporthochschule Köln"
+      "official": "Deutsche Sporthochschule Köln",
+      "deadline": "Bakalavr va o'qituvchilik: yozgi 1.12–15.01, qishki 1.06–15.07. Muddat tugaguncha sport qobiliyat testi (Eignungstest) topshirilgan bo'lishi shart — keyin topshirib bo'lmaydi.",
+      "apply": "Avval hochschulstart.de da ro'yxatdan o'tish, keyin mySpoho portalida ariza; to'liq onlayn, xalqaro arizachilar uchun ham. Faqat DSHS yoki Ruhr-Uni Bochum testi tan olinadi; nemis tili C1 (DSH-2, TestDaF TN4, telc C1 Hochschule yoki DSD II).",
+      "src": [
+        "https://www.dshs-koeln.de/studium/international-studieren/studium-an-der-deutschen-sporthochschule/vollzeitstudium/bewerbung/",
+        "https://www.dshs-koeln.de/web/d1/studsek/pdf/faq_bewerbung_bachelor.pdf"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "muenster",
@@ -1389,7 +1483,13 @@
       "carrier": "Xususiy",
       "web": "https://www.uni-wh.de",
       "fee": "Xususiy oliygoh: kontrakt dasturga qarab, saytdan tekshiring",
-      "official": "Universität Witten/Herdecke"
+      "official": "Universität Witten/Herdecke",
+      "deadline": "Dasturga qarab; masalan Management (B.Sc.): yozgi semestr 15 fevral, qishki 15 avgust.",
+      "apply": "Onlayn ariza formasi orqali. Ariza to'lovi 50 €; yozgi semestr uchun 15 dekabrgacha yoki qishki semestr uchun 15 iyungacha topshirilsa — bepul (early bird).",
+      "src": [
+        "https://www.uni-wh.de/studium/bewerbung/bachelor-management"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-wuppertal",
@@ -1429,7 +1529,14 @@
       "web": "https://www.uni-koblenz-landau.de/de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Universität Koblenz"
+      "official": "Universität Koblenz",
+      "deadline": "Umumiy jadval, yozgi semestr 2027: cheklovli dasturlar dekabr 2026–15.01.2027, cheklovsiz dasturlar dekabr 2026–15.03.2027. Universitet chet el attestati bilan muddat boshqacha bo'lishi mumkinligini ogohlantiradi — dastur sahifasini tekshiring.",
+      "apply": "Attestatni Germaniyadan tashqarida olganlar 2026-yil yozgi semestridan faqat uni-assist orqali (birinchi tanlov 75 €, har bir qo'shimchasi 30 €; to'liq onlayn). uni-assist portali qishki semestr uchun mart boshida, yozgi uchun sentyabr boshida ochiladi.",
+      "src": [
+        "https://www.uni-koblenz.de/en/studies/application-and-admission/the-path-to-studying/deadlines-and-dates",
+        "https://www.uni-koblenz.de/en/international-relations-office/incomings/degree-seeking-students/apply-now/application-via-uni-assist"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "mainz",
@@ -1455,7 +1562,13 @@
       "carrier": "Davlat",
       "web": "https://www.uni-speyer.de",
       "fee": "Faqat magistratura va malaka oshirish (davlat boshqaruvi)",
-      "official": "Deutsche Universität für Verwaltungswissenschaften Speyer"
+      "official": "Deutsche Universität für Verwaltungswissenschaften Speyer",
+      "deadline": "Bakalavr yo'q. Masalan Public Administration (M.A.): 2027/28 qishki semestri uchun ariza 1.06.2027 gacha.",
+      "apply": "Faqat universitetning ariza portali orqali; ingliz tili B2 darajasida kerak.",
+      "src": [
+        "https://www.uni-speyer.de/studium/masterstudium/public-administration-ma-neu/bewerbung-und-zulassung"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-trier",
@@ -1663,7 +1776,13 @@
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "short": "Jena",
       "founded": "1558",
-      "official": "Friedrich-Schiller-Universität Jena"
+      "official": "Friedrich-Schiller-Universität Jena",
+      "deadline": "Qishki semestr 1.05–15.07; yozgi semestr 1.12–15.01 (faqat bir nechta dastur).",
+      "apply": "Universitetning onlayn ariza portali orqali. Nemis tili DSH-2 ariza paytida kerak; hali topshirmagan bo'lsangiz, C1 kursida o'qiyotganingiz isboti bilan shartli qabul so'rash mumkin (tibbiyot, stomatologiya va farmatsiyadan tashqari).",
+      "src": [
+        "https://uni-jena.de/en/undergraduateprogrammes-international"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-weimar",
@@ -1674,7 +1793,13 @@
       "web": "https://www.uni-weimar.de/de/universitaet/start",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Bauhaus-Universität Weimar"
+      "official": "Bauhaus-Universität Weimar",
+      "deadline": "Umumiy sahifada yagona muddat yo'q — muddat har bir dastur sahifasida ko'rsatiladi.",
+      "apply": "Bauhaus.CampusPortal yoki uni-assist orqali. Attestatni YeI dan tashqarida olganlar ayrim dasturlarga uni-assist orqali topshiradi (dastur sahifasida yozilgan). San'at va dizayn dasturlariga qo'shimcha ijodiy qobiliyat imtihoni kerak.",
+      "src": [
+        "https://www.uni-weimar.de/de/universitaet/studium/studienbewerbung/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-aalen",
@@ -3637,7 +3762,13 @@
       "web": "https://www.law-school.de",
       "fee": "Xususiy oliygoh: kontrakt dasturga qarab, saytdan tekshiring",
       "ua": true,
-      "official": "Bucerius Law School Hamburg"
+      "official": "Bucerius Law School Hamburg",
+      "deadline": "Huquq (Jurastudium): ariza portali hozir ochiq va 15 may soat 15:00 da yopiladi; keyin yozma, so'ng og'zaki tanlov bosqichi.",
+      "apply": "Universitet portali orqali 3 qadamda: hisob ochish, anketa, to'lov. Ariza to'lovi 1 martgacha 40 €, undan keyin 80 €. Baholarga qarab oldindan saralash yo'q.",
+      "src": [
+        "https://www.law-school.de/studium/jurastudium/bewerbung"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hhl",
@@ -3647,7 +3778,13 @@
       "carrier": "Xususiy",
       "web": "https://www.hhl.de",
       "fee": "Xususiy oliygoh: kontrakt dasturga qarab, saytdan tekshiring",
-      "official": "Handelshochschule Leipzig"
+      "official": "Handelshochschule Leipzig",
+      "deadline": "Bakalavr dasturi yo'q: faqat magistratura (Master in Management va boshqalar), MBA va doktorantura.",
+      "apply": "Bakalavr darajasini olgandan keyin — magistratura yoki MBA dasturiga.",
+      "src": [
+        "https://www.hhl.de/about-hhl/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "dhsn",
@@ -3667,7 +3804,13 @@
       "carrier": "Xususiy",
       "web": "https://www.ebs.edu",
       "fee": "Xususiy oliygoh: kontrakt dasturga qarab, saytdan tekshiring",
-      "official": "EBS Universität für Wirtschaft und Recht Oestrich-Winkel"
+      "official": "EBS Universität für Wirtschaft und Recht Oestrich-Winkel",
+      "deadline": "Ariza butun yil davomida qabul qilinadi (qat'iy muddat yo'q). Semestr boshlanishi: kuzgi — 1 avgust, bahorgi — 1 yanvar; shu sanaga juda yaqin topshirilsa, qabul jarayoniga vaqt yetmasligi mumkin. Vizaga muhtojlarga qabulni o'qish boshlanishidan kamida 2 oy oldin yakunlash tavsiya etiladi.",
+      "apply": "Onlayn ariza orqali. Qabul taklifini imzolamaguncha vizaga topshirib bo'lmaydi: viza jarayoni to'lov qilinib, ro'yxatga olish guvohnomasi olingandan keyin boshlanadi.",
+      "src": [
+        "https://www.ebs.edu/en/apply"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "whu",
@@ -3677,7 +3820,13 @@
       "carrier": "Xususiy",
       "web": "https://www.whu.edu",
       "fee": "Xususiy oliygoh: kontrakt dasturga qarab, saytdan tekshiring",
-      "official": "WHU Vallendar"
+      "official": "WHU Vallendar",
+      "deadline": "2027-yil qabuli: ariza 15.10.2026–15.05.2027; 1-bosqich 31.01.2027 (early bird), 2-bosqich 31.03.2027, 3-bosqich 15.05.2027. Har bosqichdan keyin yozma test va suhbat. Ingliz tili sertifikati va amaliyot (internship) tasdig'i 15.05.2027 gacha.",
+      "apply": "Universitetning onlayn tizimi orqali. Ariza to'lovi: 1.02–31.03.2027 — 75 € (vaucher kodi bilan), 1.04.2027 dan — 150 €. Ingliz tili: masalan TOEFL iBT kamida 95.",
+      "src": [
+        "https://www.whu.edu/en/programs/bachelor-program/bachelor-in-international-business-administration/application-admissions/"
+      ],
+      "checked": "22.12.2026"
     }
   ],
   "uniNote": "Ro'yxatda Germaniya rektorlar konferensiyasi (HRK) a'zosi bo'lgan barcha 272 ta oliygoh bor: Germaniyadagi talabalarning katta qismi shu oliygohlarda o'qiydi. HRK a'zosi bo'lmagan kichik xususiy oliygohlar ro'yxatga kirmagan.\n\nKontrakt qoidasi Yevropa Ittifoqidan tashqaridan kelib, birinchi marta o'qishga kirayotganlar uchun. \"Kontrakt yo'q\" degani shu yerning qonunida birinchi oliy ta'lim uchun kontrakt yo'qligini bildiradi. Semestr to'lovi (odatda 100–450 €) har bir oliygohda alohida. Bavariyada 2024 yildan har bir oliygoh xorijliklar uchun to'lovni o'zi belgilaydi, shu sabab u yerda summa tez o'zgaradi.\n\n\"uni-assist\" belgisi: bu oliygoh uni-assist a'zosi. Lekin hamma dasturlar ham uni-assist orqali qabul qilmaydi: dastur sahifasida qaysi yo'l bilan ariza berilishini tekshiring.",
