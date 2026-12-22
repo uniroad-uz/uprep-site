@@ -1,0 +1,2188 @@
+{
+ "title": "Buyuk Britaniyada o'qish",
+ "lead": "Buyuk Britaniyada bakalavr odatda 3 yil (Shotlandiyada 4 yil), magistratura ko'pincha 1 yil. O'qish pullik: Russell Group universitetlarida 2027/28 xalqaro kontrakt yiliga taxminan £24 600 dan boshlanadi. 2027-yil sentyabr uchun UCAS orqali asosiy ariza muddati 13-yanvar 2027, 18:00 (Buyuk Britaniya vaqti).",
+ "updated": "22.12.2026",
+ "inOne": "Kurs tanlab UCAS orqali 13-yanvar 2027 gacha ariza berasiz, taklif (offer) va CAS raqamini olasiz, kontrakt va yashash uchun pulni 28 kun bankda ko'rsatib, Student visa olasiz: yig'im £558 va yiliga £776 tibbiy yig'im.",
+ "notice": "1-yanvar 2027 dan Graduate visa (o'qishdan keyin ishlash vizasi) 2 yildan 18 oyga qisqaradi; PhD uchun 3 yil qoladi. Oxford, Cambridge va tibbiyot kurslarining 2027 yilgi UCAS muddati (15-oktyabr 2026) o'tib ketdi.",
+ "stats": [
+  {
+   "big": "£558",
+   "small": "Student visa yig'imi (Buyuk Britaniyadan tashqaridan)",
+   "info": {
+    "title": "Student visa: narx va muddat",
+    "lines": [
+     "Ariza yig'imi: £558 (Buyuk Britaniyadan tashqaridan topshirganda).",
+     "Tibbiy yig'im (Immigration Health Surcharge): talabalar uchun yiliga £776. U viza arizasi bilan birga, butun viza muddati uchun to'lanadi.",
+     "Ba'zi viza markazlarida oddiy navbat £76.50; ko'p markazlarda 5 ish kuni ichida bepul navbat bor.",
+     "Javob odatda 3 hafta ichida keladi.",
+     "Ariza kurs boshlanishidan eng erta 6 oy oldin va CAS olinganidan keyin 6 oy ichida beriladi."
+    ]
+   }
+  },
+  {
+   "big": "£1 203",
+   "small": "oyiga: yashash uchun ko'rsatiladigan pul (London tashqarisi)",
+   "info": {
+    "title": "Bankda qancha pul ko'rsatish kerak",
+    "lines": [
+     "Londonda o'qisangiz oyiga £1 570, London tashqarisida oyiga £1 203, ko'pi bilan 9 oy uchun: ya'ni £14 130 yoki £10 827.",
+     "Bunga qo'shib, CAS'da yozilgan birinchi yil kontraktining hali to'lanmagan qismi.",
+     "Pul ketma-ket 28 kun hisobda turishi kerak, bu 28 kunning oxiri ariza berishdan oldingi 31 kun ichida bo'lishi kerak.",
+     "Universitet yotoqxonasi uchun to'langan depozit (£1 570 gacha) talab qilingan summadan ayiriladi.",
+     "Qozog'iston fuqarolari \"differential evidence\" ro'yxatida: pul hujjati oldindan so'ralmaydi, lekin Home Office keyin so'rashi mumkin. O'zbekiston, Tojikiston va Turkiya bu ro'yxatda yo'q."
+    ]
+   }
+  },
+  {
+   "big": "13.01.2027",
+   "small": "UCAS asosiy muddati (2027-yil sentyabr uchun)",
+   "info": {
+    "title": "UCAS: 2027 kirish sanalari",
+    "lines": [
+     "15.10.2026, 18:00: Oxford, Cambridge va ko'p tibbiyot, stomatologiya, veterinariya kurslari (o'tib ketgan).",
+     "13.01.2027, 18:00: ko'p kurslar uchun teng ko'rib chiqish muddati.",
+     "25.02.2027: UCAS Extra ochiladi (taklif olmaganlar uchun qo'shimcha tanlov).",
+     "30.06.2027, 18:00: Clearing'dan oldingi oxirgi sana; 2.07.2027 dan Clearing.",
+     "23.09.2027, 18:00: 2027 kirish uchun oxirgi sana.",
+     "Ariza to'lovi £34.50, bitta arizada 5 tagacha kurs (tibbiyotda ko'pi bilan 4 ta). Ko'p universitetlar xalqaro talabalarni 13-yanvardan keyin ham qabul qiladi."
+    ]
+   }
+  },
+  {
+   "big": "20 soat",
+   "small": "haftasiga ishlash (o'qish davrida, bakalavr va undan yuqori)",
+   "info": {
+    "title": "Ishlash va o'qishdan keyin qolish",
+    "lines": [
+     "Universitetda bakalavr yoki undan yuqori darajada o'qisangiz: o'quv davrida haftasiga 20 soatgacha, ta'tilda to'liq kun.",
+     "Bakalavrdan past darajadagi kurslarda (masalan, ayrim foundation dasturlari): haftasiga 10 soatgacha.",
+     "Graduate visa: 31.12.2026 gacha topshirilsa 2 yil, 1.01.2027 dan 18 oy, PhD uchun 3 yil. U Buyuk Britaniya ichidan, Student visa tugashidan oldin olinadi.",
+     "Graduate visa yig'imi £937 va yiliga £1 035 tibbiy yig'im."
+    ]
+   }
+  }
+ ],
+ "paths": [
+  {
+   "title": "Foundation yili orqali bakalavr",
+   "text": "11 yillik attestat bilan ko'pchilik yetakchi universitetlar to'g'ridan-to'g'ri 1-kursga olmaydi. Avval 1 yillik foundation dasturini (universitetning o'zida yoki uning xalqaro kollejida) o'qiysiz, keyin bakalavrning 1-kursiga o'tasiz. Bu eng ko'p tanlanadigan yo'l."
+  },
+  {
+   "title": "Vatanda 1–2 yil o'qib, keyin 1-kursga",
+   "text": "Vatandagi tan olingan universitetda 1 yoki 2 yil yaxshi baholar bilan o'qisangiz, ba'zi universitetlar sizni foundation'siz 1-kursga ko'rib chiqadi. Necha yil kerakligi universitet va davlatingizga bog'liq: kurs sahifasidagi \"International qualifications\" qismini tekshiring."
+  },
+  {
+   "title": "Magistratura (odatda 1 yil)",
+   "text": "Bakalavr diplomingiz bo'lsa, magistraturaga to'g'ridan-to'g'ri universitetning o'z sayti orqali topshirasiz (UCAS emas). Kamida 2 yil ish tajribangiz bo'lsa, hukumatning Chevening stipendiyasiga ham topshira olasiz."
+  }
+ ],
+ "rules": [
+  {
+   "country": "O'zbekiston",
+   "code": "UZ",
+   "rule": "Attestat (11 yil) bilan yetakchi universitetlar odatda foundation dasturini talab qiladi. Birmingham: attestat va foundation dasturi yoki tan olingan oliygohda 2 yil o'qish. Nottingham: odatda foundation; vatanda 1–2 yil o'qigan bo'lsangiz 1-kursga ko'rib chiqilishi mumkin (ijtimoiy fanlarga o'rtacha 4, tabiiy va muhandislik fanlariga 3). Warwick: maktab hujjati qabul qilinmaydi, foundation kerak."
+  },
+  {
+   "country": "Qozog'iston",
+   "code": "KZ",
+   "rule": "Attestat bilan odatda foundation kerak. Birmingham: attestat va universitetda 1 yil (o'rtacha baho 4/5) yoki foundation dasturi. Nottingham: odatda foundation; 1–2 yil o'qigan bo'lsangiz 1-kursga (o'rtacha 3.5/5 yoki 3.0/4). Warwick: Nazarbayev Intellektual maktablarining 12-sinf sertifikatini ko'rib chiqadi, boshqalar uchun foundation yoki 2 yil bakalavr."
+  },
+  {
+   "country": "Tojikiston",
+   "code": "TJ",
+   "rule": "Warwick: maktab hujjati qabul qilinmaydi; foundation dasturi yoki tan olingan universitetda 2 yil bakalavr kerak. Boshqa universitetlarda ham attestat bilan odatda foundation so'raladi: kurs sahifasini tekshiring."
+  },
+  {
+   "country": "Turkiya",
+   "code": "TR",
+   "rule": "Lise Diplomasi bilan ba'zi universitetlar ma'lum maktablar bitiruvchilarini to'g'ridan-to'g'ri 1-kursga ko'rib chiqadi (masalan, Birmingham va Warwick, 12-sinf baholari bo'yicha). Boshqa holatlarda foundation dasturi kerak."
+  }
+ ],
+ "accessNote": "Manba: Birmingham, Nottingham va Warwick universitetlarining davlatlar bo'yicha sahifalari (22.12.2026 holati). Har bir universitetning talabi boshqacha: kurs sahifasidagi \"International qualifications\" qismini albatta tekshiring.",
+ "steps": [
+  {
+   "id": "uk1",
+   "title": "Yo'lingizni aniqlang",
+   "sub": "foundation, 1-kurs yoki magistratura",
+   "when": "Kurs boshlanishidan 12–18 oy oldin",
+   "free": true,
+   "blocks": [
+    {
+     "type": "text",
+     "title": "Asosiy savol: hujjatingiz nimaga yetadi",
+     "body": "Universitetlarning o'z sahifalariga ko'ra, 11 yillik attestat ko'pincha to'g'ridan-to'g'ri bakalavrga yetmaydi. Yuqoridagi \"Davlatingiz bo'yicha qoida\" qismida o'z holatingizni toping va tanlagan universitetingizning kurs sahifasida \"International qualifications\" bo'limini o'qing."
+    },
+    {
+     "type": "list",
+     "title": "Qaysi yo'l sizga mos",
+     "style": "bullets",
+     "items": [
+      "Hozir 11-sinfda bo'lsangiz: foundation dasturi (1 yil), keyin bakalavr.",
+      "Vatanda universitetda o'qiyotgan bo'lsangiz: 1–2 yildan keyin 1-kursga topshirish mumkinmi, universitet sahifasidan tekshiring.",
+      "Bakalavr diplomingiz bo'lsa: magistratura, odatda 1 yil.",
+      "Turkiyadan: maktabingiz universitet ro'yxatida bo'lsa, Lise Diplomasi bilan to'g'ridan-to'g'ri topshirish mumkin."
+     ]
+    },
+    {
+     "type": "callout",
+     "style": "tip",
+     "text": "Universitet qoshidagi xalqaro kollejlar (Home Office registrida 8 ta): Bournemouth University International College, Glasgow International College, Nottingham Trent International College, University of Brighton International College, University of Essex International College, University of Liverpool International College, University of Nottingham International College, UWE Bristol's International College. Ko'p universitetlarning o'z foundation dasturi ham bor."
+    }
+   ]
+  },
+  {
+   "id": "uk2",
+   "title": "Universitet va kurs tanlang",
+   "sub": "UCAS qidiruvi va kurs sahifalari",
+   "when": "Kuz",
+   "free": true,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Nimani tekshirasiz",
+     "style": "bullets",
+     "items": [
+      "Kurs UCAS qidiruvida (ucas.com) bormi va kodi qanday.",
+      "Kirish talabi: attestat, foundation yoki 1–2 yil universitet, kerakli fanlar.",
+      "Ingliz tili talabi (odatda IELTS Academic yoki universitet qabul qiladigan boshqa test).",
+      "Xalqaro talaba uchun kontrakt narxi va u har yili oshadimi.",
+      "Universitet Home Office registrida bormi: faqat registrdagi oliygoh Student visa uchun CAS bera oladi. \"Universitetlar\" bo'limidagi ro'yxat shu registrdan olingan."
+     ]
+    },
+    {
+     "type": "callout",
+     "style": "info",
+     "text": "Bitta UCAS arizasida 5 tagacha kurs tanlaysiz (tibbiyot, stomatologiya va veterinariyada ko'pi bilan 4 ta). Turli darajadagi universitetlarni aralashtirib tanlang: 1–2 ta orzudagi, 2–3 ta ehtimoli yuqori."
+    }
+   ]
+  },
+  {
+   "id": "uk3",
+   "title": "Ingliz tili va hujjatlar",
+   "sub": "IELTS, attestat, tavsiya, shaxsiy bayon",
+   "when": "Ariza berishdan oldin",
+   "free": false,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Odatda kerak bo'ladi",
+     "style": "checklist",
+     "items": [
+      "Pasport.",
+      "Attestat yoki diplom va baholar varaqasi (ingliz tilida bo'lmasa, tarjimasi).",
+      "Ingliz tili natijasi (universitet talabiga qarab).",
+      "Shaxsiy bayon (personal statement): UCAS'da 4 000 belgigacha.",
+      "O'qituvchidan tavsiya (reference): UCAS arizasining bir qismi."
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Viza uchun ingliz tili",
+     "body": "Bakalavr va undan yuqori darajada Student visa uchun ingliz tili B2 darajada bo'lishi kerak, bakalavrdan pastda B1. Universitet ingliz tilingizni o'zi baholagan bo'lsa, buni CAS'da yozadi; aks holda Home Office tan olgan test (SELT) natijasi kerak bo'ladi."
+    },
+    {
+     "type": "callout",
+     "style": "warn",
+     "text": "Hujjatlar tarjimasi va tasdiqlash talabini universitetning o'zidan va gov.uk yo'riqnomasidan tekshiring: talab universitetga qarab farq qiladi."
+    }
+   ]
+  },
+  {
+   "id": "uk4",
+   "title": "UCAS orqali ariza bering",
+   "sub": "bakalavr va foundation",
+   "when": "1-sentyabr 2026 dan; asosiy muddat 13-yanvar 2027, 18:00",
+   "free": false,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "2027-yil sentyabr uchun sanalar",
+     "style": "bullets",
+     "items": [
+      "12.05.2026: UCAS arizalari ochildi; 1.09.2026 dan yuborish mumkin.",
+      "15.10.2026, 18:00: Oxford, Cambridge, ko'p tibbiyot, stomatologiya va veterinariya kurslari (o'tib ketgan).",
+      "13.01.2027, 18:00: ko'p kurslar uchun asosiy muddat.",
+      "30.06.2027, 18:00: Clearing'dan oldingi oxirgi sana.",
+      "23.09.2027, 18:00: oxirgi sana."
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Magistratura uchun",
+     "body": "Magistratura arizasi odatda universitetning o'z saytida beriladi, har bir dasturning o'z muddati bor. Ko'p dasturlar joylar to'lguncha qabul qiladi, shuning uchun erta topshirgan yaxshi."
+    }
+   ]
+  },
+  {
+   "id": "uk5",
+   "title": "Taklifni qabul qiling va CAS oling",
+   "sub": "offer, depozit, CAS",
+   "when": "Taklif kelgach",
+   "free": false,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Tartib",
+     "style": "steps",
+     "items": [
+      "Universitet taklif yuboradi: shartli (conditional) yoki shartsiz (unconditional).",
+      "UCAS'da bitta asosiy (firm) va bitta zaxira (insurance) tanlovni qabul qilasiz.",
+      "Shartlarni (baholar, IELTS) bajarib, kerak bo'lsa depozit to'laysiz (masalan, KCL'da £2 000).",
+      "Universitet sizga CAS (Confirmation of Acceptance for Studies) raqamini beradi: viza arizasi shu raqam bilan beriladi."
+     ]
+    },
+    {
+     "type": "callout",
+     "style": "warn",
+     "text": "Viza arizasini CAS olinganidan keyin 6 oy ichida berishingiz kerak."
+    }
+   ]
+  },
+  {
+   "id": "uk6",
+   "title": "Pul va TB testi",
+   "sub": "28 kunlik bank qoldig'i, sil kasalligi testi",
+   "when": "Viza arizasidan oldin",
+   "free": false,
+   "blocks": [
+    {
+     "type": "text",
+     "title": "Bankdagi pul",
+     "body": "Kontraktning birinchi yil uchun to'lanmagan qismi va yashash puli: Londonda oyiga £1 570, London tashqarisida oyiga £1 203, 9 oygacha. Pul ketma-ket 28 kun hisobda turishi va bu davr ariza berishdan oldingi 31 kun ichida tugashi kerak."
+    },
+    {
+     "type": "list",
+     "title": "TB (sil) testi: qayerda",
+     "style": "bullets",
+     "items": [
+      "O'zbekiston: Tashkent International Clinic (Toshkent). 11 yosh va undan katta: 95 AQSh dollari.",
+      "Qozog'iston: IOM Almaty va IOM Astana. 11 yosh va undan katta: 125 AQSh dollari. Qirg'izistonda klinika yo'q, u yerdan ham Qozog'istonga boriladi.",
+      "Tojikiston: Prospekt Medical (Dushanbe). Narxni klinika belgilaydi.",
+      "Turkiya: TB testi talab qilinadigan davlatlar ro'yxatida yo'q."
+     ]
+    },
+    {
+     "type": "callout",
+     "style": "info",
+     "text": "TB testi Buyuk Britaniyaga 6 oydan ortiq muddatga borayotgan va ro'yxatdagi davlatda kamida 6 oy yashagan kishilarga kerak. Sertifikat 6 oy amal qiladi; testni pasport bilan, Home Office tasdiqlagan klinikada topshirasiz."
+    }
+   ]
+  },
+  {
+   "id": "uk7",
+   "title": "Student visa",
+   "sub": "onlayn ariza va shaxsni tasdiqlash",
+   "when": "Kurs boshlanishidan eng erta 6 oy oldin",
+   "free": false,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Kerakli hujjatlar",
+     "style": "checklist",
+     "items": [
+      "Amaldagi pasport.",
+      "Universitetdan CAS.",
+      "Pul yetarliligini ko'rsatuvchi hujjat (holatingizga qarab).",
+      "TB testi natijasi (O'zbekiston, Qozog'iston, Tojikiston fuqarolari va rezidentlari uchun).",
+      "18 yoshdan kichik bo'lsangiz: ikkala ota-onaning yozma roziligi va tug'ilganlik guvohnomasi.",
+      "Kursingiz va fuqaroligingiz talab qilsa: ATAS sertifikati."
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Qanday topshiriladi",
+     "body": "Ariza gov.uk saytida onlayn beriladi. Shaxsingizni \"UK Immigration: ID Check\" ilovasi orqali yoki viza markazida barmoq izi va surat topshirib tasdiqlaysiz: qaysi biri kerakligi arizada aytiladi. O'zbekiston, Qozog'iston, Tojikiston va Turkiyada viza markazlarini VFS Global boshqaradi. Javob odatda 3 hafta ichida keladi; viza elektron shaklda (eVisa) beriladi."
+    },
+    {
+     "type": "callout",
+     "style": "warn",
+     "text": "Oila a'zolarini (turmush o'rtoq, farzand) faqat PhD yoki tadqiqot magistraturasida yoki hukumat homiyligida 6 oydan uzun kursda o'qiyotganlar olib kela oladi."
+    }
+   ]
+  },
+  {
+   "id": "uk8",
+   "title": "Buyuk Britaniyaga kelish va o'qish",
+   "sub": "kelish, ishlash, Graduate visa",
+   "when": "Sentyabr 2027",
+   "free": false,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Bilib qo'ying",
+     "style": "bullets",
+     "items": [
+      "6 oydan uzun kurs uchun Buyuk Britaniyaga kurs boshlanishidan ko'pi bilan 1 oy oldin kelishingiz mumkin.",
+      "Bakalavr va undan yuqori darajada: o'quv davrida haftasiga 20 soatgacha ishlash mumkin.",
+      "Tibbiy yig'imni to'laganingiz uchun NHS (davlat tibbiyoti) xizmatidan foydalanasiz; retsept dorilar va stomatologiya kabi ayrim xizmatlar pullik.",
+      "O'qishni tugatgach, Graduate visa: 18 oy (1.01.2027 dan topshirilganda), PhD uchun 3 yil."
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "pul",
+   "title": "Pul: kontrakt, yashash va viza",
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Asosiy xarajatlar",
+     "style": "bullets",
+     "items": [
+      "Kontrakt (2027/28, Russell Group universitetlari bo'yicha tekshirilgan): yiliga taxminan £24 600 dan (Queen's University Belfast); eng qimmatlari Oxford (£66 580 gacha) va tibbiyot (Cambridge'da £70 554).",
+      "Yashash uchun Home Office talab qiladigan summa: Londonda oyiga £1 570, London tashqarisida oyiga £1 203.",
+      "Student visa: £558. Tibbiy yig'im: yiliga £776, viza bilan birga oldindan to'lanadi.",
+      "UCAS ariza to'lovi: £34.50.",
+      "TB testi: O'zbekistonda 95, Qozog'istonda 125 AQSh dollari (11 yosh va undan katta)."
+     ]
+    },
+    {
+     "type": "callout",
+     "style": "info",
+     "text": "Ba'zi universitetlarda kontrakt o'qish davomida o'zgarmaydi (masalan, Cambridge, UCL, LSE, Edinburgh), boshqalarida har yili oshadi (masalan, Bristol 8% gacha, QMUL va York 10% gacha, Manchester 7% gacha). Buni kurs sahifasidan tekshiring."
+    }
+   ]
+  },
+  {
+   "id": "savol",
+   "title": "Ko'p beriladigan savollar",
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Qisqa javoblar",
+     "style": "bullets",
+     "items": [
+      "IELTS shartmi? Viza uchun ingliz tili B2 (bakalavr va undan yuqori) bo'lishi kerak. Universitet o'zi baholasa, alohida SELT kerak bo'lmasligi mumkin; lekin ko'p universitetlar IELTS Academic yoki o'zi tan olgan boshqa test natijasini so'raydi.",
+      "Oila bilan borsam bo'ladimi? Faqat PhD yoki tadqiqot magistraturasida yoki hukumat homiyligida.",
+      "O'qib ishlash mumkinmi? Ha, bakalavr va undan yuqori darajada o'quv davrida haftasiga 20 soatgacha.",
+      "O'qishdan keyin qolsam bo'ladimi? Graduate visa bilan: 1.01.2027 dan 18 oy, PhD uchun 3 yil.",
+      "Qozog'iston fuqarosi bo'lsam, bank hujjati kerakmi? Oldindan so'ralmaydi (differential evidence), lekin Home Office so'rasa, ko'rsatishingiz kerak; pul baribir bo'lishi shart.",
+      "Turkiya fuqarolariga TB testi kerakmi? Yo'q, Turkiya ro'yxatda yo'q."
+     ]
+    }
+   ]
+  }
+ ],
+ "scholarships": [
+  {
+   "name": "Chevening (Buyuk Britaniya hukumati)",
+   "amount": "Magistratura uchun hukumat stipendiyasi",
+   "who": "Bakalavrdan keyin kamida 2 yil (2 800 soat) ish tajribasi; o'qishdan keyin vataningizga kamida 2 yilga qaytish; 3 ta kursga topshirib, muddatgacha kamida bittasidan shartsiz taklif olish. O'zbekiston, Qozog'iston, Tojikiston va Turkiya ro'yxatda bor.",
+   "when": "2027/28 uchun qabul yopilgan; keyingi qabul chevening.org saytida e'lon qilinadi",
+   "url": "https://www.chevening.org/apply/eligibility/"
+  },
+  {
+   "name": "GREAT Scholarships 2027",
+   "amount": "Kontrakt uchun kamida £10 000",
+   "who": "1 yillik magistratura; 2027 yilda 19 davlat fuqarolari uchun, ular orasida Turkiya bor (O'zbekiston, Qozog'iston va Tojikiston yo'q). Qatnashuvchi universitet orqali beriladi.",
+   "when": "2027-yil kuzida boshlanadigan o'qish uchun; muddat har bir universitet sahifasida",
+   "url": "https://opportunities-insight.britishcouncil.org/short-articles/opportunities/bids-great-scholarships-2027-now-open"
+  },
+  {
+   "name": "Universitetlarning o'z stipendiyalari",
+   "amount": "Universitetga qarab",
+   "who": "Masalan, 2027 kirish uchun: Imperial (xalqaro talabalarga yiliga £15 000, kamida 300 ta), Sheffield (£10 000 gacha, alohida arizasiz), Cardiff (£3 500 yoki £5 000 chegirma), Southampton (yiliga £3 000, 4 yilgacha).",
+   "when": "Har bir universitet sahifasida",
+   "url": "https://www.imperial.ac.uk/study/fees-and-funding/undergraduate/tuition-fees/"
+  },
+  {
+   "name": "Vatandagi davlat stipendiyalari",
+   "amount": "Dasturga qarab",
+   "who": "O'zbekiston: El-yurt umidi jamg'armasi; Qozog'iston: Bolashak; Turkiya: YLSY (Milliy ta'lim vazirligi). Bu dasturlar xorijda o'qishni moliyalashtiradi. Ularning rasmiy saytlari 22.12.2026 da ochilmadi: joriy yil shartlari va universitetlar ro'yxatini o'zlaridan tekshiring.",
+   "when": "Har bir dasturning o'z muddati",
+   "url": "https://el-yurt.uz"
+  }
+ ],
+ "landAll": "Barcha hududlar",
+ "landLabel": "Hudud",
+ "unis": [
+  {
+   "id": "oxford",
+   "official": "University of Oxford",
+   "city": "Oxford",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.ox.ac.uk",
+   "short": "Oxford",
+   "fee": "2027/28: yiliga £39 620–£66 580 (kursga qarab). Tibbiyot: klinikagacha yillar £52 360, klinik yillar £69 160 (hali tasdiqlanmagan).",
+   "deadline": "2027-yil sentyabr uchun UCAS muddati 15.10.2026, 18:00 edi (o'tib ketgan). 2028-yil uchun sanalarni UCAS keyinroq e'lon qiladi.",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/course-fees",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "cambridge",
+   "official": "University of Cambridge",
+   "city": "Cambridge",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.cam.ac.uk",
+   "short": "Cambridge",
+   "fee": "2027/28: yiliga £30 798 (gumanitar fanlar) dan £70 554 gacha (tibbiyot, veterinariya); kompyuter fanlari, muhandislik va tabiiy fanlar £46 872. Bundan tashqari kollej to'lovi bor (kollejga qarab). Narx o'qish davomida o'zgarmaydi.",
+   "deadline": "2027-yil sentyabr uchun UCAS muddati 15.10.2026, 18:00 edi (o'tib ketgan). 2028-yil uchun sanalarni UCAS keyinroq e'lon qiladi.",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "imperial",
+   "official": "Imperial College London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.imperial.ac.uk",
+   "short": "Imperial",
+   "fee": "2027 kirish: ko'p kurs sahifalarida yiliga £47 800; narx kursga qarab farq qiladi. Xalqaro talabalar uchun kamida 300 ta yiliga £15 000 lik stipendiya e'lon qilingan.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.imperial.ac.uk/study/fees-and-funding/undergraduate/tuition-fees/",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "ucl",
+   "official": "University College London (UCL)",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.ucl.ac.uk",
+   "short": "UCL",
+   "fee": "2027/28: yiliga £30 700–£48 600 (universitetning 460 ta dastur ro'yxati bo'yicha); tibbiyot (MBBS) o'rtacha £59 600. Ko'p dasturlarda narx o'qish davomida oshmaydi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.ucl.ac.uk/digital-presence-services/degree-fees-drupal/index.php?coursetype=undergraduate&year=2027",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "lse",
+   "official": "London School of Economics and Political Science (LSE)",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.lse.ac.uk",
+   "short": "LSE",
+   "fee": "2027/28 (o'qish davomida o'zgarmaydi): BA History £30 400, LLB £37 500, BSc Economics £41 900.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Table-of-Fees",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "kcl",
+   "official": "King's College London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.kcl.ac.uk",
+   "short": "KCL",
+   "fee": "2027/28: masalan, LLB £35 900, Physics BSc £40 600 (kursga qarab). Shartsiz taklifni qabul qilganda £2 000 depozit to'lanadi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.kcl.ac.uk/study/undergraduate/fees-and-funding/tuition-fees",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "edinburgh",
+   "official": "University of Edinburgh",
+   "city": "Edinburgh",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.ed.ac.uk",
+   "short": "Edinburgh",
+   "fee": "2027/28: kursga qarab, masalan £31 100; tibbiyot (MBChB) £59 700. Narx o'qish davomida o'zgarmaydi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/full-time-new-students",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "manchester",
+   "official": "University of Manchester",
+   "city": "Manchester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.manchester.ac.uk",
+   "short": "Manchester",
+   "fee": "2027/28: masalan, Music £31 400, Chemistry £39 700; tibbiyot 1–2-yillar £41 900, klinik yillar £63 900. Keyingi yillarda yiliga 7% gacha oshishi mumkin.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00544/bsc-chemistry/fees-and-funding/",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "bristol",
+   "official": "University of Bristol",
+   "city": "Bristol",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.bristol.ac.uk",
+   "short": "Bristol",
+   "fee": "2027/28, 1-yil: masalan, BSc Education Studies £26 500, BA English £29 300, MEng elektr va elektronika muhandisligi £33 600. Har yili inflyatsiya bo'yicha oshadi (8% gacha).",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english-with-study-abroad/",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "warwick",
+   "official": "University of Warwick",
+   "city": "Coventry",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://warwick.ac.uk",
+   "short": "Warwick",
+   "fee": "2027/28: 1-guruh (gumanitar va ko'p ijtimoiy fanlar) £29 260; 2-guruh (laboratoriya fanlari, matematika, iqtisod, biznes maktabi) £37 310.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://warwick.ac.uk/services/finance/studentfinance/fees/overseasfees/",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "glasgow",
+   "official": "University of Glasgow",
+   "city": "Glasgow",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.gla.ac.uk",
+   "short": "Glasgow",
+   "fee": "2027/28 (kutilayotgan narx): gumanitar va ijtimoiy fanlar £28 275; tabiiy fanlar, muhandislik va tibbiy-biologik fanlar £33 708; veterinariya £38 670; stomatologiya £60 255; tibbiyot (MBChB) £67 112.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "durham",
+   "official": "Durham University",
+   "city": "Durham",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.durham.ac.uk",
+   "short": "Durham",
+   "fee": "2027 kirish: siyosat va xalqaro munosabatlar £29 500, ingliz adabiyoti £30 000, biznes £32 500, kimyo, fizika va muhandislik £36 000. Har yili inflyatsiya bo'yicha oshadi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.durham.ac.uk/study/courses/general-engineering-h100/",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "birmingham",
+   "official": "University of Birmingham",
+   "city": "Birmingham",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.birmingham.ac.uk",
+   "short": "Birmingham",
+   "fee": "2027/28: masalan, BSc Business Management yiliga £28 680 (narx kursga qarab farq qiladi).",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "southampton",
+   "official": "University of Southampton",
+   "city": "Southampton",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.southampton.ac.uk",
+   "short": "Southampton",
+   "fee": "2027/28: ko'p kurslar yiliga £26 800–£34 100; tibbiyot (BMBS, xalqaro o'tish dasturi) £35 900, klinik yillar £64 900.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.southampton.ac.uk/courses/fees/undergraduate/tuition-fees.page",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "leeds",
+   "official": "University of Leeds",
+   "city": "Leeds",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.leeds.ac.uk",
+   "short": "Leeds",
+   "fee": "2027/28: masalan, Education BA £26 500, International Business and Finance BSc £29 000, Natural Sciences £33 700. Narx har yili bir xil.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.leeds.ac.uk/undergraduate-fees/doc/fees-undergraduate-fees",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "sheffield",
+   "official": "University of Sheffield",
+   "city": "Sheffield",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.sheffield.ac.uk",
+   "short": "Sheffield",
+   "fee": "2027/28: yiliga £27 650–£34 670; tibbiyot £51 380, stomatologiya £55 000.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://sheffield.ac.uk/new-students/tuition-fees/undergraduate-overseas",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "nottingham",
+   "official": "University of Nottingham",
+   "city": "Nottingham",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.nottingham.ac.uk",
+   "short": "Nottingham",
+   "fee": "2027/28: yiliga £26 200–£34 800 (huquq £27 600, kompyuter fanlari £33 500); veterinariya £43 100; tibbiyot £48 900.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.nottingham.ac.uk/fees/tuitionfees/202728/undergraduate.aspx",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "qmul",
+   "official": "Queen Mary University of London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.qmul.ac.uk",
+   "short": "QMUL",
+   "fee": "2027 kirish: masalan, English BA £28 300, Finance (sanoat yili bilan) £30 950. Har yili ko'pi bilan 10% oshadi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english/",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "exeter",
+   "official": "University of Exeter",
+   "city": "Exeter",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.exeter.ac.uk",
+   "short": "Exeter",
+   "fee": "2027 kirish: gumanitar va ijtimoiy fanlar, huquq, biznes £25 700; kompyuter fanlari, muhandislik, matematika £31 500; biologiya va psixologiya £32 150; tibbiyot £49 300.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.exeter.ac.uk/undergraduate-degrees/fees/",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "york",
+   "official": "University of York",
+   "city": "York",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.york.ac.uk",
+   "short": "York",
+   "fee": "2027/28: masalan, English Literature £27 800, Economics £28 600, Engineering £33 500. Keyingi yillarda CPI inflyatsiyasi bo'yicha (10% gacha) oshadi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.york.ac.uk/study/undergraduate/courses/beng-engineering/",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "newcastle",
+   "official": "Newcastle University",
+   "city": "Newcastle upon Tyne",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.ncl.ac.uk",
+   "short": "Newcastle",
+   "fee": "2027-28: International Relations BA £25 350, biznes kurslari £25 750, Computer Science £31 500, tibbiyot (MBBS) £48 600.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.ncl.ac.uk/undergraduate/degrees/l250/",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "liverpool",
+   "official": "University of Liverpool",
+   "city": "Liverpool",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.liverpool.ac.uk",
+   "short": "Liverpool",
+   "fee": "2027/28: masalan, Applied Mathematics BSc £30 500. Narx har yili oshishi mumkin.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.liverpool.ac.uk/courses/applied-mathematics-bsc-hons",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "cardiff",
+   "official": "Cardiff University",
+   "city": "Cardiff",
+   "land": "Uels",
+   "category": "Universitet",
+   "web": "https://www.cardiff.ac.uk",
+   "short": "Cardiff",
+   "fee": "2027 kirish: masalan, International Relations BA £25 450, Computer Science £31 700 (kursga qarab).",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.cardiff.ac.uk/study/undergraduate/tuition-fees/international-undergraduate-fees",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "qub",
+   "official": "Queen's University Belfast",
+   "city": "Belfast",
+   "land": "Shimoliy Irlandiya",
+   "category": "Universitet",
+   "web": "https://www.qub.ac.uk",
+   "short": "QUB",
+   "fee": "2027/28: auditoriya kurslari £24 600, laboratoriya kurslari £28 500; tibbiyot (klinikagacha) £39 990 va alohida klinik yig'im.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.qub.ac.uk/Study/international-students/tuition-fees/",
+   "checked": "22.12.2026",
+   "rg": true
+  },
+  {
+   "id": "abertay-university",
+   "official": "Abertay University",
+   "city": "Dundee",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.abertay.ac.uk"
+  },
+  {
+   "id": "aberystwyth-university",
+   "official": "Aberystwyth University",
+   "city": "Aberystwyth",
+   "land": "Uels",
+   "category": "Universitet",
+   "web": "https://www.aber.ac.uk"
+  },
+  {
+   "id": "anglia-ruskin-university",
+   "official": "Anglia Ruskin University",
+   "city": "Chelmsford, Cambridge",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.aru.ac.uk"
+  },
+  {
+   "id": "arden-university",
+   "official": "Arden University",
+   "city": "Coventry",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://arden.ac.uk"
+  },
+  {
+   "id": "arts-university-bournemouth",
+   "official": "Arts University Bournemouth",
+   "city": "Poole",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://aub.ac.uk"
+  },
+  {
+   "id": "arts-university-plymouth",
+   "official": "Arts University Plymouth",
+   "city": "Plymouth",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.aup.ac.uk"
+  },
+  {
+   "id": "aston-university",
+   "official": "Aston University",
+   "city": "Birmingham",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.aston.ac.uk"
+  },
+  {
+   "id": "bangor-university",
+   "official": "Bangor University",
+   "city": "Bangor",
+   "land": "Uels",
+   "category": "Universitet",
+   "web": "https://www.bangor.ac.uk"
+  },
+  {
+   "id": "bath-spa-university",
+   "official": "Bath Spa University",
+   "city": "Bath",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.bathspa.ac.uk"
+  },
+  {
+   "id": "bimm-university",
+   "official": "BIMM University",
+   "city": "Bristol, Brighton (Hove), London, Manchester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.bimm.university"
+  },
+  {
+   "id": "birkbeck-university-of-london",
+   "official": "Birkbeck, University of London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.bbk.ac.uk"
+  },
+  {
+   "id": "birmingham-city-university",
+   "official": "Birmingham City University",
+   "city": "Birmingham",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.bcu.ac.uk"
+  },
+  {
+   "id": "birmingham-newman-university",
+   "official": "Birmingham Newman University",
+   "city": "Birmingham",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.newman.ac.uk"
+  },
+  {
+   "id": "bournemouth-university",
+   "official": "Bournemouth University",
+   "city": "Poole",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.bournemouth.ac.uk"
+  },
+  {
+   "id": "bpp-university",
+   "official": "BPP University",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.bpp.com",
+   "note": "Home Office registrida (22.12.2026) litsenziyasi amal qiladi, lekin bu oliygohga talablarni yaxshilash rejasi (action plan) berilgan."
+  },
+  {
+   "id": "brunel-university-of-london",
+   "official": "Brunel University of London",
+   "city": "Uxbridge",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.brunel.ac.uk"
+  },
+  {
+   "id": "canterbury-christ-church-university",
+   "official": "Canterbury Christ Church University",
+   "city": "Canterbury",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.canterbury.ac.uk"
+  },
+  {
+   "id": "cardiff-metropolitan-university",
+   "official": "Cardiff Metropolitan University",
+   "city": "Cardiff",
+   "land": "Uels",
+   "category": "Universitet",
+   "web": "https://www.cardiffmet.ac.uk"
+  },
+  {
+   "id": "city-st-georges-university-of-london",
+   "official": "City St George's, University of London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.citystgeorges.ac.uk"
+  },
+  {
+   "id": "coventry-university",
+   "official": "Coventry University",
+   "city": "Coventry",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.coventry.ac.uk"
+  },
+  {
+   "id": "cranfield-university",
+   "official": "Cranfield University",
+   "city": "Bedford",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.cranfield.ac.uk"
+  },
+  {
+   "id": "de-montfort-university",
+   "official": "De Montfort University",
+   "city": "Leicester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.dmu.ac.uk",
+   "note": "Home Office registrida (22.12.2026) litsenziyasi amal qiladi, lekin bu oliygohga talablarni yaxshilash rejasi (action plan) berilgan."
+  },
+  {
+   "id": "edge-hill-university",
+   "official": "Edge Hill University",
+   "city": "Ormskirk",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.edgehill.ac.uk"
+  },
+  {
+   "id": "edinburgh-napier-university",
+   "official": "Edinburgh Napier University",
+   "city": "Edinburgh",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.napier.ac.uk"
+  },
+  {
+   "id": "falmouth-university",
+   "official": "Falmouth University",
+   "city": "Falmouth",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.falmouth.ac.uk"
+  },
+  {
+   "id": "glasgow-caledonian-university",
+   "official": "Glasgow Caledonian University",
+   "city": "Glasgow",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.gcu.ac.uk",
+   "note": "Home Office registrida (22.12.2026) litsenziyasi amal qiladi, lekin bu oliygohga talablarni yaxshilash rejasi (action plan) berilgan."
+  },
+  {
+   "id": "goldsmiths-university-of-london",
+   "official": "Goldsmiths, University of London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.gold.ac.uk"
+  },
+  {
+   "id": "harper-adams-university",
+   "official": "Harper Adams University",
+   "city": "Newport (Shropshire)",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.harper-adams.ac.uk"
+  },
+  {
+   "id": "hartpury-university",
+   "official": "Hartpury University",
+   "city": "Gloucester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.hartpury.ac.uk"
+  },
+  {
+   "id": "health-sciences-university",
+   "official": "Health Sciences University",
+   "city": "Bournemouth",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.hsu.ac.uk"
+  },
+  {
+   "id": "heriot-watt-university",
+   "official": "Heriot-Watt University",
+   "city": "Edinburgh",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.hw.ac.uk"
+  },
+  {
+   "id": "keele-university",
+   "official": "Keele University",
+   "city": "Newcastle-under-Lyme",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.keele.ac.uk"
+  },
+  {
+   "id": "kingston-university",
+   "official": "Kingston University",
+   "city": "Kingston upon Thames",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.kingston.ac.uk"
+  },
+  {
+   "id": "lancaster-university",
+   "official": "Lancaster University",
+   "city": "Lancaster",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.lancaster.ac.uk"
+  },
+  {
+   "id": "leeds-arts-university",
+   "official": "Leeds Arts University",
+   "city": "Leeds",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.leeds-art.ac.uk"
+  },
+  {
+   "id": "leeds-beckett-university",
+   "official": "Leeds Beckett University",
+   "city": "Leeds",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.leedsbeckett.ac.uk"
+  },
+  {
+   "id": "leeds-trinity-university",
+   "official": "Leeds Trinity University",
+   "city": "Leeds",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.leedstrinity.ac.uk"
+  },
+  {
+   "id": "lincoln-bishop-university",
+   "official": "Lincoln Bishop University",
+   "city": "Lincoln",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.lincolnbishop.ac.uk"
+  },
+  {
+   "id": "liverpool-hope-university",
+   "official": "Liverpool Hope University",
+   "city": "Liverpool",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.hope.ac.uk"
+  },
+  {
+   "id": "liverpool-john-moores-university",
+   "official": "Liverpool John Moores University",
+   "city": "Liverpool",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.ljmu.ac.uk"
+  },
+  {
+   "id": "london-and-south-east-university-group",
+   "official": "London and South East University Group (University of Greenwich)",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.gre.ac.uk"
+  },
+  {
+   "id": "london-metropolitan-university",
+   "official": "London Metropolitan University",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.londonmet.ac.uk"
+  },
+  {
+   "id": "london-south-bank-university",
+   "official": "London South Bank University",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.lsbu.ac.uk",
+   "note": "Home Office registrida (22.12.2026) litsenziyasi amal qiladi, lekin bu oliygohga talablarni yaxshilash rejasi (action plan) berilgan."
+  },
+  {
+   "id": "loughborough-university",
+   "official": "Loughborough University",
+   "city": "Loughborough",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.lboro.ac.uk"
+  },
+  {
+   "id": "manchester-metropolitan-university",
+   "official": "Manchester Metropolitan University",
+   "city": "Manchester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.mmu.ac.uk"
+  },
+  {
+   "id": "middlesex-university",
+   "official": "Middlesex University",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.mdx.ac.uk"
+  },
+  {
+   "id": "norland-university-of-early-childhood",
+   "official": "Norland University of Early Childhood",
+   "city": "Bath",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.norland.ac.uk"
+  },
+  {
+   "id": "northeastern-university-london",
+   "official": "Northeastern University London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.nulondon.ac.uk"
+  },
+  {
+   "id": "northumbria-university",
+   "official": "Northumbria University",
+   "city": "Newcastle upon Tyne",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.northumbria.ac.uk"
+  },
+  {
+   "id": "norwich-university-of-the-arts",
+   "official": "Norwich University of the Arts",
+   "city": "Norwich",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.nua.ac.uk"
+  },
+  {
+   "id": "nottingham-trent-university",
+   "official": "Nottingham Trent University",
+   "city": "Nottingham",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.ntu.ac.uk"
+  },
+  {
+   "id": "the-open-university",
+   "official": "The Open University",
+   "city": "Milton Keynes",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.open.ac.uk"
+  },
+  {
+   "id": "oxford-brookes-university",
+   "official": "Oxford Brookes University",
+   "city": "Oxford",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.brookes.ac.uk"
+  },
+  {
+   "id": "plymouth-marjon-university",
+   "official": "Plymouth Marjon University (University of St Mark & St John)",
+   "city": "Plymouth",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.marjon.ac.uk"
+  },
+  {
+   "id": "queen-margaret-university",
+   "official": "Queen Margaret University",
+   "city": "Musselburgh (Edinburgh)",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.qmu.ac.uk"
+  },
+  {
+   "id": "ravensbourne-university-london",
+   "official": "Ravensbourne University London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.ravensbourne.ac.uk"
+  },
+  {
+   "id": "regents-university-london",
+   "official": "Regent's University London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.regents.ac.uk"
+  },
+  {
+   "id": "richmond-american-university-london",
+   "official": "Richmond American University London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.richmond.ac.uk"
+  },
+  {
+   "id": "robert-gordon-university",
+   "official": "Robert Gordon University",
+   "city": "Aberdeen",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.rgu.ac.uk"
+  },
+  {
+   "id": "royal-agricultural-university",
+   "official": "Royal Agricultural University",
+   "city": "Cirencester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.rau.ac.uk"
+  },
+  {
+   "id": "royal-holloway-university-of-london",
+   "official": "Royal Holloway, University of London",
+   "city": "Egham",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.royalholloway.ac.uk"
+  },
+  {
+   "id": "sheffield-hallam-university",
+   "official": "Sheffield Hallam University",
+   "city": "Sheffield",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.shu.ac.uk"
+  },
+  {
+   "id": "soas-university-of-london",
+   "official": "SOAS University of London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.soas.ac.uk"
+  },
+  {
+   "id": "solent-university",
+   "official": "Solent University",
+   "city": "Southampton",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.solent.ac.uk"
+  },
+  {
+   "id": "st-marys-university-twickenham",
+   "official": "St Mary's University, Twickenham",
+   "city": "Twickenham",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.stmarys.ac.uk"
+  },
+  {
+   "id": "swansea-university",
+   "official": "Swansea University",
+   "city": "Swansea",
+   "land": "Uels",
+   "category": "Universitet",
+   "web": "https://www.swansea.ac.uk"
+  },
+  {
+   "id": "teesside-university",
+   "official": "Teesside University",
+   "city": "Middlesbrough",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.tees.ac.uk"
+  },
+  {
+   "id": "ulster-university",
+   "official": "Ulster University",
+   "city": "Coleraine, Belfast, Derry~Londonderry",
+   "land": "Shimoliy Irlandiya",
+   "category": "Universitet",
+   "web": "https://www.ulster.ac.uk"
+  },
+  {
+   "id": "university-college-birmingham",
+   "official": "University College Birmingham",
+   "city": "Birmingham",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.ucb.ac.uk"
+  },
+  {
+   "id": "university-for-the-creative-arts",
+   "official": "University for the Creative Arts",
+   "city": "Farnham, Canterbury, Epsom, Rochester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.uca.ac.uk",
+   "note": "Home Office registrida (22.12.2026) litsenziyasi amal qiladi, lekin bu oliygohga talablarni yaxshilash rejasi (action plan) berilgan."
+  },
+  {
+   "id": "university-of-aberdeen",
+   "official": "University of Aberdeen",
+   "city": "Aberdeen",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.abdn.ac.uk"
+  },
+  {
+   "id": "university-of-the-arts-london",
+   "official": "University of the Arts London (UAL)",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.arts.ac.uk"
+  },
+  {
+   "id": "university-of-bath",
+   "official": "University of Bath",
+   "city": "Bath",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.bath.ac.uk"
+  },
+  {
+   "id": "university-of-bedfordshire",
+   "official": "University of Bedfordshire",
+   "city": "Luton",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.beds.ac.uk"
+  },
+  {
+   "id": "university-of-bradford",
+   "official": "University of Bradford",
+   "city": "Bradford",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.bradford.ac.uk"
+  },
+  {
+   "id": "university-of-brighton",
+   "official": "University of Brighton",
+   "city": "Brighton",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.brighton.ac.uk"
+  },
+  {
+   "id": "university-of-buckingham",
+   "official": "University of Buckingham",
+   "city": "Buckingham",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.buckingham.ac.uk"
+  },
+  {
+   "id": "university-of-chester",
+   "official": "University of Chester",
+   "city": "Chester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.chester.ac.uk"
+  },
+  {
+   "id": "university-of-chichester",
+   "official": "University of Chichester",
+   "city": "Chichester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.chi.ac.uk"
+  },
+  {
+   "id": "university-of-cumbria",
+   "official": "University of Cumbria",
+   "city": "Carlisle",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.cumbria.ac.uk"
+  },
+  {
+   "id": "university-of-derby",
+   "official": "University of Derby",
+   "city": "Derby",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.derby.ac.uk"
+  },
+  {
+   "id": "university-of-dundee",
+   "official": "University of Dundee",
+   "city": "Dundee",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.dundee.ac.uk"
+  },
+  {
+   "id": "university-of-east-anglia",
+   "official": "University of East Anglia (UEA)",
+   "city": "Norwich",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.uea.ac.uk"
+  },
+  {
+   "id": "university-of-east-london",
+   "official": "University of East London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.uel.ac.uk"
+  },
+  {
+   "id": "university-of-essex",
+   "official": "University of Essex",
+   "city": "Colchester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.essex.ac.uk"
+  },
+  {
+   "id": "university-of-gloucestershire",
+   "official": "University of Gloucestershire",
+   "city": "Cheltenham",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.glos.ac.uk"
+  },
+  {
+   "id": "university-of-greater-manchester",
+   "official": "University of Greater Manchester",
+   "city": "Bolton",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.greatermanchester.ac.uk"
+  },
+  {
+   "id": "university-of-hertfordshire",
+   "official": "University of Hertfordshire",
+   "city": "Hatfield",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.herts.ac.uk"
+  },
+  {
+   "id": "university-of-the-highlands-and-islands",
+   "official": "University of the Highlands and Islands",
+   "city": "Inverness",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.uhi.ac.uk"
+  },
+  {
+   "id": "university-of-huddersfield",
+   "official": "University of Huddersfield",
+   "city": "Huddersfield",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.hud.ac.uk"
+  },
+  {
+   "id": "university-of-hull",
+   "official": "University of Hull",
+   "city": "Hull",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.hull.ac.uk"
+  },
+  {
+   "id": "university-of-kent",
+   "official": "University of Kent",
+   "city": "Canterbury",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.kent.ac.uk"
+  },
+  {
+   "id": "university-of-lancashire",
+   "official": "University of Lancashire",
+   "city": "Preston",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.lancashire.ac.uk"
+  },
+  {
+   "id": "the-university-of-law",
+   "official": "The University of Law",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.law.ac.uk"
+  },
+  {
+   "id": "university-of-leicester",
+   "official": "University of Leicester",
+   "city": "Leicester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://le.ac.uk"
+  },
+  {
+   "id": "university-of-lincoln",
+   "official": "University of Lincoln",
+   "city": "Lincoln",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.lincoln.ac.uk",
+   "note": "Home Office registrida (22.12.2026) litsenziyasi amal qiladi, lekin bu oliygohga talablarni yaxshilash rejasi (action plan) berilgan."
+  },
+  {
+   "id": "university-of-london",
+   "official": "University of London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.london.ac.uk"
+  },
+  {
+   "id": "university-of-northampton",
+   "official": "University of Northampton",
+   "city": "Northampton",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.northampton.ac.uk"
+  },
+  {
+   "id": "university-of-plymouth",
+   "official": "University of Plymouth",
+   "city": "Plymouth",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.plymouth.ac.uk"
+  },
+  {
+   "id": "university-of-portsmouth",
+   "official": "University of Portsmouth",
+   "city": "Portsmouth",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.port.ac.uk"
+  },
+  {
+   "id": "university-of-reading",
+   "official": "University of Reading",
+   "city": "Reading",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.reading.ac.uk"
+  },
+  {
+   "id": "university-of-roehampton",
+   "official": "University of Roehampton",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.roehampton.ac.uk"
+  },
+  {
+   "id": "university-of-salford",
+   "official": "University of Salford",
+   "city": "Salford",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.salford.ac.uk"
+  },
+  {
+   "id": "university-of-south-wales",
+   "official": "University of South Wales",
+   "city": "Pontypridd, Cardiff, Newport",
+   "land": "Uels",
+   "category": "Universitet",
+   "web": "https://www.southwales.ac.uk"
+  },
+  {
+   "id": "university-of-st-andrews",
+   "official": "University of St Andrews",
+   "city": "St Andrews",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.st-andrews.ac.uk"
+  },
+  {
+   "id": "university-of-staffordshire",
+   "official": "University of Staffordshire",
+   "city": "Stoke-on-Trent",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.staffs.ac.uk"
+  },
+  {
+   "id": "university-of-stirling",
+   "official": "University of Stirling",
+   "city": "Stirling",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.stir.ac.uk"
+  },
+  {
+   "id": "university-of-strathclyde",
+   "official": "University of Strathclyde",
+   "city": "Glasgow",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.strath.ac.uk"
+  },
+  {
+   "id": "university-of-suffolk",
+   "official": "University of Suffolk",
+   "city": "Ipswich",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.uos.ac.uk"
+  },
+  {
+   "id": "university-of-sunderland",
+   "official": "University of Sunderland",
+   "city": "Sunderland",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.sunderland.ac.uk"
+  },
+  {
+   "id": "university-of-surrey",
+   "official": "University of Surrey",
+   "city": "Guildford",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.surrey.ac.uk"
+  },
+  {
+   "id": "university-of-sussex",
+   "official": "University of Sussex",
+   "city": "Brighton",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.sussex.ac.uk"
+  },
+  {
+   "id": "university-of-wales-trinity-saint-david",
+   "official": "University of Wales Trinity Saint David",
+   "city": "Carmarthen, Lampeter, Swansea, London, Birmingham",
+   "land": "Uels",
+   "category": "Universitet",
+   "web": "https://www.uwtsd.ac.uk"
+  },
+  {
+   "id": "university-of-west-london",
+   "official": "University of West London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.uwl.ac.uk"
+  },
+  {
+   "id": "university-of-the-west-of-england",
+   "official": "University of the West of England (UWE Bristol)",
+   "city": "Bristol",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.uwe.ac.uk",
+   "note": "Home Office registrida (22.12.2026) litsenziyasi amal qiladi, lekin bu oliygohga talablarni yaxshilash rejasi (action plan) berilgan."
+  },
+  {
+   "id": "university-of-the-west-of-scotland",
+   "official": "University of the West of Scotland",
+   "city": "Paisley",
+   "land": "Shotlandiya",
+   "category": "Universitet",
+   "web": "https://www.uws.ac.uk"
+  },
+  {
+   "id": "university-of-westminster",
+   "official": "University of Westminster",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.westminster.ac.uk"
+  },
+  {
+   "id": "university-of-winchester",
+   "official": "University of Winchester",
+   "city": "Winchester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.winchester.ac.uk"
+  },
+  {
+   "id": "university-of-wolverhampton",
+   "official": "University of Wolverhampton",
+   "city": "Wolverhampton",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.wlv.ac.uk"
+  },
+  {
+   "id": "university-of-worcester",
+   "official": "University of Worcester",
+   "city": "Worcester",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.worcester.ac.uk"
+  },
+  {
+   "id": "wrexham-university",
+   "official": "Wrexham University",
+   "city": "Wrexham",
+   "land": "Uels",
+   "category": "Universitet",
+   "web": "https://wrexham.ac.uk"
+  },
+  {
+   "id": "york-st-john-university",
+   "official": "York St John University",
+   "city": "York",
+   "land": "Angliya",
+   "category": "Universitet",
+   "web": "https://www.yorksj.ac.uk"
+  },
+  {
+   "id": "architectural-association-school-of-architecture",
+   "official": "Architectural Association School of Architecture",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.aaschool.ac.uk"
+  },
+  {
+   "id": "central-school-of-ballet",
+   "official": "Central School of Ballet",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.centralschoolofballet.co.uk"
+  },
+  {
+   "id": "court-theatre-training-company",
+   "official": "Court Theatre Training Company",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://courttheatre.org.uk"
+  },
+  {
+   "id": "the-courtauld-institute-of-art",
+   "official": "The Courtauld Institute of Art",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://courtauld.ac.uk"
+  },
+  {
+   "id": "futureworks",
+   "official": "Futureworks",
+   "city": "Salford",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://futureworks.ac.uk"
+  },
+  {
+   "id": "the-glasgow-school-of-art",
+   "official": "The Glasgow School of Art",
+   "city": "Glasgow",
+   "land": "Shotlandiya",
+   "category": "San'at oliygohi",
+   "web": "https://www.gsa.ac.uk"
+  },
+  {
+   "id": "guildhall-school-of-music-and-drama",
+   "official": "Guildhall School of Music & Drama",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.gsmd.ac.uk"
+  },
+  {
+   "id": "icmp",
+   "official": "ICMP (Institute of Contemporary Music Performance)",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.icmp.ac.uk"
+  },
+  {
+   "id": "leeds-conservatoire",
+   "official": "Leeds Conservatoire",
+   "city": "Leeds",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.leedsconservatoire.ac.uk"
+  },
+  {
+   "id": "the-liverpool-institute-for-performing-arts",
+   "official": "The Liverpool Institute for Performing Arts (LIPA)",
+   "city": "Liverpool",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.lipa.ac.uk"
+  },
+  {
+   "id": "london-academy-of-music-and-dramatic-art",
+   "official": "London Academy of Music and Dramatic Art (LAMDA)",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.lamda.ac.uk"
+  },
+  {
+   "id": "london-contemporary-dance-school",
+   "official": "London Contemporary Dance School (The Place)",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.theplace.org.uk"
+  },
+  {
+   "id": "national-centre-for-circus-arts",
+   "official": "National Centre for Circus Arts",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.nationalcircus.org.uk"
+  },
+  {
+   "id": "national-film-and-television-school",
+   "official": "National Film and Television School",
+   "city": "Beaconsfield",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://nfts.co.uk"
+  },
+  {
+   "id": "northern-school-of-contemporary-dance",
+   "official": "Northern School of Contemporary Dance",
+   "city": "Leeds",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.nscd.ac.uk"
+  },
+  {
+   "id": "raindance-film-school",
+   "official": "Raindance Film School",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.raindance.org"
+  },
+  {
+   "id": "rambert-school-of-ballet-and-contemporary-dance",
+   "official": "Rambert School of Ballet and Contemporary Dance",
+   "city": "Twickenham",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.rambertschool.org.uk"
+  },
+  {
+   "id": "rose-bruford-college",
+   "official": "Rose Bruford College",
+   "city": "Sidcup",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.bruford.ac.uk"
+  },
+  {
+   "id": "royal-academy-of-dramatic-art",
+   "official": "Royal Academy of Dramatic Art (RADA)",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.rada.ac.uk"
+  },
+  {
+   "id": "royal-academy-of-music",
+   "official": "Royal Academy of Music",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.ram.ac.uk"
+  },
+  {
+   "id": "royal-central-school-of-speech-and-drama",
+   "official": "Royal Central School of Speech and Drama",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.cssd.ac.uk"
+  },
+  {
+   "id": "royal-college-of-art",
+   "official": "Royal College of Art",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.rca.ac.uk"
+  },
+  {
+   "id": "royal-college-of-music",
+   "official": "Royal College of Music",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.rcm.ac.uk"
+  },
+  {
+   "id": "royal-conservatoire-of-scotland",
+   "official": "Royal Conservatoire of Scotland",
+   "city": "Glasgow",
+   "land": "Shotlandiya",
+   "category": "San'at oliygohi",
+   "web": "https://www.rcs.ac.uk"
+  },
+  {
+   "id": "royal-northern-college-of-music",
+   "official": "Royal Northern College of Music",
+   "city": "Manchester",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.rncm.ac.uk"
+  },
+  {
+   "id": "trinity-laban-conservatoire-of-music-and-dance",
+   "official": "Trinity Laban Conservatoire of Music and Dance",
+   "city": "London",
+   "land": "Angliya",
+   "category": "San'at oliygohi",
+   "web": "https://www.trinitylaban.ac.uk"
+  },
+  {
+   "id": "birmingham-christian-college",
+   "official": "Birmingham Christian College",
+   "city": "Birmingham",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "note": "Home Office registrida (22.12.2026) sinov muddatidagi homiy (Probationary Sponsor)."
+  },
+  {
+   "id": "escape-studios",
+   "official": "Escape Studios (AAP Education)",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.escapestudios.ac.uk"
+  },
+  {
+   "id": "hult-international-business-school",
+   "official": "Hult International Business School (Ashridge)",
+   "city": "Berkhamsted",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.hult.edu"
+  },
+  {
+   "id": "the-institute-of-cancer-research",
+   "official": "The Institute of Cancer Research",
+   "city": "Sutton (London)",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.icr.ac.uk"
+  },
+  {
+   "id": "irish-baptist-college",
+   "official": "Irish Baptist College (Association of Baptist Churches in Ireland)",
+   "city": "Moira",
+   "land": "Shimoliy Irlandiya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.irishbaptistcollege.org"
+  },
+  {
+   "id": "liverpool-school-of-tropical-medicine",
+   "official": "Liverpool School of Tropical Medicine",
+   "city": "Liverpool",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.lstmed.ac.uk"
+  },
+  {
+   "id": "london-business-school",
+   "official": "London Business School",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.london.edu"
+  },
+  {
+   "id": "london-interdisciplinary-school",
+   "official": "London Interdisciplinary School",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.lis.ac.uk"
+  },
+  {
+   "id": "london-school-of-hygiene-and-tropical-medicine",
+   "official": "London School of Hygiene & Tropical Medicine",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.lshtm.ac.uk"
+  },
+  {
+   "id": "mctimoney-college-of-chiropractic",
+   "official": "McTimoney College of Chiropractic",
+   "city": "Abingdon",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.mctimoney-college.ac.uk",
+   "note": "Home Office registrida (22.12.2026) sinov muddatidagi homiy (Probationary Sponsor)."
+  },
+  {
+   "id": "moorlands-college",
+   "official": "Moorlands College",
+   "city": "Christchurch",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.moorlands.ac.uk",
+   "note": "Home Office registrida (22.12.2026) sinov muddatidagi homiy (Probationary Sponsor)."
+  },
+  {
+   "id": "ncg",
+   "official": "NCG",
+   "city": "Newcastle upon Tyne",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.ncgrp.co.uk"
+  },
+  {
+   "id": "new-college-durham",
+   "official": "New College Durham",
+   "city": "Durham",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.newcollegedurham.ac.uk"
+  },
+  {
+   "id": "new-model-institute-for-technology-and-engineeri",
+   "official": "New Model Institute for Technology and Engineering (NMITE)",
+   "city": "Hereford",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://nmite.ac.uk"
+  },
+  {
+   "id": "north-london-nhs-foundation-trust",
+   "official": "North London NHS Foundation Trust",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "note": "Home Office registrida (22.12.2026) sinov muddatidagi homiy (Probationary Sponsor)."
+  },
+  {
+   "id": "royal-veterinary-college-university-of-london",
+   "official": "Royal Veterinary College, University of London",
+   "city": "London",
+   "land": "Angliya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.rvc.ac.uk"
+  },
+  {
+   "id": "sruc",
+   "official": "SRUC (Scotland's Rural College)",
+   "city": "Edinburgh, Aberdeen, Ayr",
+   "land": "Shotlandiya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.sruc.ac.uk"
+  },
+  {
+   "id": "st-marys-university-college",
+   "official": "St Mary's University College",
+   "city": "Belfast",
+   "land": "Shimoliy Irlandiya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.stmarys-belfast.ac.uk"
+  },
+  {
+   "id": "stranmillis-university-college",
+   "official": "Stranmillis University College",
+   "city": "Belfast",
+   "land": "Shimoliy Irlandiya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.stran.ac.uk"
+  },
+  {
+   "id": "union-theological-college",
+   "official": "Union Theological College",
+   "city": "Belfast",
+   "land": "Shimoliy Irlandiya",
+   "category": "Ixtisoslashgan oliygoh",
+   "web": "https://www.union.ac.uk"
+  }
+ ],
+ "uniNote": "Ro'yxatda Home Office'ning talabalar homiylari registridagi (22.12.2026) \"Higher Education Institution\" turidagi 192 oliygohning hammasi bor: faqat shu registrdagi oliygohlar Student visa uchun CAS bera oladi. Russell Group'ning (24 ta yetakchi tadqiqot universiteti) 2027/28 xalqaro kontrakt narxi va ariza muddati tekshirildi; qolgan oliygohlarniki bosqichma-bosqich tekshirilmoqda, hozircha ularni universitet saytidan ko'ring. Registrda yana xususiy provayderlar (102), chet el universitetlarining Buyuk Britaniyadagi bo'limlari (28) va universitet qoshidagi xalqaro kollejlar (8) bor: ular bu ro'yxatga kiritilmagan.",
+ "sources": [
+  {
+   "label": "Student visa (gov.uk)",
+   "url": "https://www.gov.uk/student-visa"
+  },
+  {
+   "label": "Tibbiy yig'im (Immigration Health Surcharge)",
+   "url": "https://www.gov.uk/healthcare-immigration-application"
+  },
+  {
+   "label": "Immigratsiya qoidalari: Appendix Student",
+   "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+  },
+  {
+   "label": "Graduate visa (gov.uk)",
+   "url": "https://www.gov.uk/graduate-visa"
+  },
+  {
+   "label": "TB testi talab qilinadigan davlatlar",
+   "url": "https://www.gov.uk/tb-test-visa"
+  },
+  {
+   "label": "TB klinikalari: O'zbekiston",
+   "url": "https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-uzbekistan/tuberculosis-testing-in-uzbekistan"
+  },
+  {
+   "label": "TB klinikalari: Qozog'iston",
+   "url": "https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-kazakhstan/tuberculosis-testing-in-kazakhstan"
+  },
+  {
+   "label": "TB klinikalari: Tojikiston",
+   "url": "https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-tajikistan/tuberculosis-testing-in-tajikistan"
+  },
+  {
+   "label": "Viza markazini topish (gov.uk)",
+   "url": "https://www.gov.uk/find-a-visa-application-centre"
+  },
+  {
+   "label": "UCAS: 2027 kirish sanalari",
+   "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+  },
+  {
+   "label": "UCAS: 2027 ariza to'lovi",
+   "url": "https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle"
+  },
+  {
+   "label": "Chevening: talablar",
+   "url": "https://www.chevening.org/apply/eligibility/"
+  }
+ ],
+ "uniSources": [
+  {
+   "label": "Home Office: talabalar homiylari registri (22.12.2026)",
+   "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students"
+  },
+  {
+   "label": "Russell Group: a'zo universitetlar",
+   "url": "https://www.russellgroup.ac.uk/our-universities"
+  },
+  {
+   "label": "Birmingham: O'zbekistondan kiruvchilar uchun talablar",
+   "url": "https://www.birmingham.ac.uk/international/students/country/uzbekistan"
+  },
+  {
+   "label": "Nottingham: O'zbekistondan kiruvchilar uchun talablar",
+   "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/uzbekistan.aspx"
+  },
+  {
+   "label": "Warwick: xalqaro hujjatlar (2027)",
+   "url": "https://warwick.ac.uk/study/undergraduate/courses/ug-international-qualifications/"
+  }
+ ]
+}

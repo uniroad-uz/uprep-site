@@ -74,7 +74,7 @@
       "text": "Bakalavr diplomingiz bo'lsa, magistraturaga to'g'ridan-to'g'ri hujjat topshirasiz. Inglizcha magistratura dasturlari juda ko'p. Universitet diplomingizni va fanlaringizni o'z dasturi bilan solishtiradi, ba'zilari uni-assist orqali VPD (dastlabki baholash) so'raydi."
     }
   ],
-  "access": [
+  "rules": [
     {
       "country": "O'zbekiston",
       "rule": "Attestat yoki akademik litsey diplomi: Studienkolleg (Feststellungsprüfung) orqali, barcha yo'nalishlarga. Davlat yoki davlat tan olgan universitetda 1 yil muvaffaqiyatli o'qisangiz: shu va unga yaqin yo'nalishga to'g'ridan-to'g'ri.",

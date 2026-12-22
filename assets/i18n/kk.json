@@ -1084,7 +1084,11 @@
 "Ariza muddati": "Өтінім мерзімі",
 "Qayerga topshiriladi": "Қайда тапсырылады",
 "Qo'shimcha to'lov": "Қосымша төлем",
-"Tekshirildi": "Тексерілді"
+"Tekshirildi": "Тексерілді",
+"Buyuk Britaniya": "Ұлыбритания",
+"UCAS: 2027 uchun asosiy muddat 13-yanvar": "UCAS: 2027 жылға негізгі мерзім 13 қаңтар",
+"Faqat Russell Group a'zolari": "Тек Russell Group мүшелері",
+"Buyuk Britaniya bo'limlari": "Ұлыбритания бөлімдері"
 },
 "p": [
 [
@@ -1662,6 +1666,10 @@
 [
 "^(.+): semestr to'lovi$",
 "$1: семестр жарнасы"
+],
+[
+"^Eslatma: (.+)$",
+"Ескерту: $1"
 ]
 ]
 }

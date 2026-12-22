@@ -63,11 +63,11 @@
     "blurb": ""
   },
   {
-    "id": "gb",
+    "id": "buyuk-britaniya",
     "name": "Buyuk Britaniya",
     "code": "GB",
-    "status": "soon",
-    "blurb": ""
+    "status": "open",
+    "blurb": "UCAS, Student visa va 192 oliygoh"
   },
   {
     "id": "us",

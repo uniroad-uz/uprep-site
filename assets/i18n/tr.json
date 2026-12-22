@@ -1083,7 +1083,11 @@
 "Ariza muddati": "Başvuru tarihi",
 "Qayerga topshiriladi": "Nereye başvurulur",
 "Qo'shimcha to'lov": "Ek ücret",
-"Tekshirildi": "Kontrol edildi"
+"Tekshirildi": "Kontrol edildi",
+"Buyuk Britaniya": "Birleşik Krallık",
+"UCAS: 2027 uchun asosiy muddat 13-yanvar": "UCAS: 2027 için ana son tarih 13 Ocak",
+"Faqat Russell Group a'zolari": "Yalnızca Russell Group üyeleri",
+"Buyuk Britaniya bo'limlari": "Birleşik Krallık bölümleri"
 },
 "p": [
 [
@@ -1661,6 +1665,10 @@
 [
 "^(.+): semestr to'lovi$",
 "$1: dönem katkı payı"
+],
+[
+"^Eslatma: (.+)$",
+"Not: $1"
 ]
 ]
 }

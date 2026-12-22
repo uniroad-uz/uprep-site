@@ -1080,7 +1080,11 @@
 "Ariza muddati": "Срок подачи",
 "Qayerga topshiriladi": "Куда подавать",
 "Qo'shimcha to'lov": "Дополнительная плата",
-"Tekshirildi": "Проверено"
+"Tekshirildi": "Проверено",
+"Buyuk Britaniya": "Великобритания",
+"UCAS: 2027 uchun asosiy muddat 13-yanvar": "UCAS: основной срок на 2027 год — 13 января",
+"Faqat Russell Group a'zolari": "Только члены Russell Group",
+"Buyuk Britaniya bo'limlari": "Разделы: Великобритания"
 },
 "p": [
 [
@@ -1658,6 +1662,10 @@
 [
 "^(.+): semestr to'lovi$",
 "$1: семестровый взнос"
+],
+[
+"^Eslatma: (.+)$",
+"Примечание: $1"
 ]
 ]
 }

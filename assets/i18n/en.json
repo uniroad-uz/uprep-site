@@ -1077,7 +1077,11 @@
 "Ariza muddati": "Application deadline",
 "Qayerga topshiriladi": "Where to apply",
 "Qo'shimcha to'lov": "Additional fee",
-"Tekshirildi": "Checked"
+"Tekshirildi": "Checked",
+"Buyuk Britaniya": "United Kingdom",
+"UCAS: 2027 uchun asosiy muddat 13-yanvar": "UCAS: main 2027 deadline is 13 January",
+"Faqat Russell Group a'zolari": "Only Russell Group members",
+"Buyuk Britaniya bo'limlari": "United Kingdom sections"
 },
 "p": [
 [
@@ -1655,6 +1659,10 @@
 [
 "^(.+): semestr to'lovi$",
 "$1: semester fee"
+],
+[
+"^Eslatma: (.+)$",
+"Note: $1"
 ]
 ]
 }

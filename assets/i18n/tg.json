@@ -1084,7 +1084,11 @@
 "Ariza muddati": "Мӯҳлати дархост",
 "Qayerga topshiriladi": "Ба куҷо супорида мешавад",
 "Qo'shimcha to'lov": "Пардохти иловагӣ",
-"Tekshirildi": "Санҷида шуд"
+"Tekshirildi": "Санҷида шуд",
+"Buyuk Britaniya": "Британияи Кабир",
+"UCAS: 2027 uchun asosiy muddat 13-yanvar": "UCAS: мӯҳлати асосӣ барои соли 2027 — 13 январ",
+"Faqat Russell Group a'zolari": "Танҳо аъзоёни Russell Group",
+"Buyuk Britaniya bo'limlari": "Бахшҳои Британияи Кабир"
 },
 "p": [
 [
@@ -1662,6 +1666,10 @@
 [
 "^(.+): semestr to'lovi$",
 "$1: ҳаққи семестр"
+],
+[
+"^Eslatma: (.+)$",
+"Эзоҳ: $1"
 ]
 ]
 }
