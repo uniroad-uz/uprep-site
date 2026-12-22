@@ -534,7 +534,11 @@
       "carrier": "Davlat",
       "web": "https://www.uni-konstanz.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Universität Konstanz"
+      "official": "Universität Konstanz",
+      "deadline": "Cheklovli dasturlar: qishki 15-iyulgacha, yozgi 15-yanvargacha. Cheklovsiz: qishki 15-sentyabrgacha, yozgi 15-martgacha. Kechikkan arizalar ko'rilmaydi.",
+      "apply": "Faqat o'zingiz ZEuS portali orqali; agentlik orqali yuborilgan arizalar qabul qilinmaydi. Muddatdan kamida 6 hafta oldin topshirish tavsiya qilinadi.",
+      "src": "https://www.uni-konstanz.de/en/study/before-you-study/application-and-enrolment/bachelors-degree-and-first-state-examination-in-law/higher-education-entrance-qualification-earned-outside-the-eu/",
+      "checked": "22.12.2026"
     },
     {
       "id": "mannheim",
@@ -648,7 +652,11 @@
       "fee": "2027 yil yozgi semestridan yangi kiradigan, Yevropa Ittifoqidan tashqaridagi talabalar uchun kontrakt: dasturga qarab semestriga 1 000 € dan 6 000 € gacha (masalan, gumanitar bakalavr 1 000 €, ko'p magistraturalar 2 000 €). Tibbiyotda (davlat imtihoni) kontrakt yo'q. 2026/27 qishki semestridan har bir ariza uchun 100 € (ko'pi bilan 3 ta ariza). Semestr to'lovi 82 €.",
       "short": "FAU",
       "founded": "1743",
-      "official": "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+      "official": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "deadline": "Cheklovsiz bakalavr: yozgi 15.10–15.01, qishki 15.04–15.07 (Artificial Intelligence uchun 31-may). Cheklovli: qishki 4.05–15.07. Tibbiyot, farmatsevtika, stomatologiya: Yevropa Ittifoqidan tashqaridagilar uchun yozgi 2.11–15.01, qishki sanalar hali e'lon qilinmagan.",
+      "apply": "To'g'ridan-to'g'ri universitetning campo portali orqali, ko'pi bilan 3 ta ariza. Ayrim dasturlarda hochschulstart'da ham ro'yxatdan o'tiladi.",
+      "src": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/prospective-international-students-applying-for-undergraduate-programs/",
+      "checked": "22.12.2026"
     },
     {
       "id": "tum",
@@ -713,7 +721,11 @@
       "web": "https://www.uni-regensburg.de",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
       "ua": true,
-      "official": "Universität Regensburg"
+      "official": "Universität Regensburg",
+      "deadline": "Bakalavr, davlat imtihoni va Studienkolleg: yozgi 15-yanvar, qishki 15-iyul.",
+      "apply": "Ko'pchilik dasturlarga Campusportal orqali. Portal 21.12.2026–11.01.2027 ishlamaydi.",
+      "src": "https://www.uni-regensburg.de/en/international/coming-to-regensburg/pursuing-a-degree-program/application",
+      "checked": "22.12.2026"
     },
     {
       "id": "wuerzburg",
@@ -726,7 +738,11 @@
       "short": "Würzburg",
       "founded": "1402",
       "ua": true,
-      "official": "Julius-Maximilians-Universität Würzburg"
+      "official": "Julius-Maximilians-Universität Würzburg",
+      "deadline": "Yozgi semestr 15-yanvar, qishki semestr 15-iyul (hujjat yetib kelgan sana).",
+      "apply": "Odatda avval uni-assist'dan VPD, keyin WueStudy portali orqali (qishki semestr uchun may oxiridan, yozgi uchun noyabr oxiridan). Hujjatlar portalga yuklanadi.",
+      "src": "https://www.uni-wuerzburg.de/en/studying-at-jmu/studienangelegenheiten/application-and-enrolment/international-degree-seeking-students/application/bachelor-teaching-degree-law-state-examination/",
+      "checked": "22.12.2026"
     },
     {
       "id": "fu-berlin",
@@ -834,7 +850,11 @@
       "short": "Bremen",
       "founded": "1971",
       "ua": true,
-      "official": "Universität Bremen"
+      "official": "Universität Bremen",
+      "deadline": "Qishki semestr 15-iyul, yozgi semestr 15-yanvar. VPD'ni qishki semestr uchun 6-iyungacha, yozgi uchun 1-dekabrgacha so'rash tavsiya qilinadi.",
+      "apply": "Avval uni-assist'dan VPD (kamida 4 hafta ishlanadi, 1 yil amal qiladi), keyin moin.uni-bremen.de portali orqali. Universitetga ariza bepul.",
+      "src": "https://www.uni-bremen.de/en/studies/orientation-application/applying-for-studies/applications-from-abroad/applications-non-eu",
+      "checked": "22.12.2026"
     },
     {
       "id": "constructor",
@@ -1173,7 +1193,11 @@
       "web": "https://www.tu-dortmund.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Technische Universität Dortmund"
+      "official": "Technische Universität Dortmund",
+      "deadline": "Yozgi semestr: noyabr boshi–15.01 (barcha dasturlar). Qishki semestr: nemis tilidagi dasturlar mart o'rtasi–15.07, ingliz tilidagi dasturlar yanvar boshi–15.05. Muddat to'liq ariza va to'lov uni-assist'ga yetib borgan sanaga qaraydi.",
+      "apply": "Faqat uni-assist orqali; universitetga alohida ariza kerak emas. VPD kerak emas.",
+      "src": "https://international.tu-dortmund.de/en/international-applicants/application/bachelor/application-information-for-non-eu/eea-nationals/",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-due",
@@ -1324,7 +1348,11 @@
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "short": "JGU Mainz",
       "founded": "1477",
-      "official": "Johannes Gutenberg-Universität Mainz"
+      "official": "Johannes Gutenberg-Universität Mainz",
+      "deadline": "Universitet tanlovi bor bakalavr: yozgi dekabr boshi–15.01, qishki iyun boshi–15.07. Tanlovsiz: yozgi dekabr boshi–1.03, qishki iyun boshi–1.09. Bu umumiy jadval, xorijliklar uchun alohida sana ko'rsatilmagan.",
+      "apply": "Chet el attestati universitetda tan olinishi kerak (tan olish arizasi yil bo'yi qabul qilinadi), keyin universitet portali orqali.",
+      "src": "https://www.studium.uni-mainz.de/en/during-your-studies/dates-and-deadlines/",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-speyer",
@@ -1383,7 +1411,9 @@
       "deadline": "Har bir dasturning muddati universitetning dasturlar bazasida (SINS) ko'rsatiladi.",
       "apply": "Xalqaro abituriyentlar odatda uni-assist orqali topshiradi (istisnolar bor).",
       "src": "https://tu-dresden.de/studium/vor-dem-studium/internationales/faq",
-      "checked": "22.12.2026"
+      "checked": "22.12.2026",
+      "semfee": "Semestr to'lovi 361 € (Studentenwerk 112,73 € va semestr chiptasi bilan talabalar badali 248,27 €).",
+      "semsrc": "https://tu-dresden.de/studium/im-studium/studienorganisation/rueckmeldung"
     },
     {
       "id": "tu-freiberg",
@@ -1458,7 +1488,11 @@
       "short": "Kiel",
       "founded": "1665",
       "ua": true,
-      "official": "Christian-Albrechts-Universität zu Kiel"
+      "official": "Christian-Albrechts-Universität zu Kiel",
+      "deadline": "Qishki semestr: may boshi–15.07. Yozgi semestr: noyabr boshi–15.01. (Universitet hujjati 2024 yil dekabr holatida.)",
+      "apply": "uni-assist orqali; nemis tili C1 darajasida kerak.",
+      "src": "https://www.international.uni-kiel.de/en/incomings/application-admission/degree-seeking/bachelor/application-information/erstinfos_bachelor_englisch_1224",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-luebeck",
