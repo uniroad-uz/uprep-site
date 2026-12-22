@@ -1064,7 +1064,18 @@
 "To'liq nomi": "Номи пурра",
 "Universitet sayti": "Сомонаи донишгоҳ",
 "qadamlar, universitetlar, stipendiyalar": "қадамҳо, донишгоҳҳо, стипендияҳо",
-"universitetlar, stipendiya, viza": "донишгоҳҳо, стипендия, раводид"
+"universitetlar, stipendiya, viza": "донишгоҳҳо, стипендия, раводид",
+"Barcha yerlar": "Ҳамаи заминҳо",
+"Barcha turlar": "Ҳамаи навъҳо",
+"Davlat va xususiy": "Давлатӣ ва хусусӣ",
+"Yer (shtat)": "Замин (штат)",
+"Oliygoh turi": "Навъи муассиса",
+"Kimga qarashli": "Ба кӣ тааллуқ дорад",
+"Faqat uni-assist orqali": "Танҳо тавассути uni-assist",
+"Ro'yxat manbalari": "Манбаъҳои рӯйхат",
+"Barcha kurslar": "Ҳамаи курсҳо",
+"Kurs harflari nimani bildiradi": "Ҳарфҳои курс чӣ маъно доранд",
+"Studienkolleg": "Штудиенколлег"
 },
 "p": [
 [
@@ -1598,6 +1609,30 @@
 [
 "^(.+) · (.+)$",
 "$1 · $2"
+],
+[
+"^(\\d+) ta oliygoh$",
+"$1 муассиса"
+],
+[
+"^(\\d+) ta Studienkolleg$",
+"$1 Studienkolleg"
+],
+[
+"^Studienkolleg \\((\\d+)\\)$",
+"Studienkolleg ($1)"
+],
+[
+"^Kurs (.+)$",
+"Курс $1"
+],
+[
+"^Kurslar: (.+)$",
+"Курсҳо: $1"
+],
+[
+"^Keyin qayerga: (.+)$",
+"Баъд ба куҷо: $1"
 ]
 ]
 }

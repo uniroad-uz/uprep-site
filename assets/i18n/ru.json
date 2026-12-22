@@ -1060,7 +1060,18 @@
 "To'liq nomi": "Полное название",
 "Universitet sayti": "Сайт университета",
 "qadamlar, universitetlar, stipendiyalar": "шаги, университеты, стипендии",
-"universitetlar, stipendiya, viza": "университеты, стипендия, виза"
+"universitetlar, stipendiya, viza": "университеты, стипендия, виза",
+"Barcha yerlar": "Все земли",
+"Barcha turlar": "Все типы",
+"Davlat va xususiy": "Государственные и частные",
+"Yer (shtat)": "Земля (штат)",
+"Oliygoh turi": "Тип вуза",
+"Kimga qarashli": "Кому принадлежит",
+"Faqat uni-assist orqali": "Только через uni-assist",
+"Ro'yxat manbalari": "Источники списка",
+"Barcha kurslar": "Все курсы",
+"Kurs harflari nimani bildiradi": "Что означают буквы курсов",
+"Studienkolleg": "Штудиенколлег"
 },
 "p": [
 [
@@ -1594,6 +1605,30 @@
 [
 "^(.+) · (.+)$",
 "$1 · $2"
+],
+[
+"^(\\d+) ta oliygoh$",
+"$1 {1|вуз|вуза|вузов}"
+],
+[
+"^(\\d+) ta Studienkolleg$",
+"$1 {1|штудиенколлег|штудиенколлега|штудиенколлегов}"
+],
+[
+"^Studienkolleg \\((\\d+)\\)$",
+"Штудиенколлег ($1)"
+],
+[
+"^Kurs (.+)$",
+"Курс $1"
+],
+[
+"^Kurslar: (.+)$",
+"Курсы: $1"
+],
+[
+"^Keyin qayerga: (.+)$",
+"Куда потом: $1"
 ]
 ]
 }

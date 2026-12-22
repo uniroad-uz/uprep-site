@@ -279,11 +279,19 @@ def country_page(lang, site, file, path, uz_name):
             + (f'<p><a href="{e(safe(g["url"]))}" rel="noopener">{e(safe(g["url"]))}</a></p>' if safe(g.get("url")) else "") for g in gr) + "</section>")
     unis = D.get("unis") or []
     if unis:
-        rows = "".join(f"<tr><td><b>{e(u.get('name'))}</b>{(' <small>(' + e(u['short']) + ')</small>') if u.get('short') and u.get('short') != u.get('name') else ''}<br><small>{e(', '.join(x for x in [u.get('town'), u.get('land')] if x))}</small></td>"
+        rows = "".join(f"<tr><td><b>{e(u.get('official') or u.get('name'))}</b>{(' <small>(' + e(u['short']) + ')</small>') if u.get('short') and u.get('short') != (u.get('official') or u.get('name')) else ''}<br><small>{e(', '.join(x for x in [u.get('city') or u.get('town'), u.get('land')] if x))}</small></td>"
                        f"<td>{e(u.get('category'))}</td><td>{e(u.get('fee') or u.get('focus') or '')}</td><td>{('<a href=\"' + e(safe(u.get('web'))) + '\" rel=\"noopener\">' + e(re.sub(r'^https://(www\.)?', '', safe(u.get('web')))) + '</a>') if safe(u.get('web')) else ''}</td></tr>" for u in unis)
         third = T(lang, "To'lov") if any(u.get("fee") for u in unis) else T(lang, "Kuchli yo'nalishlar")
         b.append(f"<section><h2>{e(T(lang, 'Universitetlar'))} ({len(unis)})</h2><div class=\"tw\"><table><thead><tr><th>{e(T(lang, 'Universitet'))}</th><th>{e(T(lang, 'Turi'))}</th><th>{e(third)}</th><th>{e(T(lang, 'Sayt'))}</th></tr></thead><tbody>{rows}</tbody></table></div>"
                  + (f'<p class="note">{e(D["uniNote"])}</p>' if D.get("uniNote") else "") + "</section>")
+    ks = D.get("kollegs") or []
+    if ks:
+        rows = "".join(f"<tr><td><b>{e(k.get('official'))}</b><br><small>{e(k.get('city'))}, {e(k.get('land'))}</small></td><td>{e(k.get('courses'))}</td><td>{e(k.get('carrier'))}</td><td>{('<a href=\"' + e(safe(k.get('web'))) + '\" rel=\"noopener\">' + e(re.sub(r'^https://(www\.)?', '', safe(k.get('web'))).split('/')[0]) + '</a>') if safe(k.get('web')) else ''}</td></tr>" for k in ks)
+        b.append(f"<section><h2>Studienkolleg ({len(ks)})</h2>" + (f"<p>{e(D.get('kollegIntro'))}</p>" if D.get('kollegIntro') else "")
+                 + f"<div class=\"tw\"><table><thead><tr><th>Studienkolleg</th><th>{e(T(lang, 'Kurs'))}</th><th>{e(T(lang, 'Turi'))}</th><th>{e(T(lang, 'Sayt'))}</th></tr></thead><tbody>{rows}</tbody></table></div>"
+                 + (f'<p class="note">{e(D["kollegNote"])}</p>' if D.get("kollegNote") else "") + "</section>")
+        b.append(sources(lang, D.get("kollegSources")))
+    b.append(sources(lang, D.get("uniSources")))
     b.append(sources(lang, D.get("sources")))
     faq = [x for s in D.get("sections") or [] if s.get("id") == "savol" for x in s.get("blocks") or [] if x.get("type") == "text"]
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q.get("title"), "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"\s+", " ", q.get("body", ""))}} for q in faq]} if faq else None

@@ -1058,7 +1058,17 @@
 "To'liq nomi": "Full name",
 "Universitet sayti": "University website",
 "qadamlar, universitetlar, stipendiyalar": "steps, universities, scholarships",
-"universitetlar, stipendiya, viza": "universities, scholarship, visa"
+"universitetlar, stipendiya, viza": "universities, scholarship, visa",
+"Barcha yerlar": "All states",
+"Barcha turlar": "All types",
+"Davlat va xususiy": "State and private",
+"Yer (shtat)": "State",
+"Oliygoh turi": "Type of institution",
+"Kimga qarashli": "Ownership",
+"Faqat uni-assist orqali": "Only via uni-assist",
+"Ro'yxat manbalari": "Sources for this list",
+"Barcha kurslar": "All courses",
+"Kurs harflari nimani bildiradi": "What the course letters mean"
 },
 "p": [
 [
@@ -1592,6 +1602,30 @@
 [
 "^(.+) · (.+)$",
 "$1 · $2"
+],
+[
+"^(\\d+) ta oliygoh$",
+"$1 {1|institution|institutions|institutions}"
+],
+[
+"^(\\d+) ta Studienkolleg$",
+"$1 {1|Studienkolleg|Studienkollegs|Studienkollegs}"
+],
+[
+"^Studienkolleg \\((\\d+)\\)$",
+"Studienkolleg ($1)"
+],
+[
+"^Kurs (.+)$",
+"Course $1"
+],
+[
+"^Kurslar: (.+)$",
+"Courses: $1"
+],
+[
+"^Keyin qayerga: (.+)$",
+"Leads to: $1"
 ]
 ]
 }
