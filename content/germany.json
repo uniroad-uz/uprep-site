@@ -26,7 +26,8 @@
           "Viza berilishi uchun bir yillik yashash pulingiz borligini ko'rsatasiz: oyiga 992 €, ya'ni bir yilga 11 904 € (2026 yildagi miqdor).",
           "Pul maxsus bloklangan hisobga qo'yiladi. Germaniyaga kelganingizdan keyin har oyi faqat 992 € yechib olasiz, qolgani turadi.",
           "Bu sizning o'z pulingiz: u xarajat emas, yil davomida o'zingizga qaytadi.",
-          "Stipendiya olsangiz, oylik stipendiya summasi shu miqdordan ayriladi. Miqdor o'zgarishi mumkin, to'lashdan oldin elchixona sahifasini tekshiring."
+          "Stipendiya olsangiz, oylik stipendiya summasi shu miqdordan ayriladi. Miqdor o'zgarishi mumkin. 22.12.2026 da Germaniya Tashqi ishlar vazirligi sayti bizga ochilmadi, shuning uchun summani bugun qayta tasdiqlay olmadik: to'lashdan oldin elchixona sahifasini tekshiring.",
+          "Ba'zi manbalarda til kursi yoki Studienkolleg uchun oyiga ko'proq summa talab qilinishi yozilgan. Biz buni rasmiy manbada tasdiqlay olmadik: elchixonadan aniqlang."
         ]
       }
     },
@@ -255,9 +256,11 @@
           "title": "Muddatlar",
           "style": "bullets",
           "items": [
-            "Ko'p universitetlarda xorijliklar uchun: qishki semestr (oktyabrda boshlanadi) uchun 15-iyul, yozgi semestr (aprelda) uchun 15-yanvar.",
-            "Inglizcha magistratura dasturlarining ko'pi ancha erta yopiladi: noyabrdan maygacha.",
-            "Studienkolleglarning muddatlari ham alohida: o'zi o'qimoqchi bo'lgan Studienkolleg sahifasidan tekshiring."
+            "Ko'p universitetlarda xorijliklar uchun oxirgi kun: qishki semestr (oktyabrda boshlanadi) uchun 15-iyul, yozgi semestr (aprelda boshlanadi) uchun 15-yanvar. Masalan, LMU München, Göttingen va Hamburg universitetlarida shunday (rasmiy saytlar, 22.12.2026 da tekshirildi).",
+            "Ariza qabul qilish davri ham bor: Göttingen va Hamburgda qishki semestr uchun 1-iyundan 15-iyulgacha, yozgi semestr uchun 1-dekabrdan 15-yanvargacha. Bu davr boshlanmasdan ariza topshirib bo'lmaydi.",
+            "Magistraturada muddat boshqacha bo'lishi mumkin. Hamburg universitetida oddiy magistratura uchun 1-maydan 15-iyungacha, xalqaro (inglizcha) magistraturalar uchun 15-fevraldan 31-martgacha. FU Berlindagi bir magistraturada esa 1-dekabrdan 15-martgacha.",
+            "Studienkolleglarning muddatlari ham alohida: o'zi o'qimoqchi bo'lgan Studienkolleg sahifasidan tekshiring.",
+            "Ba'zi universitetlar uni-assist o'rniga o'zi to'lov oladi: masalan, Göttingen universiteti chet el attestatini baholash uchun har semestrda 65 € oladi."
           ]
         },
         {
@@ -614,7 +617,7 @@
       "category": "Universitet",
       "carrier": "Davlat",
       "web": "https://www.fau.eu",
-      "fee": "Xorijliklar uchun kontrakt 2027 yil yozgi semestridan joriy qilinadi: summani saytdan tekshiring",
+      "fee": "2027 yil yozgi semestridan yangi kiradigan, Yevropa Ittifoqidan tashqaridagi talabalar uchun kontrakt: dasturga qarab semestriga 1 000 € dan 6 000 € gacha (masalan, gumanitar bakalavr 1 000 €, ko'p magistraturalar 2 000 €). Tibbiyotda (davlat imtihoni) kontrakt yo'q. 2026/27 qishki semestridan har bir ariza uchun 100 € (ko'pi bilan 3 ta ariza). Semestr to'lovi 82 €.",
       "short": "FAU",
       "founded": "1743",
       "official": "Friedrich-Alexander-Universität Erlangen-Nürnberg"
@@ -684,7 +687,7 @@
       "category": "Universitet",
       "carrier": "Davlat",
       "web": "https://www.uni-wuerzburg.de",
-      "fee": "Xorijliklar uchun kontrakt bor (Bavariya parlamenti: o'rtacha semestriga 2 500 €). Aniq summani dastur sahifasida tekshiring",
+      "fee": "Bavariya parlamenti javobida: semestriga 2 500 € kontraktni har semestrda taxminan 50–57 nafar Yevropa Ittifoqidan tashqaridagi talaba to'lagan (mablag' LL.M. talabalari tadbirlariga ham sarflanadi). Universitetning to'lovlar sahifasida xorijliklar uchun umumiy kontrakt yozilmagan, semestr to'lovi 2027 yil yozidan 187,80 €. Tanlagan dasturingiz sahifasini tekshiring.",
       "short": "Würzburg",
       "founded": "1402",
       "ua": true,
@@ -1783,7 +1786,7 @@
       "category": "Amaliy fanlar universiteti",
       "carrier": "Davlat",
       "web": "https://www.hm.edu",
-      "fee": "Xorijliklar uchun kontrakt 2026/27 dan joriy qilinmoqda: summani saytdan tekshiring",
+      "fee": "2026/27 qishki semestridan Yevropa Ittifoqidan tashqaridagi yangi talabalar uchun kontrakt: semestriga 500 € (bakalavr) yoki 700 € (magistratura). Summa o'qish oxirigacha o'zgarmaydi.",
       "ua": true,
       "official": "Hochschule München"
     },
@@ -3412,6 +3415,22 @@
     {
       "label": "TestDaF",
       "url": "https://www.testdaf.de"
+    },
+    {
+      "label": "LMU München: xorijliklar uchun muddatlar (22.12.2026 da tekshirildi)",
+      "url": "https://www.lmu.de/de/studium/internationale-vollzeit-studierende/fristen-und-termine/"
+    },
+    {
+      "label": "Göttingen universiteti: Yevropa Ittifoqidan tashqaridagi abituriyentlar",
+      "url": "https://www.uni-goettingen.de/de/640138.html"
+    },
+    {
+      "label": "Hamburg universiteti: ariza muddatlari",
+      "url": "https://www.uni-hamburg.de/campuscenter/bewerbung/fristen-termine.html"
+    },
+    {
+      "label": "FU Berlin: ariza muddatlari",
+      "url": "https://www.fu-berlin.de/en/studium/bewerbung/bewerbungsfristen/index.html"
     }
   ],
   "uniSources": [
@@ -3442,6 +3461,22 @@
     {
       "label": "OTH Amberg-Weiden: xizmat to'lovi",
       "url": "https://www.oth-aw.de/international/wege-zu-uns/studienservicegebuehren-fuer-internationale-studierende/"
+    },
+    {
+      "label": "FAU: Yevropa Ittifoqidan tashqaridagi talabalar uchun kontrakt (22.12.2026 da tekshirildi)",
+      "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/tuition-fees-for-students-from-non-eu-states/"
+    },
+    {
+      "label": "FAU: ariza to'lovi 100 €",
+      "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/fees-for-applications-from-non-eu-states"
+    },
+    {
+      "label": "Hochschule München: xorijliklar uchun to'lovlar (savol-javob)",
+      "url": "https://hm.edu/studium_1/bewerbung/faq_gebuehren_non_eu_auslaender.en.html"
+    },
+    {
+      "label": "Würzburg universiteti: semestr to'lovlari",
+      "url": "https://uni-wuerzburg.de/en/studying-at-jmu/studienangelegenheiten/beitraegeundgebuehren"
     }
   ],
   "kollegs": [
