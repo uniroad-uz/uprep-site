@@ -2792,7 +2792,7 @@
   }
   function ctryUnis(box, D){
     var unis = arr(D.unis), list = el("div", "list"), more = el("div", "more-row"), count = el("p", "ctry-count"), q = "", shown = 50;
-    var F = {land:"", category:"", carrier:"", ua:false, det:false};
+    var F = {land:"", category:"", carrier:"", ua:false, det:false, sh:false, en:false};
     unis = unis.filter(function(u){ return u.checked; }).concat(unis.filter(function(u){ return !u.checked; }));
     function uniq(k){ var o = []; unis.forEach(function(u){ if(u[k] && o.indexOf(u[k]) < 0) o.push(u[k]); }); return o.sort(function(a, b){ return a.localeCompare(b); }); }
     var bar = el("div", "ctry-filters");
@@ -2809,7 +2809,13 @@
       cb.onchange = function(){ F.ua = cb.checked; shown = 50; draw(); };
       lab.appendChild(cb); lab.appendChild(el("span", null, "Faqat uni-assist orqali")); bar.appendChild(lab);
     }
-    if(unis.some(function(u){ return u.checked; })){
+    [["sh", "Faqat Stipendium Hungaricum'dagilar"], ["en", "Faqat ingliz tilidagi dasturi borlar"]].forEach(function(f){
+      if(!unis.some(function(u){ return u[f[0]]; })) return;
+      var lb = el("label", "chk"), c = el("input"); c.type = "checkbox";
+      c.onchange = function(){ F[f[0]] = c.checked; shown = 50; draw(); };
+      lb.appendChild(c); lb.appendChild(el("span", null, f[1])); bar.appendChild(lb);
+    });
+    if(unis.some(function(u){ return u.checked; }) && !unis.every(function(u){ return u.checked; })){
       var lab2 = el("label", "chk"), cb2 = el("input"); cb2.type = "checkbox";
       cb2.onchange = function(){ F.det = cb2.checked; shown = 50; draw(); };
       lab2.appendChild(cb2); lab2.appendChild(el("span", null, "Faqat muddatlari tekshirilganlar")); bar.appendChild(lab2);
@@ -2822,6 +2828,8 @@
         if(F.carrier && u.carrier !== F.carrier) return false;
         if(F.ua && !u.ua) return false;
         if(F.det && !u.checked) return false;
+        if(F.sh && !u.sh) return false;
+        if(F.en && !u.en) return false;
         return !nq || norm([u.short, u.official, u.name, u.city, u.town, u.land, u.category].join(" ")).indexOf(nq) >= 0;
       });
       count.textContent = hit.length + " ta oliygoh";
@@ -2834,6 +2842,8 @@
         var tags = el("span", "u-tags");
         if(u.carrier) tags.appendChild(el("span", "tag" + (u.carrier === "Davlat" ? "" : " lang"), u.carrier));
         if(u.ua) tags.appendChild(el("span", "tag alt", "uni-assist"));
+        if(u.sh) tags.appendChild(el("span", "tag alt", "Stipendium Hungaricum"));
+        if(u.en) tags.appendChild(el("span", "tag", "Ingliz tilida"));
         if(u.founded) tags.appendChild(el("span", "tag", u.founded + "-yil"));
         if(u.checked) tags.appendChild(el("span", "tag ok", "Tekshirildi: " + u.checked));
         t.appendChild(tags);
@@ -2856,7 +2866,7 @@
     box.appendChild(count); box.appendChild(list); box.appendChild(more); draw();
     if(D.uniNote) box.appendChild(callout({style:"info", text:D.uniNote}));
     srcList(box, "Ro'yxat manbalari", D.uniSources);
-    srcList(box, "Muddatlar manbalari (universitetlarning o'z sahifalari)", unis.reduce(function(o, u){ var n = u.short || u.official || u.name; if(u.src) o.push({label:n, url:u.src}); if(u.semsrc) o.push({label:n + ": semestr to'lovi", url:u.semsrc}); return o; }, []));
+    srcList(box, "Muddatlar manbalari (universitetlarning o'z sahifalari)", unis.reduce(function(o, u){ var n = u.short || u.official || u.name; [].concat(u.src || []).forEach(function(x, i, l){ if(x) o.push({label:n + (l.length > 1 ? " (" + (i + 1) + ")" : ""), url:x}); }); if(u.semsrc) o.push({label:n + ": semestr to'lovi", url:u.semsrc}); return o; }, []));
   }
   function srcList(box, title, list){
     var us = arr(list).filter(function(x){ return safeUrl(x.url); });

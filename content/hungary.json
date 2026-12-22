@@ -51,7 +51,7 @@
         "title": "O'qish paytida ishlash",
         "lines": [
           "O'qish maqsadidagi yashash ruxsatnomasi bilan o'quv davrida haftasiga 30 soatgacha ishlash mumkin.",
-          "Ta'tillarda yiliga 90 kun yoki 66 ish kunigacha to'liq ishlash mumkin.",
+          "O'quv davridan tashqarida (ta'tillarda) yiliga 90 kungacha to'liq ish kuni bilan ishlash mumkin.",
           "Stipendium Hungaricum talabalari ham ishlay oladi, lekin o'qish birinchi o'rinda."
         ]
       }
@@ -312,7 +312,7 @@
           "style": "bullets",
           "items": [
             "Stipendium Hungaricum bakalavr va magistratura talabalari uchun venger tili kursi majburiy: 2 semestr, bepul.",
-            "O'quv davrida haftasiga 30 soatgacha, ta'tilda yiliga 90 kun (66 ish kuni) gacha ishlash mumkin.",
+            "O'quv davrida haftasiga 30 soatgacha, ta'tillarda yiliga 90 kungacha to'liq ish kuni bilan ishlash mumkin.",
             "Stipendiya va ijara puli xarajatlarning hammasini yopmaydi: oyiga qancha o'z pulingiz kerakligini shahar bo'yicha oldindan hisoblang.",
             "Stipendiyani saqlab qolish uchun o'qishda muvaffaqiyatli bo'lishingiz kerak: universitet qoidalarini birinchi haftada o'qing."
           ]
@@ -394,125 +394,1269 @@
     {
       "id": "semmelweis",
       "short": "Semmelweis",
+      "official": "Semmelweis Egyetem",
       "name": "Semmelweis University",
       "town": "Budapesht",
-      "category": "Tibbiyot universiteti",
-      "founded": "1769",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
       "web": "https://semmelweis.hu",
-      "focus": "Tibbiyot, stomatologiya, farmatsiya, sog'liqni saqlash"
+      "founded": "1769",
+      "focus": "Tibbiyot, stomatologiya, farmatsiya, sog'liqni saqlash",
+      "fee": "Tibbiyot va stomatologiya: semestriga 9 340 €. Hamshiralik, optometriya, dietologiya, akusherlik: semestriga 3 800–4 350 € (2027/28 dastur sahifalari).",
+      "deadline": "Sentyabr 2027: tibbiyot va stomatologiya 31.05.2027 gacha; sog'liqni saqlash fanlari 31.07.2027 gacha.",
+      "apply": "Universitetning onlayn ariza tizimi (apply.semmelweis.hu). Ariza (qabul) to'lovi: tibbiyot va stomatologiya 250 €, boshqa dasturlar 340–475 €.",
+      "src": [
+        "https://semmelweis.hu/admission/programs/medicine/",
+        "https://semmelweis.hu/admission/programs/nursing/"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
     },
     {
       "id": "elte",
       "short": "ELTE",
+      "official": "Eötvös Loránd Tudományegyetem",
       "name": "Eötvös Loránd University",
       "town": "Budapesht",
       "category": "Universitet",
-      "founded": "1635",
+      "carrier": "Davlat",
       "web": "https://www.elte.hu",
-      "focus": "Stipendium Hungaricum'da keng tanlov: informatika, tabiiy va ijtimoiy fanlar"
+      "founded": "1635",
+      "focus": "Stipendium Hungaricum'da keng tanlov: informatika, tabiiy va ijtimoiy fanlar",
+      "fee": "Semestriga 1 990–8 000 €, ko'p dasturlarda 2 500–4 190 €.",
+      "deadline": "Sentyabr 2027: ko'p dasturlar 31.05.2027 gacha; ayrimlari ertaroq (15.01, 31.03 yoki 30.04.2027), bir nechtasi 08.06.2027 gacha.",
+      "apply": "DreamApply portali (apply.elte.hu). Ariza to'lovi dasturga qarab 50–180 €, ko'pincha 100 €; erta topshirganlarga chegirma bor.",
+      "src": [
+        "https://apply.elte.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
     },
     {
       "id": "bme",
       "short": "BME",
+      "official": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
       "name": "Budapest University of Technology and Economics",
       "town": "Budapesht",
-      "category": "Texnika universiteti",
-      "founded": "1782",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
       "web": "https://www.bme.hu",
-      "focus": "Muhandislik, arxitektura, informatika"
+      "founded": "1782",
+      "focus": "Muhandislik, arxitektura, informatika",
+      "fee": "2026/27: Yevropa Ittifoqidan tashqaridagilar uchun ko'p dasturlarda semestriga 3 200–5 000 €. 2027/28 narxlari hali e'lon qilinmagan.",
+      "deadline": "2027/28 muddati hali e'lon qilinmagan (22.12.2026). Oldingi yil: 1.04–15.05.2026.",
+      "apply": "e-admission.bme.hu portali orqali; ariza to'lovi 150 €. Bakalavr uchun kirish imtihoni bor.",
+      "src": [
+        "https://www.bme.hu/en/news/260407/bme-international-application-process-foreign-students",
+        "https://xplore.bme.hu/tuition-fees/",
+        "https://www.bme.hu/en/application_and_admission"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
     },
     {
       "id": "corvinus",
       "short": "Corvinus",
+      "official": "Budapesti Corvinus Egyetem",
       "name": "Corvinus University of Budapest",
       "town": "Budapesht",
-      "category": "Iqtisodiyot universiteti",
-      "founded": "1920",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
       "web": "https://www.uni-corvinus.hu",
-      "focus": "Iqtisodiyot, biznes, xalqaro munosabatlar"
+      "founded": "1920",
+      "focus": "Iqtisodiyot, biznes, xalqaro munosabatlar",
+      "fee": "Yevropa iqtisodiy hududidan tashqaridagilar uchun yiliga 6 600–12 000 € (dasturga qarab), butun o'qish davomida o'zgarmaydi.",
+      "deadline": "Sentyabr 2027: erta ariza (chegirma bilan) 20.01.2027 gacha; vizaga muhtoj davlatlar fuqarolari uchun oxirgi muddat 24.05.2027.",
+      "apply": "DreamApply portali orqali; ariza to'lovi 100 €. Ko'p dasturlarda yozma va og'zaki kirish imtihoni bor.",
+      "src": [
+        "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+        "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
     },
     {
       "id": "debrecen",
       "short": "Debrecen",
+      "official": "Debreceni Egyetem",
       "name": "University of Debrecen",
       "town": "Debretsen",
       "category": "Universitet",
-      "founded": "1912",
+      "carrier": "Fond yoki xususiy",
       "web": "https://unideb.hu",
-      "focus": "Tibbiyot, muhandislik, qishloq xo'jaligi va boshqa ko'p yo'nalishlar"
+      "founded": "1912",
+      "focus": "Tibbiyot, muhandislik, qishloq xo'jaligi va boshqa ko'p yo'nalishlar",
+      "fee": "2027/28: tibbiyot va stomatologiya yiliga 19 500 USD; boshqa ingliz tilidagi dasturlar yiliga taxminan 4 500–8 000 USD.",
+      "deadline": "Sentyabr 2027: barcha dasturlar 15.05.2027 gacha (fevral 2027 qabuli: 1.11.2026).",
+      "apply": "Universitetning onlayn arizasi (edu.unideb.hu). Ariza to'lovi 150 USD, kirish imtihoni 350 USD.",
+      "src": [
+        "https://edu.unideb.hu/p/application-and-admission",
+        "https://edu.unideb.hu/p/tuition-fee-application-entrance-fee"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
     },
     {
       "id": "szeged",
       "short": "Szeged",
+      "official": "Szegedi Tudományegyetem",
       "name": "University of Szeged",
       "town": "Seged",
       "category": "Universitet",
-      "founded": "1872",
+      "carrier": "Fond yoki xususiy",
       "web": "https://u-szeged.hu",
-      "focus": "Tibbiyot, farmatsiya, tabiiy fanlar, informatika"
+      "founded": "1872",
+      "focus": "Tibbiyot, farmatsiya, tabiiy fanlar, informatika",
+      "fee": "Ko'p dasturlarda semestriga 1 800–3 500 €. Umumiy tibbiyot semestriga 7 900 €, stomatologiya 8 000 €, farmatsiya 5 420 €.",
+      "deadline": "Sentyabr 2027: dasturga qarab 15.03–30.06.2027; ko'pi 30.04 yoki 15.06.2027 gacha. Tibbiyot, stomatologiya, farmatsiya: 01.06.2027.",
+      "apply": "DreamApply portali (apply.u-szeged.hu). Ariza to'lovi har bir dastur uchun 79 €; tibbiyot yo'nalishlarida ariza va imtihon birga 300 €.",
+      "src": [
+        "https://apply.u-szeged.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
     },
     {
       "id": "pecs",
       "short": "PTE",
+      "official": "Pécsi Tudományegyetem",
       "name": "University of Pécs",
       "town": "Pech",
       "category": "Universitet",
-      "founded": "1367",
+      "carrier": "Fond yoki xususiy",
       "web": "https://pte.hu",
-      "focus": "Tibbiyot, stomatologiya, biznes, muhandislik"
+      "founded": "1367",
+      "focus": "Tibbiyot, stomatologiya, biznes, muhandislik",
+      "fee": "Ko'p dasturlarda semestriga 1 500–4 500 € yoki yiliga 4 800–9 000 €; muhandislik semestriga 3 400–4 000 USD. Umumiy tibbiyot yiliga 16 750 USD, stomatologiya yiliga 17 350 USD, farmatsiya yiliga 8 400 €.",
+      "deadline": "2027/28: ko'p dasturlar 15.06.2027 gacha; boshqalari 15.05–20.06.2027; tibbiyot, stomatologiya va farmatsiya 30.06.2027 gacha.",
+      "apply": "DreamApply portali (apply.pte.hu). Ariza to'lovi dasturga qarab 100–200 € yoki 150–200 USD.",
+      "src": [
+        "https://apply.pte.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
     },
     {
       "id": "mate",
       "short": "MATE",
+      "official": "Magyar Agrár- és Élettudományi Egyetem",
       "name": "Hungarian University of Agriculture and Life Sciences",
       "town": "Gyodyollyo",
       "category": "Universitet",
-      "founded": "2021",
+      "carrier": "Fond yoki xususiy",
       "web": "https://uni-mate.hu",
-      "focus": "Qishloq xo'jaligi, oziq-ovqat va atrof-muhit fanlari"
+      "founded": "2021",
+      "focus": "Qishloq xo'jaligi, oziq-ovqat va atrof-muhit fanlari",
+      "fee": "Semestriga 1 500–3 300 €.",
+      "deadline": "2027/28: ko'p dasturlar 30.04.2027 gacha.",
+      "apply": "DreamApply portali (apply.uni-mate.hu). Ariza to'lovi 100 €.",
+      "src": [
+        "https://apply.uni-mate.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
     },
     {
       "id": "obuda",
       "short": "Óbuda",
+      "official": "Óbudai Egyetem",
       "name": "Óbuda University",
       "town": "Budapesht",
-      "category": "Texnika universiteti",
-      "founded": "2010",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
       "web": "https://uni-obuda.hu",
-      "focus": "Muhandislik, informatika"
+      "founded": "2010",
+      "focus": "Muhandislik, informatika",
+      "fee": "Semestriga 1 900–4 000 € (dastur va fuqarolikka qarab).",
+      "deadline": "Sentyabr 2027: 30.04.2027 gacha.",
+      "apply": "Universitetning xalqaro ariza tizimi (mobility.uni-obuda.hu); ariza to'lovi 150 €, qaytarilmaydi.",
+      "src": [
+        "https://uni-obuda.hu/how-to-apply/",
+        "https://uni-obuda.hu/tuition-fees/"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
     },
     {
       "id": "sze",
       "short": "SZE",
+      "official": "Széchenyi István Egyetem",
       "name": "Széchenyi István University",
       "town": "Dyor",
       "category": "Universitet",
-      "founded": "1968",
+      "carrier": "Fond yoki xususiy",
       "web": "https://sze.hu",
-      "focus": "Avtomobilsozlik va muhandislik, biznes"
+      "founded": "1968",
+      "focus": "Avtomobilsozlik va muhandislik, biznes",
+      "fee": "Portalda ko'rsatilgan narx (2026/27): yiliga 3 400–7 000 €, ko'pchiligi yiliga 5 200 €.",
+      "deadline": "2027/28 qabuli portalda hali ochilmagan (22.12.2026).",
+      "apply": "DreamApply portali (apply.sze.hu). Ariza to'lovi 100 €.",
+      "src": [
+        "https://apply.sze.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
     },
     {
       "id": "miskolc",
       "short": "Miskolc",
+      "official": "Miskolci Egyetem",
       "name": "University of Miskolc",
       "town": "Mishkolts",
       "category": "Universitet",
-      "founded": "1735",
+      "carrier": "Fond yoki xususiy",
       "web": "https://www.uni-miskolc.hu",
-      "focus": "Muhandislik, materialshunoslik, iqtisodiyot"
+      "founded": "1735",
+      "focus": "Muhandislik, materialshunoslik, iqtisodiyot",
+      "fee": "Portalda ko'rsatilgan narx (2026/27): semestriga 1 200–3 500 €.",
+      "deadline": "2027/28 qabuli portalda deyarli ochilmagan (22.12.2026): hozircha bitta dastur 31.03.2027 muddati bilan.",
+      "apply": "DreamApply portali (apply.uni-miskolc.hu). Ariza to'lovi 150 €, qaytarilmaydi.",
+      "src": [
+        "https://apply.uni-miskolc.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
     },
     {
       "id": "pannon",
       "short": "Pannonia",
+      "official": "Pannon Egyetem",
       "name": "University of Pannonia",
       "town": "Veszprem",
       "category": "Universitet",
-      "founded": "1949",
+      "carrier": "Fond yoki xususiy",
       "web": "https://www.uni-pannon.hu",
-      "focus": "Kimyo muhandisligi, informatika, iqtisodiyot"
+      "founded": "1949",
+      "focus": "Kimyo muhandisligi, informatika, iqtisodiyot",
+      "fee": "Axborot texnologiyalari: bakalavr yiliga 4 200 €, magistratura yiliga 4 800 €. Gumanitar fanlar: bakalavr semestriga 1 500 €, magistratura semestriga 2 000 €.",
+      "deadline": "Sentyabr semestri: IT fakulteti 1.02–30.04 oralig'ida, gumanitar fakultet aprel oxirigacha (sahifalarda yil ko'rsatilmagan, har yilgi tartib).",
+      "apply": "Har bir fakultet o'zi qabul qiladi. Ariza to'lovi 150 €, qaytarilmaydi.",
+      "src": [
+        "https://mik.uni-pannon.hu/en/for-admissions/application-procedure",
+        "https://htk.uni-pannon.hu/en/for-international-applicants/application-for-admissions"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "lfze",
+      "short": "Liszt Academy",
+      "official": "Liszt Ferenc Zeneművészeti Egyetem",
+      "name": "Liszt Ferenc Academy of Music",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Davlat",
+      "web": "https://zeneakademia.hu",
+      "focus": "Musiqa: ijro, dirijyorlik, kompozitsiya",
+      "fee": "2027/28 dan: bakalavr semestriga 880 000 Ft, magistratura semestriga 1 045 000 Ft.",
+      "deadline": "Kunduzgi dasturlar: har yili 31-martgacha.",
+      "apply": "Akademiya sahifasidagi ariza tartibi; kirish imtihoni (ijro) bor.",
+      "src": [
+        "https://uni.lisztacademy.hu/application/full-time-and-non-degree-programmes-109988",
+        "https://uni.lisztacademy.hu/tuition-fees/tuition-fees-bachelor-training-116473"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "mke",
+      "short": "MKE",
+      "official": "Magyar Képzőművészeti Egyetem",
+      "name": "Hungarian University of Fine Arts",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Davlat",
+      "web": "https://www.mke.hu",
+      "focus": "Tasviriy san'at",
+      "fee": "Yevropa Ittifoqidan tashqaridagilar uchun semestriga: bakalavr 4 500 €, uzluksiz magistratura 7 500 €, magistratura 4 500 €; tayyorlov kursi 5 900 €.",
+      "deadline": "2027/28 muddati hali e'lon qilinmagan (22.12.2026): sahifada 2026/27 qabuli yopilgani yozilgan.",
+      "apply": "Universitet sahifasidagi ariza formasi va portfolio (5–10 ta ish).",
+      "src": [
+        "https://mke.hu/education/self_financing.php"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "nke",
+      "short": "Ludovika",
+      "official": "Nemzeti Közszolgálati Egyetem",
+      "name": "Ludovika University of Public Service",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Davlat",
+      "web": "https://www.uni-nke.hu",
+      "focus": "Davlat boshqaruvi, xalqaro munosabatlar, harbiy va huquq-tartibot",
+      "fee": "2027/28: Yevropa Ittifoqidan tashqaridagilar uchun ingliz tilidagi dasturlarda semestriga 2 300–2 800 €.",
+      "deadline": "Muddat har bir dastur sahifasida ko'rsatiladi (22.12.2026).",
+      "apply": "Universitetning ingliz tilidagi sahifasi orqali; ariza to'lovi 150 €.",
+      "src": [
+        "https://en.uni-nke.hu/admissions/tuition-fees"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "univet",
+      "short": "Univet",
+      "official": "Állatorvostudományi Egyetem",
+      "name": "University of Veterinary Medicine Budapest",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://univet.hu",
+      "focus": "Veterinariya",
+      "fee": "Veterinariya (ingliz tilida): 2027/28 da qabul qilinganlar uchun yiliga 12 980 €.",
+      "deadline": "Ariza har yili yanvardan 30-iyungacha qabul qilinadi.",
+      "apply": "Universitet sahifasidagi onlayn ariza. Ariza to'lovi 200 €, kirish imtihoni 250 €; qabul qilinsa 800 € depozit.",
+      "src": [
+        "https://univet.hu/en/education/admission/application/",
+        "https://univet.hu/en/education/admission/fees-and-costs/"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "bge",
+      "short": "BGE",
+      "official": "Budapesti Gazdaságtudományi Egyetem",
+      "name": "Budapest University of Economics and Business",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://uni-bge.hu",
+      "focus": "Biznes, moliya, marketing, turizm",
+      "fee": "Semestriga 3 000–3 300 €.",
+      "deadline": "2027/28: 31.05.2027 gacha (bitta dasturda 01.05.2027).",
+      "apply": "DreamApply portali (apply.uni-bge.hu). Ariza to'lovi 150 €.",
+      "src": [
+        "https://apply.uni-bge.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "metu",
+      "short": "METU",
+      "official": "Budapesti Metropolitan Egyetem",
+      "name": "Budapest Metropolitan University",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://www.metropolitan.hu",
+      "focus": "Biznes, kommunikatsiya, san'at va dizayn",
+      "fee": "Semestriga 3 500–8 200 €, ko'p dasturlarda 3 500–4 990 €.",
+      "deadline": "Sentyabr 2027: 31.03.2027 gacha.",
+      "apply": "DreamApply portali (apply.metropolitan.hu). Ariza to'lovi 150 €, qaytarilmaydi; qabul qilinsa majburiy depozit 750 €.",
+      "src": [
+        "https://apply.metropolitan.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "duf",
+      "short": "DUE",
+      "official": "Dunaújvárosi Egyetem",
+      "name": "University of Dunaújváros",
+      "town": "Dunauyvarosh",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://uniduna.hu",
+      "focus": "Mashinasozlik, informatika, biznes",
+      "fee": "Portalda ko'rsatilgan narx (2026/27): yiliga 3 950–4 400 €.",
+      "deadline": "2027/28 qabuli portalda hali ochilmagan (22.12.2026).",
+      "apply": "DreamApply portali (apply.uniduna.hu).",
+      "src": [
+        "https://apply.uniduna.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "gde",
+      "short": "GDE",
+      "official": "Gábor Dénes Egyetem",
+      "name": "Dennis Gabor University of Applied Sciences",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://gde.hu",
+      "focus": "Informatika, biznes",
+      "fee": "Yevropa Ittifoqidan tashqaridagilar uchun: bakalavr semestriga 2 500 €, magistratura semestriga 3 000 €.",
+      "deadline": "O'qishga kirish niyatini xalqaro markazga (international@gde.hu) 15-iyungacha yozma bildirish kerak (sahifada yil ko'rsatilmagan).",
+      "apply": "Xalqaro markaz yuborgan onlayn forma; qabul jarayoni to'lovi 300 €, odatda qaytarilmaydi (2 ta imtihon urinishini o'z ichiga oladi).",
+      "src": [
+        "https://gde.hu/admission"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "edutus",
+      "short": "Edutus",
+      "official": "Edutus Egyetem",
+      "name": "Edutus University",
+      "town": "Tatabanya",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://www.edutus.hu",
+      "focus": "Biznes va menejment",
+      "fee": "Ingliz tilidagi bakalavr: yiliga 5 900 €; magistratura: yiliga 7 000 € (bir martada to'lanadi).",
+      "deadline": "O'z hisobidan qabul muddati sahifada ko'rsatilmagan (22.12.2026): universitetdan so'rang.",
+      "apply": "Universitet orqali to'g'ridan-to'g'ri; qabul to'lovi 200 €, qaytarilmaydi. Qabul xati kontrakt to'liq to'langandan keyin beriladi.",
+      "src": [
+        "https://www.edutus.hu/english/students-information/enrollment-conditions-and-fees/"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "kodolanyi",
+      "short": "Kodolányi",
+      "official": "Kodolányi János Egyetem",
+      "name": "Kodolányi János University",
+      "town": "Sekeshfehervar",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://www.kodolanyi.hu",
+      "focus": "Biznes, turizm, xalqaro munosabatlar",
+      "fee": "Ingliz tilidagi bakalavr dasturlari: semestriga 2 800 €.",
+      "deadline": "Sentyabr qabuli: 30-iyungacha (sahifada yil ko'rsatilmagan).",
+      "apply": "Uchta ingliz tilidagi bakalavr dasturi bor (biznes, turizm, xalqaro munosabatlar). Arizalarni universitet bilan ishlaydigan Budapest International College tashkiloti ko'rib chiqadi.",
+      "src": [
+        "https://www.kodolanyi.hu/information-for-international-students"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "mte",
+      "short": "MTE",
+      "official": "Magyar Táncművészeti Egyetem",
+      "name": "Hungarian Dance University",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://www.mte.eu",
+      "focus": "Raqs san'ati",
+      "fee": "Kontrakt summasi qabul sahifasida ko'rsatilmagan: universitetdan so'rang.",
+      "deadline": "2027/28: ariza 05.01.2027 dan, muddat 10.02.2027 (birinchi bosqich videosi bilan). Ikkinchi bosqich: 20.03.2027. Natija: 10.04.2027 gacha.",
+      "apply": "Universitet sahifasidagi onlayn forma va video tinglov. Ariza to'lovi har bir yo'nalish uchun 100 €.",
+      "src": [
+        "https://mte.eu/en/admission/"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "tf",
+      "short": "TF",
+      "official": "Magyar Testnevelési és Sporttudományi Egyetem",
+      "name": "Hungarian University of Sports Science",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://tf.hu",
+      "focus": "Sport fanlari, murabbiylik, sport menejmenti",
+      "fee": "Semestriga 2 500–4 000 €.",
+      "deadline": "Sentyabr 2027: 30.06.2027 gacha.",
+      "apply": "DreamApply portali (apply.tf.hu). Ariza to'lovi 150 €.",
+      "src": [
+        "https://apply.tf.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "mome",
+      "short": "MOME",
+      "official": "Moholy-Nagy Művészeti Egyetem",
+      "name": "Moholy-Nagy University of Art and Design",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://mome.hu",
+      "focus": "Dizayn va san'at",
+      "fee": "Magistratura: semestriga 5 000 €.",
+      "deadline": "2027/28: 30.04.2027 gacha (ingliz tilidagi 6 ta magistratura dasturi).",
+      "apply": "DreamApply portali (apply.mome.hu); ro'yxatdan o'tish to'lovi 50 €, qaytarilmaydi.",
+      "src": [
+        "https://apply.mome.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "nje",
+      "short": "NJE",
+      "official": "Neumann János Egyetem",
+      "name": "John von Neumann University",
+      "town": "Kechkemet",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://www.nje.hu",
+      "focus": "Informatika, logistika, biznes, turizm",
+      "fee": "Ingliz tilidagi bakalavr (masalan, Computer Science Engineering, Business Administration): semestriga 3 000 €.",
+      "deadline": "Ariza portali (apply.nje.hu) 22.12.2026 da vaqtincha ishlamadi: muddatni portal ochilganda tekshiring.",
+      "apply": "DreamApply portali (apply.nje.hu).",
+      "src": [
+        "https://nje.hu/en/study-programmes/in-english/computer-science-engineering-bsc"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "nye",
+      "short": "NYE",
+      "official": "Nyíregyházi Egyetem",
+      "name": "University of Nyíregyháza",
+      "town": "Nyiredyhaza",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://www.nye.hu",
+      "focus": "Qishloq xo'jaligi, muhandislik, informatika, pedagogika",
+      "fee": "Portalda ko'rsatilgan narx: semestriga 4 900 € (bitta dasturda 13 900 €). 2027/28 uchun yangilanishi mumkin.",
+      "deadline": "2027/28 qabuli portalda hali ochilmagan (22.12.2026).",
+      "apply": "DreamApply portali (apply.nye.hu). Ariza to'lovi 100 €, qaytarilmaydi.",
+      "src": [
+        "https://apply.nye.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "sopron",
+      "short": "Sopron",
+      "official": "Soproni Egyetem",
+      "name": "University of Sopron",
+      "town": "Shopron",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://uni-sopron.hu",
+      "focus": "Yog'ochsozlik muhandisligi, iqtisodiyot, pedagogika",
+      "fee": "Bakalavr (masalan, International Business Economics) semestriga 1 850 USD; magistratura ko'pincha semestriga 2 750 USD.",
+      "deadline": "Sentyabr qabuli: 1-martdan, Yevropadan tashqari davlatlar uchun 30-maygacha (sahifada yil ko'rsatilmagan).",
+      "apply": "Universitetning onlayn arizasi (international.uni-sopron.hu). Ariza to'lovi 150 USD, qaytarilmaydi.",
+      "src": [
+        "https://international.uni-sopron.hu/application-step-by-step",
+        "https://international.uni-sopron.hu/msc-in-international-economy-and-business"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "eszterhazy",
+      "short": "EKKE",
+      "official": "Eszterházy Károly Katolikus Egyetem",
+      "name": "Eszterházy Károly Catholic University",
+      "town": "Eger",
+      "category": "Universitet",
+      "carrier": "Cherkov",
+      "web": "https://uni-eszterhazy.hu",
+      "focus": "Pedagogika, informatika, biznes, san'at",
+      "fee": "Semestriga 2 500–5 200 €.",
+      "deadline": "2027/28: 30.06.2027 gacha.",
+      "apply": "DreamApply portali (apply.uni-eszterhazy.hu). Ariza to'lovi 100 €, qaytarilmaydi.",
+      "src": [
+        "https://apply.uni-eszterhazy.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "kre",
+      "short": "KRE",
+      "official": "Károli Gáspár Református Egyetem",
+      "name": "Károli Gáspár University of the Reformed Church in Hungary",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Cherkov",
+      "web": "https://www.kre.hu",
+      "focus": "Psixologiya, huquq, gumanitar fanlar, ilohiyot",
+      "fee": "Semestriga taxminan 1 200–5 100 € (masalan, psixologiya BA 3 600 €, psixologiya MA 5 100 €).",
+      "deadline": "2027/28 (o'z hisobidan): 01.02.2027 – 30.04.2027.",
+      "apply": "Universitetning ingliz tilidagi sahifasi orqali; ariza to'lovi har bir dastur uchun 50 €.",
+      "src": [
+        "https://english.kre.hu/index.php/admission-degree-programmes/psychology-ba.html.html",
+        "https://english.kre.hu/index.php/admission-degree-programmes/psychology-ma.html"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "ppke",
+      "short": "PPKE",
+      "official": "Pázmány Péter Katolikus Egyetem",
+      "name": "Pázmány Péter Catholic University",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Cherkov",
+      "web": "https://ppke.hu",
+      "focus": "Informatika, bionika, gumanitar fanlar, huquq",
+      "fee": "Semestriga 975 000–1 700 000 Ft (dasturga qarab).",
+      "deadline": "2027/28: 10.03.2027 yoki 31.03.2027 gacha (dasturga qarab).",
+      "apply": "DreamApply portali (apply.ppke.hu). Ariza to'lovi ayrim dasturlarda 200 €.",
+      "src": [
+        "https://apply.ppke.hu/courses"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "ejf",
+      "short": "EJF",
+      "official": "Eötvös József Főiskola",
+      "name": "Eötvös József College",
+      "town": "Baya",
+      "category": "Kollej (főiskola)",
+      "carrier": "Davlat",
+      "web": "https://www.ejf.hu",
+      "focus": "Pedagogika, biznes",
+      "fee": "Kontrakt summasi sahifada ko'rsatilmagan: kollejning xalqaro bo'limidan so'rang.",
+      "deadline": "O'z hisobidan qabul muddati sahifada ko'rsatilmagan (22.12.2026).",
+      "apply": "Ingliz tilidagi Business and Management (BA) dasturi bor; hujjatlar elektron topshiriladi.",
+      "src": [
+        "https://ejf.hu/en/admission"
+      ],
+      "checked": "22.12.2026",
+      "sh": true,
+      "en": true
+    },
+    {
+      "id": "wjlf",
+      "short": "WJLF",
+      "official": "Wesley János Lelkészképző Főiskola",
+      "name": "John Wesley Theological College",
+      "town": "Budapesht",
+      "category": "Kollej (főiskola)",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://www.wjlf.hu",
+      "focus": "Ilohiyot, ijtimoiy ish",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Oliygoh saytini 22.12.2026 da tekshirib bo'lmadi (sayt javob bermadi): ma'lumotni oliygohning o'zidan so'rang. Stipendium Hungaricum Study Finder'da dasturlari bor.",
+      "src": [
+        "https://www.wjlf.hu",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026",
+      "sh": true
+    },
+    {
+      "id": "ceu",
+      "short": "CEU",
+      "official": "Közép-európai Egyetem",
+      "name": "Central European University",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://www.ceu.edu",
+      "focus": "Ijtimoiy fanlar (o'qish asosan Venada)",
+      "fee": "Bakalavr: yiliga 8 000 € (ariza va ro'yxatdan o'tish to'lovlaridan tashqari).",
+      "deadline": "Bakalavr 2027/28: 1-bosqich 15.10.2026 (vizasi uzoq rasmiylashtiriladigan davlatlar fuqarolari faqat shu bosqichda), 2-bosqich 02.02.2027, 3-bosqich 15.04.2027.",
+      "apply": "Universitet sahifasidagi onlayn ariza. Diqqat: universitet Vengriya ro'yxatida bo'lsa-da, o'qish asosan Venada (Avstriya) bo'ladi, shuning uchun viza va yashash ruxsatnomasi Avstriyaniki.",
+      "src": [
+        "https://www.ceu.edu/admissions/bachelor",
+        "https://www.ceu.edu/admissions/tuition-fees"
+      ],
+      "checked": "22.12.2026",
+      "en": true
+    },
+    {
+      "id": "szfe",
+      "short": "SZFE",
+      "official": "Színház- és Filmművészeti Egyetem",
+      "name": "University of Theatre and Film Arts",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://szfe.hu",
+      "focus": "Teatr va kino san'ati",
+      "fee": "Venger tilidagi dasturlar narxi felvi.hu'dagi dastur sahifasida.",
+      "deadline": "Venger tilidagi dasturlar: felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "Ingliz tilida yagona to'liq dastur: DocNomads (Erasmus Mundus qo'shma magistraturasi, ariza docnomads.eu orqali). Qolgan dasturlar venger tilida, felvi.hu orqali.",
+      "src": [
+        "https://felveteli.szfe.hu/",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026",
+      "en": true
+    },
+    {
+      "id": "wsne",
+      "short": "WSNE",
+      "official": "Wekerle Sándor Nemzetközi Egyetem",
+      "name": "Wekerle Sándor International University",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://wsne.hu",
+      "focus": "Biznes, biznes-informatika",
+      "fee": "2026/27: bakalavr yiliga 4 920–5 330 € (erta yozilish chegirmasi bilan; to'liq narx 6 000–6 500 €), magistratura yiliga 8 400 € dan.",
+      "deadline": "Muddat sahifada ko'rsatilmagan (22.12.2026): universitetdan so'rang.",
+      "apply": "Universitet orqali to'g'ridan-to'g'ri; ariza to'lovi 100 €, ro'yxatdan o'tish to'lovi 300 €.",
+      "src": [
+        "https://wsne.hu/en/admission/fees-and-finances"
+      ],
+      "checked": "22.12.2026",
+      "en": true
+    },
+    {
+      "id": "ibs",
+      "short": "IBS",
+      "official": "IBS Nemzetközi Üzleti Főiskola",
+      "name": "IBS International Business School",
+      "town": "Budapesht",
+      "category": "Kollej (főiskola)",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://www.ibs-b.hu",
+      "focus": "Biznes va menejment (Buyuk Britaniya diplomi)",
+      "fee": "Fevral 2027 qabuli: bakalavr semestriga 4 000 €, magistratura semestriga 4 300 €. Yevropa Ittifoqidan tashqaridagilar uchun bir martalik ro'yxatdan o'tish to'lovi 1 200 €.",
+      "deadline": "Sentyabr 2027 muddati sahifada alohida ko'rsatilmagan (22.12.2026).",
+      "apply": "IBS onlayn arizasi; ariza to'lovi 200 €, qaytarilmaydi. Bakalavr diplomi Buyuk Britaniyaning University of Buckingham universitetiniki.",
+      "src": [
+        "https://www.ibs-b.hu/en/how-to-apply/fees/"
+      ],
+      "checked": "22.12.2026",
+      "en": true
+    },
+    {
+      "id": "andrassy",
+      "short": "Andrássy",
+      "official": "Andrássy Gyula Budapesti Német Nyelvű Egyetem",
+      "name": "Andrássy University Budapest",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://aub.eu",
+      "focus": "Nemis tilidagi ijtimoiy fanlar",
+      "fee": "Nemis tilidagi dasturlar: semestriga taxminan 300 000–350 000 Ft (taxminan 810–945 €).",
+      "deadline": "2027/28, Vengriya fuqarosi bo'lmaganlar (pullik o'rinlar): 1-muddat 15.02.2027, 2-muddat bakalavr 15.06.2027, magistratura 30.06.2027.",
+      "apply": "Universitet arizasi orqali (felvi.hu ham mumkin, lekin u faqat venger tilida). O'qish nemis tilida.",
+      "src": [
+        "https://aub.eu/bewerbung/bachelor/",
+        "https://aub.eu/bewerbung/master/"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "unithe",
+      "short": "THE",
+      "official": "Tokaj-Hegyalja Egyetem",
+      "name": "Tokaj-Hegyalja University",
+      "town": "Sharoshpatak",
+      "category": "Universitet",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://unithe.hu",
+      "focus": "Pedagogika, turizm, vinochilik",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://unithe.hu/felvetelizoknek"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "drhe",
+      "short": "DRHE",
+      "official": "Debreceni Református Hittudományi Egyetem",
+      "name": "Debrecen Reformed Theological University",
+      "town": "Debretsen",
+      "category": "Universitet",
+      "carrier": "Cherkov",
+      "web": "https://www.drhe.hu",
+      "focus": "Ilohiyot (protestant), boshlang'ich ta'lim",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://felveteli.drhe.hu/"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "evhe",
+      "short": "EHE",
+      "official": "Evangélikus Hittudományi Egyetem",
+      "name": "Evangelical-Lutheran Theological University",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Cherkov",
+      "web": "https://evhe.hu",
+      "focus": "Ilohiyot (lyuteran)",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Oliygoh saytini 22.12.2026 da tekshirib bo'lmadi (sayt javob bermadi): ma'lumotni oliygohning o'zidan so'rang.",
+      "src": [
+        "https://evhe.hu",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "gff",
+      "short": "GFE",
+      "official": "Gál Ferenc Egyetem",
+      "name": "Gál Ferenc University",
+      "town": "Seged",
+      "category": "Universitet",
+      "carrier": "Cherkov",
+      "web": "https://gfe.hu",
+      "focus": "Pedagogika, ijtimoiy ish, sog'liqni saqlash, ilohiyot",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://gfe.hu/felvetelizoknek/",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "milton",
+      "short": "MFE",
+      "official": "Milton Friedman Egyetem",
+      "name": "Milton Friedman University",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Cherkov",
+      "web": "https://uni-milton.hu",
+      "focus": "Biznes, xalqaro munosabatlar, kommunikatsiya",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://uni-milton.hu/altalanos-felveteli-informaciok/"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "orzse",
+      "short": "OR-ZSE",
+      "official": "Országos Rabbiképző – Zsidó Egyetem",
+      "name": "Budapest University of Jewish Studies",
+      "town": "Budapesht",
+      "category": "Universitet",
+      "carrier": "Cherkov",
+      "web": "https://or-zse.hu",
+      "focus": "Yahudiy tadqiqotlari",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida); ba'zi kurslar ingliz tilida ham o'tiladi, lekin to'liq dastur venger tilida.",
+      "src": [
+        "https://or-zse.hu/felvetelizoknek/"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "srte",
+      "short": "SRTE",
+      "official": "Sárospataki Református Hittudományi Egyetem",
+      "name": "Sárospatak Reformed Theological University",
+      "town": "Sharoshpatak",
+      "category": "Universitet",
+      "carrier": "Cherkov",
+      "web": "https://www.srta.hu",
+      "focus": "Ilohiyot (protestant)",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Oliygoh saytini 22.12.2026 da tekshirib bo'lmadi (sayt javob bermadi): ma'lumotni oliygohning o'zidan so'rang.",
+      "src": [
+        "https://www.srta.hu",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "bcdc",
+      "short": "BCDC",
+      "official": "Budapest Cirkuszművészeti és Kortárstánc Főiskola",
+      "name": "Budapest Circus Arts and Contemporary Dance College",
+      "town": "Budapesht",
+      "category": "Kollej (főiskola)",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://bcdc.hu",
+      "focus": "Sirk san'ati va zamonaviy raqs",
+      "fee": "Semestriga 900 000 Ft yoki 2 500 €.",
+      "deadline": "2027/28 umumiy qabul: felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu orqali; kollej o'z hisobidan o'qish shaklini ham tanlashni tavsiya qiladi (davlat o'rinlari kam).",
+      "src": [
+        "https://bcdc.hu/felveteli/"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "sola",
+      "short": "Sola",
+      "official": "Sola Scriptura Teológiai Főiskola",
+      "name": "Sola Scriptura Theological College",
+      "town": "Biatorbadj",
+      "category": "Kollej (főiskola)",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://sola.hu",
+      "focus": "Ilohiyot",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://sola.hu/felveteli-tajekoztato/",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "tomori",
+      "short": "TPF",
+      "official": "Tomori Pál Főiskola",
+      "name": "Tomori Pál College",
+      "town": "Budapesht",
+      "category": "Kollej (főiskola)",
+      "carrier": "Fond yoki xususiy",
+      "web": "https://tpfk.hu",
+      "focus": "Iqtisodiyot, logistika",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Saytda bir yo'nalish \"ingliz tilida ham\" deb ko'rsatilgan: tafsilotini kollejdan so'rang.",
+      "src": [
+        "https://tpfk.hu/",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "tkbf",
+      "short": "TKBF",
+      "official": "A Tan Kapuja Buddhista Főiskola",
+      "name": "Dharma Gate Buddhist College",
+      "town": "Budapesht",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://www.tkbf.hu",
+      "focus": "Buddizm tadqiqotlari",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://www.tkbf.hu/felveteli/",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "atf",
+      "short": "ATF",
+      "official": "Adventista Teológiai Főiskola",
+      "name": "Adventist Theological College",
+      "town": "Petsel",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://atf.adventista.hu",
+      "focus": "Ilohiyot (adventist)",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Oliygoh saytini 22.12.2026 da tekshirib bo'lmadi (sayt javob bermadi): ma'lumotni oliygohning o'zidan so'rang.",
+      "src": [
+        "https://atf.adventista.hu",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "avkf",
+      "short": "AVKF",
+      "official": "Apor Vilmos Katolikus Főiskola",
+      "name": "Apor Vilmos Catholic College",
+      "town": "Vats",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://www.avkf.hu",
+      "focus": "Pedagogika, ijtimoiy ish",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://avkf.hu/altalanos-felveteli-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "bta",
+      "short": "BTA",
+      "official": "Baptista Teológiai Akadémia",
+      "name": "Baptist Theological Academy",
+      "town": "Budapesht",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://bta.hu",
+      "focus": "Ilohiyot (baptist)",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://www.bta.hu/felvetelizoknek/",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "bhf",
+      "short": "BHF",
+      "official": "Bhaktivedanta Hittudományi Főiskola",
+      "name": "Bhaktivedanta College",
+      "town": "Budapesht",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://bhf.hu",
+      "focus": "Vaishnava ilohiyoti va dinshunoslik",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://felveteli.bhf.hu/",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "bjhf",
+      "short": "BJHF",
+      "official": "Brenner János Hittudományi Főiskola",
+      "name": "Brenner János Theological College",
+      "town": "Dyor",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://bjhf.hu",
+      "focus": "Ilohiyot (katolik)",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://bjhf.hu/foiskola/tartalmak/22-jelentkezes-es-felveteli",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "eghf",
+      "short": "EGHF",
+      "official": "Egri Hittudományi Főiskola",
+      "name": "Theological College of Eger",
+      "town": "Eger",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://eghf.hu",
+      "focus": "Ilohiyot (katolik)",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Oliygoh saytini 22.12.2026 da tekshirib bo'lmadi (sayt javob bermadi): ma'lumotni oliygohning o'zidan so'rang.",
+      "src": [
+        "https://eghf.hu",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "eszhf",
+      "short": "ESZHF",
+      "official": "Esztergomi Hittudományi Főiskola",
+      "name": "Theological College of Esztergom",
+      "town": "Estergom",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://eszhf.hu",
+      "focus": "Ilohiyot (katolik)",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://eszhf.hu/index.php/felveteli",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "prta",
+      "short": "PRTA",
+      "official": "Pápai Református Teológiai Akadémia",
+      "name": "Reformed Theological Academy of Pápa",
+      "town": "Papa",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://www.prta.hu",
+      "focus": "Ilohiyot (protestant)",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://www.prta.hu/web/",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "pphf",
+      "short": "PPHF",
+      "official": "Pécsi Püspöki Hittudományi Főiskola",
+      "name": "Episcopal Theological College of Pécs",
+      "town": "Pech",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://pphf.hu",
+      "focus": "Ilohiyot (katolik)",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://pphf.hu/jelentkezes/"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "ptf",
+      "short": "PTF",
+      "official": "Pünkösdi Teológiai Főiskola",
+      "name": "Pentecostal Theological College",
+      "town": "Budapesht",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://www.ptf.hu",
+      "focus": "Ilohiyot (pyatidesyatnik)",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://ptf.hu/felveteli/",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "sapientia",
+      "short": "Sapientia",
+      "official": "Sapientia Szerzetesi Hittudományi Főiskola",
+      "name": "Sapientia College of Theology of Religious Orders",
+      "town": "Budapesht",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://sapientia.hu",
+      "focus": "Ilohiyot (katolik)",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://felveteli.sapientia.hu/"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "szentatanaz",
+      "short": "SZAGKHF",
+      "official": "Szent Atanáz Görögkatolikus Hittudományi Főiskola",
+      "name": "St. Athanasius Greek Catholic Theological College",
+      "town": "Nyiredyhaza",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://szentatanaz.hu",
+      "focus": "Ilohiyot (grek-katolik)",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://szentatanaz.hu/jelentkezesi-lapok",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "zirc",
+      "short": "SZBHF",
+      "official": "Szent Bernát Hittudományi Főiskola",
+      "name": "St. Bernard Theological College",
+      "town": "Zirts",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "focus": "Ilohiyot (katolik)",
+      "fee": "—",
+      "deadline": "Kollej faoliyati vaqtincha to'xtatilgan (Vengriya rektorlar konferensiyasi ro'yxati, 2026).",
+      "apply": "Hozircha qabul yo'q.",
+      "src": [
+        "https://mrk.hu/cimlista"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "szpa",
+      "short": "SZPA",
+      "official": "Szent Pál Akadémia",
+      "name": "St. Paul Academy",
+      "town": "Budapesht",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://szpa.hu",
+      "focus": "Ilohiyot",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://www.szpa.hu/felveteli",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
+    },
+    {
+      "id": "vef",
+      "short": "VÉF",
+      "official": "Veszprémi Érseki Főiskola",
+      "name": "Archiepiscopal College of Veszprém",
+      "town": "Veszprem",
+      "category": "Kollej (főiskola)",
+      "carrier": "Cherkov",
+      "web": "https://ersekifoiskola.hu",
+      "focus": "Pedagogika",
+      "fee": "Venger tilidagi dasturlar; o'z hisobidan o'qish narxi felvi.hu'dagi dastur sahifasida ko'rsatiladi.",
+      "deadline": "2027/28 umumiy qabul (venger tilida): felvi.hu orqali 15.02.2027 gacha.",
+      "apply": "felvi.hu e-felvételi tizimi (venger tilida). Ingliz tilidagi to'liq dastur topilmadi (22.12.2026).",
+      "src": [
+        "https://ersekifoiskola.hu/hu/2022/09/15/felvetelizoknek-2/",
+        "https://unideb.hu/hu/page/altalanos-tajekoztato"
+      ],
+      "checked": "22.12.2026"
     }
   ],
-  "uniNote": "Stipendium Hungaricum'da qaysi dastur borligini stipendiumhungaricum.hu saytidagi Study Finder'da tekshiring: davlatingiz uchun ochiq yo'nalishlargina chiqadi.",
+  "uniNote": "Ro'yxatda Vengriya rektorlar konferensiyasi (MRK) ro'yxatidagi 64 ta oliygohning hammasi bor: 42 ta universitet va 22 ta kollej (főiskola). \"Fond yoki xususiy\" guruhida xususiy oliygohlar bilan birga davlat tuzgan jamoat fondlari boshqaradigan yirik universitetlar ham bor (masalan, Semmelweis, Corvinus, Debretsen, Seged, Pech): ular odatdagi xususiy universitet emas. To'lov va muddatlar oliygohlarning o'z portallaridan, imkon bo'lgan joyda O'zbekiston fuqaroligi tanlangan holda olindi: boshqa fuqarolik uchun farq qilishi mumkin. \"Ingliz tilida\" belgisi ingliz tilida kamida bitta to'liq dastur borligini bildiradi. Belgisi yo'q oliygohlarda o'qish venger tilida bo'ladi va venger tilini yaxshi bilish kerak. Stipendium Hungaricum'da qaysi dastur borligini stipendiumhungaricum.hu saytidagi Study Finder'da tekshiring: davlatingiz uchun ochiq yo'nalishlargina chiqadi. Stipendiya bilan kirganlar qabul to'lovlarini to'lamaydi. Ayrim oliygohlar 2027/28 narxlarini hali e'lon qilmagan: bunday joyda oxirgi e'lon qilingan yil yozilgan.",
   "sources": [
     {
       "label": "Stipendium Hungaricum: ariza berish (2027/28)",
@@ -533,6 +1677,32 @@
     {
       "label": "Study in Hungary",
       "url": "https://www.studyinhungary.hu"
+    },
+    {
+      "label": "Immigratsiya idorasi (OIF): o'qish maqsadidagi yashash ruxsatnomasi",
+      "url": "https://oif.gov.hu/tanulmanyi-cel"
+    },
+    {
+      "label": "Immigratsiya idorasi (OIF): davlat boji",
+      "url": "https://oif.gov.hu/eljarasi-dijak"
+    },
+    {
+      "label": "Vengriyaning Toshkentdagi elchixonasi: D toifali viza",
+      "url": "https://taskent.mfa.gov.hu/en/d-type-visa"
+    }
+  ],
+  "uniSources": [
+    {
+      "label": "Vengriya rektorlar konferensiyasi (MRK): oliygohlar ro'yxati (22.12.2026 da tekshirildi)",
+      "url": "https://mrk.hu/cimlista"
+    },
+    {
+      "label": "Stipendium Hungaricum: Study Finder (dasturlar ro'yxati)",
+      "url": "https://stipendiumhungaricum.hu/studyfinder/"
+    },
+    {
+      "label": "Debretsen universiteti: 2027 umumiy qabul ma'lumoti (felvi.hu, 15.02.2027)",
+      "url": "https://unideb.hu/hu/page/altalanos-tajekoztato"
     }
   ]
 }

@@ -288,7 +288,9 @@ def country_page(lang, site, file, path, uz_name):
     if chk:
         t = f"<section><h2>{e(T(lang, 'Tekshirilgan ariza muddatlari'))} ({len(chk)})</h2>"
         for u in chk:
-            src = " ".join(f'<a href="{e(safe(x))}" rel="noopener">{e(re.sub(r"^https://(www[.])?", "", safe(x)).split("/")[0])}</a>' for x in [u.get("src"), u.get("semsrc")] if safe(x))
+            xs = [safe(x) for x in [*(u.get("src") if isinstance(u.get("src"), list) else [u.get("src")]), u.get("semsrc")] if safe(x)]
+            hs = [re.sub(r"^https://(www[.])?", "", x).split("/")[0] for x in xs]
+            src = " ".join(f'<a href="{e(x)}" rel="noopener">{e(h + (f" ({hs[:i + 1].count(h)})" if hs.count(h) > 1 else ""))}</a>' for i, (x, h) in enumerate(zip(xs, hs)))
             t += f"<h3>{e(u.get('short') or u.get('official'))}</h3>" + facts([(T(lang, "Ariza muddati"), u.get("deadline")), (T(lang, "Qayerga topshiriladi"), u.get("apply")), (T(lang, "Qo'shimcha to'lov"), u.get("semfee")), (T(lang, "Tekshirildi"), u.get("checked"))]) + (f"<p><small>{e(T(lang, 'Manba'))}: {src}</small></p>" if src else "")
         b.append(t + "</section>")
     ks = D.get("kollegs") or []
