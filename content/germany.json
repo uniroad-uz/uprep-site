@@ -23,12 +23,12 @@
       "info": {
         "title": "Bloklangan hisob (Sperrkonto)",
         "lines": [
-          "Viza berilishi uchun bir yillik yashash pulingiz borligini ko'rsatasiz: oyiga 992 €, ya'ni bir yilga 11 904 € (2026 yildagi miqdor).",
+          "Viza berilishi uchun bir yillik yashash pulingiz borligini ko'rsatasiz: oyiga 992 €, ya'ni bir yilga 11 904 €. Germaniya Ichki ishlar vazirligi 2027 yil uchun ham shu summani rasman e'lon qilgan (Bundesanzeiger, 31.08.2026).",
           "Bu summa qonundan kelib chiqadi: Yashash qonuni (AufenthG 2-modda 3-qism) talabadan BAföG qonunidagi oylik ehtiyoj miqdorini talab qiladi: 475 € + uy-joy 380 € + tibbiy sug'urta 102 € + parvarish sug'urtasi 35 € = 992 € (BAföG 13 va 13a-moddalar, 2024 yil 25-iyuldan amalda, 22.12.2026 da tekshirildi).",
           "Pul maxsus bloklangan hisobga qo'yiladi. Germaniyaga kelganingizdan keyin har oyi faqat 992 € yechib olasiz, qolgani turadi.",
           "Bu sizning o'z pulingiz: u xarajat emas, yil davomida o'zingizga qaytadi.",
-          "Stipendiya olsangiz, oylik stipendiya summasi shu miqdordan ayriladi. 22.12.2026 da Germaniya Tashqi ishlar vazirligi sayti bizga ochilmadi: to'lashdan oldin elchixona sahifasini ham tekshiring.",
-          "Qonun bo'yicha Studienkolleg va o'qishga tayyorlovchi til kursi uchun ham xuddi shu summa hisoblanadi (Yashash qonuni, AufenthG 2-modda 3-qism va 16b-modda). O'qishga tayyorlamaydigan oddiy til kursi uchun boshqa qoida bor."
+          "Stipendiya olsangiz, oylik stipendiya summasi shu miqdordan ayriladi. Ijara va kommunal to'lovlari 380 € dan arzon uy-joyni ko'rsatsangiz, talab qilinadigan summa farq miqdoricha kamayadi (o'sha e'lon).",
+          "Studienkolleg yoki o'qishga tayyorlovchi til kursiga qabul qilingan bo'lsangiz ham xuddi shu 992 €. Qabul xatisiz Germaniyaga borib o'qish joyi izlash uchun viza (AufenthG 17-modda) yoki o'qishga tayyorlamaydigan til kursi uchun summa 10% ko'proq: oyiga 1 091,20 € (AufenthG 2-modda 3-qism)."
         ]
       }
     },
@@ -284,8 +284,8 @@
           "title": "Moliyaviy kafolat",
           "style": "bullets",
           "items": [
-            "Eng ko'p ishlatiladigan usul: bloklangan hisob (Sperrkonto). 2026 yilda oyiga 992 €, bir yilga 11 904 €.",
-            "Bloklangan hisob ochadigan provayderlar ro'yxati Germaniya Tashqi ishlar vazirligi sahifasida bor. Ochish va oylik xizmat to'lovi provayderga qarab farq qiladi.",
+            "Eng ko'p ishlatiladigan usul: bloklangan hisob (Sperrkonto). 2026 va 2027 yillarda oyiga 992 €, bir yilga 11 904 €.",
+            "Germaniya Tashqi ishlar vazirligi provayderlar ro'yxatini 2022 yil o'rtasida o'chirib tashlagan va hech qaysi provayderni tavsiya qilmaydi (qidiruv tizimidagi nusxasi bo'yicha; vazirlik sahifasi bizga ochilmadi). Provayderni o'zingiz tanlaysiz: ochish va oylik xizmat to'lovini solishtiring, bank tasdig'ida bloklangan summa aniq yozilganini tekshiring.",
             "Boshqa usullar: Germaniyada yashaydigan odamning kafillik xati (Verpflichtungserklärung) yoki stipendiya tasdig'i."
           ]
         },
@@ -295,8 +295,8 @@
           "style": "bullets",
           "items": [
             "Viza uchun: Germaniyaga kelgan kundan boshlab amal qiladigan sug'urta.",
-            "Universitetga yozilganingizdan keyin: davlat talaba sug'urtasi. 2026 yilda TK misolida farzandsiz talaba uchun 23 yoshgacha oyiga 141,16 €, 23 yoshdan 146,29 €.",
-            "Studienkolleg va til kursi davrida odatda xususiy sug'urta olinadi."
+            "Universitetga yozilganingizdan keyin: davlat talaba sug'urtasi. TK misolida 2027 yil 1-yanvardan farzandsiz talaba uchun 23 yoshgacha oyiga 141,16 €, 23 yoshdan 148,86 € (TK sahifasi, 18.12.2026 holati). Boshqa davlat sug'urtalarida summa juda yaqin.",
+            "Studienkolleg yoki til kursi davrida qaysi sug'urta kerakligini (talaba sug'urtasi yoki xususiy) Studienkollegingiz va sug'urta kompaniyasidan aniqlang."
           ]
         }
       ]
@@ -3450,6 +3450,14 @@
     {
       "label": "Germaniya hukumati: eng kam ish haqi va minijob 2027",
       "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/mindestlohn-faq-1688186"
+    },
+    {
+      "label": "Germaniya Ichki ishlar vazirligi: 2027 yil uchun eng kam summa (Bundesanzeiger, BAnz AT 31.08.2026 B1)",
+      "url": "https://bundesanzeiger.de/pub/publication/rcu95YOitFNtByLRPOj/content/rcu95YOitFNtByLRPOj/BAnz%20AT%2031.08.2026%20B1.pdf?inline="
+    },
+    {
+      "label": "TK: talabalar uchun sug'urta to'lovi 2027 (18.12.2026 holati)",
+      "url": "https://www.tk.de/techniker/versicherung/gut-versichert-in-jeder-lebenslage/versichert-als-studierende/krankenversicherung-und-studium/beitrag-studierende-2131472"
     }
   ],
   "uniSources": [
