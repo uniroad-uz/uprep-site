@@ -1068,7 +1068,9 @@
 "Faqat uni-assist orqali": "Only via uni-assist",
 "Ro'yxat manbalari": "Sources for this list",
 "Barcha kurslar": "All courses",
-"Kurs harflari nimani bildiradi": "What the course letters mean"
+"Kurs harflari nimani bildiradi": "What the course letters mean",
+"Faqat muddatlari tekshirilganlar": "Only with checked deadlines",
+"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Deadline sources (the universities' own pages)"
 },
 "p": [
 [
@@ -1626,6 +1628,22 @@
 [
 "^Keyin qayerga: (.+)$",
 "Leads to: $1"
+],
+[
+"^Tekshirildi: (.+)$",
+"Checked: $1"
+],
+[
+"^Ariza muddati: (.+)$",
+"Application deadline: $1"
+],
+[
+"^Qayerga topshiriladi: (.+)$",
+"Where to apply: $1"
+],
+[
+"^Qo'shimcha to'lov: (.+)$",
+"Additional fee: $1"
 ]
 ]
 }

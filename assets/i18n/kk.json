@@ -1075,7 +1075,9 @@
 "Ro'yxat manbalari": "Тізім дереккөздері",
 "Barcha kurslar": "Барлық курстар",
 "Kurs harflari nimani bildiradi": "Курс әріптері нені білдіреді",
-"Studienkolleg": "Штудиенколлег"
+"Studienkolleg": "Штудиенколлег",
+"Faqat muddatlari tekshirilganlar": "Тек мерзімдері тексерілгендер",
+"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Мерзімдер дереккөздері (университеттердің өз беттері)"
 },
 "p": [
 [
@@ -1633,6 +1635,22 @@
 [
 "^Keyin qayerga: (.+)$",
 "Кейін қайда: $1"
+],
+[
+"^Tekshirildi: (.+)$",
+"Тексерілді: $1"
+],
+[
+"^Ariza muddati: (.+)$",
+"Өтінім мерзімі: $1"
+],
+[
+"^Qayerga topshiriladi: (.+)$",
+"Қайда тапсырылады: $1"
+],
+[
+"^Qo'shimcha to'lov: (.+)$",
+"Қосымша төлем: $1"
 ]
 ]
 }

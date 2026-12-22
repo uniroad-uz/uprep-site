@@ -2792,7 +2792,8 @@
   }
   function ctryUnis(box, D){
     var unis = arr(D.unis), list = el("div", "list"), more = el("div", "more-row"), count = el("p", "ctry-count"), q = "", shown = 50;
-    var F = {land:"", category:"", carrier:"", ua:false};
+    var F = {land:"", category:"", carrier:"", ua:false, det:false};
+    unis = unis.filter(function(u){ return u.checked; }).concat(unis.filter(function(u){ return !u.checked; }));
     function uniq(k){ var o = []; unis.forEach(function(u){ if(u[k] && o.indexOf(u[k]) < 0) o.push(u[k]); }); return o.sort(function(a, b){ return a.localeCompare(b); }); }
     var bar = el("div", "ctry-filters");
     [["land", "Barcha yerlar", "Yer (shtat)"], ["category", "Barcha turlar", "Oliygoh turi"], ["carrier", "Davlat va xususiy", "Kimga qarashli"]].forEach(function(f){
@@ -2808,6 +2809,11 @@
       cb.onchange = function(){ F.ua = cb.checked; shown = 50; draw(); };
       lab.appendChild(cb); lab.appendChild(el("span", null, "Faqat uni-assist orqali")); bar.appendChild(lab);
     }
+    if(unis.some(function(u){ return u.checked; })){
+      var lab2 = el("label", "chk"), cb2 = el("input"); cb2.type = "checkbox";
+      cb2.onchange = function(){ F.det = cb2.checked; shown = 50; draw(); };
+      lab2.appendChild(cb2); lab2.appendChild(el("span", null, "Faqat muddatlari tekshirilganlar")); bar.appendChild(lab2);
+    }
     function draw(){
       var nq = norm(q); list.textContent = ""; more.textContent = "";
       var hit = unis.filter(function(u){
@@ -2815,6 +2821,7 @@
         if(F.category && u.category !== F.category) return false;
         if(F.carrier && u.carrier !== F.carrier) return false;
         if(F.ua && !u.ua) return false;
+        if(F.det && !u.checked) return false;
         return !nq || norm([u.short, u.official, u.name, u.city, u.town, u.land, u.category].join(" ")).indexOf(nq) >= 0;
       });
       count.textContent = hit.length + " ta oliygoh";
@@ -2828,9 +2835,13 @@
         if(u.carrier) tags.appendChild(el("span", "tag" + (u.carrier === "Davlat" ? "" : " lang"), u.carrier));
         if(u.ua) tags.appendChild(el("span", "tag alt", "uni-assist"));
         if(u.founded) tags.appendChild(el("span", "tag", u.founded + "-yil"));
+        if(u.checked) tags.appendChild(el("span", "tag ok", "Tekshirildi: " + u.checked));
         t.appendChild(tags);
         if(u.fee) t.appendChild(el("small", "fee", "To'lov: " + u.fee));
         if(u.focus) t.appendChild(el("small", "fee", "Kuchli yo'nalishlar: " + u.focus));
+        if(u.deadline) t.appendChild(el("small", "fee", "Ariza muddati: " + u.deadline));
+        if(u.apply) t.appendChild(el("small", "fee", "Qayerga topshiriladi: " + u.apply));
+        if(u.semfee) t.appendChild(el("small", "fee", "Qo'shimcha to'lov: " + u.semfee));
         a.appendChild(t); a.appendChild(ic("link", "chev")); list.appendChild(a);
       });
       if(!hit.length) list.appendChild(el("div", "empty", "Topilmadi. Boshqa nom bilan urinib ko'ring."));
@@ -2845,6 +2856,7 @@
     box.appendChild(count); box.appendChild(list); box.appendChild(more); draw();
     if(D.uniNote) box.appendChild(callout({style:"info", text:D.uniNote}));
     srcList(box, "Ro'yxat manbalari", D.uniSources);
+    srcList(box, "Muddatlar manbalari (universitetlarning o'z sahifalari)", unis.filter(function(u){ return u.src; }).map(function(u){ return {label:(u.short || u.official || u.name), url:u.src}; }));
   }
   function srcList(box, title, list){
     var us = arr(list).filter(function(x){ return safeUrl(x.url); });

@@ -477,7 +477,11 @@
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
       "short": "Freiburg",
       "founded": "1457",
-      "official": "Albert-Ludwigs-Universität Freiburg"
+      "official": "Albert-Ludwigs-Universität Freiburg",
+      "deadline": "Cheklovli dasturlar: qishki 1.06–15.07.2027. Cheklovsiz: yozgi 1.12.2026–8.04.2027, qishki 1.06–7.10.2027. Maxsus shartli dasturlar: yozgi 1.12.2026–31.03.2027, qishki 1.06–30.09.2027. Tibbiyot, stomatologiya, farmatsevtika (Yevropa Ittifoqidan tashqaridagilar): qishki 1.06–15.07.2027, stomatologiya yozgi semestrda ham 1.12.2026–15.01.2027.",
+      "apply": "Universitet portali orqali (campus.uni-freiburg.de).",
+      "src": "https://uni-freiburg.de/en/studies/applying/dates-and-deadlines/",
+      "checked": "22.12.2026"
     },
     {
       "id": "heidelberg",
@@ -489,7 +493,10 @@
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
       "short": "Heidelberg",
       "founded": "1386",
-      "official": "Ruprecht-Karls-Universität Heidelberg"
+      "official": "Ruprecht-Karls-Universität Heidelberg",
+      "deadline": "Cheklovsiz dasturlar: qishki 1.06–31.10, yozgi 1.12–30.04. Cheklovli yoki kirish imtihonli dasturlar: 1.06–15.07 va 1.12–15.01. Tibbiyot, stomatologiya, farmatsevtika: Yevropa Ittifoqidan tashqaridagilar uchun 1.06–15.07, faqat qishki semestr.",
+      "src": "https://www.uni-heidelberg.de/en/study/management-of-studies/key-dates-deadlines/application-deadlines-for-the-1st-semester-of-undergraduate-degree-programmes",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-hohenheim",
@@ -511,7 +518,11 @@
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
       "short": "KIT",
       "founded": "1825",
-      "official": "Karlsruher Institut für Technologie (KIT)"
+      "official": "Karlsruher Institut für Technologie (KIT)",
+      "deadline": "Bakalavrga faqat qishki semestrdan kiriladi: ariza 15-iyulgacha. Yevropa Ittifoqidan tashqaridagilar uchun cheklovsiz dasturlarda ham shu muddat.",
+      "apply": "Universitetning xalqaro talabalar bo'limi (International Students Office) onlayn portali orqali. Cheklangan (NC) dasturlar uchun hochschulstart.de da ham ro'yxatdan o'tiladi.",
+      "src": "https://www.intl.kit.edu/istudies/3167.php",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-konstanz",
@@ -545,7 +556,11 @@
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
       "short": "Stuttgart",
       "founded": "1829",
-      "official": "Universität Stuttgart"
+      "official": "Universität Stuttgart",
+      "deadline": "Bakalavrga faqat qishki semestrdan kiriladi. Cheklovli yoki kirish imtihonli dasturlar: 15.05–15.07, cheklovsiz: 15.05–15.09.",
+      "apply": "Faqat onlayn.",
+      "src": "https://www.uni-stuttgart.de/en/study/application/dates/",
+      "checked": "22.12.2026"
     },
     {
       "id": "tuebingen",
@@ -636,7 +651,11 @@
       "short": "TUM",
       "founded": "1868",
       "ua": true,
-      "official": "Technische Universität München"
+      "official": "Technische Universität München",
+      "deadline": "Har bir dasturning o'z ariza muddati bor: dastur sahifasida ko'rsatilgan.",
+      "semfee": "Semestr to'lovi (2026 yozi): Myunxen, Garching, Vaynshtefan va Xaylbronnda 97 €, Shtraubingda 82 €.",
+      "src": "https://www.tum.de/en/studies/fees",
+      "checked": "22.12.2026"
     },
     {
       "id": "lmu",
@@ -649,7 +668,10 @@
       "short": "LMU",
       "founded": "1472",
       "ua": true,
-      "official": "Ludwig-Maximilians-Universität München"
+      "official": "Ludwig-Maximilians-Universität München",
+      "deadline": "Xorijliklar uchun ko'p hollarda: yozgi semestrga 15-yanvar, qishki semestrga 15-iyul. Muddatni o'tkazib yuborsangiz, kamida bir semestr yo'qotasiz.",
+      "src": "https://www.lmu.de/de/studium/internationale-vollzeit-studierende/fristen-und-termine/",
+      "checked": "22.12.2026"
     },
     {
       "id": "unibw",
@@ -733,7 +755,11 @@
       "short": "TU Berlin",
       "founded": "1879",
       "ua": true,
-      "official": "Technische Universität Berlin"
+      "official": "Technische Universität Berlin",
+      "deadline": "Yozgi semestr 2027: cheklangan (NC) bakalavr 1.12.2026–15.01.2027, cheklovsiz 1.12.2026–28.02.2027. Qishki semestrda (2026 sanalari): NC 1.06–15.07, cheklovsiz 1.06–31.08. Chet el hujjatlari bilan ham muddat shu.",
+      "apply": "Universitet portali orqali; chet el hujjatlari bilan uni-assist'dan dastlabki baholash (VPD) ham kerak.",
+      "src": "https://www.tu.berlin/en/studierendensekretariat/dates-deadlines-for-application-and-enrollment-at-tu-berlin",
+      "checked": "22.12.2026"
     },
     {
       "id": "mul-ct",
@@ -835,7 +861,10 @@
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "short": "Hamburg",
       "founded": "1919",
-      "official": "Universität Hamburg"
+      "official": "Universität Hamburg",
+      "deadline": "Bakalavr: qishki 1.06–15.07, yozgi 1.12–15.01. Magistratura: 1.05–15.06; xalqaro magistraturalar: 15.02–31.03.",
+      "src": "https://www.uni-hamburg.de/campuscenter/bewerbung/fristen-termine.html",
+      "checked": "22.12.2026"
     },
     {
       "id": "tuhh",
@@ -870,7 +899,11 @@
       "short": "Goethe-Uni",
       "founded": "1914",
       "ua": true,
-      "official": "Goethe-Universität Frankfurt am Main"
+      "official": "Goethe-Universität Frankfurt am Main",
+      "deadline": "Bakalavr muddatlari universitetning alohida sahifasida va fakultet sahifalarida.",
+      "apply": "Ko'p hollarda uni-assist orqali. Qabul javobi Goethe-Campus portalida keladi.",
+      "src": "https://www.uni-frankfurt.de/en/studium/bewerbung-einschreibung/internationale-studierende/zugang",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-giessen",
@@ -959,7 +992,11 @@
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "short": "Göttingen",
       "founded": "1737",
-      "official": "Georg-August-Universität Göttingen"
+      "official": "Georg-August-Universität Göttingen",
+      "deadline": "Yevropa Ittifoqidan tashqaridagilar: qishki semestr (oktyabr) 1.06–15.07, yozgi semestr (aprel) 1.12–15.01.",
+      "semfee": "Chet el attestatini baholash uchun har semestrda 65 €.",
+      "src": "https://www.uni-goettingen.de/de/640138.html",
+      "checked": "22.12.2026"
     },
     {
       "id": "tiho-hannover",
@@ -1093,7 +1130,11 @@
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "short": "Bonn",
       "founded": "1818",
-      "official": "Rheinische Friedrich-Wilhelms-Universität Bonn"
+      "official": "Rheinische Friedrich-Wilhelms-Universität Bonn",
+      "deadline": "Hujjatlar qishki semestr uchun iyun boshidan 15-iyulgacha, yozgi semestr uchun dekabr boshidan 15-yanvargacha yuklanadi.",
+      "apply": "Universitetning BASIS portali orqali. Portal 21.12.2026 dan 4.01.2027 gacha ishlamaydi.",
+      "src": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/special-application-matters/applicants-from-non-eu-eec-countries",
+      "checked": "22.12.2026"
     },
     {
       "id": "tu-dortmund",
@@ -1171,7 +1212,11 @@
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "short": "Münster",
       "founded": "1780",
-      "official": "Universität Münster"
+      "official": "Universität Münster",
+      "deadline": "Yevropa Ittifoqidan tashqaridagilar uchun. Yozgi 2027: cheklovli bakalavr noyabr boshi–30.11.2026, cheklovsiz noyabr boshi–15.01.2027. Qishki 2027/28: cheklovli may boshi–31.05.2027, cheklovsiz may boshi–15.07.2027.",
+      "apply": "Universitetning onlayn ariza portali orqali.",
+      "src": "https://www.uni-muenster.de/studieninteressierte/en/bewerbung/fristenundtermine.shtml",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-paderborn",
@@ -1302,7 +1347,11 @@
       "short": "TU Dresden",
       "founded": "1828",
       "ua": true,
-      "official": "Technische Universität Dresden"
+      "official": "Technische Universität Dresden",
+      "deadline": "Har bir dasturning muddati universitetning dasturlar bazasida (SINS) ko'rsatiladi.",
+      "apply": "Xalqaro abituriyentlar odatda uni-assist orqali topshiradi (istisnolar bor).",
+      "src": "https://tu-dresden.de/studium/vor-dem-studium/internationales/faq",
+      "checked": "22.12.2026"
     },
     {
       "id": "tu-freiberg",
@@ -1326,7 +1375,11 @@
       "short": "Leipzig",
       "founded": "1409",
       "ua": true,
-      "official": "Universität Leipzig"
+      "official": "Universität Leipzig",
+      "deadline": "Cheklovli dasturlar: qishki aprel boshi–15.07, yozgi noyabr boshi–15.01. Cheklovsiz: qishki aprel boshi–1.09, yozgi noyabr boshi–1.03.",
+      "apply": "Chet el attestati yoki Germaniya Studienkollegi sertifikati bilan uni-assist orqali (My assist portali).",
+      "src": "https://www.uni-leipzig.de/en/international/studying-at-leipzig-university/application-and-preparing-to-study/bachelors-diplom-state-examination",
+      "checked": "22.12.2026"
     },
     {
       "id": "uni-halle",

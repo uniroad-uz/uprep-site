@@ -1075,7 +1075,9 @@
 "Ro'yxat manbalari": "Манбаъҳои рӯйхат",
 "Barcha kurslar": "Ҳамаи курсҳо",
 "Kurs harflari nimani bildiradi": "Ҳарфҳои курс чӣ маъно доранд",
-"Studienkolleg": "Штудиенколлег"
+"Studienkolleg": "Штудиенколлег",
+"Faqat muddatlari tekshirilganlar": "Танҳо бо мӯҳлатҳои санҷидашуда",
+"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Манбаъҳои мӯҳлатҳо (саҳифаҳои худи донишгоҳҳо)"
 },
 "p": [
 [
@@ -1633,6 +1635,22 @@
 [
 "^Keyin qayerga: (.+)$",
 "Баъд ба куҷо: $1"
+],
+[
+"^Tekshirildi: (.+)$",
+"Санҷида шуд: $1"
+],
+[
+"^Ariza muddati: (.+)$",
+"Мӯҳлати дархост: $1"
+],
+[
+"^Qayerga topshiriladi: (.+)$",
+"Ба куҷо супорида мешавад: $1"
+],
+[
+"^Qo'shimcha to'lov: (.+)$",
+"Пардохти иловагӣ: $1"
 ]
 ]
 }

@@ -1071,7 +1071,9 @@
 "Ro'yxat manbalari": "Источники списка",
 "Barcha kurslar": "Все курсы",
 "Kurs harflari nimani bildiradi": "Что означают буквы курсов",
-"Studienkolleg": "Штудиенколлег"
+"Studienkolleg": "Штудиенколлег",
+"Faqat muddatlari tekshirilganlar": "Только с проверенными сроками",
+"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Источники сроков (страницы самих университетов)"
 },
 "p": [
 [
@@ -1629,6 +1631,22 @@
 [
 "^Keyin qayerga: (.+)$",
 "Куда потом: $1"
+],
+[
+"^Tekshirildi: (.+)$",
+"Проверено: $1"
+],
+[
+"^Ariza muddati: (.+)$",
+"Срок подачи: $1"
+],
+[
+"^Qayerga topshiriladi: (.+)$",
+"Куда подавать: $1"
+],
+[
+"^Qo'shimcha to'lov: (.+)$",
+"Дополнительная плата: $1"
 ]
 ]
 }

@@ -1074,7 +1074,9 @@
 "Faqat uni-assist orqali": "Yalnızca uni-assist üzerinden",
 "Ro'yxat manbalari": "Listenin kaynakları",
 "Barcha kurslar": "Tüm kurslar",
-"Kurs harflari nimani bildiradi": "Kurs harfleri ne anlama gelir"
+"Kurs harflari nimani bildiradi": "Kurs harfleri ne anlama gelir",
+"Faqat muddatlari tekshirilganlar": "Yalnızca tarihleri kontrol edilenler",
+"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Tarih kaynakları (üniversitelerin kendi sayfaları)"
 },
 "p": [
 [
@@ -1632,6 +1634,22 @@
 [
 "^Keyin qayerga: (.+)$",
 "Sonra nereye: $1"
+],
+[
+"^Tekshirildi: (.+)$",
+"Kontrol edildi: $1"
+],
+[
+"^Ariza muddati: (.+)$",
+"Başvuru tarihi: $1"
+],
+[
+"^Qayerga topshiriladi: (.+)$",
+"Nereye başvurulur: $1"
+],
+[
+"^Qo'shimcha to'lov: (.+)$",
+"Ek ücret: $1"
 ]
 ]
 }
