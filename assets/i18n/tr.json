@@ -1076,7 +1076,12 @@
 "Barcha kurslar": "Tüm kurslar",
 "Kurs harflari nimani bildiradi": "Kurs harfleri ne anlama gelir",
 "Faqat muddatlari tekshirilganlar": "Yalnızca tarihleri kontrol edilenler",
-"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Tarih kaynakları (üniversitelerin kendi sayfaları)"
+"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Tarih kaynakları (üniversitelerin kendi sayfaları)",
+"Tekshirilgan ariza muddatlari": "Kontrol edilmiş başvuru tarihleri",
+"Ariza muddati": "Başvuru tarihi",
+"Qayerga topshiriladi": "Nereye başvurulur",
+"Qo'shimcha to'lov": "Ek ücret",
+"Tekshirildi": "Kontrol edildi"
 },
 "p": [
 [
@@ -1650,6 +1655,10 @@
 [
 "^Qo'shimcha to'lov: (.+)$",
 "Ek ücret: $1"
+],
+[
+"^(.+): semestr to'lovi$",
+"$1: dönem katkı payı"
 ]
 ]
 }

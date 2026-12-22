@@ -2856,7 +2856,7 @@
     box.appendChild(count); box.appendChild(list); box.appendChild(more); draw();
     if(D.uniNote) box.appendChild(callout({style:"info", text:D.uniNote}));
     srcList(box, "Ro'yxat manbalari", D.uniSources);
-    srcList(box, "Muddatlar manbalari (universitetlarning o'z sahifalari)", unis.filter(function(u){ return u.src; }).map(function(u){ return {label:(u.short || u.official || u.name), url:u.src}; }));
+    srcList(box, "Muddatlar manbalari (universitetlarning o'z sahifalari)", unis.reduce(function(o, u){ var n = u.short || u.official || u.name; if(u.src) o.push({label:n, url:u.src}); if(u.semsrc) o.push({label:n + ": semestr to'lovi", url:u.semsrc}); return o; }, []));
   }
   function srcList(box, title, list){
     var us = arr(list).filter(function(x){ return safeUrl(x.url); });

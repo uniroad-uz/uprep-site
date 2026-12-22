@@ -1077,7 +1077,12 @@
 "Kurs harflari nimani bildiradi": "Курс әріптері нені білдіреді",
 "Studienkolleg": "Штудиенколлег",
 "Faqat muddatlari tekshirilganlar": "Тек мерзімдері тексерілгендер",
-"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Мерзімдер дереккөздері (университеттердің өз беттері)"
+"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Мерзімдер дереккөздері (университеттердің өз беттері)",
+"Tekshirilgan ariza muddatlari": "Тексерілген өтінім мерзімдері",
+"Ariza muddati": "Өтінім мерзімі",
+"Qayerga topshiriladi": "Қайда тапсырылады",
+"Qo'shimcha to'lov": "Қосымша төлем",
+"Tekshirildi": "Тексерілді"
 },
 "p": [
 [
@@ -1651,6 +1656,10 @@
 [
 "^Qo'shimcha to'lov: (.+)$",
 "Қосымша төлем: $1"
+],
+[
+"^(.+): semestr to'lovi$",
+"$1: семестр жарнасы"
 ]
 ]
 }

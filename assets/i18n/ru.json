@@ -1073,7 +1073,12 @@
 "Kurs harflari nimani bildiradi": "Что означают буквы курсов",
 "Studienkolleg": "Штудиенколлег",
 "Faqat muddatlari tekshirilganlar": "Только с проверенными сроками",
-"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Источники сроков (страницы самих университетов)"
+"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Источники сроков (страницы самих университетов)",
+"Tekshirilgan ariza muddatlari": "Проверенные сроки подачи",
+"Ariza muddati": "Срок подачи",
+"Qayerga topshiriladi": "Куда подавать",
+"Qo'shimcha to'lov": "Дополнительная плата",
+"Tekshirildi": "Проверено"
 },
 "p": [
 [
@@ -1647,6 +1652,10 @@
 [
 "^Qo'shimcha to'lov: (.+)$",
 "Дополнительная плата: $1"
+],
+[
+"^(.+): semestr to'lovi$",
+"$1: семестровый взнос"
 ]
 ]
 }

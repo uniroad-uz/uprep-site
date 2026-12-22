@@ -284,6 +284,13 @@ def country_page(lang, site, file, path, uz_name):
         third = T(lang, "To'lov") if any(u.get("fee") for u in unis) else T(lang, "Kuchli yo'nalishlar")
         b.append(f"<section><h2>{e(T(lang, 'Universitetlar'))} ({len(unis)})</h2><div class=\"tw\"><table><thead><tr><th>{e(T(lang, 'Universitet'))}</th><th>{e(T(lang, 'Turi'))}</th><th>{e(third)}</th><th>{e(T(lang, 'Sayt'))}</th></tr></thead><tbody>{rows}</tbody></table></div>"
                  + (f'<p class="note">{e(D["uniNote"])}</p>' if D.get("uniNote") else "") + "</section>")
+    chk = [u for u in unis if u.get("checked")]
+    if chk:
+        t = f"<section><h2>{e(T(lang, 'Tekshirilgan ariza muddatlari'))} ({len(chk)})</h2>"
+        for u in chk:
+            src = " ".join(f'<a href="{e(safe(x))}" rel="noopener">{e(re.sub(r"^https://(www[.])?", "", safe(x)).split("/")[0])}</a>' for x in [u.get("src"), u.get("semsrc")] if safe(x))
+            t += f"<h3>{e(u.get('short') or u.get('official'))}</h3>" + facts([(T(lang, "Ariza muddati"), u.get("deadline")), (T(lang, "Qayerga topshiriladi"), u.get("apply")), (T(lang, "Qo'shimcha to'lov"), u.get("semfee")), (T(lang, "Tekshirildi"), u.get("checked"))]) + (f"<p><small>{e(T(lang, 'Manba'))}: {src}</small></p>" if src else "")
+        b.append(t + "</section>")
     ks = D.get("kollegs") or []
     if ks:
         rows = "".join(f"<tr><td><b>{e(k.get('official'))}</b><br><small>{e(k.get('city'))}, {e(k.get('land'))}</small></td><td>{e(k.get('courses'))}</td><td>{e(k.get('carrier'))}</td><td>{('<a href=\"' + e(safe(k.get('web'))) + '\" rel=\"noopener\">' + e(re.sub(r'^https://(www\.)?', '', safe(k.get('web'))).split('/')[0]) + '</a>') if safe(k.get('web')) else ''}</td></tr>" for k in ks)

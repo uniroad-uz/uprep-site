@@ -1070,7 +1070,12 @@
 "Barcha kurslar": "All courses",
 "Kurs harflari nimani bildiradi": "What the course letters mean",
 "Faqat muddatlari tekshirilganlar": "Only with checked deadlines",
-"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Deadline sources (the universities' own pages)"
+"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Deadline sources (the universities' own pages)",
+"Tekshirilgan ariza muddatlari": "Checked application deadlines",
+"Ariza muddati": "Application deadline",
+"Qayerga topshiriladi": "Where to apply",
+"Qo'shimcha to'lov": "Additional fee",
+"Tekshirildi": "Checked"
 },
 "p": [
 [
@@ -1644,6 +1649,10 @@
 [
 "^Qo'shimcha to'lov: (.+)$",
 "Additional fee: $1"
+],
+[
+"^(.+): semestr to'lovi$",
+"$1: semester fee"
 ]
 ]
 }

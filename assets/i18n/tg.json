@@ -1077,7 +1077,12 @@
 "Kurs harflari nimani bildiradi": "Ҳарфҳои курс чӣ маъно доранд",
 "Studienkolleg": "Штудиенколлег",
 "Faqat muddatlari tekshirilganlar": "Танҳо бо мӯҳлатҳои санҷидашуда",
-"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Манбаъҳои мӯҳлатҳо (саҳифаҳои худи донишгоҳҳо)"
+"Muddatlar manbalari (universitetlarning o'z sahifalari)": "Манбаъҳои мӯҳлатҳо (саҳифаҳои худи донишгоҳҳо)",
+"Tekshirilgan ariza muddatlari": "Мӯҳлатҳои санҷидашудаи дархост",
+"Ariza muddati": "Мӯҳлати дархост",
+"Qayerga topshiriladi": "Ба куҷо супорида мешавад",
+"Qo'shimcha to'lov": "Пардохти иловагӣ",
+"Tekshirildi": "Санҷида шуд"
 },
 "p": [
 [
@@ -1651,6 +1656,10 @@
 [
 "^Qo'shimcha to'lov: (.+)$",
 "Пардохти иловагӣ: $1"
+],
+[
+"^(.+): semestr to'lovi$",
+"$1: ҳаққи семестр"
 ]
 ]
 }

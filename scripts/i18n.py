@@ -25,7 +25,7 @@ except FileNotFoundError:
 SKIP_KEYS = {"id", "url", "href", "link", "src", "image", "img", "icon", "photo", "logo", "heroImage", "heroCreditUrl",
              "type", "level", "access", "lang", "area", "status", "kind", "lvl", "city", "cities", "uni", "unis_ids",
              "telegram", "email", "phone", "code", "color", "help", "short", "slug", "map", "lat", "lng", "file", "pdf", "video",
-             "recording", "isee", "ispe", "updated", "official", "ua", "courses", "checked",
+             "recording", "isee", "ispe", "updated", "official", "ua", "courses", "checked", "semsrc",
              "style", "route", "reason", "edu", "money", "visa", "eng", "gpa", "mode", "result", "f", "k", "cur", "test", "app", "value", "key", "stage", "langs"}
 SKIP_FILES = {"_tm"}
 
