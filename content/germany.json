@@ -528,7 +528,9 @@
       "deadline": "Bakalavrga faqat qishki semestrdan kiriladi: ariza 15-iyulgacha. Yevropa Ittifoqidan tashqaridagilar uchun cheklovsiz dasturlarda ham shu muddat.",
       "apply": "Universitetning xalqaro talabalar bo'limi (International Students Office) onlayn portali orqali. Cheklangan (NC) dasturlar uchun hochschulstart.de da ham ro'yxatdan o'tiladi.",
       "src": "https://www.intl.kit.edu/istudies/3167.php",
-      "checked": "22.12.2026"
+      "checked": "22.12.2026",
+      "semfee": "Semestr to'lovi: ma'muriy to'lov 80 € + Studierendenwerk 92 € + talabalar ittifoqi 12 € (jami 184 €; 2027 yozgi semestridan Studierendenwerk 99,35 €). YeI dan tashqaridagilar uchun bunga qo'shimcha 1 500 € kontrakt.",
+      "semsrc": "https://www.sle.kit.edu/english/imstudium/703.php"
     },
     {
       "id": "uni-konstanz",
@@ -1174,7 +1176,14 @@
       "web": "https://www.mhh.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Medizinische Hochschule Hannover"
+      "official": "Medizinische Hochschule Hannover",
+      "deadline": "Chet el attestati bilan Humanmedizin va Zahnmedizin 1-kursi: faqat qishki semestrga, ariza 01.04–31.05. Natija odatda avgust oxirida. (MHH sahifalarining birida 15.07 ham yozilgan — u Studienkolleg yo'liga tegishli ko'rinadi.) Studienkolleg (M-Kurs): qishki uchun 01.04–15.07.",
+      "apply": "YeI dan tashqaridagilar uni-assist orqali; nemis tili B2 yoki yuqori sertifikati ariza bilan birga.",
+      "src": [
+        "https://www.mhh.de/en/registrars-office/prospective-students/application-via-uni-assist",
+        "https://www.mhh.de/en/registrars-office/dates-deadlines"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hannover",
@@ -1314,7 +1323,15 @@
       "carrier": "Davlat",
       "web": "https://www.ruhr-uni-bochum.de/de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Ruhr-Universität Bochum"
+      "official": "Ruhr-Universität Bochum",
+      "deadline": "YeI dan tashqaridagilar uchun onlayn ariza: qishki semestr 01.06–15.07, yozgi semestr 01.12–15.01. Yozgi semestr 2027 birinchi kursi: 15.01.2027 gacha. Hujjatlar muddatgacha yuklanishi kerak, keyin yuklab bo'lmaydi.",
+      "apply": "RUB'ning o'z onlayn portali orqali (YeI dan tashqaridagilar uchun alohida tartib).",
+      "src": [
+        "https://studium.ruhr-uni-bochum.de/en/application-non-eu-citizens",
+        "https://international.ruhr-uni-bochum.de/en/step-4-online-application",
+        "https://studium.ruhr-uni-bochum.de/en/semester-deadlines"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "bonn",
@@ -1330,7 +1347,9 @@
       "deadline": "Hujjatlar qishki semestr uchun iyun boshidan 15-iyulgacha, yozgi semestr uchun dekabr boshidan 15-yanvargacha yuklanadi.",
       "apply": "Universitetning BASIS portali orqali. Portal 21.12.2026 dan 4.01.2027 gacha ishlamaydi.",
       "src": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/special-application-matters/applicants-from-non-eu-eec-countries",
-      "checked": "22.12.2026"
+      "checked": "22.12.2026",
+      "semfee": "Semestr to'lovi: 2026/27 qishki semestri 363,07 €, 2027 yozgi semestri 380,81 € (ichida Deutschlandsemesterticket 226,80 €).",
+      "semsrc": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/costs"
     },
     {
       "id": "tu-dortmund",
@@ -1705,7 +1724,14 @@
       "carrier": "Davlat",
       "web": "https://www.uni-flensburg.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Europa-Universität Flensburg"
+      "official": "Europa-Universität Flensburg",
+      "deadline": "Bakalavr birinchi kursi: 15-maydan 15-iyulgacha. Ingliz tilidagi B.A. European Cultures and Society (cheklanmagan): YeI dan tashqaridagilar uchun kuzgi semestrga 15-avgustgacha. Chet el attestatini tekshirish bir necha oy olishi mumkin — erta topshiring.",
+      "apply": "EUF Studiport onlayn portali orqali.",
+      "src": [
+        "https://www.uni-flensburg.de/en/academics/student-services/admission-and-enrollment/application-process/apply-bachelor/ba-european-cultures-and-society",
+        "https://www.uni-flensburg.de/en/academics/student-services/admission-and-enrollment/application-process/apply-bachelor/ba-international-management-bwl"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "kiel",
@@ -1810,7 +1836,11 @@
       "web": "https://www.hs-aalen.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Aalen - Technik, Wirtschaft und Gesundheit"
+      "official": "Hochschule Aalen - Technik, Wirtschaft und Gesundheit",
+      "deadline": "Nemis tilidagi NC bakalavr (Physician Assistant, Wirtschaftspsychologie, Wirtschaftsrecht): yozgi 15.01, qishki 15.07. NC'siz nemischa bakalavr: darslar boshlangandan keyingi birinchi juma kunigacha. Ingliz tilidagi bakalavr: faqat yozgi semestrga, 30-noyabrgacha. Magistratura: 15.12 / 15.06 (ayrim dasturlarda uzaytirilgan).",
+      "apply": "NC dasturlar hochschulstart.de orqali, qolganlari universitet portali orqali to'g'ridan-to'g'ri yozilish bilan.",
+      "src": "https://www.hs-aalen.de/bewerbung-studium/bewerbungsprozess/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hochschule-biberach",
@@ -1820,7 +1850,11 @@
       "carrier": "Davlat",
       "web": "https://www.hochschule-biberach.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Hochschule Biberach"
+      "official": "Hochschule Biberach",
+      "deadline": "Bakalavr: yozgi semestr 15-yanvar, qishki 15-iyul (ariza qishki uchun may boshidan, yozgi uchun noyabr boshidan). Industrielle Biotechnologie faqat qishki semestrda.",
+      "apply": "hochschulstart.de orqali (ustuvorlikni o'sha yerda belgilaysiz). Chet el attestati avval Studienkolleg Konstanz'da tan olinishi kerak.",
+      "src": "https://www.hochschule-biberach.de/studium/bewerbung-zulassung",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-esslingen",
@@ -1847,7 +1881,11 @@
       "carrier": "Cherkov",
       "web": "https://www.kh-freiburg.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Katholische Hochschule Freiburg"
+      "official": "Katholische Hochschule Freiburg",
+      "deadline": "Bakalavr faqat qishki semestrdan: 2027/28 uchun ariza 15.03.2027 dan; Soziale Arbeit 15.07.2027 gacha, boshqa bakalavr dasturlari 31.07.2027 gacha. Magistratura (yozgi semestr 2027): 01.09.2026–15.02.2027.",
+      "apply": "Universitetning onlayn ariza portali orqali.",
+      "src": "https://www.kh-freiburg.de/de/studium/bewerbung/bewerbungsfristen",
+      "checked": "22.12.2026"
     },
     {
       "id": "eh-freiburg",
@@ -1857,7 +1895,11 @@
       "carrier": "Cherkov",
       "web": "https://www.eh-freiburg.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Evangelische Hochschule Freiburg"
+      "official": "Evangelische Hochschule Freiburg",
+      "deadline": "Yozgi semestr 2027: Master Soziale Arbeit va Master Bildung und Erziehung im Kindesalter 28.01.2027 gacha, Master Religionspädagogik 15.01.2027 gacha. Bakalavr muddati bu sahifada ko'rsatilmagan.",
+      "apply": "Har bir dastur sahifasidagi onlayn ariza havolasi orqali.",
+      "src": "https://www.eh-freiburg.de/bewerbung/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-furtwangen",
@@ -1883,7 +1925,14 @@
       "carrier": "Xususiy",
       "web": "https://www.hochschule-heidelberg.de/?utm_source=WKZ-HD5003AA04",
       "fee": "Xususiy oliygoh: kontrakt dasturga qarab, saytdan tekshiring",
-      "official": "Hochschule Heidelberg der SRH Hochschulen"
+      "official": "Hochschule Heidelberg der SRH Hochschulen",
+      "deadline": "Ko'p dasturlarda ariza muddati yo'q (masalan Wirtschaftsrecht, Soziale Arbeit — o'qish 1-oktabrda). Ingliz tilidagi International Business Administration: ariza istalgan vaqtda, o'qish 1-aprel yoki 1-oktabrda. Ba'zi dasturlarda tanlov suhbati bor.",
+      "apply": "SRH onlayn portali orqali; nemis tilidagi dasturlarga yetarli nemis tili (ba'zilarida C1) kerak.",
+      "src": [
+        "https://www.hochschule-heidelberg.de/de/studium/bachelorstudium/bachelorwirtschaftsrecht/wirtschaftsrechtinternationalbusinesstransactions/",
+        "https://www.srh-university.de/en/bachelor/international-business-administration/b/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-heilbronn",
@@ -1942,7 +1991,15 @@
       "carrier": "Cherkov",
       "web": "https://www.eh-ludwigsburg.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Evangelische Hochschule Ludwigsburg"
+      "official": "Evangelische Hochschule Ludwigsburg",
+      "deadline": "B.A. Soziale Arbeit, qishki semestr: 1-may–15-iyul (to'liq ariza oxirgi kungacha yetib kelishi shart). Umumiy FAQ'da odatda 1-may–30-iyun deb yozilgan — dastur sahifasidagi sanaga qarang. Chet el attestatini arizadan oldin Studienkolleg Konstanz tan olishi kerak; rasmiy tan olish hujjatini qishki semestrda 15.11 gacha, yozgi semestrda 30.04 gacha keltirish mumkin.",
+      "apply": "Faqat onlayn ariza portali orqali; chet el attestati bilan Germaniyada topshirilgan C1 nemis tili imtihoni (masalan TestDaF har bo'limda 4,0) kerak.",
+      "src": [
+        "https://www.eh-ludwigsburg.de/studium/bewerbung/faq-zur-bewerbung/",
+        "https://www.eh-ludwigsburg.de/studium/studienbewerbung/zugang-mit-auslaendischem-zeugnis",
+        "https://www.eh-ludwigsburg.de/studium/studienangebot/bachelorstudiengaenge/soziale-arbeit-ba-ludwigsburg"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-mannheim",
@@ -1968,7 +2025,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfwu.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Hochschule für Wirtschaft und Umwelt Nürtingen-Geislingen"
+      "official": "Hochschule für Wirtschaft und Umwelt Nürtingen-Geislingen",
+      "deadline": "Yozgi semestr 2027: barcha bakalavr dasturlari 15-yanvar. Magistratura: ko'pi 15-yanvar, Agribusiness 1-fevral, Stadt Landschaft Transformation 28-fevral, International Management MBA 15-noyabr.",
+      "apply": "Universitetning onlayn portali orqali (Nürtingen yoki Geislingen kampusi).",
+      "src": "https://www.hfwu.de/studium/bewerbung/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-offenburg",
@@ -1995,7 +2056,11 @@
       "carrier": "Davlat",
       "web": "https://www.hs-pforzheim.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Hochschule Pforzheim"
+      "official": "Hochschule Pforzheim",
+      "deadline": "Bakalavr, qishki semestr: Dizayn fakulteti 30-aprel; Texnika (cheklangan) 15-iyul; Texnika (cheklanmagan) 30-sentabr; Iqtisodiyot va huquq 15-iyul. Yozgi semestr: 30-oktabr / 15-yanvar / 15-mart / 15-yanvar.",
+      "apply": "Universitetning onlayn portali orqali.",
+      "src": "https://www.hs-pforzheim.de/studium/jetzt_bewerben/bewerbung_bachelor",
+      "checked": "22.12.2026"
     },
     {
       "id": "reutlingen-university",
@@ -2005,7 +2070,11 @@
       "carrier": "Davlat",
       "web": "https://www.reutlingen-university.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Hochschule Reutlingen"
+      "official": "Hochschule Reutlingen",
+      "deadline": "Cheklangan va cheklanmagan bakalavr: yozgi semestr 15-yanvar, qishki 15-iyul (23:59 gacha). Cheklanmagan dasturlarga keyin ham 28-fevral / 31-avgustgacha to'g'ridan-to'g'ri yozilish mumkin. Ayrim dasturlarda boshqa muddat.",
+      "apply": "Universitetning onlayn ariza portali orqali; hujjatlar muddatgacha to'liq bo'lishi kerak.",
+      "src": "https://www.reutlingen-university.de/studium/bewerbung",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-rottenburg",
@@ -2015,7 +2084,11 @@
       "carrier": "Davlat",
       "web": "https://www.hs-rottenburg.net",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Hochschule für Forstwirtschaft Rottenburg"
+      "official": "Hochschule für Forstwirtschaft Rottenburg",
+      "deadline": "Qishki semestr: barcha bakalavr dasturlari maydan 15-iyulgacha (qat'iy muddat). Yozgi semestrda faqat ayrim dasturlar ochiq.",
+      "apply": "Hochschule Rottenburg onlayn ariza portali orqali.",
+      "src": "https://www.hs-rottenburg.net/informationen-fuer/studieninteressierte/bewerbung-bachelorstudiengaenge/onlinebewerbung/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfg-gmuend",
@@ -2025,7 +2098,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfg-gmuend.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Hochschule für Gestaltung Schwäbisch Gmünd"
+      "official": "Hochschule für Gestaltung Schwäbisch Gmünd",
+      "deadline": "Barcha dasturlarga yiliga ikki marta qabul: qishki semestr uchun 15-maygacha, yozgi semestr uchun 18-noyabrgacha (qat'iy muddat). Yozgi semestr 2027 muddati (18.11.2026) o'tib ketgan.",
+      "apply": "Ariza anketasi va onlayn shakl orqali, hujjatlar e-pochtada; keyin oliygoh nomzodni shaxsan ko'rish uchun suhbat yoki tanlovga chaqiradi.",
+      "src": "https://www.hfg-gmuend.de/bewerben/bewerbung-ba",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-albsig",
@@ -2035,7 +2112,14 @@
       "carrier": "Davlat",
       "web": "https://www.hs-albsig.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Hochschule Albstadt-Sigmaringen"
+      "official": "Hochschule Albstadt-Sigmaringen",
+      "deadline": "Bakalavr: qishki semestr 15-iyulgacha, yozgi semestr 15-yanvargacha. Yozgi semestr 2027 uchun ariza 02.11.2026 dan ochiq.",
+      "apply": "Universitetning onlayn ariza portali orqali.",
+      "src": [
+        "https://www.hs-albsig.de/studieninfos/bewerbung/bewerbung-sommersemester-2027/",
+        "https://www.hs-albsig.de/studienangebot/bachelorstudiengaenge/textil-und-bekleidungstechnologie/faq-bewerbung/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hft-stuttgart",
@@ -2045,7 +2129,11 @@
       "carrier": "Davlat",
       "web": "https://www.hft-stuttgart.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Hochschule für Technik Stuttgart"
+      "official": "Hochschule für Technik Stuttgart",
+      "deadline": "Yozgi semestr 2027: bakalavr va nemis tilidagi magistratura uchun ariza 04.11–15.01. Ayrim magistratura dasturlarida boshqa muddat.",
+      "apply": "Universitetning onlayn ariza portali orqali (5 bosqich sahifada tushuntirilgan).",
+      "src": "https://www.hft-stuttgart.de/studium/bewerbung",
+      "checked": "22.12.2026"
     },
     {
       "id": "hdm-stuttgart",
@@ -2104,7 +2192,11 @@
       "web": "https://www.oth-aw.de",
       "fee": "Xorijliklar uchun xizmat to'lovi: semestriga 500 € va semestr to'lovi",
       "ua": true,
-      "official": "Ostbayerische Technische Hochschule Amberg-Weiden"
+      "official": "Ostbayerische Technische Hochschule Amberg-Weiden",
+      "deadline": "Qishki semestr: 01.05–15.07 barcha dasturlar (ayrim magistratura 15.06 gacha). Yozgi semestr: 15.11–15.01. Physician Assistance (Weiden) faqat qishki, hochschulstart orqali 01.05–15.07.",
+      "apply": "OTH Amberg-Weiden onlayn portali orqali; Physician Assistance uchun hochschulstart.de (DoSV).",
+      "src": "https://www.oth-aw.de/studium/vor-dem-studium/bewerben-immatrikulieren/bewerben/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-ansbach",
@@ -2115,7 +2207,11 @@
       "web": "https://www.hs-ansbach.de",
       "fee": "Xorijliklar uchun kontrakt: semestriga 1 000 € (2026 yil yozgi semestridan)",
       "ua": true,
-      "official": "Hochschule Ansbach"
+      "official": "Hochschule Ansbach",
+      "deadline": "Cheklanmagan dasturlar: qishki 02.05–15.09, yozgi 01.12–01.03. Cheklangan (NC) dasturlar: qishki 02.05–15.07, yozgi 01.12–15.01. Ayrim dasturlarda boshqa muddat portalda.",
+      "apply": "Universitetning onlayn ariza portali orqali; ariza muddatning oxirgi kunigacha yetib kelishi kerak.",
+      "src": "https://www.hs-ansbach.de/infos/fuer-studieninteressierte/bewerbung-bachelor-und-masterstudiengaenge",
+      "checked": "22.12.2026"
     },
     {
       "id": "th-ab",
@@ -2126,7 +2222,11 @@
       "web": "https://www.th-ab.de",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
       "ua": true,
-      "official": "Technische Hochschule Aschaffenburg"
+      "official": "Technische Hochschule Aschaffenburg",
+      "deadline": "Birinchi kursga faqat qishki semestrdan: barcha kunduzgi bakalavr dasturlari 02.05–15.07, Software Design International 02.05–30.06, Hebammenkunde 15.11–15.06. Yozgi semestrda faqat yuqori kurslarga.",
+      "apply": "TH Aschaffenburg onlayn portali orqali.",
+      "src": "https://www.th-ab.de/studium/bewerben/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-augsburg",
@@ -2154,7 +2254,14 @@
       "web": "https://www.hs-coburg.de",
       "fee": "Xorijliklar uchun kontrakt: semestriga 1 500 €",
       "ua": true,
-      "official": "Hochschule Coburg"
+      "official": "Hochschule Coburg",
+      "deadline": "Dastur sahifalarida (masalan Automobiltechnologie – Wirtschaftsingenieurwesen): qishki semestr 02.05–30.09, yozgi semestr 15.11–14.03. Immatrikulyatsiya nizomida cheklanmagan dasturlar uchun 15.07 / 15.01, kirish imtihonli dasturlar uchun 15.06 yozilgan — erta sanaga moslashing.",
+      "apply": "Chet el attestati uni-assist'da Coburg uchun baholanadi (VPD, 4–6 hafta, 1 yil amal qiladi); ariza Coburg portaliga muddat ichida parallel beriladi.",
+      "src": [
+        "https://www.hs-coburg.de/studieren/bachelor/technik-informatik-und-naturwissenschaften/automobiltechnologie-wirtschaftsingenieurwesen/",
+        "https://www.hs-coburg.de/studieren/anmelden-und-einschreiben/internationale-bewerberinnen/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "th-deg",
@@ -2181,7 +2288,11 @@
       "web": "https://www.hswt.de",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
       "ua": true,
-      "official": "Hochschule Weihenstephan-Triesdorf"
+      "official": "Hochschule Weihenstephan-Triesdorf",
+      "deadline": "Bakalavr birinchi kursiga faqat qishki semestrdan qabul qilinadi (qishki muddat bu sahifada hali ko'rsatilmagan). Yozgi semestr 2027 magistratura: 25.11.2026–15.01.2027 (Agrarmanagement 05.02.2027 gacha).",
+      "apply": "HSWT onlayn ariza portali orqali.",
+      "src": "https://www.hswt.de/studium/vor-dem-studium/bewerbung",
+      "checked": "22.12.2026"
     },
     {
       "id": "hof-university",
@@ -2226,7 +2337,11 @@
       "web": "https://www.hs-kempten.de",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
       "ua": true,
-      "official": "Hochschule Kempten"
+      "official": "Hochschule Kempten",
+      "deadline": "Yozgi semestr 2027: bakalavr 15.11.2026–28.02.2027, magistratura 15.11.2026–15.01.2027. Wirtschaftsingenieurwesen Maschinenbau birinchi marta yozgi semestrda ham boshlanadi.",
+      "apply": "Universitetning onlayn ariza portali orqali.",
+      "src": "https://www.hs-kempten.de/studium/bewerbung",
+      "checked": "22.12.2026"
     },
     {
       "id": "haw-landshut",
@@ -2269,7 +2384,11 @@
       "web": "https://www.ksh-muenchen.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
       "ua": true,
-      "official": "Katholische Stiftungshochschule München"
+      "official": "Katholische Stiftungshochschule München",
+      "deadline": "Bakalavr faqat qishki semestrdan (1-oktabr): ariza 01.05–15.07. Soziale Arbeit dual, Hebammenkunde va chet el attestatlilar uchun Kindheitspädagogik (BEFAS): 01.05–15.06. Ayrim dasturlarda muddat 15.09 gacha uzaytirilishi mumkin.",
+      "apply": "Oliygohning onlayn ariza portali orqali; amaldagi muddat dastur sahifasida.",
+      "src": "https://www.ksh-muenchen.de/studierendensekretariat",
+      "checked": "22.12.2026"
     },
     {
       "id": "hnu",
@@ -2280,7 +2399,14 @@
       "web": "https://www.hnu.de",
       "fee": "Xorijliklar uchun xizmat to'lovi: semestriga 50 €",
       "ua": true,
-      "official": "Hochschule Neu-Ulm"
+      "official": "Hochschule Neu-Ulm",
+      "deadline": "Kunduzgi bakalavr (masalan Betriebswirtschaft, Wirtschaftsingenieurwesen): qishki semestr 02.05–15.07 (2026 da 31.08 gacha uzaytirilgan), yozgi semestr 15.11–15.01.",
+      "apply": "HNU onlayn ariza portali orqali.",
+      "src": [
+        "https://www.hnu.de/studium/studiengaenge/bachelorstudiengaenge/wirtschaftsingenieurwesen-beng",
+        "https://www.hnu.de/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "th-nuernberg",
@@ -2305,7 +2431,15 @@
       "web": "https://www.evhn.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
       "ua": true,
-      "official": "Evangelische Hochschule Nürnberg"
+      "official": "Evangelische Hochschule Nürnberg",
+      "deadline": "Bakalavr Soziale Arbeit (qishki semestr, 1-oktabrdan): dastur sahifasida 1-may–31-iyul, qabul nizomida (11.06.2026) 1-may–15-iyul; 2026 da 15.08 gacha uzaytirilgan. Ziddiyat bor — 15-iyulga moslashing. Master ANP (ishlab turib o'qish, OTH Regensburg bilan): 15.11.2026–15.01.2027, boshlanishi mart 2027.",
+      "apply": "Faqat onlayn; o'qish boshlanishigacha ijtimoiy muassasada kamida 6 haftalik amaliyot isboti kerak.",
+      "src": [
+        "https://www.evhn.de/studieninteressierte/bachelorstudiengaenge/soziale-arbeit",
+        "https://evhn.de/content/rechtsgrundlagen/zulassungrecht/bachelor/EVHN-Zulassungsordnung-BA-SA.pdf",
+        "https://www.evhn.de/de/home"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "oth-regensburg",
@@ -2367,7 +2501,11 @@
       "carrier": "Davlat",
       "web": "https://www.ash-berlin.eu",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Alice Salomon Hochschule Berlin"
+      "official": "Alice Salomon Hochschule Berlin",
+      "deadline": "Bakalavr Soziale Arbeit: qishki semestr 01.06–15.07, yozgi semestr 01.12–15.01 (qat'iy muddatlar).",
+      "apply": "Ikki bosqich: avval hochschulstart.de da ro'yxatdan o'tish (BID va BAN), keyin ASH onlayn portali orqali ariza.",
+      "src": "https://www.ash-berlin.eu/en/study/study-programmes/bachelor-social-work/admission/",
+      "checked": "22.12.2026"
     },
     {
       "id": "eh-berlin",
@@ -2378,7 +2516,14 @@
       "web": "https://www.eh-berlin.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
       "ua": true,
-      "official": "Evangelische Hochschule Berlin"
+      "official": "Evangelische Hochschule Berlin",
+      "deadline": "Bakalavr Soziale Arbeit, qishki semestr: 15-iyulgacha (portal odatda iyun boshida ochiladi); muddat qat'iy. Chet el attestati bilan ham 15-iyul (xalqaro sahifa jadvali).",
+      "apply": "EHB onlayn ariza portali orqali (chet el attestati bilan ham faqat onlayn).",
+      "src": [
+        "https://www.eh-berlin.de/internationales/incomings-und-international-degree-seeking-students/international-degree-seeking-students",
+        "https://www.eh-berlin.de/studium/bachelor/soziale-arbeit"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "htw-berlin",
@@ -2420,7 +2565,11 @@
       "carrier": "Cherkov",
       "web": "https://www.khsb-berlin.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Katholische Hochschule für Sozialwesen Berlin"
+      "official": "Katholische Hochschule für Sozialwesen Berlin",
+      "deadline": "Uchta bakalavr dasturi (Soziale Arbeit berufsbegleitend, Religionspädagogik, Gestaltungstherapie und klinische Kunsttherapie): 15.01.2027 gacha.",
+      "apply": "Oliygohning onlayn ariza portali orqali.",
+      "src": "https://www.khsb-berlin.de/",
+      "checked": "22.12.2026"
     },
     {
       "id": "bht-berlin",
@@ -2463,7 +2612,11 @@
       "web": "https://www.hnee.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule für nachhaltige Entwicklung Eberswalde"
+      "official": "Hochschule für nachhaltige Entwicklung Eberswalde",
+      "deadline": "Qishki semestr: xalqaro arizalar uni-assist orqali bakalavr uchun 1-apreldan, magistratura uchun 1-martdan ochiladi. Yozgi semestr: 1-dekabrdan. Yopilish sanasi dasturga qarab — dastur sahifasida.",
+      "apply": "Chet el attestati bilan uni-assist orqali; nemis attestati bilan HNEE portali orqali.",
+      "src": "https://www.hnee.de/studium/vor-dem-studium/bewerbung-zulassung",
+      "checked": "22.12.2026"
     },
     {
       "id": "fh-potsdam",
@@ -2554,7 +2707,11 @@
       "carrier": "Cherkov",
       "web": "https://www.ev-hochschule-hh.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Evangelische Hochschule für Soziale Arbeit & Diakonie"
+      "official": "Evangelische Hochschule für Soziale Arbeit & Diakonie",
+      "deadline": "Kunduzgi bakalavr va magistratura faqat qishki semestrdan. Bakalavr Soziale Arbeit: har yili 15-martdan 15-aprelgacha. Master Soziale Arbeit: 1–31-may. Dual dasturlarda boshqa tartib.",
+      "apply": "Oliygohning onlayn ariza tizimi orqali.",
+      "src": "https://ev-hochschule-hh.de/",
+      "checked": "22.12.2026"
     },
     {
       "id": "h-da",
@@ -2564,7 +2721,11 @@
       "carrier": "Cherkov",
       "web": "https://www.eh-hessen.de/",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Evangelische Hochschule Hessen"
+      "official": "Evangelische Hochschule Hessen",
+      "deadline": "Chet el attestati bilan bakalavrga ariza: 15-iyulgacha. Muddat uzaytirilsa ham chet el attestatlilar uchun 15.07 qoladi, hujjatlarni keyin yuborish muddati ham shu.",
+      "apply": "Oliygohning onlayn ariza portali orqali.",
+      "src": "https://www.eh-hessen.de/hochschule/einrichtungen/bewerbungsamt/bewerbung-mit-internationalen-zeugnissen/",
+      "checked": "22.12.2026"
     },
     {
       "id": "h-da-2",
@@ -2622,7 +2783,11 @@
       "web": "https://www.thm.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Technische Hochschule Mittelhessen"
+      "official": "Technische Hochschule Mittelhessen",
+      "deadline": "Cheklangan (NC) dasturlar: yozgi semestr 01.12–15.01, qishki 01.06–15.07 (qat'iy). Cheklanmagan dasturlar: yozgi 01.12–20.03, qishki 01.06–20.09 oralig'ida onlayn yoziladi.",
+      "apply": "THM onlayn portali orqali (NC dasturlarga ariza, cheklanmaganlarga to'g'ridan-to'g'ri yozilish).",
+      "src": "https://www.thm.de/site/studium/sie-wollen-studieren/bewerbung-und-immatrikulation.html",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-rm",
@@ -2650,7 +2815,11 @@
       "web": "https://www.hs-nb.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Neubrandenburg"
+      "official": "Hochschule Neubrandenburg",
+      "deadline": "Chet el attestati bilan: qishki semestr uchun 30.06, yozgi semestr uchun 31.12 (inglizcha sahifa, 2024 yil sanalari bilan); muddatdan kamida 8 hafta oldin topshirish tavsiya etiladi. Nemis attestati bilan ba'zi dasturlarda 30-sentabrgacha.",
+      "apply": "Chet el attestati bilan uni-assist orqali.",
+      "src": "https://www.hs-nb.de/en/academics/academics-and-advising/international-office/fachstudierende-degree-students/application/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hochschule-stralsund",
@@ -2661,7 +2830,11 @@
       "web": "https://www.hochschule-stralsund.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Stralsund"
+      "official": "Hochschule Stralsund",
+      "deadline": "Yozgi semestr 2027 (ariza 01.11 dan): Angewandte Data Science und KI 15.01.2027 gacha, qolgan dasturlar 28.02.2027 gacha. Barcha dasturlar cheklanmagan: shartlarga mos kelsangiz joy kafolatlangan.",
+      "apply": "Universitetning onlayn ariza portali orqali.",
+      "src": "https://www.hochschule-stralsund.de/studium-und-lehre/bewerbung/online-bewerbung/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-wismar",
@@ -2706,7 +2879,11 @@
       "web": "https://www.hs-emden-leer.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Emden/Leer"
+      "official": "Hochschule Emden/Leer",
+      "deadline": "Cheklangan dasturlar: qishki 15.07, yozgi 15.01. Cheklanmagan dasturlar: qishki 30.09, yozgi 15.03. Magistratura muddati har dastur nizomida.",
+      "apply": "Universitetning onlayn ariza portali orqali.",
+      "src": "https://www.hs-emden-leer.de/studieninteressierte/bewerbung/das-einschreibeverfahren",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-hannover",
@@ -2734,7 +2911,11 @@
       "carrier": "Davlat",
       "web": "https://www.hawk.de/de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "HAWK Hochschule Hildesheim/Holzminden/Göttingen"
+      "official": "HAWK Hochschule Hildesheim/Holzminden/Göttingen",
+      "deadline": "Yozgi semestr 2027 (ariza 01.12.2026 dan): Gestaltung, Kindheitspädagogik, Soziale Arbeit bakalavri 15.01.2027 gacha; Baumanagement, Ergotherapie/Logopädie/Physiotherapie, Wirtschaftsingenieurwesen va boshqalar 15.02.2027 gacha.",
+      "apply": "HAWK onlayn ariza portali orqali.",
+      "src": "https://www.hawk.de/de/studium/bewerbung/bewerbungsfristen",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-osnabrueck",
@@ -2780,7 +2961,11 @@
       "web": "https://www.fh-aachen.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "FH Aachen"
+      "official": "FH Aachen",
+      "deadline": "Chet el attestati bilan bakalavr: qishki semestr 15-iyul, yozgi semestr 15-yanvar (qat'iy). Hujjatlar muddat tugaguncha My assist portaliga to'liq yuklangan bo'lishi kerak. Nemis tili sertifikati: yozgi uchun 31-mart, qishki uchun 30-sentabrgacha.",
+      "apply": "Deyarli barcha bakalavr dasturlari uchun uni-assist orqali (FH Aachen Freshman Institute bitiruvchilari to'g'ridan-to'g'ri).",
+      "src": "https://www.fh-aachen.de/studium/bewerben/internationale-bewerberinnen/bewerberinnen-mit-auslaendischen-bildungsnachweisen",
+      "checked": "22.12.2026"
     },
     {
       "id": "hsbi",
@@ -2791,7 +2976,11 @@
       "web": "https://www.hsbi.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Bielefeld"
+      "official": "Hochschule Bielefeld",
+      "deadline": "Birinchi kurs: cheklanmagan bakalavr qishki 01.06–31.08, yozgi 01.12–28/29.02; cheklangan (NC) bakalavr qishki 01.06–15.07, yozgi 01.12–15.01. Ayrim dasturlarda alohida muddat.",
+      "apply": "HSBI ariza portali orqali; har bir ariza mavsumi uchun qayta ro'yxatdan o'tish kerak.",
+      "src": "https://www.hsbi.de/studium/bewerbung/schritt-fuer-schritt-von-der-bewerbung-bis-zur-einschreibung",
+      "checked": "22.12.2026"
     },
     {
       "id": "hochschule-bochum",
@@ -2802,7 +2991,11 @@
       "web": "https://www.hochschule-bochum.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Bochum"
+      "official": "Hochschule Bochum",
+      "deadline": "Yozgi semestr 2027: cheklanmagan bakalavrga yozilish dekabr boshidan 28.02.2027 gacha; cheklangan bakalavr va magistraturaga ariza dekabr boshidan 15.01.2027 gacha. Portal 23.12–04.01 kunlari yopiq.",
+      "apply": "Chet el attestati bilan xalqaro arizachilar sahifasidagi alohida tartib bo'yicha; Germaniya/YeI attestati bilan Hochschule Bochum portali orqali.",
+      "src": "https://www.hochschule-bochum.de/studium/vor-dem-studium/bewerben-einschreiben/bewerbung-sommersemester-2027/",
+      "checked": "22.12.2026"
     },
     {
       "id": "thga",
@@ -2812,7 +3005,11 @@
       "carrier": "Davlat",
       "web": "https://www.thga.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Technische Hochschule Bochum"
+      "official": "Technische Hochschule Bochum",
+      "deadline": "Qishki semestr 2026/27: 04.05–31.08.2026. Yozgi semestr: odatda dekabrdan fevral oxirigacha. Barcha dasturlar NC'siz.",
+      "apply": "meine.thga.de portali orqali.",
+      "src": "https://www.thga.de/studium/bewerben/bewerbungsverfahren/",
+      "checked": "22.12.2026"
     },
     {
       "id": "evh-bochum",
@@ -2822,7 +3019,14 @@
       "carrier": "Cherkov",
       "web": "https://www.evh-bochum.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Evangelische Hochschule Bochum"
+      "official": "Evangelische Hochschule Bochum",
+      "deadline": "Qishki semestr: 1-may–15-iyul (2026/27 uchun 15.07.2026 da yopilgan); yozgi semestr: 15-noyabr–15-yanvar. Chet el attestati bilan uni-assist muddati alohida (joriy sanasi topilmadi, eski yil: 01.11–15.12) — erta topshiring.",
+      "apply": "eCampus portali orqali; chet el attestati bilan uni-assist orqali. Ko'p bakalavr dasturlari uchun oldindan amaliyot (Vorpraktikum) talab qilinadi.",
+      "src": [
+        "https://ecampus.evh-bochum.de/qisserver/pages/cs/sys/portal/hisinoneStartPage.faces?page=Bewerben",
+        "https://www.evh-bochum.de/bewerber_innen-faq.html"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "h-brs",
@@ -2833,7 +3037,14 @@
       "web": "https://www.h-brs.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Bonn-Rhein-Sieg"
+      "official": "Hochschule Bonn-Rhein-Sieg",
+      "deadline": "Cheklangan bakalavr dasturlari: qishki semestr 15-iyulgacha (2026 da shunday edi); cheklanmagan dasturlarga 1-oktabrgacha yozilish mumkin edi. Masalan Applied Biology va International Business: xalqaro arizachilar uchun 15.05–15.07.",
+      "apply": "Xalqaro attestat yoki Studienkolleg Feststellungsprüfung bilan faqat uni-assist orqali; nemis attestati bilan Apollo portali orqali.",
+      "src": [
+        "https://www.h-brs.de/de/wiwi/studienangebot/bachelor/international-business",
+        "https://www.h-brs.de/de/d5/news/jetzt-fuer-ein-bachelorstudium-der-h-brs-bewerben-2026"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "fh-dortmund",
@@ -2876,7 +3087,14 @@
       "web": "https://www.w-hs.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Westfälische Hochschule Gelsenkirchen, Bocholt, Recklinghausen"
+      "official": "Westfälische Hochschule Gelsenkirchen, Bocholt, Recklinghausen",
+      "deadline": "Yozgi semestr 2027: chet el attestatlilar (Bildungsausländer) uchun 1-kurs bakalavr va magistratura 16.12.2026–28.02.2027 (bakalavrda yulduzcha bilan — hamma dasturda emas). Qolgan arizachilar 13.01–28.02.2027.",
+      "apply": "Xalqaro arizalar uni-assist orqali; semestrda 3 tagacha ariza to'lovini Westfälische Hochschule o'zi qoplaydi.",
+      "src": [
+        "https://www.w-hs.de/fristen/",
+        "https://www.w-hs.de/incomings/bachelor/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hshl",
@@ -2887,7 +3105,11 @@
       "web": "https://www.hshl.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Hamm-Lippstadt"
+      "official": "Hochschule Hamm-Lippstadt",
+      "deadline": "Yozgi semestr 2027 magistraturasi: 08.12.2026–15.01.2027. Ingliz tilidagi Electronic Engineering, Materials Science and Bionics, Sustainable Materials Engineering (qishki 2027/28) uchun alohida muddat. Bakalavr muddati bu sahifada ko'rsatilmagan.",
+      "apply": "HSHL Studienkonto (onlayn hisob) orqali.",
+      "src": "https://www.hshl.de/studieren/studieninteressierte/bewerbung-einschreibung/",
+      "checked": "22.12.2026"
     },
     {
       "id": "fh-swf",
@@ -2898,7 +3120,11 @@
       "web": "https://www.fh-swf.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Fachhochschule Südwestfalen"
+      "official": "Fachhochschule Südwestfalen",
+      "deadline": "YeI dan tashqaridan (chet el attestati bilan) qishki semestr bakalavriga: 01.03–15.07. Yozgi semestr 2027 da faqat bir nechta bakalavr dasturi birinchi kursni qabul qiladi (ariza 1-dekabrdan).",
+      "apply": "Xalqaro attestat bilan ariza tartibi universitet sahifasida; kampuslar: Hagen, Iserlohn, Lüdenscheid, Meschede, Soest.",
+      "src": "https://www.fh-swf.de/de/studieninteressierte/bewerbung/bewerbungsfristen/bewerbungsfristen.php",
+      "checked": "22.12.2026"
     },
     {
       "id": "hochschule-rhein-waal",
@@ -2923,7 +3149,14 @@
       "carrier": "Cherkov",
       "web": "https://www.katho-nrw.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Katholische Hochschule Nordrhein-Westfalen"
+      "official": "Katholische Hochschule Nordrhein-Westfalen",
+      "deadline": "Soziale Arbeit bakalavri: 1-dekabrdan 31-maygacha (keyin 1-iyun–31-iyul oralig'idagi arizalar faqat bo'sh joy qolsa ko'riladi). Angewandte Theologie bakalavri 31-iyulgacha. Sog'liqni saqlash dasturlariga ariza yanvar boshida ochiladi.",
+      "apply": "Onlayn ariza portali orqali; Soziale Arbeit uchun faqat bitta kampusga (Köln, Münster, Paderborn yoki Aachen) ariza berish mumkin.",
+      "src": [
+        "https://katho-nrw.de/studium/studienplatzbewerbung",
+        "https://katho-nrw.de/studium/studienplatzbewerbung/zugangsvoraussetzungen"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "th-koeln",
@@ -2934,7 +3167,11 @@
       "web": "https://www.th-koeln.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Technische Hochschule Köln"
+      "official": "Technische Hochschule Köln",
+      "deadline": "Muddat har bir dasturda alohida. Masalan: Elektrotechnik und Informationstechnik (B.Sc.) — chet el attestati bilan uni-assist orqali mart boshidan 15-iyulgacha (2026 yil sanasi). Ayrim dasturlarda ertaroq: International Business — 15-iyun, Code & Context — uni-assist 31-maygacha va qobiliyat testi.",
+      "apply": "Chet el attestati bilan uni-assist orqali; NC dasturlar uchun avval hochschulstart.de da ro'yxatdan o'tish kerak.",
+      "src": "https://www.th-koeln.de/studium/elektrotechnik-und-informationstechnik-bachelor--bewerbung_126413.php",
+      "checked": "22.12.2026"
     },
     {
       "id": "rh-koeln",
@@ -2945,7 +3182,14 @@
       "web": "https://www.rh-koeln.de",
       "fee": "Xususiy oliygoh: kontrakt dasturga qarab, saytdan tekshiring",
       "ua": true,
-      "official": "Rheinische Hochschule Köln"
+      "official": "Rheinische Hochschule Köln",
+      "deadline": "Bakalavr dasturlarida qat'iy muddat yo'q (qabul nizomida ham shunday): joy bor ekan va darslar boshlanganiga 6 haftadan oshmagan bo'lsa qabul qilinadi. Ko'p dasturlar yozgi va qishki semestrda, ba'zilari faqat qishki semestrda boshlanadi. Joylar cheklangan — erta topshiring.",
+      "apply": "Chet el attestati bilan avval uni-assist (to'lovli), keyin RH bilan o'qish shartnomasi imzolanadi.",
+      "src": [
+        "https://rh-koeln.de/studium/bewerbungs-und-zulassungsverfahren",
+        "https://rh-koeln.de/hubfs/Allgemeine%20Zulassungsordnung%20Bachelor.pdf"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "fh-muenster",
@@ -2955,7 +3199,11 @@
       "carrier": "Davlat",
       "web": "https://www.fh-muenster.de/index.php",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "FH Münster"
+      "official": "FH Münster",
+      "deadline": "Yozgi semestr 2027 bakalavr: cheklangan dasturlar 26.10.2026–15.01.2027, cheklanmaganlar odatda 28.02.2027 gacha. Chet el va nemis attestati uchun muddat asosan bir xil, lekin YeI dan tashqaridagi arizachilar uchun ayrim dasturlarda boshqa muddat bor.",
+      "apply": "Universitetning o'z portali orqali — uni-assist ishlatilmaydi, chet el attestatini universitet o'zi tekshiradi.",
+      "src": "https://www.fh-muenster.de/de/studienbewerbung/index",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-niederrhein",
@@ -3000,7 +3248,11 @@
       "web": "https://www.hochschule-ruhr-west.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Ruhr West"
+      "official": "Hochschule Ruhr West",
+      "deadline": "YeI dan tashqaridagilar (uni-assist orqali): cheklanmagan dasturlar qishki 15.09, yozgi 15.03; cheklangan dasturlar qishki 15.07, yozgi 15.01. Ariza qishki uchun 1-maydan, yozgi uchun 1-dekabrdan. Hozir birorta bakalavr dasturi cheklangan emas.",
+      "apply": "YeI dan tashqaridagilar uni-assist.de orqali.",
+      "src": "https://www.hochschule-ruhr-west.de/studium/vor-dem-studium/bewerbung-und-einschreibung/bewerbung-und-fristen",
+      "checked": "22.12.2026"
     },
     {
       "id": "th-bingen",
@@ -3011,7 +3263,14 @@
       "web": "https://www.th-bingen.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Technische Hochschule Bingen"
+      "official": "Technische Hochschule Bingen",
+      "deadline": "Barcha bakalavr dasturlari cheklanmagan (NC yo'q). Ariza qishki semestr uchun 2-maydan, yozgi semestr uchun noyabr o'rtasidan. Yakuniy sana alohida jadvalda e'lon qilinadi (joriy jadval topilmadi; Medizinische Biotechnologie sahifasida qishki uchun 31-avgust).",
+      "apply": "inCampo onlayn portali orqali, faqat PDF; yetishmagan hujjatlarni 4 hafta ichida yuborish mumkin.",
+      "src": [
+        "https://www.th-bingen.de/einschreibung/fristen-formalitaeten",
+        "https://www.th-bingen.de/studium/vor-dem-studium/bewerbung-und-einschreibung"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-kl",
@@ -3022,7 +3281,11 @@
       "web": "https://www.hs-kl.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Kaiserslautern"
+      "official": "Hochschule Kaiserslautern",
+      "deadline": "Chet el attestati bilan: bakalavr qishki semestr 31-avgust, yozgi 28/29-fevral; magistratura qishki 15-iyul, yozgi 15-yanvar. Maxsus talabli dasturlarda (masalan ijodiy tanlov) muddat ertaroq.",
+      "apply": "Chet el hujjatlari bilan uni-assist orqali.",
+      "src": "https://www.hs-kl.de/studium/bewerbung-einschreibung/bewerbung-aus-dem-ausland",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-koblenz",
@@ -3033,7 +3296,11 @@
       "web": "https://www.hs-koblenz.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Koblenz"
+      "official": "Hochschule Koblenz",
+      "deadline": "Chet el attestati bilan (to'liq ariza uni-assist'ga yetib kelishi kerak): qishki semestr — cheklangan dasturlar 15.06, cheklanmaganlar 31.07; yozgi semestr — cheklangan 15.12, cheklanmagan 31.01.",
+      "apply": "uni-assist orqali.",
+      "src": "https://www.hs-koblenz.de/studieninteressierte/bewerbung-einschreibung/auslaendische-bildungsnachweise",
+      "checked": "22.12.2026"
     },
     {
       "id": "hwg-lu",
@@ -3043,7 +3310,14 @@
       "carrier": "Davlat",
       "web": "https://www.hwg-lu.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule Ludwigshafen"
+      "official": "Hochschule Ludwigshafen",
+      "deadline": "Ko'p kunduzgi bakalavr (NC, hochschulstart orqali): yozgi 15.01, qishki 15.07. Cheklanmagan dasturlar: 01.02 / 01.08. Xalqaro arizachilar uchun BWL Logistik dasturi: noyabr boshidan 01.02 gacha. Rasmiy sahifalarda sanalar farq qiladi.",
+      "apply": "HWG LU portali orqali; NC dasturlar hochschulstart.de (DoSV) orqali. Logistik dasturi uchun nemis va ingliz tili B2.",
+      "src": [
+        "https://www.hwg-lu.de/service/studierendenservicecenter-ssc/fuer-studieninteressierte/uebersicht-studienangebot",
+        "https://www.hwg-lu.de/en/studium/bachelor/logistik-1"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "kh-mz",
@@ -3054,7 +3328,11 @@
       "web": "https://www.kh-mz.de/",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
       "ua": true,
-      "official": "Katholische Hochschule Mainz"
+      "official": "Katholische Hochschule Mainz",
+      "deadline": "Gesundheit und Pflege (B.Sc.): har yili 1-yanvardan 15-martgacha. Soziale Arbeit (B.A.) va Praktische Theologie (B.A.): 1-fevraldan 30-iyungacha.",
+      "apply": "Oliygohning kathi-net onlayn portali orqali.",
+      "src": "https://www.kh-mz.de/studium/vor-dem-studium/bewerbung",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-mainz",
@@ -3065,7 +3343,14 @@
       "web": "https://www.hs-mainz.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Mainz"
+      "official": "Hochschule Mainz",
+      "deadline": "Chet el attestati bilan umumiy muddat: yozgi semestr 15-yanvar, qishki 15-iyul. International Business (B.Sc.): 15-dekabr / 15-iyun. Ijodiy papka talab qilinadigan bakalavr: 1-dekabr / 1-iyun. Rasmiy sahifalarda sanalar biroz farq qiladi — dastur sahifasini tekshiring va 6 hafta oldin topshiring.",
+      "apply": "Chet el attestati bilan uni-assist orqali (ariza to'lov qilingandan keyin ko'riladi).",
+      "src": [
+        "https://www.hs-mainz.de/fileadmin/Hochschule/International/uni-assist-info_deutsch.pdf",
+        "https://www.hs-mainz.de/studium/studiengaenge/wirtschaft/international-business-bsc/bewerben/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hochschule-trier",
@@ -3076,7 +3361,11 @@
       "web": "https://www.hochschule-trier.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Trier"
+      "official": "Hochschule Trier",
+      "deadline": "Yozgi semestr 2027 uchun ariza va yozilish portali 15.03.2027 gacha ochiq. Qishki semestr muddati bosh sahifada ko'rsatilmagan.",
+      "apply": "Hochschule Trier onlayn ariza portali orqali.",
+      "src": "https://www.hochschule-trier.de/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-worms",
@@ -3087,7 +3376,11 @@
       "web": "https://www.hs-worms.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Worms"
+      "official": "Hochschule Worms",
+      "deadline": "Qishki semestr: cheklangan bakalavr va magistratura 02.05–15.07 (Entrepreneurship M.A. va Global Trade Management M.A. 15.06 gacha), cheklanmagan dasturlar 02.05–31.08. Yozgi semestr: cheklangan dasturlar 02.11–15.01 (o'sha ikki magistratura 15.12 gacha).",
+      "apply": "Universitetning onlayn ariza portali orqali.",
+      "src": "https://www.hs-worms.de/studium/bewerben/fristen-zeitraeume/",
+      "checked": "22.12.2026"
     },
     {
       "id": "htwsaar",
@@ -3098,7 +3391,11 @@
       "web": "https://www.htwsaar.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule für Technik und Wirtschaft des Saarlandes"
+      "official": "Hochschule für Technik und Wirtschaft des Saarlandes",
+      "deadline": "Odatiy muddat: qishki semestr 15-iyul, yozgi 15-yanvar. Cheklanmagan dasturlarda uzaytirilgan: qishki 30-sentabr, yozgi 31-mart. Yozgi semestr 2027 portali 02.12.2026 da ochiladi.",
+      "apply": "htw saar onlayn ariza portali orqali.",
+      "src": "https://www.htwsaar.de/studieren/studienbewerbung/fristen-und-termine",
+      "checked": "22.12.2026"
     },
     {
       "id": "ehs-dresden",
@@ -3108,7 +3405,11 @@
       "carrier": "Cherkov",
       "web": "https://www.ehs-dresden.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Evangelische Hochschule Dresden"
+      "official": "Evangelische Hochschule Dresden",
+      "deadline": "Kunduzgi bakalavr: Soziale Arbeit har yili 1-aprel, Kindheitspädagogik 1-iyun, Pflege qishki uchun 1-iyun va yozgi uchun 1-dekabr (yozgi 2027 uchun 15.01.2027 gacha uzaytirilgan), Religions- und Gemeindepädagogik 1-may yoki 1-iyun. Javob muddatdan 6–8 hafta keyin keladi.",
+      "apply": "Onlayn ariza; NC yo'q, lekin attestat bahosi va motivatsion xat tanlovda hisobga olinadi. Soziale Arbeit uchun oldindan amaliyot majburiy.",
+      "src": "https://ehs-dresden.de/studium/vor-dem-studium/bewerbung/bachelorstudium-in-vollzeit",
+      "checked": "22.12.2026"
     },
     {
       "id": "htw-dresden",
@@ -3152,7 +3453,11 @@
       "carrier": "Davlat",
       "web": "https://www.hs-mittweida.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule Mittweida"
+      "official": "Hochschule Mittweida",
+      "deadline": "Xalqaro arizachilar: qishki semestr uchun 15-maygacha, yozgi uchun 15-noyabrgacha (viza uchun vaqt qolishi uchun). Umumiy muddat: 15-iyul / 15-yanvar. Ko'p dasturlar faqat qishki semestrda boshlanadi, ariza 15-apreldan.",
+      "apply": "Hochschule Mittweida onlayn ariza portali orqali.",
+      "src": "https://www.hs-mittweida.de/studieren/bewerben/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hszg",
@@ -3163,7 +3468,11 @@
       "web": "https://www.hszg.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Zittau/Görlitz"
+      "official": "Hochschule Zittau/Görlitz",
+      "deadline": "Xalqaro arizachilar to'g'ridan-to'g'ri o'qishga: qishki semestr 02.05–30.09, yozgi 01.12–15.02. Studienkolleg Zittau (DSH yoki Feststellungsprüfung kursi): qishki 01.03–30.04, yozgi 01.09–31.10; to'liq hujjatlar 15.05 / 15.11 gacha.",
+      "apply": "Hochschule Zittau/Görlitz'ga to'g'ridan-to'g'ri; nemis tili sertifikati kerak.",
+      "src": "https://www.hszg.de/international/wege-an-die-hszg/internationale-studierende/vollzeitstudium",
+      "checked": "22.12.2026"
     },
     {
       "id": "fh-zwickau",
@@ -3174,7 +3483,11 @@
       "web": "https://www.fh-zwickau.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Westsächsische Hochschule Zwickau"
+      "official": "Westsächsische Hochschule Zwickau",
+      "deadline": "Cheklanmagan dasturlar: qishki semestr may o'rtasidan 31.08 gacha, yozgi dekabr o'rtasidan 28.02 gacha. Cheklangan dasturlar: qishki 15.07 gacha, yozgi 15.01 gacha. Xalqaro arizachilar uchun qo'shimcha ma'lumotni International Office beradi.",
+      "apply": "WHZ onlayn ariza portali orqali.",
+      "src": "https://www.whz.de/studium/studieninteressenten/bewerbung/bewerbungsfristen/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-anhalt",
@@ -3185,7 +3498,14 @@
       "web": "https://www.hs-anhalt.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Anhalt"
+      "official": "Hochschule Anhalt",
+      "deadline": "Dasturga qarab, uni-assist orqali: International Business (BA) qishki 15.03–15.07, yozgi 15.01 gacha; Agriculture (B.Eng.) qishki 15.03–15.08. Integriertes Design (BA): qishki 2027 uchun 15.02.2027 gacha. Studienkolleg: 15.06 (qishki) / 15.11 (yozgi).",
+      "apply": "Chet el attestati bilan uni-assist orqali; Studienkolleg FSP yoki ZAB bahosi bilan oliygoh portali orqali.",
+      "src": [
+        "https://www.hs-anhalt.de/en/degree-programs/ibs.html",
+        "https://www.hs-anhalt.de/international/bewerbung-auslaendische-studierende/studienkolleg/bewerbung.html"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-harz",
@@ -3196,7 +3516,11 @@
       "web": "https://www.hs-harz.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Harz"
+      "official": "Hochschule Harz",
+      "deadline": "Chet el attestati bilan: qishki semestr — cheklangan dasturlar 15-iyun, cheklanmaganlar 31-iyul; yozgi semestr — cheklangan 15-dekabr, cheklanmagan 31-yanvar.",
+      "apply": "Hochschule Harz onlayn ariza portali orqali.",
+      "src": "https://www.hs-harz.de/bewerbungsinformationen",
+      "checked": "22.12.2026"
     },
     {
       "id": "h2",
@@ -3207,7 +3531,11 @@
       "web": "https://www.h2.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Magdeburg-Stendal"
+      "official": "Hochschule Magdeburg-Stendal",
+      "deadline": "Qishki semestr (oktabr): to'liq hujjatlar cheklangan dasturlar uchun 15-iyulgacha, cheklanmaganlar uchun 15-sentabrgacha. Yozgi semestr (aprel): Industrial Design 30-noyabr, Sustainable Resources, Engineering and Management 15-yanvar. Ijodiy tanlovli dasturlarda alohida muddat.",
+      "apply": "Hochschule Magdeburg-Stendal onlayn ariza portali orqali.",
+      "src": "https://www.h2.de/studium/bewerbung-und-immatrikulation.html",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-merseburg",
@@ -3218,7 +3546,11 @@
       "web": "https://www.hs-merseburg.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Merseburg"
+      "official": "Hochschule Merseburg",
+      "deadline": "Chet el attestati bilan (uni-assist orqali): bakalavr qishki semestr — cheklangan dasturlar 15.06, cheklanmaganlar 31.08. Magistratura: cheklangan 15.05 (qishki) / 15.11 (yozgi), cheklanmagan 31.08 / 31.01.",
+      "apply": "Chet el attestati bilan uni-assist orqali; nemis attestati bilan to'g'ridan-to'g'ri 30.09 gacha. Nemis tili sertifikatini darslar boshlanguncha (01.10 / 01.04) keltirish mumkin.",
+      "src": "https://www.hs-merseburg.de/studium/vor-dem-studium/internationale-studieninteressierte/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-flensburg",
@@ -3229,7 +3561,11 @@
       "web": "https://www.hs-flensburg.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Flensburg"
+      "official": "Hochschule Flensburg",
+      "deadline": "Chet el attestati bilan: to'liq hujjatlar uni-assist'ga yozgi semestr (mart) uchun 1-yanvargacha, qishki semestr (sentabr) uchun 1-iyulgacha yetib kelishi kerak. Kechiksa, ariza keyingi semestrga o'tadi.",
+      "apply": "uni-assist orqali.",
+      "src": "https://hs-flensburg.de/studieninteressierte/bewerbung/auslaendischer-abschluss",
+      "checked": "22.12.2026"
     },
     {
       "id": "haw-kiel",
@@ -3274,7 +3610,14 @@
       "web": "https://www.fh-westkueste.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Fachhochschule Westküste"
+      "official": "Fachhochschule Westküste",
+      "deadline": "Bakalavr birinchi kursi faqat qishki semestrga: ariza 30-apreldan 31-avgustgacha; cheklangan dasturlar (Immobilienwirtschaft, International Tourism Management, Wirtschaftspsychologie, BWL) 15-iyulgacha. 2027/28 uchun ariza 30.04.2027 dan.",
+      "apply": "FH Westküste onlayn portali orqali; tasdiqlangan nusxalar muddat kunigacha yetib kelishi kerak.",
+      "src": [
+        "https://willkommen.fh-westkueste.de/en/application",
+        "https://www.fh-westkueste.de/studieninteressierte/faq/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "fh-erfurt",
@@ -3285,7 +3628,14 @@
       "web": "https://www.fh-erfurt.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Fachhochschule Erfurt"
+      "official": "Fachhochschule Erfurt",
+      "deadline": "Xalqaro bo'lim sahifasida chet elliklar uchun qat'iy muddat yo'q, ariza yil davomida qabul qilinadi deyilgan. Lekin dastur sahifalarida muddat bor (masalan Wirtschaftsingenieur Energietechnik 15.05–15.09, Angewandte Informatik 15.05–31.08). Ziddiyat bor — dastur sahifasidagi sanaga moslashing; uni-assist ko'rib chiqishi 3 oygacha cho'ziladi.",
+      "apply": "uni-assist orqali (birinchi ariza 75 €, keyingilari 30 €); nemis tili kamida B1.",
+      "src": [
+        "https://www.fh-erfurt.de/en/central-facilities/international-office/incoming-students",
+        "https://ai.fh-erfurt.de/en/study/bachelor-applied-computer-science/application-admission"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "iu",
@@ -3295,7 +3645,14 @@
       "carrier": "Xususiy",
       "web": "https://www.iu.de",
       "fee": "Xususiy oliygoh: kontrakt dasturga qarab, saytdan tekshiring",
-      "official": "IU Internationale Hochschule Erfurt"
+      "official": "IU Internationale Hochschule Erfurt",
+      "deadline": "Ingliz tilidagi kunduzgi (kampusda) o'qish yiliga ikki marta — aprel yoki oktabrda boshlanadi. Rasmiy sahifalarda aniq ariza muddati ko'rsatilmagan; dastur sahifasini tekshiring. Masofaviy o'qish istalgan vaqtda boshlanadi.",
+      "apply": "IU onlayn ariza jarayoni orqali; kirish talablari har bir dastur sahifasida.",
+      "src": [
+        "https://www.iu.de/en/application/process/",
+        "https://www.iu.de/praesenzstudium-englisch/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "eah-jena",
@@ -3305,7 +3662,14 @@
       "carrier": "Davlat",
       "web": "https://www.eah-jena.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Ernst-Abbe-Hochschule Jena"
+      "official": "Ernst-Abbe-Hochschule Jena",
+      "deadline": "Qishki semestr 2026/27: cheklangan bakalavr dasturlari 15.05–15.07, cheklanmaganlari 15.05–30.09. Chet el attestati bilan ham shu muddatlar amal qiladi.",
+      "apply": "Ko'p dasturlarda uni-assist orqali (to'lovli); ba'zi dasturlarda (masalan Hebammenwissenschaft) EAH o'z portali orqali — dastur sahifasini tekshiring.",
+      "src": [
+        "https://www.eah-jena.de/en/university/term-dates",
+        "https://www2.eah-jena.de/studienangebot/studienangebot/course/bachelor-wirtschaftsingenieurwesen-industrie-international/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-nordhausen",
@@ -3316,7 +3680,11 @@
       "web": "https://www.hs-nordhausen.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Nordhausen"
+      "official": "Hochschule Nordhausen",
+      "deadline": "Xalqaro arizachilar nemis tilidagi bakalavr va magistraturaga har yili 31-avgustgacha (qishki semestr) ariza beradi; iloji boricha erta topshirish tavsiya etiladi.",
+      "apply": "Hochschule Nordhausen'ga onlayn; dastur sahifasidagi talablar bo'yicha.",
+      "src": "https://www.hs-nordhausen.de/international/come-in/bewerbung/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-schmalkalden",
@@ -3326,7 +3694,11 @@
       "carrier": "Davlat",
       "web": "https://www.hs-schmalkalden.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule Schmalkalden"
+      "official": "Hochschule Schmalkalden",
+      "deadline": "Nemis tilidagi dasturlar: qishki 1-apreldan 15-iyulgacha, yozgi 1-oktabrdan 15-yanvargacha. Ingliz tilidagi dasturlar: qishki semestr 15-aprelgacha (International Business & Economics, Finance, Mechatronics & Robotics M.Eng., Applied Computer Science), yozgi semestr 15-noyabrgacha (Mechatronics & Robotics B.Eng., IBE, Finance).",
+      "apply": "Hochschule Schmalkalden onlayn portali orqali.",
+      "src": "https://www.hs-schmalkalden.de/bewerbung/internationale-bewerbungen",
+      "checked": "22.12.2026"
     },
     {
       "id": "mh-freiburg",
@@ -3336,7 +3708,14 @@
       "carrier": "Davlat",
       "web": "https://www.mh-freiburg.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Staatliche Hochschule für Musik Freiburg im Breisgau"
+      "official": "Staatliche Hochschule für Musik Freiburg im Breisgau",
+      "deadline": "Qishki semestr 2027/28: kirish imtihoniga (Eignungsprüfung) ro'yxat 01.04.2027 gacha, imtihon 31.05–05.06.2027. Yozgi semestr 2027: ro'yxat 01.11.2026 gacha bo'lgan (imtihon 25–30.01.2027). Ayrim fanlarda imtihon o'tkazilmaydi.",
+      "apply": "Onlayn ro'yxatdan o'tish va kirish imtihoni orqali.",
+      "src": [
+        "https://www.mh-freiburg.de/studium/vor-dem-studium/bewerbung-und-eignungspruefungen",
+        "https://www.mh-freiburg.de/studium/im-studium/vorlesungszeiten-termine-fristen"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "kunstakademie-karlsruhe",
@@ -3346,7 +3725,11 @@
       "carrier": "Davlat",
       "web": "https://www.kunstakademie-karlsruhe.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Staatliche Akademie der Bildenden Künste Karlsruhe"
+      "official": "Staatliche Akademie der Bildenden Künste Karlsruhe",
+      "deadline": "Freie Kunst (Diplom) va BA dasturlari faqat qishki semestrga: 2026/27 uchun ariza 31.03–20.04.2026 bo'lgan; yozgi semestrga ariza yo'q. 2027/28 sanalari hali e'lon qilinmagan.",
+      "apply": "Akademiya ariza tartibi bo'yicha, ijodiy ishlar bilan.",
+      "src": "https://www.kunstakademie-karlsruhe.de/studium/studierendenservice/fristen-und-termine/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfg-karlsruhe",
@@ -3356,7 +3739,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfg-karlsruhe.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Staatliche Hochschule für Gestaltung Karlsruhe"
+      "official": "Staatliche Hochschule für Gestaltung Karlsruhe",
+      "deadline": "Keyingi qishki semestr uchun har yili 1-martdan 30-aprelgacha (qat'iy). Kunstwissenschaft und Medienphilosophie'da 2026 da 15-iyungacha bo'lgan. Onlayn yozilish 15-avgustgacha.",
+      "apply": "Onlayn portal orqali, keyin bir necha bosqichli ijodiy qabul imtihoni.",
+      "src": "https://hfg-karlsruhe.de/studium/bewerbung/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfm-karlsruhe",
@@ -3366,7 +3753,14 @@
       "carrier": "Davlat",
       "web": "https://www.hfm-karlsruhe.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Hochschule für Musik Karlsruhe"
+      "official": "Hochschule für Musik Karlsruhe",
+      "deadline": "Yozgi semestr 2027 uchun ariza 15.11.2026 23:59 da yopilgan. Qishki semestr: kirish imtihonlari iyunda (2027: 05–11.06); Musikinformatik va Musikwissenschaft uchun ro'yxat 15-iyungacha.",
+      "apply": "Hujjatlar PDF shaklida bitta e-pochtada yuboriladi, keyin kirish imtihoni (Aufnahmeprüfung).",
+      "src": [
+        "https://hfm-karlsruhe.de/studieren/bewerbung",
+        "https://hfm-karlsruhe.de/studieren/studienorganisation/semestertermine"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "muho-mannheim",
@@ -3376,7 +3770,11 @@
       "carrier": "Davlat",
       "web": "https://www.muho-mannheim.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Staatliche Hochschule für Musik und Darstellende Kunst Mannheim"
+      "official": "Staatliche Hochschule für Musik und Darstellende Kunst Mannheim",
+      "deadline": "Bakalavr Musik (ijrochilik): bahorgi semestrga 15.10–15.11, kuzgi semestrga 01.03–31.03. Jazz/Popularmusik bakalavri: faqat kuzgi, 01.03–31.03. Tanz bakalavri: 01.02–28.02. Magistratura Musik: 15.10–15.11 / 01.03–31.03.",
+      "apply": "Onlayn ariza va kirish imtihoni orqali.",
+      "src": "https://www.muho-mannheim.de/bewerbung/hochschultermine/",
+      "checked": "22.12.2026"
     },
     {
       "id": "abk-stuttgart",
@@ -3386,7 +3784,14 @@
       "carrier": "Davlat",
       "web": "https://www.abk-stuttgart.de/index.html",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Staatliche Akademie der Bildenden Künste Stuttgart"
+      "official": "Staatliche Akademie der Bildenden Künste Stuttgart",
+      "deadline": "Muddat dasturga qarab, odatda aprelda: 2026/27 qishki semestri uchun Bühnen- und Kostümbild, Kommunikationsdesign va boshqalar 13–30.04.2026. Master Architektur (qishki 2027/28): 22.03–09.04.2027. 2027/28 uchun boshqa sanalar hali e'lon qilinmagan.",
+      "apply": "ABK-Campus (campus.abk-stuttgart.de) orqali onlayn; taxminan 20 ta ishdan iborat papka va kirish imtihoni.",
+      "src": [
+        "https://www.abk-stuttgart.de/bewerbung/aufnahmeverfahren/kommunikationsdesign-diplom/",
+        "https://www.abk-stuttgart.de/bewerbung/aufnahmeverfahren/architektur-ma/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hmdk-stuttgart",
@@ -3396,7 +3801,14 @@
       "carrier": "Davlat",
       "web": "https://www.hmdk-stuttgart.de/home",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Staatliche Hochschule für Musik und Darstellende Kunst Stuttgart"
+      "official": "Staatliche Hochschule für Musik und Darstellende Kunst Stuttgart",
+      "deadline": "Qishki semestr 2027/28: ariza 01.03–01.04.2027 (qat'iy muddat). Ayrim dasturlarda alohida jadval.",
+      "apply": "Onlayn portalda ariza, keyin barcha hujjatlar pochta orqali; ariza to'lovi 50 €. Kirish imtihoni (Aufnahmeprüfung) bor.",
+      "src": [
+        "https://www.hmdk-stuttgart.de/wichtige-termine",
+        "https://www.hmdk-stuttgart.de/studiengang/master-korrepetition"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hfm-trossingen",
@@ -3406,7 +3818,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfm-trossingen.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Staatliche Hochschule für Musik Trossingen"
+      "official": "Staatliche Hochschule für Musik Trossingen",
+      "deadline": "Qishki semestrga ariza: 01.03–01.04. Yozgi semestr 2027 uchun ariza endi qabul qilinmaydi.",
+      "apply": "Oliygohning onlayn ariza portali va kirish imtihoni orqali.",
+      "src": "https://www.hfm-trossingen.de/bewerbung/anmeldung-info",
+      "checked": "22.12.2026"
     },
     {
       "id": "adbk",
@@ -3416,7 +3832,11 @@
       "carrier": "Davlat",
       "web": "https://www.adbk.de/de",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
-      "official": "Akademie der Bildenden Künste München"
+      "official": "Akademie der Bildenden Künste München",
+      "deadline": "Qabul yiliga bir marta, faqat qishki semestrga. Ariza: Innenarchitektur 30-aprelgacha, qolgan barcha dasturlar 15-maygacha (qat'iy muddat).",
+      "apply": "Avval ijodiy ishlar papkasi (Mappe) tanlovi, keyin amaliy va og'zaki imtihon.",
+      "src": "https://www.adbk.de/de/studium/bewerbung.html",
+      "checked": "22.12.2026"
     },
     {
       "id": "hff-muc",
@@ -3427,7 +3847,11 @@
       "web": "https://www.hff-muc.de",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
       "ua": true,
-      "official": "Hochschule für Fernsehen und Film München"
+      "official": "Hochschule für Fernsehen und Film München",
+      "deadline": "Navbatdagi qabul: 01.12.2026 dan 01.03.2027 gacha (qat'iy muddat). Xuddi shu sahifada uni-assist VPD va hujjatlar uchun \"har yili 28-fevral\" ham yozilgan, shuning uchun 28-fevralgacha topshiring.",
+      "apply": "HFF portali orqali; Germaniyadan tashqaridagi attestat uni-assist'da baholanadi (VPD). Keyin suhbat-kollokviumlar.",
+      "src": "https://www.hff-muc.de/de_DE/bewerbung",
+      "checked": "22.12.2026"
     },
     {
       "id": "musikhochschule-muenchen",
@@ -3437,7 +3861,14 @@
       "carrier": "Davlat",
       "web": "https://website.musikhochschule-muenchen.de/de",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
-      "official": "Hochschule für Musik und Theater München"
+      "official": "Hochschule für Musik und Theater München",
+      "deadline": "Ko'p dasturlarga qishki semestr uchun ariza 5-martgacha (23:59), kirish imtihonlari 2027 yilda 12–22-iyun. Raqs, Theaterakademie August Everding bilan qo'shma dasturlar va ayrim magistraturalarda boshqa muddat.",
+      "apply": "zulassung.hmtm.de onlayn portali orqali; kirish imtihoni to'lovi 50 €.",
+      "src": [
+        "https://hmtm.de/en/application/",
+        "https://hmtm.de/en/important-dates/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "adbk-nuernberg",
@@ -3447,7 +3878,11 @@
       "carrier": "Davlat",
       "web": "https://adbk-nuernberg.de/startseite",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
-      "official": "Akademie der Bildenden Künste in Nürnberg"
+      "official": "Akademie der Bildenden Künste in Nürnberg",
+      "deadline": "Ariza 15.04.2027 gacha (qishki semestr 2027/28).",
+      "apply": "Ijodiy papka (Mappe) bilan ariza va qabul jarayoni orqali.",
+      "src": "https://adbk-nuernberg.de/startseite",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfm-nuernberg",
@@ -3457,7 +3892,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfm-nuernberg.de/home",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
-      "official": "Hochschule für Musik Nürnberg"
+      "official": "Hochschule für Musik Nürnberg",
+      "deadline": "Qishki semestrga ariza yanvar o'rtasidan mart oxirigacha (2026/27 uchun: 15.01–31.03.2026, imtihonlar 11–29.05.2026). 2027/28 sanalari hali e'lon qilinmagan.",
+      "apply": "Muvac platformasi orqali ariza, keyin kirish imtihoni (Eignungsprüfung).",
+      "src": "https://www.hfm-nuernberg.de/studium/bewerbung",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfm-wuerzburg",
@@ -3467,7 +3906,14 @@
       "carrier": "Davlat",
       "web": "https://www.hfm-wuerzburg.de",
       "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
-      "official": "Hochschule für Musik Würzburg"
+      "official": "Hochschule für Musik Würzburg",
+      "deadline": "Kirish imtihoniga ariza har yili 15-martgacha (23:59, nizomda belgilangan); 2026/27 uchun ariza 15.01–15.03.2026 bo'lgan. Imtihonlar may oxiri–iyun oxirida. O'qish faqat qishki semestrdan.",
+      "apply": "Muvac portali orqali (ariza to'lovi ham shu yerda).",
+      "src": [
+        "https://hfm-wuerzburg.de/bewerbung/ba",
+        "https://hfm-wuerzburg.de/amt/Eignungspruefung/Qualifikationssatzung_Leseversion.pdf"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hfm-berlin",
@@ -3477,7 +3923,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfm-berlin.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Musik Hanns Eisler Berlin"
+      "official": "Hochschule für Musik Hanns Eisler Berlin",
+      "deadline": "Muddat fanga qarab. Masalan, Violine bakalavri: qishki semestr 8-aprel, yozgi semestr 8-noyabr; imtihon qishki uchun may/iyun, yozgi uchun yanvar/fevral.",
+      "apply": "Onlayn ariza, ariza to'lovi 60 €, keyin kirish imtihoni (Zugangsprüfung).",
+      "src": "https://www.hfm-berlin.de/bewerbung/studienangebot/violine/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfs-berlin",
@@ -3487,7 +3937,14 @@
       "carrier": "Davlat",
       "web": "https://www.hfs-berlin.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Schauspielkunst Ernst Busch Berlin"
+      "official": "Hochschule für Schauspielkunst Ernst Busch Berlin",
+      "deadline": "Muddat yo'nalishga qarab. Schauspiel (yozgi semestr 2027 uchun): 21.05–06.08.2026. Regie (yozgi semestr 2027 uchun): 01–30.09.2026. Ikkalasi ham o'tib ketgan; keyingi muddat sahifada e'lon qilinadi.",
+      "apply": "Onlayn ariza va bosqichma-bosqich ijodiy tanlov orqali.",
+      "src": [
+        "https://www.hfs-berlin.de/studium/schauspiel/schauspiel-bewerbung/",
+        "https://www.hfs-berlin.de/studium/regie/regie-bewerbung/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "udk-berlin",
@@ -3498,7 +3955,15 @@
       "web": "https://www.udk-berlin.de/startseite",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Universität der Künste Berlin"
+      "official": "Universität der Künste Berlin",
+      "deadline": "Muddat dasturga qarab (har yili takrorlanadigan sanalar): Visual Communication bakalavri 15.01–15.02; Architecture 05.02–05.03; Komposition va Klavier 20.02–20.03; Bühnenbild 01.03–01.04; Tonmeister 15.03–15.04. Dance, Context, Choreography (qishki 2027/28): 01.10–01.12.2026 (o'tgan).",
+      "apply": "my.udk-berlin.de portali orqali; ko'p dasturlarda portfolio yoki uy vazifasi va kirish imtihoni.",
+      "src": [
+        "https://www.udk-berlin.de/en/application/applicationguide/bachelor-visual-communication/",
+        "https://www.udk-berlin.de/en/application/applicationguide/architecture-bachelor/",
+        "https://www.udk-berlin.de/en/application/applicationguide/composition-bachelor/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "kh-berlin",
@@ -3508,7 +3973,14 @@
       "carrier": "Davlat",
       "web": "https://www.kh-berlin.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Kunsthochschule Berlin-Weißensee"
+      "official": "Kunsthochschule Berlin-Weißensee",
+      "deadline": "Qishki semestr 2027/28: Freie Kunst va bakalavr dizayn dasturlari 01.11.2026–05.01.2027; magistratura dasturlari 1-martdan 30-aprelgacha.",
+      "apply": "Onlayn ariza va ijodiy ishlar papkasi orqali.",
+      "src": [
+        "https://kh-berlin.de/",
+        "https://kh-berlin.de/studium/studienbewerbung"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "filmuniversitaet",
@@ -3519,7 +3991,11 @@
       "web": "https://www.filmuniversitaet.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Filmuniversität Babelsberg Konrad Wolf"
+      "official": "Filmuniversität Babelsberg Konrad Wolf",
+      "deadline": "Qishki semestr 2027/28: Schauspiel (BA) 01–30.11.2026; Animation, Cinematography, Drehbuch, Produktion, Montage, Regie, Szenografie, Tonmeister, VFX (BA) 01–28.01.2027; Filmmusik (MA) 01–31.03.2027; boshqa magistraturalar 12.04–18.05.2027. Hammasi qat'iy muddat.",
+      "apply": "Faqat ariza davrida onlayn portal orqali, keyin kirish imtihoni (Eignungsprüfung).",
+      "src": "https://www.filmuniversitaet.de/studium/bewerbung/bewerbungsfristen",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfk-bremen",
@@ -3529,7 +4005,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfk-bremen.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Künste Bremen"
+      "official": "Hochschule für Künste Bremen",
+      "deadline": "Qishki semestr 2027/28: Fine Arts (Diplom) 01.02–15.04.2027; Digital Media (B.A.) 01.02–15.05.2027. Keyin ijodiy ishlar yuklanadi va kirish imtihoniga taklif qilinadi.",
+      "apply": "Oliygohning onlayn ariza portali orqali (kirish imtihoniga va o'qish joyiga bitta ariza).",
+      "src": "https://www.hfk-bremen.de/en",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfbk-hamburg",
@@ -3539,7 +4019,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfbk-hamburg.de/de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Bildende Künste Hamburg"
+      "official": "Hochschule für Bildende Künste Hamburg",
+      "deadline": "Bakalavr Bildende Künste: 04.02.2027 dan 05.03.2027 soat 16:00 gacha (qat'iy). Faqat qishki semestrga qabul.",
+      "apply": "Onlayn ariza va ijodiy ishlar portfoliosi orqali.",
+      "src": "https://hfbk-hamburg.de/de/informationen/studieninteressierte/bewerben/bewerbung-bachelor-bildende-kuenste",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfmt-hamburg",
@@ -3549,7 +4033,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfmt-hamburg.de/start",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Musik und Theater Hamburg"
+      "official": "Hochschule für Musik und Theater Hamburg",
+      "deadline": "Ko'p musiqa dasturlari (qishki semestr): 15.02–01.04. Schauspiel bakalavri (yozgi semestr): 15.10–10.01. Regie bakalavri va Dramaturgie magistraturasi: 15.02–01.04. Musiktherapie magistraturasi uch yilda bir marta.",
+      "apply": "Onlayn ariza va kirish imtihoni (Aufnahmeprüfung) orqali.",
+      "src": "https://www.hfmt-hamburg.de/studium/bewerben/bewerbung-an-der-hfmt/fristen",
+      "checked": "22.12.2026"
     },
     {
       "id": "staedelschule",
@@ -3559,7 +4047,14 @@
       "carrier": "Davlat",
       "web": "https://staedelschule.de/de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Bildende Künste Frankfurt am Main"
+      "official": "Hochschule für Bildende Künste Frankfurt am Main",
+      "deadline": "To'liq o'qishga qabul faqat qishki semestrga: keyingi yilning qishki semestri uchun ariza 1–30-noyabr onlayn. Eski sahifada aprel–may deb yozilgan, amaldagi umumiy sahifa noyabrni ko'rsatadi. Curatorial Studies (magistratura): 31-maygacha.",
+      "apply": "Onlayn ariza va ijodiy ishlar portfoliosi orqali.",
+      "src": [
+        "https://staedelschule.de/de/application/application_overview/",
+        "https://staedelschule.de/de/study/curatorial-studies"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hfmdk-frankfurt",
@@ -3569,7 +4064,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfmdk-frankfurt.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Musik und Darstellende Kunst Frankfurt am Main"
+      "official": "Hochschule für Musik und Darstellende Kunst Frankfurt am Main",
+      "deadline": "Yozgi semestr 2027: BA/MA Komposition, MA Historische Interpretationspraxis, Lehramt, MA Musikpädagogik — 01.10–01.12.2026 (o'tgan). BA Tanz (qishki semestr): 15.11.2026–01.02.2027. Boshqa dasturlar sahifada.",
+      "apply": "Onlayn ariza va kirish imtihoni orqali.",
+      "src": "https://www.hfmdk-frankfurt.de/thema/bewerben",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfg-offenbach",
@@ -3579,7 +4078,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfg-offenbach.de/#feature_and_news",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Gestaltung Offenbach"
+      "official": "Hochschule für Gestaltung Offenbach",
+      "deadline": "Qishki semestr 2027/28 (birinchi daraja, faqat qishki): ariza 01–15.04.2027. Papka (Mappe) topshirish sanalarini fakultet alohida e'lon qiladi.",
+      "apply": "Onlayn ariza, ijodiy papka va kirish imtihoni orqali.",
+      "src": "https://www.hfg-offenbach.de/de/pages/bewerben-an-der-hfg",
+      "checked": "22.12.2026"
     },
     {
       "id": "hmt-rostock",
@@ -3589,7 +4092,11 @@
       "carrier": "Davlat",
       "web": "https://www.hmt-rostock.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Musik und Theater Rostock"
+      "official": "Hochschule für Musik und Theater Rostock",
+      "deadline": "Yozgi semestr uchun: oldingi yilning 1-oktabridan 15-noyabrigacha. Qishki semestr uchun: 1-martdan 15-aprelgacha. Master Opernstudio (qishki): 1-oktabr–15-noyabr.",
+      "apply": "Onlayn ariza (hujjatlar va videolar yuklanadi), keyin onlayn tanlov va shaxsan kirish imtihoni.",
+      "src": "https://www.hmt-rostock.de/studium/bewerbung/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hbk-bs",
@@ -3600,7 +4107,14 @@
       "web": "https://www.hbk-bs.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule für Bildende Künste Braunschweig"
+      "official": "Hochschule für Bildende Künste Braunschweig",
+      "deadline": "Ariza muddati: 1-fevraldan 15-martgacha (qishki semestr). Nemis tili sertifikati (B1 yoki B2, dasturga qarab) shu muddatgacha bo'lishi kerak.",
+      "apply": "HBK onlayn portali orqali; chet el attestati uchun uni-assist'dan VPD kerak. Ijodiy qabul jarayoni bor.",
+      "src": [
+        "https://www.hbk-bs.de/studium/bewerben-immatrikulieren/",
+        "https://www.hbk-bs.de/studium/information-in-english/degree-seeking-international-students/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hmtm-hannover",
@@ -3610,7 +4124,11 @@
       "carrier": "Davlat",
       "web": "https://www.hmtm-hannover.de/de/start",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Musik, Theater und Medien Hannover"
+      "official": "Hochschule für Musik, Theater und Medien Hannover",
+      "deadline": "Musiqa dasturlari: portal har yili 15-fevraldan 15-martgacha ochiq (qishki semestr). M.A. Musikwissenschaft und Musikvermittlung: 20.05–15.06 (qishki) va taxminan 20.12–15.01 (yozgi). Diplom Schauspiel (yozgi semestr 2027): 15.09–15.11.2026.",
+      "apply": "Onlayn portal orqali, keyin kirish imtihoni (Aufnahmeprüfung).",
+      "src": "https://www.hmtm-hannover.de/de/bewerbung/bewerbungsverfahren/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfm-detmold",
@@ -3620,7 +4138,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfm-detmold.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Musik Detmold"
+      "official": "Hochschule für Musik Detmold",
+      "deadline": "Ko'p bakalavr va magistratura dasturlari: qishki semestr uchun 15.02–15.03, yozgi semestr uchun 01.10–01.11.",
+      "apply": "muvac portali orqali ariza, keyin kirish imtihoni (Eignungsprüfung).",
+      "src": "https://www.hfm-detmold.de/en/study/fields-of-study/piano/",
+      "checked": "22.12.2026"
     },
     {
       "id": "rsh-duesseldorf",
@@ -3630,7 +4152,11 @@
       "carrier": "Davlat",
       "web": "https://www.rsh-duesseldorf.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Robert Schumann Hochschule Düsseldorf"
+      "official": "Robert Schumann Hochschule Düsseldorf",
+      "deadline": "Bakalavr (Musik, Musikvermittlung, Musik und Medien, Ton und Bild, Chorleitung): faqat qishki semestrga, ariza 1-martgacha. Portal muddatdan taxminan bir oy oldin ochiladi, kirish imtihonlari iyunda.",
+      "apply": "Muvac onlayn portali orqali, keyin kirish imtihoni (Eignungsprüfung).",
+      "src": "https://www.rsh-duesseldorf.de/en/application/application-deadlines/bachelors-program",
+      "checked": "22.12.2026"
     },
     {
       "id": "kunstakademie-duesseldorf",
@@ -3640,7 +4166,11 @@
       "carrier": "Davlat",
       "web": "https://www.kunstakademie-duesseldorf.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Kunstakademie Düsseldorf"
+      "official": "Kunstakademie Düsseldorf",
+      "deadline": "Freie Kunst, Lehramt Kunst va Baukunst: onlayn ariza 15.02.2027 dan 10.03.2027 soat 12:00 gacha; ijodiy papka pochta orqali 22.02–10.03.2027 yoki shaxsan 01–10.03.2027 (10:00–12:00). Natijalar may o'rtasidan.",
+      "apply": "Onlayn ariza portali, ariza to'lovi 30 €, ijodiy ishlar papkasi (Mappe).",
+      "src": "https://kunstakademie-duesseldorf.de/studienangebot-und-bewerbung/studienbewerbung/",
+      "checked": "22.12.2026"
     },
     {
       "id": "folkwang-uni",
@@ -3650,7 +4180,11 @@
       "carrier": "Davlat",
       "web": "https://www.folkwang-uni.de/home",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Folkwang Universität der Künste Essen"
+      "official": "Folkwang Universität der Künste Essen",
+      "deadline": "Yozgi semestr uchun 1-oktabrdan 15-noyabrgacha, qishki semestr uchun 15-yanvardan 15-martgacha (ayrim dasturlarda 31-maygacha). Muddatgacha to'liq ariza yetib kelishi kerak.",
+      "apply": "Folkwang onlayn ariza portali orqali, keyin kirish imtihoni (Eignungsprüfung).",
+      "src": "https://www.folkwang-uni.de/home/hochschule/studium/bewerbung",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfmt-koeln",
@@ -3660,7 +4194,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfmt-koeln.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Musik und Tanz Köln"
+      "official": "Hochschule für Musik und Tanz Köln",
+      "deadline": "Qishki semestr 2027/28: bakalavr, Master of Music, Master of Education, Konzertexamen, M.A. Tanzvermittlung — 01.03.2027 gacha; boshqa Master of Arts dasturlari 01.06.2027 gacha.",
+      "apply": "Onlayn ariza va kirish imtihoni (Eignungsprüfung) orqali.",
+      "src": "https://www.hfmt-koeln.de/informationen-fuer/studieninteressierte/bewerbung/",
+      "checked": "22.12.2026"
     },
     {
       "id": "khm",
@@ -3670,7 +4208,11 @@
       "carrier": "Davlat",
       "web": "https://www.khm.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Kunsthochschule für Medien Köln"
+      "official": "Kunsthochschule für Medien Köln",
+      "deadline": "Mediale Künste, qishki semestr 2027: Diplom 1 uchun 22.01.2027 gacha, Diplom 2 uchun 11.01.2027 gacha.",
+      "apply": "Ijodiy namunalar bilan ariza va tanlov jarayoni orqali.",
+      "src": "https://www.khm.de/bewerbung_medialekuenste/",
+      "checked": "22.12.2026"
     },
     {
       "id": "kunstakademie-muenster",
@@ -3680,7 +4222,11 @@
       "carrier": "Davlat",
       "web": "https://www.kunstakademie-muenster.de/aktuell",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Kunstakademie Münster"
+      "official": "Kunstakademie Münster",
+      "deadline": "Barcha dasturlar faqat qishki semestrdan. Ijodiy qobiliyat imtihoniga ariza: 01.03–15.03.2027 (qat'iy muddat), imtihon yiliga bir marta bahorda.",
+      "apply": "Ikki bosqich: onlayn ariza, keyin ijodiy ishlar topshiriladi.",
+      "src": "https://www.kunstakademie-muenster.de/bewerbung",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfmsaar",
@@ -3690,7 +4236,14 @@
       "carrier": "Davlat",
       "web": "https://www.hfmsaar.de/de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Musik Saar"
+      "official": "Hochschule für Musik Saar",
+      "deadline": "Qishki semestr kirish imtihoniga ro'yxat: 14-martgacha (barcha dasturlar). Yozgi semestr: 28-noyabrgacha (faqat bakalavr, Elementare Musikpädagogik'dan tashqari).",
+      "apply": "HfM Saar onlayn ariza portali orqali, keyin kirish imtihoni.",
+      "src": [
+        "https://www.hfmsaar.de/bewerbung",
+        "https://www.hfmsaar.de/termine-fristen"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hbksaar",
@@ -3701,7 +4254,11 @@
       "web": "https://www.hbksaar.de/startseite",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule der Bildenden Künste Saar"
+      "official": "Hochschule der Bildenden Künste Saar",
+      "deadline": "Bakalavr, Lehramt va magistratura (qishki semestr): har yili 31-martgacha (qat'iy). Quereinstiegsmaster Bildende Kunst: 31-may. Yozgi semestr magistraturasi: 30-noyabr.",
+      "apply": "SIM onlayn portali orqali; qabul kirish imtihoniga (Eignungsprüfung) bog'liq.",
+      "src": "https://www.hbksaar.de/bewerbung-informationen",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfbk-dresden",
@@ -3711,7 +4268,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfbk-dresden.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Bildende Künste Dresden"
+      "official": "Hochschule für Bildende Künste Dresden",
+      "deadline": "Dasturga qarab: Bildende Kunst 1-yanvar–15-mart; Bühnen- und Kostümbild 1-dekabr–1-mart; Restaurierung 1-dekabr–15-fevral; Maskenbild, Theaterplastik, Kostümdesign 1-noyabr–15-yanvar; Szenische Malerei 1-yanvar–15-mart.",
+      "apply": "Har bir dastur sahifasidagi tartib bo'yicha; chet el attestatlilar uchun alohida sahifa bor.",
+      "src": "https://www.hfbk-dresden.de/studium/bewerbung",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfmdd",
@@ -3721,7 +4282,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfmdd.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Musik Carl Maria von Weber Dresden"
+      "official": "Hochschule für Musik Carl Maria von Weber Dresden",
+      "deadline": "Qishki semestr 2027/28: ariza 01.03–31.03.2027, kirish imtihonlari 31.05–11.06.2027. Bakalavr va Staatsexamen dasturlari faqat qishki semestrdan.",
+      "apply": "Onlayn ariza va kirish imtihoni orqali.",
+      "src": "https://www.hfmdd.de/studieren/bewerbung",
+      "checked": "22.12.2026"
     },
     {
       "id": "palucca",
@@ -3731,7 +4296,14 @@
       "carrier": "Davlat",
       "web": "https://palucca.eu",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Palucca Hochschule für Tanz Dresden"
+      "official": "Palucca Hochschule für Tanz Dresden",
+      "deadline": "Bakalavr va magistraturaga faqat qishki semestrdan. Master Dance Teacher (2027/28): 11.01–05.03.2027. Bakalavr Tanz sahifasida hali eski (2025) sanalar turibdi — 01.01–28.02 oralig'ida bo'lgan; yangi sanani sahifadan tekshiring.",
+      "apply": "Onlayn ariza portali orqali, keyin audition.",
+      "src": [
+        "https://palucca.eu/audition",
+        "https://palucca.eu/bewerbung/master-studiengang-tanzpaedagogik"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hgb-leipzig",
@@ -3741,7 +4313,11 @@
       "carrier": "Davlat",
       "web": "https://www.hgb-leipzig.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Grafik und Buchkunst Leipzig"
+      "official": "Hochschule für Grafik und Buchkunst Leipzig",
+      "deadline": "Yozgi semestr: 01.11–30.11; qishki semestr: 01.05–31.05 (soat 23:59 gacha, kechikkan ariza ko'rilmaydi).",
+      "apply": "Faqat onlayn portal orqali: barcha hujjatlar va ijodiy ishlar yuklanadi, qog'oz papka qabul qilinmaydi.",
+      "src": "https://www.hgb-leipzig.de/studium/bewerbung/",
+      "checked": "22.12.2026"
     },
     {
       "id": "hmt-leipzig",
@@ -3750,8 +4326,17 @@
       "category": "San'at va musiqa oliygohi",
       "carrier": "Davlat",
       "web": "https://www.hmt-leipzig.de",
-      "fee": "2013 yildan xorijliklar uchun kontrakt joriy qilingan: joriy summani saytdan tekshiring",
-      "official": "Hochschule für Musik und Theater Felix Mendelssohn Bartholdy Leipzig"
+      "fee": "YeI dan tashqaridagilar uchun semestriga 1 800 € kontrakt (stipendiya imkoniyati bor); bunga qo'shimcha semestr to'lovi",
+      "official": "Hochschule für Musik und Theater Felix Mendelssohn Bartholdy Leipzig",
+      "deadline": "Qishki semestr 2027/28: onlayn ariza 01.03–31.03.2027 (video va hujjatlar muddati rasmiy hujjatlarda 31.03 yoki 09.04.2027 deb har xil — 31.03 ga moslashing); kirish imtihonlari 31.05–05.06.2027. Schauspiel: 01–30.11.2026 (o'tgan).",
+      "apply": "HMT Campus onlayn portali orqali (videolar bilan), keyin kirish imtihoni.",
+      "src": [
+        "https://www.hmt-leipzig.de/studium/bewerbung/bewerbungstermine-3",
+        "https://www.hmt-leipzig.de/en/studies/everything-about-finances/tuition-fees"
+      ],
+      "checked": "22.12.2026",
+      "semfee": "Semestr to'lovi: 2026/27 qishki semestri 330,80 € (ichida Deutschlandsemesterticket 226,80 €).",
+      "semsrc": "https://www.hmt-leipzig.de/lhh-test/waehrend-dem-studium/studiengebuehren/semesterbeitrag-1"
     },
     {
       "id": "burg-halle",
@@ -3762,7 +4347,11 @@
       "web": "https://www.burg-halle.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Burg Giebichenstein Kunsthochschule Halle"
+      "official": "Burg Giebichenstein Kunsthochschule Halle",
+      "deadline": "Asosiy (bakalavr/diplom) dasturlarga ariza 01.12.2026 dan: San'at fakulteti dasturlari 17.02.2027 soat 14:00 gacha, Dizayn fakulteti dasturlari 01.03.2027 soat 14:00 gacha. Kirish imtihonlari 2027 yilda onlayn va joyida.",
+      "apply": "Onlayn ariza va kirish imtihoni (Aufnahmeprüfung); xalqaro arizachilar uchun alohida sahifa bor.",
+      "src": "https://www.burg-halle.de/bewerben",
+      "checked": "22.12.2026"
     },
     {
       "id": "muthesius-kunsthochschule",
@@ -3773,7 +4362,11 @@
       "web": "https://muthesius-kunsthochschule.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Muthesius Kunsthochschule Kiel"
+      "official": "Muthesius Kunsthochschule Kiel",
+      "deadline": "Xalqaro attestatlilar uchun ariza: qishki semestr 25.02–25.04, yozgi 25.08–25.10. Kirish imtihoniga ro'yxat: Freie Kunst, Lehramt Kunst — 1–15 may (qishki); Kommunikationsdesign — 1–15 may va 1–15 noyabr.",
+      "apply": "Onlayn ariza va kirish imtihoni (Eignungsprüfung) orqali.",
+      "src": "https://muthesius-kunsthochschule.de/termine/",
+      "checked": "22.12.2026"
     },
     {
       "id": "mh-luebeck",
@@ -3783,7 +4376,14 @@
       "carrier": "Davlat",
       "web": "https://www.mh-luebeck.de/start",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Musikhochschule Lübeck"
+      "official": "Musikhochschule Lübeck",
+      "deadline": "Qishki semestr: ariza 1-fevraldan 1-aprelgacha, kirish imtihoni iyunda. Hozir fevral 2027 imtihoni uchun ariza davri (15.09–01.12.2026) yopilgan.",
+      "apply": "Faqat onlayn portal orqali; nemis tili ona tili bo'lmaganlar imtihon doirasida B2 testini topshiradi.",
+      "src": [
+        "https://www.mh-luebeck.de/termine-fristen",
+        "https://www.mh-luebeck.de/bewerben"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hfm-weimar",
@@ -3793,7 +4393,11 @@
       "carrier": "Davlat",
       "web": "https://www.hfm-weimar.de/start",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Hochschule für Musik Franz Liszt Weimar"
+      "official": "Hochschule für Musik Franz Liszt Weimar",
+      "deadline": "Qishki semestr 2027/28: ijodiy dasturlar (B.Mus., M.Mus., Diplom, Konzertexamen) 15.02–15.03.2027, imtihonlar 28.05–03.06.2027. Yozgi semestr 2027: 01.10–02.11.2026 (o'tgan). Ayrim fanlarda bu semestrda qabul yo'q.",
+      "apply": "Onlayn ariza va kirish imtihoni (Eignungsprüfung) orqali.",
+      "src": "https://www.hfm-weimar.de/hochschule/termine-und-fristen",
+      "checked": "22.12.2026"
     },
     {
       "id": "ph-freiburg",
@@ -3804,7 +4408,11 @@
       "web": "https://www.ph-freiburg.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
       "ua": true,
-      "official": "Pädagogische Hochschule Freiburg"
+      "official": "Pädagogische Hochschule Freiburg",
+      "deadline": "Chet el attestati bilan: qishki semestr 01.06–15.09, yozgi semestr 01.12–15.03.",
+      "apply": "Ham uni-assist'ga, ham PH Freiburg portaliga ariza beriladi. Nemis tili C1 sertifikati portalga yuklanadi (imtihonni PH'ning o'zida ham topshirish mumkin).",
+      "src": "https://www.ph-freiburg.de/studium/bewerben-und-einschreiben/studieren-mit-auslaendischen-abschluessen.html",
+      "checked": "22.12.2026"
     },
     {
       "id": "ph-heidelberg",
@@ -3815,7 +4423,14 @@
       "web": "https://www.ph-heidelberg.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
       "ua": true,
-      "official": "Pädagogische Hochschule Heidelberg"
+      "official": "Pädagogische Hochschule Heidelberg",
+      "deadline": "2026 yilgi sanalar: bir nechta bakalavr (masalan Frühkindliche Elementarbildung) 15.07, Sekundarstufe va Prävention und Gesundheitsförderung 15.09. Inglizcha sahifada boshqacha: qishki 15.08–15.09, yozgi 15.02–15.03. Ziddiyat bor — erta sanaga moslashing; uni-assist'ga muddatdan kamida 8 hafta oldin topshiring.",
+      "apply": "Chet el attestati bilan ham uni-assist'ga, ham PH Heidelberg portaliga ariza beriladi.",
+      "src": [
+        "https://www.ph-heidelberg.de/en/studying-at-the-ph/before-your-studies/application.html",
+        "https://campus.ph-heidelberg.de/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "ph-karlsruhe",
@@ -3825,7 +4440,14 @@
       "carrier": "Davlat",
       "web": "https://www.ph-karlsruhe.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Pädagogische Hochschule Karlsruhe"
+      "official": "Pädagogische Hochschule Karlsruhe",
+      "deadline": "Qishki semestr (ariza 4-maydan): Lehramt Sekundarstufe I bakalavri 15.09 gacha, boshqa barcha bakalavr va magistratura 15.07 gacha (2026 sanalari; hujjat kelgan kun hisoblanadi).",
+      "apply": "PH Karlsruhe E-Portal orqali.",
+      "src": [
+        "https://eportal.ph-karlsruhe.de/qisserver/pages/cs/sys/portal/hisinoneStartPage.faces?page=Bewerber%2Finnen",
+        "https://en.ph-karlsruhe.de/academic-programmes/studying-with-a-foreign-university-entrance-qualification"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "ph-ludwigsburg",
@@ -3835,7 +4457,14 @@
       "carrier": "Davlat",
       "web": "https://www.ph-ludwigsburg.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Pädagogische Hochschule Ludwigsburg"
+      "official": "Pädagogische Hochschule Ludwigsburg",
+      "deadline": "Qishki semestr: Lehramt Grundschule va Kindheitspädagogik bakalavri 1-iyun–15-iyul; cheklanmagan dasturlar (Sekundarstufe I, Bildungswissenschaft va boshqalar) 1-iyun–15-sentabr. Yozgi semestr: dekabr boshidan 15-yanvargacha (Bildungswissenschaft sahifasida 15-mart deb ham yozilgan).",
+      "apply": "PH Ludwigsburg onlayn ariza portali orqali.",
+      "src": [
+        "https://www.ph-ludwigsburg.de/studium/bewerbungsportal/bewerbung",
+        "https://www.ph-ludwigsburg.de/studium/bewerbungsportal/bachelor-lehramt"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "ph-gmuend",
@@ -3845,7 +4474,11 @@
       "carrier": "Davlat",
       "web": "https://www.ph-gmuend.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Pädagogische Hochschule Schwäbisch-Gmünd"
+      "official": "Pädagogische Hochschule Schwäbisch-Gmünd",
+      "deadline": "Cheklangan dasturlar: odatda qishki 15-iyul, yozgi 15-yanvar. Cheklanmagan dasturlar: 15-sentabr / 15-mart. Lehramt magistraturasida muddat ertaroq.",
+      "apply": "PH Schwäbisch Gmünd onlayn portali orqali.",
+      "src": "https://www.ph-gmuend.de/",
+      "checked": "22.12.2026"
     },
     {
       "id": "ph-weingarten",
@@ -3856,7 +4489,11 @@
       "web": "https://www.ph-weingarten.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
       "ua": true,
-      "official": "Pädagogische Hochschule Weingarten"
+      "official": "Pädagogische Hochschule Weingarten",
+      "deadline": "Yozgi semestr 2027: BA Lehramt Grundschule va Master Lehramt Grundschule/Sek I 07.12.2026–15.01.2027; BA Sekundarstufe I, Master Höheres Lehramt va yuqori kurslar 07.12.2026–15.03.2027 (qat'iy muddatlar).",
+      "apply": "PH Weingarten onlayn portali orqali.",
+      "src": "https://www.ph-weingarten.de/de/studium/studienbewerbung/bewerbungs-und-immatrikulationsfristen",
+      "checked": "22.12.2026"
     },
     {
       "id": "sankt-georgen",
@@ -3866,7 +4503,14 @@
       "carrier": "Cherkov",
       "web": "https://www.sankt-georgen.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Philosophisch-Theologische Hochschule Frankfurt am Main"
+      "official": "Philosophisch-Theologische Hochschule Frankfurt am Main",
+      "deadline": "Rasmiy qabul tanlovi yo'q, faqat yozilish: yozgi semestr 2027 uchun yozilish arizasi 25.03.2027 gacha (qishki semestr uchun odatda sentabr oxiri, 2026 da 25.09). Avval onlayn ariza, keyin belgilangan kunda shaxsan kelish.",
+      "apply": "Onlayn yozilish arizasi va talabalar bo'limiga shaxsan tashrif; Abitur darajasidagi attestat kerak.",
+      "src": [
+        "https://www.sankt-georgen.de/studium/studiengaenge-akademischer-grad/faq/",
+        "https://www.sankt-georgen.de/fileadmin/user_upload/Hochschule/Termine/termine-ss2027_akt.pdf"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "thf-fulda",
@@ -3876,7 +4520,11 @@
       "carrier": "Cherkov",
       "web": "https://www.thf-fulda.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Theologische Fakultät Fulda"
+      "official": "Theologische Fakultät Fulda",
+      "deadline": "Yozilish: qishki semestr 1-iyul–1-oktabr, yozgi semestr 1-fevral–1-aprel (har yili).",
+      "apply": "Talabalar bo'limiga ariza; attestat, rezyume, sog'liq sug'urtasi va cherkov xulq-atvor guvohnomasi (kirchliches Führungszeugnis) kerak.",
+      "src": "https://www.thf-fulda.de/faculty-of-theology/student-information/matriculation.html",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfph",
@@ -3886,7 +4534,14 @@
       "carrier": "Cherkov",
       "web": "https://www.hfph.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Hochschule für Philosophie München"
+      "official": "Hochschule für Philosophie München",
+      "deadline": "Bakalavr Philosophie (cheklanmagan, har semestrda boshlanadi): yozilish yozgi semestr uchun 1–31-mart, qishki semestr uchun 1–30-sentabr. Master Philosophie: 15-sentabr.",
+      "apply": "HFPH onlayn yozilish portali orqali; umumiy Abitur darajasidagi attestat kerak (Fachhochschulreife yetmaydi).",
+      "src": [
+        "https://hfph.de/philosophie-studieren/bachelor-philosophie/",
+        "https://hfph.de/philosophie-studieren/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "thf-paderborn",
@@ -3896,7 +4551,13 @@
       "carrier": "Cherkov",
       "web": "https://www.thf-paderborn.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Theologische Fakultät Paderborn"
+      "official": "Theologische Fakultät Paderborn",
+      "semfee": "Semestr to'lovi: 2026/27 qishki semestri 246,80 € (ichida Deutschlandsemesterticket 226,80 €).",
+      "semsrc": "https://www.thf-paderborn.de/studium/immatrikulation/",
+      "deadline": "Yozilish (Immatrikulation) arizasi: qishki semestr uchun odatda 1-sentabr, yozgi semestr uchun 1-mart (aniq sanani rektor belgilaydi).",
+      "apply": "Rektorga yozma ariza, hujjatlar pochta orqali yoki shaxsan.",
+      "src": "https://www.thf-paderborn.de/studium/immatrikulation/",
+      "checked": "22.12.2026"
     },
     {
       "id": "theologie-trier",
@@ -3906,7 +4567,11 @@
       "carrier": "Cherkov",
       "web": "https://theologie-trier.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Theologische Fakultät Trier"
+      "official": "Theologische Fakultät Trier",
+      "deadline": "Ariza: qishki semestr 2026/27 uchun 15.09.2026, yozgi semestr 2027 uchun 15.03.2027. (Fakultetning boshqa sahifasida 20-mart / 20-sentabr deb yozilgan — 15-sanaga moslashing.)",
+      "apply": "Kotibiyatdan olinadigan ariza; attestatning tasdiqlangan nusxasi, rezyume, sug'urta. Darslarning ko'pi faqat nemis tilida — avval o'quv dekani bilan suhbat tavsiya etiladi.",
+      "src": "https://theologie-trier.de/en/studium-2025/dates-and-deadlines",
+      "checked": "22.12.2026"
     },
     {
       "id": "hfjs",
@@ -3916,7 +4581,11 @@
       "carrier": "Nodavlat",
       "web": "https://www.hfjs.eu",
       "fee": "Xususiy oliygoh: kontrakt dasturga qarab, saytdan tekshiring",
-      "official": "Hochschule für Jüdische Studien Heidelberg"
+      "official": "Hochschule für Jüdische Studien Heidelberg",
+      "deadline": "Alohida qabul muddati e'lon qilinmagan: yozilish davri Heidelberg universiteti sanalariga bog'liq. Bakalavr faqat Heidelberg universitetidagi ikkinchi fan bilan birga o'qiladi, shuning uchun ikkinchi fan uchun universitet muddatiga ham amal qilinadi.",
+      "apply": "HfJS talabalar bo'limi orqali yozilish va ikkinchi fan uchun Heidelberg universitetiga alohida ariza.",
+      "src": "https://www.hfjs.eu/en/study/before-your-studies/application-admission-enrolment.html",
+      "checked": "22.12.2026"
     },
     {
       "id": "augustana",
@@ -3926,7 +4595,11 @@
       "carrier": "Cherkov",
       "web": "https://augustana.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Augustana-Hochschule Neuendettelsau"
+      "official": "Augustana-Hochschule Neuendettelsau",
+      "deadline": "Hujjatlarni yuborish: qishki semestr uchun 15-sentabr, intensiv til kursi uchun 15-iyul, yozgi semestr uchun 15-mart. Joylar odatda yetarli — ariza berganlarning deyarli hammasi qabul qilinadi.",
+      "apply": "PRIMUSS onlayn portali orqali; yozilish shartlari davlat universitetlaridagidek.",
+      "src": "https://augustana.de/studium/studienbeginn.html",
+      "checked": "22.12.2026"
     },
     {
       "id": "lthh",
@@ -3936,7 +4609,14 @@
       "carrier": "Cherkov",
       "web": "https://lthh.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Lutherische Theologische Hochschule Oberursel"
+      "official": "Lutherische Theologische Hochschule Oberursel",
+      "deadline": "Yozgi semestr 2027: 01.03.2027 gacha. Qishki semestr: yozilish sahifasida til kursi bilan 1-iyun, til kursisiz 1-sentabr; semestr sanalari sahifasida esa (2026/27 uchun) 1-iyul va 1-oktabr — ziddiyat bor, erta sanaga moslashing. Yotoqxona (yozgi 2027): 01.02.2027 gacha.",
+      "apply": "Yozilish arizasi shakli orqali; umumiy Abitur yoki unga teng chet el attestati kerak.",
+      "src": [
+        "https://lthh.de/studium/einschreibung/",
+        "https://lthh.de/studium/studienorganisation/semestertermine/"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "kiho-wuppertal",
@@ -3946,7 +4626,14 @@
       "carrier": "Cherkov",
       "web": "https://www.kiho-wuppertal.de",
       "fee": "Cherkov oliygohi: to'lovni saytdan tekshiring",
-      "official": "Kirchliche Hochschule Wuppertal"
+      "official": "Kirchliche Hochschule Wuppertal",
+      "deadline": "Diqqat: yangi talabalar qabul qilinmaydi. Oliygoh rasmiy saytida e'lon qilinganidek, 31.03.2027 da yopiladi; Pfarramt dasturida birinchi kursga yozilish to'xtatilgan, oxirgi o'quv semestri 2026 yil yozida tugagan. Saytdagi \"30.09.2023 gacha yoziling\" matni eskirgan.",
+      "apply": "Ariza topshirish imkoni yo'q — boshqa oliygohni tanlang.",
+      "src": [
+        "https://kiho-wuppertal.de/",
+        "https://ecampus.kiho-wuppertal.de/?lang=de"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "dhbw",
@@ -3956,7 +4643,14 @@
       "carrier": "Davlat",
       "web": "https://www.dhbw.de",
       "fee": "Semestriga 1 500 € (Baden-Vyurtemberg qoidasi) va semestr to'lovi",
-      "official": "Duale Hochschule Baden-Württemberg"
+      "official": "Duale Hochschule Baden-Württemberg",
+      "deadline": "Oliygohga alohida ariza muddati yo'q: o'qish 1-oktabrda boshlanadi, ko'p hamkor kompaniyalar joylarni taxminan bir yil oldin taqsimlaydi. Avval kompaniya bilan shartnoma, keyin DHBW kampusida yozilish.",
+      "apply": "Hamkor kompaniya (Dualer Partner) bilan o'qish shartnomasi tuziladi — kompaniya qabul qilsa, DHBW'dagi joy kafolatlanadi. Chet el attestati tan olinishi va juda yaxshi nemis tili kerak; o'qish davomida kompaniya maosh to'laydi.",
+      "src": [
+        "https://www.dhbw.de/informationen/studieninteressierte",
+        "https://www.heilbronn.dhbw.de/studium/bewerbung-und-zulassung/auslaendischer-schulabschluss"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "hs-geisenheim",
@@ -3967,7 +4661,11 @@
       "web": "https://www.hs-geisenheim.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "ua": true,
-      "official": "Hochschule Geisenheim"
+      "official": "Hochschule Geisenheim",
+      "deadline": "Bakalavrga faqat qishki semestrdan. Chet elliklar arizasi uni-assist orqali: 2026/27 qishki semestri uchun 01.09.2026 gacha edi (umumiy onlayn muddat 11.10.2026). 2027/28 uchun sanalar hali e'lon qilinmagan.",
+      "apply": "Chet el attestati bilan uni-assist orqali; boshqalar oliygoh portali orqali.",
+      "src": "https://www.hs-geisenheim.de/studium/studieninteressierte/bewerbung/termine-und-fristen",
+      "checked": "22.12.2026"
     },
     {
       "id": "dhge",
@@ -3977,7 +4675,14 @@
       "carrier": "Davlat",
       "web": "https://www.dhge.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Duale Hochschule Gera-Eisenach"
+      "official": "Duale Hochschule Gera-Eisenach",
+      "deadline": "Oliygohga alohida muddat yo'q: avval DHGE bilan ishlaydigan kompaniya (Praxispartner) bilan o'qish shartnomasi tuziladi; muddatni kompaniya belgilaydi. O'qish 6 semestr, nazariya va amaliyot navbatma-navbat.",
+      "apply": "Hamkor kompaniyaga ariza (Studienplatzbörse orqali topish mumkin). Xalqaro arizachilar uchun viza, moliyaviy kafolat va sertifikatlangan hamkor bilan shartnoma kerak.",
+      "src": [
+        "https://www.dhge.de/DHGE/Studium/Vor-dem-Studium/Bewerbung-und-Zulassung/International-students.html",
+        "https://www.dhge.de/DHGE/Studium/Vor-dem-Studium/Bewerbung-und-Zulassung.html"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "law-school",
@@ -4020,7 +4725,14 @@
       "carrier": "Davlat",
       "web": "https://www.dhsn.de",
       "fee": "Kontrakt yo'q, faqat semestr to'lovi",
-      "official": "Duale Hochschule Sachsen"
+      "official": "Duale Hochschule Sachsen",
+      "deadline": "Oliygohga ariza 30-sentabrgacha, o'qish 1-oktabrda boshlanadi. Kompaniyalar o'z muddatini ertaroq qo'yishi mumkin.",
+      "apply": "Avval hamkor kompaniya (Praxispartner) bilan o'qish shartnomasi, keyin DHSN'ga ariza (shartnoma, attestat nusxasi). Kompaniya oyiga kamida 440 € to'laydi.",
+      "src": [
+        "https://www.dhsn.de/vor-dem-studium/bewerbungsinformationen",
+        "https://www.dhsn.de/vor-dem-studium/fragen-antworten-zum-dualen-studium-in-sachsen"
+      ],
+      "checked": "22.12.2026"
     },
     {
       "id": "ebs",
