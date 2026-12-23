@@ -6,7 +6,7 @@
     var P = (JSON.parse(localStorage.getItem("uniroad_state") || localStorage.getItem(O + "_state_v2") || "null") || {}).prefs || {};
     var L = function(k){ return localStorage.getItem("uniroad-" + k) || localStorage.getItem(O + "-" + k); };
     var B = P.big || L("big"), C = P.calm || L("calm"), t = P.theme || L("theme"), d = document.documentElement;
-    if(B) d.classList.add("bigtext");
+    if(B) d.setAttribute("data-zoom", String(B) === "120" ? "120" : "110");
     if(C) d.classList.add("calm");
     if(t === "light" || t === "dark") d.setAttribute("data-theme", t);
   }catch(e){}
