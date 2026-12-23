@@ -1366,9 +1366,36 @@
 "Sana o'chirildi": "Дата удалена",
 "Viza, stipendiya va ariza muddatlari": "Сроки визы, стипендий и подачи заявок",
 "Hamma davlatlar": "Все страны",
-"5 davlatning viza, stipendiya va ariza muddatlari": "Сроки визы, стипендий и подачи заявок пяти стран"
+"5 davlatning viza, stipendiya va ariza muddatlari": "Сроки визы, стипендий и подачи заявок пяти стран",
+"Nimani taqqoslaysiz?": "Что сравнить?",
+"Taqqoslanadigan davlatlar": "Страны для сравнения",
+"Kamida bitta davlat tanlangan bo'lsin": "Оставьте хотя бы одну страну",
+"Tanlash": "Выбрать",
+"Universitet nomi": "Название университета",
+"Bunday universitet topilmadi.": "Такой университет не найден.",
+"Olib tashlash": "Убрать",
+"Oxirgi tekshiruv": "Последняя проверка",
+"Davlatdagi stipendiyalar": "Стипендии в этой стране",
+"Saqlanganlardan qo'shing": "Добавьте из сохранённых",
+"Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi.": "Кнопка «Сравнить» на карточке университета тоже добавляет его сюда."
 },
 "p": [
+[
+"^Britaniya narxi yevroga o'girilgan: 1 £ = (.+) € \\(Yevropa Markaziy banki, (.+)\\)\\.$",
+"Цена в Британии пересчитана в евро: 1 £ = $1 € (Европейский центральный банк, $2)."
+],
+[
+"^3 tadan ko'p bo'lmaydi: (.+) o'rniga qo'shildi$",
+"Не больше 3: добавлен вместо «$1»"
+],
+[
+"^≈ ([\\d  ]+) € dan$",
+"от ≈ $1 €"
+],
+[
+"^Tanlandi: (\\d) / 3$",
+"Выбрано: $1 / 3"
+],
 [
 "^Italiya muddatlari har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida qayta tekshiriladi\\. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
 "Сроки по Италии каждую неделю перепроверяются по официальным источникам (университеты, MUR, посольство, DSU) с помощью ИИ. Другие страны пока не входят в еженедельную проверку: дата последней проверки указана на странице университета. Каждая дата добавляется только после подтверждения официальным источником. Последнее обновление: $1"

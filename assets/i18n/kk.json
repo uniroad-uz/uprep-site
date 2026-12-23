@@ -1370,9 +1370,36 @@
 "Sana o'chirildi": "Күн жойылды",
 "Viza, stipendiya va ariza muddatlari": "Виза, шәкіртақы және өтінім мерзімдері",
 "Hamma davlatlar": "Барлық елдер",
-"5 davlatning viza, stipendiya va ariza muddatlari": "5 елдің виза, шәкіртақы және өтінім мерзімдері"
+"5 davlatning viza, stipendiya va ariza muddatlari": "5 елдің виза, шәкіртақы және өтінім мерзімдері",
+"Nimani taqqoslaysiz?": "Нені салыстырасыз?",
+"Taqqoslanadigan davlatlar": "Салыстырылатын елдер",
+"Kamida bitta davlat tanlangan bo'lsin": "Кемінде бір ел таңдалсын",
+"Tanlash": "Таңдау",
+"Universitet nomi": "Университет атауы",
+"Bunday universitet topilmadi.": "Мұндай университет табылмады.",
+"Olib tashlash": "Алып тастау",
+"Oxirgi tekshiruv": "Соңғы тексеру",
+"Davlatdagi stipendiyalar": "Осы елдегі шәкіртақылар",
+"Saqlanganlardan qo'shing": "Сақталғандардан қосыңыз",
+"Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi.": "Университет карточкасындағы «Салыстыру» батырмасы да осында қосады."
 },
 "p": [
+[
+"^Britaniya narxi yevroga o'girilgan: 1 £ = (.+) € \\(Yevropa Markaziy banki, (.+)\\)\\.$",
+"Британия бағасы еуроға айналдырылған: 1 £ = $1 € (Еуропа Орталық банкі, $2)."
+],
+[
+"^3 tadan ko'p bo'lmaydi: (.+) o'rniga qo'shildi$",
+"3-тен көп болмайды: $1 орнына қосылды"
+],
+[
+"^≈ ([\\d  ]+) € dan$",
+"≈ $1 €-дан бастап"
+],
+[
+"^Tanlandi: (\\d) / 3$",
+"Таңдалды: $1 / 3"
+],
 [
 "^Italiya muddatlari har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida qayta tekshiriladi\\. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
 "Италия бойынша мерзімдер апта сайын ресми дереккөздер (университеттер, MUR, елшілік, DSU) арқылы ЖИ көмегімен қайта тексеріледі. Басқа елдер әзірге апталық тексеруге кірмейді: соңғы тексерілген күн университет бетінде жазылған. Әр күн ресми дереккөз растағаннан кейін ғана қосылады. Соңғы жаңарту: $1"

@@ -1363,9 +1363,36 @@
 "Sana o'chirildi": "Date deleted",
 "Viza, stipendiya va ariza muddatlari": "Visa, scholarship and application deadlines",
 "Hamma davlatlar": "All countries",
-"5 davlatning viza, stipendiya va ariza muddatlari": "Visa, scholarship and application deadlines for 5 countries"
+"5 davlatning viza, stipendiya va ariza muddatlari": "Visa, scholarship and application deadlines for 5 countries",
+"Nimani taqqoslaysiz?": "What to compare?",
+"Taqqoslanadigan davlatlar": "Countries to compare",
+"Kamida bitta davlat tanlangan bo'lsin": "Keep at least one country selected",
+"Tanlash": "Choose",
+"Universitet nomi": "University name",
+"Bunday universitet topilmadi.": "No such university found.",
+"Olib tashlash": "Remove",
+"Oxirgi tekshiruv": "Last checked",
+"Davlatdagi stipendiyalar": "Scholarships in this country",
+"Saqlanganlardan qo'shing": "Add from your saved list",
+"Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi.": "The “Compare” button on a university card also adds it here."
 },
 "p": [
+[
+"^Britaniya narxi yevroga o'girilgan: 1 £ = (.+) € \\(Yevropa Markaziy banki, (.+)\\)\\.$",
+"The UK price is converted to euros: £1 = €$1 (European Central Bank, $2)."
+],
+[
+"^3 tadan ko'p bo'lmaydi: (.+) o'rniga qo'shildi$",
+"No more than 3: it replaced $1"
+],
+[
+"^≈ ([\\d  ]+) € dan$",
+"from ≈ $1 €"
+],
+[
+"^Tanlandi: (\\d) / 3$",
+"Selected: $1 / 3"
+],
 [
 "^Italiya muddatlari har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida qayta tekshiriladi\\. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
 "Italian deadlines are rechecked every week against official sources (universities, MUR, the embassy, DSU) with the help of AI. Other countries are not part of the weekly check yet: each university page shows the date it was last checked. A date is added only after an official source confirms it. Last update: $1"

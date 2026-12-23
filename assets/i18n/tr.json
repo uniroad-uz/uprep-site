@@ -1369,9 +1369,36 @@
 "Sana o'chirildi": "Tarih silindi",
 "Viza, stipendiya va ariza muddatlari": "Vize, burs ve başvuru tarihleri",
 "Hamma davlatlar": "Tüm ülkeler",
-"5 davlatning viza, stipendiya va ariza muddatlari": "5 ülkenin vize, burs ve başvuru tarihleri"
+"5 davlatning viza, stipendiya va ariza muddatlari": "5 ülkenin vize, burs ve başvuru tarihleri",
+"Nimani taqqoslaysiz?": "Neyi karşılaştırıyorsunuz?",
+"Taqqoslanadigan davlatlar": "Karşılaştırılacak ülkeler",
+"Kamida bitta davlat tanlangan bo'lsin": "En az bir ülke seçili kalsın",
+"Tanlash": "Seç",
+"Universitet nomi": "Üniversite adı",
+"Bunday universitet topilmadi.": "Böyle bir üniversite bulunamadı.",
+"Olib tashlash": "Kaldır",
+"Oxirgi tekshiruv": "Son kontrol",
+"Davlatdagi stipendiyalar": "Bu ülkedeki burslar",
+"Saqlanganlardan qo'shing": "Kaydettiklerinizden ekleyin",
+"Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi.": "Üniversite kartındaki “Karşılaştır” düğmesi de buraya ekler."
 },
 "p": [
+[
+"^Britaniya narxi yevroga o'girilgan: 1 £ = (.+) € \\(Yevropa Markaziy banki, (.+)\\)\\.$",
+"Britanya ücreti avroya çevrildi: 1 £ = $1 € (Avrupa Merkez Bankası, $2)."
+],
+[
+"^3 tadan ko'p bo'lmaydi: (.+) o'rniga qo'shildi$",
+"En fazla 3: $1 yerine eklendi"
+],
+[
+"^≈ ([\\d  ]+) € dan$",
+"≈ $1 €'dan başlayan"
+],
+[
+"^Tanlandi: (\\d) / 3$",
+"Seçildi: $1 / 3"
+],
 [
 "^Italiya muddatlari har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida qayta tekshiriladi\\. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
 "İtalya tarihleri her hafta resmî kaynaklardan (üniversiteler, MUR, büyükelçilik, DSU) yapay zekâ yardımıyla yeniden kontrol edilir. Diğer ülkeler henüz haftalık kontrole dâhil değildir: son kontrol tarihi üniversite sayfasında yazar. Her tarih ancak resmî kaynak doğruladıktan sonra eklenir. Son güncelleme: $1"
