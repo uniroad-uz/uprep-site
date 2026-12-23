@@ -1347,9 +1347,14 @@
 "Suratlar Wikimedia Commons'dan, har biri o'z litsenziyasi bilan. Kartaga sig'ishi uchun chetlari kesilgan.": "Fotoğraflar Wikimedia Commons'tan alınmıştır, her biri kendi lisansıyla sunulur. Karta sığması için kenarları kırpılmıştır.",
 "Mualliflar va litsenziyalar": "Yazarlar ve lisanslar",
 "Hamma qadamlar bajarildi": "Tüm adımlar tamamlandı",
-"Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.": "Her ülkenin kendi 8 adımı var. Önce bir ülke seçin."
+"Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.": "Her ülkenin kendi 8 adımı var. Önce bir ülke seçin.",
+"Stipendiyalar davlatga qarab farq qiladi. Avval davlatni tanlang.": "Burslar ülkeye göre değişir. Önce bir ülke seçin."
 },
 "p": [
+[
+"^kamida (.+) \\(fuori sede, davlat minimumi\\)$",
+"en az $1 (fuori sede, devletin belirlediği alt sınır)"
+],
 [
 "^va yana (\\d+) ta dastur$",
 "ve $1 program daha"
@@ -1531,10 +1536,6 @@
 "«$1» adresinde sayfa yok. Bağlantı eskimiş veya yanlış yazılmış olabilir. Aşağıdaki bölümlerden birini seçin:"
 ],
 [
-"^(\\d+) ta idora topildi · hujjatlar ro'yxati bor: (\\d+)$",
-"$1 kurum bulundu · belge listesi olan: $2"
-],
-[
 "^Taqqoslashga qo'shildi \\((\\d+)/(\\d+)\\)$",
 "Karşılaştırmaya eklendi ($1/$2)"
 ],
@@ -1697,10 +1698,6 @@
 [
 "^(\\d+) ta shahar, viloyatlar bo'yicha$",
 "$1 şehir, bölgelere göre"
-],
-[
-"^(\\d+) ta idora · hujjatlar ro'yxati bor: (\\d+)$",
-"$1 kurum · belge listesi olan: $2"
 ],
 [
 "^(\\d+) ta$",
@@ -2017,6 +2014,14 @@
 [
 "^Eslatma: (.+)$",
 "Not: $1"
+],
+[
+"^(\\d+) ta idora$",
+"$1 kurum"
+],
+[
+"^(\\d+) ta idora topildi$",
+"$1 kurum bulundu"
 ]
 ]
 }

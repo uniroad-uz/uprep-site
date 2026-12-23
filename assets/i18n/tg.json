@@ -1348,9 +1348,14 @@
 "Suratlar Wikimedia Commons'dan, har biri o'z litsenziyasi bilan. Kartaga sig'ishi uchun chetlari kesilgan.": "Аксҳо аз Wikimedia Commons гирифта шудаанд, ҳар кадоме бо иҷозатномаи худ. Барои ҷойгир шудан дар корт канорҳояшон бурида шудаанд.",
 "Mualliflar va litsenziyalar": "Муаллифон ва иҷозатномаҳо",
 "Hamma qadamlar bajarildi": "Ҳамаи қадамҳо иҷро шуданд",
-"Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.": "Ҳар кишвар 8 қадами худро дорад. Аввал кишварро интихоб кунед."
+"Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.": "Ҳар кишвар 8 қадами худро дорад. Аввал кишварро интихоб кунед.",
+"Stipendiyalar davlatga qarab farq qiladi. Avval davlatni tanlang.": "Стипендияҳо дар ҳар кишвар фарқ мекунанд. Аввал кишварро интихоб кунед."
 },
 "p": [
+[
+"^kamida (.+) \\(fuori sede, davlat minimumi\\)$",
+"ҳадди ақал $1 (fuori sede, ҳадди ақали давлатӣ)"
+],
 [
 "^va yana (\\d+) ta dastur$",
 "ва боз $1 барнома"
@@ -1532,10 +1537,6 @@
 "Дар суроғаи «$1» саҳифа нест. Шояд пайванд кӯҳна ё хато навишта шуда бошад. Яке аз бахшҳои зеринро интихоб кунед:"
 ],
 [
-"^(\\d+) ta idora topildi · hujjatlar ro'yxati bor: (\\d+)$",
-"$1 идора ёфт шуд · рӯйхати ҳуҷҷатҳо ҳаст: $2"
-],
-[
 "^Taqqoslashga qo'shildi \\((\\d+)/(\\d+)\\)$",
 "Ба муқоиса илова шуд ($1/$2)"
 ],
@@ -1698,10 +1699,6 @@
 [
 "^(\\d+) ta shahar, viloyatlar bo'yicha$",
 "$1 шаҳр, аз рӯи минтақаҳо"
-],
-[
-"^(\\d+) ta idora · hujjatlar ro'yxati bor: (\\d+)$",
-"$1 идора · рӯйхати ҳуҷҷатҳо ҳаст: $2"
 ],
 [
 "^(\\d+) ta$",
@@ -2018,6 +2015,14 @@
 [
 "^Eslatma: (.+)$",
 "Эзоҳ: $1"
+],
+[
+"^(\\d+) ta idora$",
+"$1 идора"
+],
+[
+"^(\\d+) ta idora topildi$",
+"$1 идора ёфт шуд"
 ]
 ]
 }

@@ -1341,9 +1341,14 @@
 "Suratlar Wikimedia Commons'dan, har biri o'z litsenziyasi bilan. Kartaga sig'ishi uchun chetlari kesilgan.": "The photos come from Wikimedia Commons, each under its own licence. The edges are cropped to fit the card.",
 "Mualliflar va litsenziyalar": "Authors and licences",
 "Hamma qadamlar bajarildi": "All steps are done",
-"Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.": "Every country has its own 8 steps. Choose a country first."
+"Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.": "Every country has its own 8 steps. Choose a country first.",
+"Stipendiyalar davlatga qarab farq qiladi. Avval davlatni tanlang.": "Scholarships differ by country. Choose a country first."
 },
 "p": [
+[
+"^kamida (.+) \\(fuori sede, davlat minimumi\\)$",
+"at least $1 (fuori sede, the national minimum)"
+],
 [
 "^va yana (\\d+) ta dastur$",
 "and {1|more programme|more programmes|more programmes}"
@@ -1525,10 +1530,6 @@
 "There is no page at «$1». The link may be outdated or mistyped. Choose one of the sections below:"
 ],
 [
-"^(\\d+) ta idora topildi · hujjatlar ro'yxati bor: (\\d+)$",
-"Agencies found: $1 · with document list: $2"
-],
-[
 "^Taqqoslashga qo'shildi \\((\\d+)/(\\d+)\\)$",
 "Added to comparison ($1/$2)"
 ],
@@ -1691,10 +1692,6 @@
 [
 "^(\\d+) ta shahar, viloyatlar bo'yicha$",
 "$1 {1|city|cities|cities} by region"
-],
-[
-"^(\\d+) ta idora · hujjatlar ro'yxati bor: (\\d+)$",
-"$1 {1|agency|agencies|agencies} · with document list: $2"
 ],
 [
 "^(\\d+) ta$",
@@ -2011,6 +2008,14 @@
 [
 "^Eslatma: (.+)$",
 "Note: $1"
+],
+[
+"^(\\d+) ta idora$",
+"$1 offices"
+],
+[
+"^(\\d+) ta idora topildi$",
+"Offices found: $1"
 ]
 ]
 }

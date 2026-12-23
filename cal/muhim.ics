@@ -534,6 +534,31 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:8389ce48a4bcf9e0769c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Radboud Scholarship: magistratura uchun ariza tugaydi (23:59\; ariz
+ a to'liq bo'lishi kerak)
+DESCRIPTION:Radboud Scholarship: magistratura uchun ariza tugaydi (23:59\; 
+ ariza to'liq bo'lishi kerak) (14.02.2027)\n\nBarcha muddatlar: https://uni
+ road-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Radboud Scholarship: magistratura uchun ariza tu
+ gaydi (23:59\; ariza to'liq bo'lishi kerak)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Radboud Scholarship: magistratura uchun ariza tugaydi (
+ 23:59\; ariza to'liq bo'lishi kerak)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:559e9a13b8ddfaa8b8c4@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270217
@@ -834,6 +859,31 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:33d73684f20ab9d96ff3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Twente: University of Twente Scholarship: magistratura uchun ariza 
+ tugaydi (16:00)
+DESCRIPTION:University of Twente Scholarship: magistratura uchun ariza tuga
+ ydi (16:00) (01.04.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io
+ /uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Twente: University of Twente Scholarship: magist
+ ratura uchun ariza tugaydi (16:00)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Twente: University of Twente Scholarship: magistratura 
+ uchun ariza tugaydi (16:00)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fdc4eb51fc9eea30f234@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270406
@@ -947,6 +997,27 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Sapienza: MoveIn oldindan saralash 2027/28 tugaydi (viz
  a kerak bo'lganlar)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ace22f9dd30638ec8d93@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Saxion Talent Scholarship: ariza tugaydi
+DESCRIPTION:Saxion Talent Scholarship: ariza tugaydi (30.04.2027)\n\nBarcha
+  muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Saxion Talent Scholarship: ariza tugaydi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Saxion Talent Scholarship: ariza tugaydi
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT

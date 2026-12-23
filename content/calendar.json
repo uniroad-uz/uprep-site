@@ -9,13 +9,15 @@
     "date": "10.06 – 22.07.2026",
     "tag": "DiSCo",
     "text": "Stipendiya arizasi, 1-bosqich (2026/27, o'tgan yil; 12:00 gacha)",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "grant": true
   },
   {
     "date": "30.07 – 11.08.2026",
     "tag": "DiSCo",
     "text": "Arizadagi xatolarni tuzatish (2026/27, o'tgan yil)",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "grant": true
   },
   {
     "date": "30.11.2026 gacha",
@@ -33,19 +35,22 @@
     "date": "01.12.2026 gacha",
     "tag": "PoliMi",
     "text": "Magistratura qabul arizasi to'lovi: merit stipendiyasiga (Platinum 10 000 €, Gold 8 000 €) topshirish uchun shart",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "grant": true
   },
   {
     "date": "10.12.2026 gacha",
     "tag": "DiSCo",
     "text": "2026/27: CAF'da ISEEUP, permesso hujjatlari va enrollment",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "grant": true
   },
   {
     "date": "15.12.2026, 12:00 gacha",
     "tag": "PoliMi",
     "text": "Merit stipendiyasi arizasi (2027/28, ingliz tilidagi magistratura), Online Services orqali",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "grant": true
   },
   {
     "date": "22.12.2026",
@@ -105,7 +110,8 @@
     "date": "29.01.2027, 23:55 gacha",
     "tag": "PoliTo",
     "text": "Matematik muhandislik magistraturasi: chet el diplomlilar uchun 3 ta stipendiya (har biri 16 000 €), 2027/28",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "grant": true
   },
   {
     "date": "01.02.2027",
@@ -123,7 +129,8 @@
     "date": "10.02.2027",
     "tag": "DiSCo",
     "text": "Enrollment uchun oxirgi chegara, undan keyin stipendiya yo'q",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "grant": true
   },
   {
     "date": "17.02.2027",
@@ -141,7 +148,8 @@
     "date": "04.03.2027 gacha",
     "tag": "PoliMi",
     "text": "Merit stipendiyasi uchun ingliz tili sertifikatini yuklash",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "grant": true
   },
   {
     "date": "04.03.2027",
@@ -243,25 +251,29 @@
     "date": "15.01.2027",
     "tag": "Vengriya",
     "text": "Stipendium Hungaricum 2027/28: ariza tugaydi (14:00, Markaziy Yevropa vaqti)",
-    "ctry": "vengriya"
+    "ctry": "vengriya",
+    "grant": true
   },
   {
     "date": "15.07.2027",
     "tag": "Vengriya",
     "text": "Stipendium Hungaricum: natija shu sanagacha e'lon qilinadi",
-    "ctry": "vengriya"
+    "ctry": "vengriya",
+    "grant": true
   },
   {
     "date": "01.08.2027",
     "tag": "Vengriya",
     "text": "Stipendium Hungaricum: kechiktirilgan hujjatlarni yuklash tugaydi",
-    "ctry": "vengriya"
+    "ctry": "vengriya",
+    "grant": true
   },
   {
     "date": "31.08.2027",
     "tag": "Vengriya",
     "text": "Stipendium Hungaricum: viza arizasi uchun oxirgi kun",
-    "ctry": "vengriya"
+    "ctry": "vengriya",
+    "grant": true
   },
   {
     "date": "13.01.2027",
@@ -310,5 +322,26 @@
     "tag": "Studielink",
     "text": "Boshqa ko'p dasturlarga ariza tugaydi: sanani universitet sahifasidan tekshiring",
     "ctry": "niderlandiya"
+  },
+  {
+    "date": "14.02.2027",
+    "tag": "Radboud",
+    "text": "Radboud Scholarship: magistratura uchun ariza tugaydi (23:59; ariza to'liq bo'lishi kerak)",
+    "ctry": "niderlandiya",
+    "grant": true
+  },
+  {
+    "date": "01.04.2027",
+    "tag": "Twente",
+    "text": "University of Twente Scholarship: magistratura uchun ariza tugaydi (16:00)",
+    "ctry": "niderlandiya",
+    "grant": true
+  },
+  {
+    "date": "30.04.2027",
+    "tag": "Saxion",
+    "text": "Saxion Talent Scholarship: ariza tugaydi",
+    "ctry": "niderlandiya",
+    "grant": true
   }
 ]

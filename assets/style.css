@@ -641,18 +641,11 @@ main.enter{animation:main-in .16s ease-out}
 .mist svg{flex:none;color:var(--red);margin-top:1px}
 
 /* scholarships */
-.dsu-grid{display:grid;gap:12px;margin-top:14px}
-@media (min-width:720px){ .dsu-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
-@media (min-width:1100px){ .dsu-grid{grid-template-columns:repeat(3,minmax(0,1fr))} }
-.dsu-card{display:flex;flex-direction:column;gap:12px;padding:18px;border-radius:var(--r-lg);background:var(--surface);box-shadow:0 0 0 1px var(--line), var(--sh-1)}
 .dc-reg{display:block;font-size:14px;font-weight:700;color:var(--green)}
 .dc-top b{display:block;margin-top:3px;font:700 18px/1.25 var(--display)}
 .dc-cities{display:flex;flex-wrap:wrap;gap:6px}
 .dc-cities .tag{text-decoration:none}
 .dc-cities .tag:hover{background:var(--blue-soft);color:var(--accent)}
-.dsu-card .ic-rows{margin:0}
-.dsu-card .ic-note{margin:0}
-.dsu-card .btn{margin-top:auto;height:44px;font-size:14px;align-self:flex-start;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:600px){ .sec-head{flex-direction:column;align-items:flex-start;gap:8px} }
 .prog .prog-link{margin:0 16px 10px;min-height:40px;padding:6px 0}
 .prog summary small .tag{height:22px;font-size:11.5px}
@@ -1014,11 +1007,6 @@ html.calm *,html.calm *::before,html.calm *::after{animation:none!important;tran
 
 /* ---------- Simplified structure ---------- */
 
-.qlinks{display:flex;gap:8px;overflow-x:auto;margin:0 0 16px;padding:2px;scrollbar-width:none}
-.qlinks::-webkit-scrollbar{display:none}
-.qlinks a{display:inline-flex;align-items:center;gap:7px;flex:none;height:40px;padding:0 14px;border-radius:999px;background:var(--surface);box-shadow:0 0 0 1px var(--line);color:var(--ink);font-weight:600;font-size:14px;text-decoration:none}
-.qlinks a:first-child{background:var(--navy);color:#fff;box-shadow:none}
-.qlinks svg{width:17px;height:17px}
 
 /* ---------- Clickable affordance: arrows, lift on hover, press on tap, focus ring ---------- */
 html{-webkit-tap-highlight-color:rgba(91,69,232,.1)}
@@ -1127,27 +1115,25 @@ main .loading{min-height:50vh}
 
 /* ---------- Stipendiya: one searchable region list ---------- */
 .dsu-list .search{margin-bottom:6px}
-.dsu-rows{display:grid;gap:8px}
-.dsu-row{border-radius:var(--r-md);background:var(--surface);box-shadow:0 0 0 1px var(--line);overflow:hidden}
-.dsu-sum{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;padding:12px 14px 12px 16px;text-align:left;cursor:pointer;transition:background .15s}
+.dsu-rows{border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--line);overflow:hidden}
+.dsu-row + .dsu-row{border-top:1px solid var(--line)}
+.dsu-sum{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 14px;width:100%;min-height:68px;padding:13px 18px;text-align:left}
 .dsu-sum:hover{background:var(--surface-2)}
-.dsu-sum .ds-l{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
-.dsu-sum .ds-l small{color:var(--muted);font-size:14px;font-weight:600;}
-.dsu-sum .ds-l b{font:700 16px/1.25 var(--display)}
-.dsu-sum .ds-l .tag{align-self:flex-start;margin-top:4px}
-.dsu-sum .ds-r{display:flex;flex-direction:column;align-items:flex-end;gap:2px;text-align:right;max-width:46%}
-.dsu-sum .ds-r b{font-weight:700;font-size:14.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.dsu-sum .ds-r small{color:var(--muted);font-size:12.5px;line-height:1.3}
-.dsu-sum .chev{width:22px;height:22px;flex:none;padding:3px;border-radius:50%;background:var(--surface-3);transition:transform .2s}
-.dsu-sum[aria-expanded="true"] .chev{transform:rotate(180deg);background:var(--navy);color:#fff}
-.dsu-body{padding:4px 16px 16px;display:grid;gap:10px}
-.dsu-body .facts{box-shadow:none;background:var(--surface-2)}
+.dsu-sum b,.dsu-sum small{display:block;min-width:0;overflow-wrap:anywhere}
+.dsu-sum b{font-size:16.5px;line-height:1.35}
+.dsu-sum small{font-size:15px;line-height:1.4;color:var(--muted)}
+.dsu-sum .ds-r{grid-column:1}
+.dsu-sum .ds-r b{font-size:15.5px;font-variant-numeric:tabular-nums;color:var(--accent)}
+.dsu-sum .chev{grid-column:2;grid-row:1/3;width:20px;height:20px;color:var(--muted);transition:transform .2s}
+.dsu-sum[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.dsu-body{display:grid;gap:14px;padding:4px 18px 20px}
+.dsu-body .facts{box-shadow:none;border-radius:var(--r-md);background:var(--surface-2)}
 .dsu-body .btn{justify-self:start}
-@media (max-width:480px){ .dsu-sum .ds-r{max-width:42%} .dsu-sum .ds-r b{font-size:13.5px} }
+.dsu-body .ic-note{margin:0;max-width:75ch;font-size:16px;line-height:1.55}
+@media (min-width:760px){ .dsu-sum{padding:13px 24px} .dsu-body{padding:4px 24px 24px} .dsu-list .dsu-sum{grid-template-columns:minmax(0,1fr) minmax(0,46%) 20px;gap:16px} .dsu-list .dsu-sum .ds-r{grid-column:2;text-align:right} .dsu-list .dsu-sum .chev{grid-column:3;grid-row:1} }
 
 /* ---------- touch targets >= 44px, scroll cues ---------- */
 .chipf{height:44px}
-.qlinks a{height:44px}
 .minimap button{width:44px;height:44px}
 .st-seg button{min-height:44px}
 .sec-head a{min-height:44px;display:inline-flex;align-items:center}
@@ -1254,10 +1240,6 @@ main .loading{min-height:50vh}
 .foot.wrap{padding-bottom:calc(160px + env(safe-area-inset-bottom,0px))}
 @media (min-width:920px){ .foot.wrap{padding-bottom:110px} }
 /* scholarship types: one column so long amounts never squeeze the title */
-.st-row .dsu-sum .ds-l{gap:4px}
-.st-row .dsu-sum .ds-l .tag{margin:0 0 2px}
-.st-row .st-amt{font-weight:700;font-size:14.5px;color:var(--accent);font-variant-numeric:tabular-nums}
-.st-row .dsu-sum .ds-l small{text-transform:none;letter-spacing:0;font-weight:500}
 html[lang="ru"] .tab,html[lang="kk"] .tab,html[lang="tg"] .tab{font-size:9.5px;letter-spacing:-.01em}
 
 /* Settings: language picker. Each option is a card in its own language; the chosen one carries the accent ring and a tick */
@@ -1427,8 +1409,8 @@ main.narrow{max-width:800px;margin-left:auto;margin-right:auto}
 .hero-stats > *{padding:0;border-radius:0;background:none;box-shadow:none;backdrop-filter:none;color:var(--ink);text-align:left}
 .hero-stats b{display:block;font:900 22px/1.2 var(--display);white-space:nowrap}
 .hero-stats small{display:block;margin-top:2px;max-width:24ch;font-size:14px;line-height:1.35;color:var(--muted)}
-.hero .hs-info{position:relative;padding-right:26px;cursor:pointer}
-.hero .hs-i{position:absolute;right:0;top:3px;color:var(--accent);opacity:1}
+.hero-stats .hs-info{position:relative;padding-right:26px;cursor:pointer}
+.hero-stats .hs-i{position:absolute;right:0;top:3px;color:var(--accent);opacity:1}
 .hs-hint{margin:12px 0 0;font-size:14.5px;color:var(--muted)!important}
 .hero .search{margin-top:20px;background:var(--surface);color:var(--ink);box-shadow:0 0 0 1px var(--line-2)}
 .pagehead{margin:22px 0 20px}
@@ -1857,12 +1839,9 @@ main > .row{margin-top:28px}
 @media (max-width:600px){ .hero-actions .btn.gold{flex:1 1 100%} .hero-actions .btn:not(.gold){flex:1 1 auto} .hero.cover .hero-actions .btn{flex:1 1 auto} }
 .gate input{}
 .sec-head .term,.dues .term{display:inline;min-height:0;font:inherit;color:inherit;white-space:normal}
-.qlinks a{border-radius:var(--r-sm);box-shadow:inset 0 0 0 1px var(--line-2);font-size:15px}
-.qlinks a:first-child{background:var(--navy);color:#fff;box-shadow:none}
 .hero-stats .hs-info small{text-decoration:underline dotted var(--accent);text-underline-offset:3px}
 .herozone:empty{display:none}
 /* older inner pages, brought to the same quiet look */
-.dsu-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))!important}
 .lvc,.pf-card{border-left:0}
 .res-card.visa{background:var(--navy);box-shadow:none}
 .res-card.visa a,.res-card.visa .trk-next{color:var(--gold-2)}
@@ -1935,3 +1914,35 @@ main > .row{margin-top:28px}
 @media (min-width:1024px) and (max-width:1060px){ .cchip .nm{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)} }
 .stepbox + .price{margin-top:14px}
 .price > .btn,.price > a{margin-top:14px}
+/* scholarships */
+.gcards{display:grid;gap:14px;margin-top:18px}
+.gcard{display:flex;flex-direction:column;padding:20px;border-radius:var(--r-xl);background:var(--surface);border:1px solid var(--line)}
+.gtop{margin-top:18px}
+.g-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 14px}
+.g-h h2{margin:0;font:800 clamp(20px,2.2vw,23px)/1.25 var(--display);letter-spacing:-.01em;min-width:0;overflow-wrap:anywhere}
+.g-left{font-size:15px;font-weight:700;color:var(--muted)}
+.g-left.soon{color:var(--red)}
+.gcard dl{margin:14px 0 6px}
+.gcard dl > div{padding:11px 0;border-top:1px solid var(--line)}
+.gcard dt{font-size:14.5px;color:var(--muted)}
+.gcard dd{margin:2px 0 0;font-size:16px;line-height:1.5;color:var(--ink);overflow-wrap:anywhere}
+.gcard .amt dd{font-size:17.5px;font-weight:700;line-height:1.4;color:var(--accent)}
+.gcard > .res-link{margin-top:auto;min-height:44px}
+.res-link span{min-width:0;overflow-wrap:anywhere}
+.gtop .ic-btns{margin:20px 0 8px}
+.gtop .hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:0 24px;margin-top:14px}
+.gtop .hero-stats > *{position:relative;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;padding:13px 34px 13px 0;border-top:1px solid var(--line)}
+.gtop .hero-stats > * > small{max-width:none}
+.gtop .hs-i{position:absolute;top:16px;right:0}
+@media (max-width:600px){ .gtop .ic-btns .btn{flex:1 1 100%} }
+@media (min-width:860px){ .gcards{grid-template-columns:repeat(2,minmax(0,1fr))} .gcard{padding:24px 26px 18px} }
+/* three short steps in one card */
+.how.one{gap:0;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--line)}
+.how.one li{padding:18px 20px 18px 56px;background:none;box-shadow:none;border-radius:0}
+.how.one li + li{border-top:1px solid var(--line)}
+.how.one li::before{position:absolute;left:20px;top:17px;width:auto;height:auto;margin:0;background:none;color:var(--accent);font-size:20px;line-height:1.2}
+.how.one span{font-size:15.5px;line-height:1.5}
+.how.one li,.dues .txt{min-width:0;overflow-wrap:anywhere}
+.how.one + .faq{margin-top:14px}
+@media (max-width:999px){ .how.one{grid-template-columns:minmax(0,1fr)} }
+@media (min-width:1000px){ .how.one li + li{border-top:0;border-left:1px solid var(--line)} }

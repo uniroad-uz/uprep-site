@@ -1348,9 +1348,14 @@
 "Suratlar Wikimedia Commons'dan, har biri o'z litsenziyasi bilan. Kartaga sig'ishi uchun chetlari kesilgan.": "Суреттер Wikimedia Commons сайтынан алынған, әрқайсысының өз лицензиясы бар. Карточкаға сыюы үшін шеттері қиылған.",
 "Mualliflar va litsenziyalar": "Авторлар мен лицензиялар",
 "Hamma qadamlar bajarildi": "Барлық қадам орындалды",
-"Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.": "Әр елдің өз 8 қадамы бар. Алдымен елді таңдаңыз."
+"Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.": "Әр елдің өз 8 қадамы бар. Алдымен елді таңдаңыз.",
+"Stipendiyalar davlatga qarab farq qiladi. Avval davlatni tanlang.": "Шәкіртақылар елге қарай әртүрлі. Алдымен елді таңдаңыз."
 },
 "p": [
+[
+"^kamida (.+) \\(fuori sede, davlat minimumi\\)$",
+"кемінде $1 (fuori sede, мемлекеттік минимум)"
+],
 [
 "^va yana (\\d+) ta dastur$",
 "және тағы $1 бағдарлама"
@@ -1532,10 +1537,6 @@
 "«$1» мекенжайында бет жоқ. Сілтеме ескірген немесе қате жазылған болуы мүмкін. Төмендегі бөлімдердің бірін таңдаңыз:"
 ],
 [
-"^(\\d+) ta idora topildi · hujjatlar ro'yxati bor: (\\d+)$",
-"$1 агенттік табылды · құжаттар тізімі бар: $2"
-],
-[
 "^Taqqoslashga qo'shildi \\((\\d+)/(\\d+)\\)$",
 "Салыстыруға қосылды ($1/$2)"
 ],
@@ -1698,10 +1699,6 @@
 [
 "^(\\d+) ta shahar, viloyatlar bo'yicha$",
 "$1 қала, өңірлер бойынша"
-],
-[
-"^(\\d+) ta idora · hujjatlar ro'yxati bor: (\\d+)$",
-"$1 агенттік · құжаттар тізімі бар: $2"
 ],
 [
 "^(\\d+) ta$",
@@ -2018,6 +2015,14 @@
 [
 "^Eslatma: (.+)$",
 "Ескерту: $1"
+],
+[
+"^(\\d+) ta idora$",
+"$1 мекеме"
+],
+[
+"^(\\d+) ta idora topildi$",
+"$1 мекеме табылды"
 ]
 ]
 }
