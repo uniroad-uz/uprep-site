@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Politecnica delle Marche
+X-WR-CALDESC:Politecnica delle Marche: сроки подачи заявок
+ . Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:554fb5f23d329c6ad419@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Politecnica delle Marche: 2027/28: 1-й поток
+DESCRIPTION:2027/28: 1-й поток (03.12 – 22.12.2026)\nЗаявка: 
+ https://www.orienta.univpm.it/en/\n\nТребования и докуме
+ нты: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-univpm/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-univpm/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnica delle Marche: 2027
+ /28: 1-й поток
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnica delle Marche: 2027/28: 1-й пото
+ к
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42341455146cd0535255@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Politecnica delle Marche: 2027/28: 2-й поток
+DESCRIPTION:2027/28: 2-й поток (12.02 – 12.03.2027)\nЗаявка: 
+ https://www.orienta.univpm.it/en/\n\nТребования и докуме
+ нты: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-univpm/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-univpm/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnica delle Marche: 2027
+ /28: 2-й поток
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnica delle Marche: 2027/28: 2-й пото
+ к
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:373fd58b0caa5fa1427b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Politecnica delle Marche: 2027/28: 3-й поток
+DESCRIPTION:2027/28: 3-й поток (12.04 – 17.05.2027)\nЗаявка: 
+ https://www.orienta.univpm.it/en/\n\nТребования и докуме
+ нты: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-univpm/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-univpm/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnica delle Marche: 2027
+ /28: 3-й поток
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnica delle Marche: 2027/28: 3-й пото
+ к
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:172f3b8924d23cc13e66@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Politecnica delle Marche: Pre-enrollment на Universitaly (виз
+ а)
+DESCRIPTION:Pre-enrollment на Universitaly (виза) (15.09.2027)\nЗа
+ явка: https://www.orienta.univpm.it/en/\n\nТребования и д
+ окументы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-uni
+ vpm/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-univpm/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnica delle Marche: Pre-
+ enrollment на Universitaly (виза)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnica delle Marche: Pre-enrollment на Uni
+ versitaly (виза)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

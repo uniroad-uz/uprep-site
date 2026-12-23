@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · MATE
+X-WR-CALDESC:MATE: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4a75e0418daf6c41934f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:MATE: çoğu program
+DESCRIPTION:çoğu program (30.04.2027)\n\nŞartlar ve belgeler: https://un
+ iroad-uz.github.io/uprep-site/?lang=tr#vengriya/universitetlar/mate
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#vengriya/universitetla
+ r/mate
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: MATE: çoğu program
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: MATE: çoğu program
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Sapienza
+X-WR-CALDESC:Sapienza: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c388663d5d888002b5f9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Sapienza: MoveIn pre-selection 2027/28 (applicants who need a visa)
+DESCRIPTION:MoveIn pre-selection 2027/28 (applicants who need a visa) (15.1
+ 2.2026 – 30.04.2027)\nApply: https://sapienza.gomovein.com/\n\nRequireme
+ nts and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-sa
+ pienza/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-sapienza/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Sapienza: MoveIn pre-selection 2027/28 (applicants
+  who need a visa)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Sapienza: MoveIn pre-selection 2027/28 (applicants wh
+ o need a visa)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22eeeef7cda7c6b1918f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Sapienza: Universitaly pre-enrollment (applicants who passed pre-se
+ lection)
+DESCRIPTION:Universitaly pre-enrollment (applicants who passed pre-selectio
+ n) (15.06.2027)\nApply: https://sapienza.gomovein.com/\n\nRequirements and
+  documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-sapienza/
+ qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-sapienza/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Sapienza: Universitaly pre-enrollment (applicants 
+ who passed pre-selection)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Sapienza: Universitaly pre-enrollment (applicants who
+  passed pre-selection)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

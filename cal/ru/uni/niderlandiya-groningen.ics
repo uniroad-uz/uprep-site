@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Groningen
+X-WR-CALDESC:Groningen: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:f3e510349e2950d9d60e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Groningen: Студенты не из Европы\, многие 
+ программы
+DESCRIPTION:Студенты не из Европы\, многие прог
+ раммы (01.05.2027)\n\nТребования и документы: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universitetlar/
+ groningen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universit
+ etlar/groningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Groningen: Студенты н
+ е из Европы\, многие программы
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Groningen: Студенты не из Европ
+ ы\, многие программы
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

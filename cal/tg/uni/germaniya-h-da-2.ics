@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Hochschule Darmstadt
+X-WR-CALDESC:Hochschule Darmstadt: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:6202f608e81a5c1d010d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Hochschule Darmstadt: семестри тобистона
+DESCRIPTION:семестри тобистона (15.01.2027)\n\nТалаб
+ от ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=
+ tg#germaniya/universitetlar/h-da-2
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#germaniya/universitetl
+ ar/h-da-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Hochschule Darmstadt: семестри 
+ тобистона
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Hochschule Darmstadt: семестри тобист
+ она
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a245a2cc54b1819a73c8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Hochschule Darmstadt: семестри зимистона
+DESCRIPTION:семестри зимистона (15.07.2027)\n\nТалаб
+ от ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=
+ tg#germaniya/universitetlar/h-da-2
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#germaniya/universitetl
+ ar/h-da-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Hochschule Darmstadt: семестри 
+ зимистона
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Hochschule Darmstadt: семестри зимист
+ она
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

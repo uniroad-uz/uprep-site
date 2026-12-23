@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Bonn
+X-WR-CALDESC:Bonn: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:8e32aa11fa5e0a196fc1@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Bonn: yaz dönemi
+DESCRIPTION:yaz dönemi (15.01.2027)\n\nŞartlar ve belgeler: https://uniro
+ ad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetlar/bonn
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetl
+ ar/bonn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bonn: yaz dönemi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bonn: yaz dönemi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1a60da568b4e93783ee3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Bonn: kış dönemi
+DESCRIPTION:kış dönemi (15.07.2027)\n\nŞartlar ve belgeler: https://uni
+ road-uz.github.io/uprep-site/?lang=tr#germaniya/universitetlar/bonn
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetl
+ ar/bonn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bonn: kış dönemi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bonn: kış dönemi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

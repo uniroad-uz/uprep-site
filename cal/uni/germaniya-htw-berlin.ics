@@ -24,13 +24,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Hochschule für Technik und Wirtschaft Berlin: y
  ozgi semestr
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Hochschule für Technik und Wirtschaft Berlin: yozgi se
  mestr
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -48,13 +48,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Hochschule für Technik und Wirtschaft Berlin: q
  ishki semestr
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Hochschule für Technik und Wirtschaft Berlin: qishki s
  emestr
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

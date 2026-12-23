@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Венгрия
+X-WR-CALDESC:Венгрия: виза\, стипендия және өті
+ нім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c543d8e5391a564aff63@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Венгрия: Stipendium Hungaricum 2027/28: өтінім аяқ
+ талады (14:00\, Орталық Еуропа уақыты)
+DESCRIPTION:Stipendium Hungaricum 2027/28: өтінім аяқталады 
+ (14:00\, Орталық Еуропа уақыты) (15.01.2027)\n\nБар
+ лық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=k
+ k#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum 20
+ 27/28: өтінім аяқталады (14:00\, Орталық Еуроп
+ а уақыты)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum 2027/28: өт
+ інім аяқталады (14:00\, Орталық Еуропа уақы
+ ты)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3ba28a999cc92e2910c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Венгрия: Stipendium Hungaricum: нәтиже осы күнг
+ е дейін жарияланады
+DESCRIPTION:Stipendium Hungaricum: нәтиже осы күнге дейі
+ н жарияланады (15.07.2027)\n\nБарлық мерзімдер:
+  https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum: 
+ нәтиже осы күнге дейін жарияланады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum: нәтиже
+  осы күнге дейін жарияланады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ce3d5e527156298f1d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Венгрия: Stipendium Hungaricum: кейінге қалдыр
+ ылған құжаттарды жүктеу аяқталады
+DESCRIPTION:Stipendium Hungaricum: кейінге қалдырылған қ
+ ұжаттарды жүктеу аяқталады (01.08.2027)\n\nБар
+ лық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=k
+ k#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum: 
+ кейінге қалдырылған құжаттарды жүктеу а
+ яқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum: кейінг
+ е қалдырылған құжаттарды жүктеу аяқтала
+ ды
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71ba924facfcd6775d1b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Венгрия: Stipendium Hungaricum: визаға өтінім б
+ ерудің соңғы күні
+DESCRIPTION:Stipendium Hungaricum: визаға өтінім берудің
+  соңғы күні (31.08.2027)\n\nБарлық мерзімдер: http
+ s://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum: 
+ визаға өтінім берудің соңғы күні
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum: визаға
+  өтінім берудің соңғы күні
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

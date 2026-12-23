@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Hochschule für Wirtschaft und Recht Berlin
+X-WR-CALDESC:Hochschule für Wirtschaft und Recht Berlin: başvuru tarihler
+ i. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:1d5b7497078e163941e1@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Hochschule für Wirtschaft und Recht Berlin: yaz dönemi
+DESCRIPTION:yaz dönemi (15.01.2027)\n\nŞartlar ve belgeler: https://uniro
+ ad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetlar/hwr-berlin
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetl
+ ar/hwr-berlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Hochschule für Wirtschaft und Recht Berlin: ya
+ z dönemi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Hochschule für Wirtschaft und Recht Berlin: yaz dönem
+ i
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:234e0fbd846d88d8e6e2@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Hochschule für Wirtschaft und Recht Berlin: kış dönemi
+DESCRIPTION:kış dönemi (15.07.2027)\n\nŞartlar ve belgeler: https://uni
+ road-uz.github.io/uprep-site/?lang=tr#germaniya/universitetlar/hwr-berlin
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetl
+ ar/hwr-berlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Hochschule für Wirtschaft und Recht Berlin: k
+ ış dönemi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Hochschule für Wirtschaft und Recht Berlin: kış dön
+ emi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

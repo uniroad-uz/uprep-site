@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Messina (UniMe)
+X-WR-CALDESC:Messina (UniMe): өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:0b122560ab9beabc1405@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Messina (UniMe): 2027/28: визасы қажет non-EU\, 1-хаб
+ арландыру
+DESCRIPTION:2027/28: визасы қажет non-EU\, 1-хабарланд
+ ыру (02.02 – 19.03.2027)\nӨтінім: https://international.unime.i
+ t/study-us/application-and-admission\n\nТалаптар мен құжат
+ тар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unime/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unime/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Messina (UniMe): 2027/28: визасы 
+ қажет non-EU\, 1-хабарландыру
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Messina (UniMe): 2027/28: визасы қажет n
+ on-EU\, 1-хабарландыру
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49aebc18f76c929442c1@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Messina (UniMe): 2027/28: келесі хабарландыру
+DESCRIPTION:2027/28: келесі хабарландыру (08.04 – 08.05
+ .2027)\nӨтінім: https://international.unime.it/study-us/application-
+ and-admission\n\nТалаптар мен құжаттар: https://uniroad
+ -uz.github.io/uprep-site/?lang=kk#uni-unime/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unime/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Messina (UniMe): 2027/28: келесі 
+ хабарландыру
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Messina (UniMe): 2027/28: келесі хабарл
+ андыру
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Leibniz Uni
+X-WR-CALDESC:Leibniz Uni: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:302f3df48732378251b1@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Leibniz Uni: летний семестр\, без ограниче
+ ния мест
+DESCRIPTION:летний семестр\, без ограничения м
+ ест (31.03.2027)\n\nТребования и документы: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetlar/hannove
+ r
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetl
+ ar/hannover
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Leibniz Uni: летний се
+ местр\, без ограничения мест
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Leibniz Uni: летний семестр\, без
+  ограничения мест
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1a19b10aa5e933b77e8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Leibniz Uni: зимний семестр
+DESCRIPTION:зимний семестр (15.07.2027)\n\nТребовани
+ я и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru
+ #germaniya/universitetlar/hannover
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetl
+ ar/hannover
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Leibniz Uni: зимний се
+ местр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Leibniz Uni: зимний семестр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

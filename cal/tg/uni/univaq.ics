@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · L'Aquila
+X-WR-CALDESC:L'Aquila: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bc0920266fb78db62685@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:L'Aquila: 2027/28: даъвати донишҷӯёни байнал
+ милалӣ
+DESCRIPTION:2027/28: даъвати донишҷӯёни байналмил
+ алӣ (17.02.2027)\nАриза: https://www.univaq.it/en/section.php?id=2
+ 065\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/
+ uprep-site/?lang=tg#uni-univaq/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-univaq/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: L'Aquila: 2027/28: даъвати дон
+ ишҷӯёни байналмилалӣ
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: L'Aquila: 2027/28: даъвати донишҷӯё
+ ни байналмилалӣ
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

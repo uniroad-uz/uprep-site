@@ -1,0 +1,152 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Ca' Foscari
+X-WR-CALDESC:Ca' Foscari: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4d034cf6c7e8cde56a1e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ca' Foscari: Yüksek lisans 2027/28: 1. tur
+DESCRIPTION:Yüksek lisans 2027/28: 1. tur (17.12.2026 – 14.01.2027)\nBa
+ şvuru: https://apply.unive.it/\n\nŞartlar ve belgeler: https://uniroad-u
+ z.github.io/uprep-site/?lang=tr#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Ca' Foscari: Yüksek lisans 2027/28: 1. tur
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Ca' Foscari: Yüksek lisans 2027/28: 1. tur
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c696ae4b19b524ae108@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: şubat dönemi
+DESCRIPTION:Foundation Year 2027/28: şubat dönemi (12.02 – 26.02.2027)\
+ nBaşvuru: https://apply.unive.it/\n\nŞartlar ve belgeler: https://uniroa
+ d-uz.github.io/uprep-site/?lang=tr#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Ca' Foscari: Foundation Year 2027/28: şubat d
+ önemi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Ca' Foscari: Foundation Year 2027/28: şubat dönemi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f6a961282c35af963869@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ca' Foscari: Lisans ve yüksek lisans 2027/28: 2. tur
+DESCRIPTION:Lisans ve yüksek lisans 2027/28: 2. tur (04.02 – 04.03.2027)
+ \nBaşvuru: https://apply.unive.it/\n\nŞartlar ve belgeler: https://uniro
+ ad-uz.github.io/uprep-site/?lang=tr#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Ca' Foscari: Lisans ve yüksek lisans 2027/28: 
+ 2. tur
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Ca' Foscari: Lisans ve yüksek lisans 2027/28: 2. tur
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:52ab563dec878ed2f6e8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: mart dönemi
+DESCRIPTION:Foundation Year 2027/28: mart dönemi (12.03 – 26.03.2027)\nB
+ aşvuru: https://apply.unive.it/\n\nŞartlar ve belgeler: https://uniroad-
+ uz.github.io/uprep-site/?lang=tr#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Ca' Foscari: Foundation Year 2027/28: mart dön
+ emi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Ca' Foscari: Foundation Year 2027/28: mart dönemi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:47a8207fd97eb78ee086@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ca' Foscari: Lisans (bazı programlar) ve yüksek lisans 2027/28: 3
+ . tur
+DESCRIPTION:Lisans (bazı programlar) ve yüksek lisans 2027/28: 3. tur (25
+ .03 – 15.04.2027)\nBaşvuru: https://apply.unive.it/\n\nŞartlar ve belg
+ eler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Ca' Foscari: Lisans (bazı programlar) ve yüks
+ ek lisans 2027/28: 3. tur
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Ca' Foscari: Lisans (bazı programlar) ve yüksek lisan
+ s 2027/28: 3. tur
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0fa43bc9f55b61019a8f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Ca' Foscari: Yüksek lisans 2027/28: 4. tur (bazı programlar hari
+ ç)
+DESCRIPTION:Yüksek lisans 2027/28: 4. tur (bazı programlar hariç) (29.04
+  – 20.05.2027)\nBaşvuru: https://apply.unive.it/\n\nŞartlar ve belgele
+ r: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Ca' Foscari: Yüksek lisans 2027/28: 4. tur (ba
+ zı programlar hariç)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Ca' Foscari: Yüksek lisans 2027/28: 4. tur (bazı prog
+ ramlar hariç)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

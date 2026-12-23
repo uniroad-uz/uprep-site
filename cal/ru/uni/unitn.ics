@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Trento
+X-WR-CALDESC:Trento: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:533bc92ff2bfe3db6950@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Trento: International Management (магистратура на а
+ нглийском) 2027/28
+DESCRIPTION:International Management (магистратура на анг
+ лийском) 2027/28 (22.12.2026 – 04.03.2027)\nЗаявка: https:/
+ /international.unitn.it/\n\nТребования и документы: ht
+ tps://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unitn/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unitn/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Trento: International Manageme
+ nt (магистратура на английском) 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Trento: International Management (магистр
+ атура на английском) 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:768b6614818f10528e3b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Trento: Магистратуры на итальянском 2027/2
+ 8
+DESCRIPTION:Магистратуры на итальянском 2027/28 (0
+ 4.03.2027)\nЗаявка: https://international.unitn.it/\n\nТребов
+ ания и документы: https://uniroad-uz.github.io/uprep-site/?l
+ ang=ru#uni-unitn/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unitn/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Trento: Магистратур
+ ы на итальянском 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Trento: Магистратуры на италь
+ янском 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b22a13a0024b9f2242b2@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Trento: Бакалавриат на итальянском 2027/28
+DESCRIPTION:Бакалавриат на итальянском 2027/28 (22.
+ 03.2027)\nЗаявка: https://international.unitn.it/\n\nТребова
+ ния и документы: https://uniroad-uz.github.io/uprep-site/?lan
+ g=ru#uni-unitn/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unitn/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Trento: Бакалавриат
+  на итальянском 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Trento: Бакалавриат на италья
+ нском 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Maastricht
+X-WR-CALDESC:Maastricht: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:a2442d93d18843268e3b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Maastricht: University College Maastricht
+DESCRIPTION:University College Maastricht (01.02.2027)\n\nRequirements and 
+ documents: https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/u
+ niversitetlar/maastricht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/maastricht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Maastricht: University College Maastricht
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Maastricht: University College Maastricht
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5d096cf97335ae7374c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Maastricht: Economics and Business Economics
+DESCRIPTION:Economics and Business Economics (15.03.2027)\n\nRequirements a
+ nd documents: https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiy
+ a/universitetlar/maastricht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/maastricht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Maastricht: Economics and Business Economics
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Maastricht: Economics and Business Economics
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8cc981b1fb0af9945753@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Maastricht: European Public Health\, Science Programme
+DESCRIPTION:European Public Health\, Science Programme (01.04.2027)\n\nRequ
+ irements and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#n
+ iderlandiya/universitetlar/maastricht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/maastricht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Maastricht: European Public Health\, Science Progr
+ amme
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Maastricht: European Public Health\, Science Programm
+ e
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

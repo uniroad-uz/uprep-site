@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Genova
+X-WR-CALDESC:Genova: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:3b4de3e8626964f7a498@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Genova: UniGeApply 2027/28 (аяқталу күні әзірге ш
+ амамен)
+DESCRIPTION:UniGeApply 2027/28 (аяқталу күні әзірге шам
+ амен) (14.12.2026 – наурыз соңы 2027)\nӨтінім: https
+ ://unige.it/en/international-enrolment\n\nТалаптар мен құжа
+ ттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unige/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Genova: UniGeApply 2027/28 (аяқтал
+ у күні әзірге шамамен)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Genova: UniGeApply 2027/28 (аяқталу күні
+  әзірге шамамен)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

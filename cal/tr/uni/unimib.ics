@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Bicocca
+X-WR-CALDESC:Bicocca: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:e71b6077579f6fb9c527@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Bicocca: 2027/28: serbest kabul programları\, 1. ilan
+DESCRIPTION:2027/28: serbest kabul programları\, 1. ilan (22.10 – 22.12.
+ 2026)\nBaşvuru: https://apply.unimib.it/\n\nŞartlar ve belgeler: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=tr#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bicocca: 2027/28: serbest kabul programları\, 
+ 1. ilan
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bicocca: 2027/28: serbest kabul programları\, 1. ilan
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b94d2a138509d2a40a28@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Bicocca: Dil sertifikası (1. ilan)
+DESCRIPTION:Dil sertifikası (1. ilan) (05.02.2027)\nBaşvuru: https://appl
+ y.unimib.it/\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=tr#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bicocca: Dil sertifikası (1. ilan)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bicocca: Dil sertifikası (1. ilan)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c59a374fd6767c9106da@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Bicocca: Sınırlı kontenjanlı programlar (örneğin Scienze biol
+ ogiche)
+DESCRIPTION:Sınırlı kontenjanlı programlar (örneğin Scienze biologich
+ e) (11.01 – 08.03.2027)\nBaşvuru: https://apply.unimib.it/\n\nŞartlar 
+ ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unimib/q
+ abul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bicocca: Sınırlı kontenjanlı programlar (ö
+ rneğin Scienze biologiche)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bicocca: Sınırlı kontenjanlı programlar (örneğin 
+ Scienze biologiche)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

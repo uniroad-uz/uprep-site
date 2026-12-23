@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Jena
+X-WR-CALDESC:Jena: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:309d123ad003cac88f4d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Jena: жазғы семестр
+DESCRIPTION:жазғы семестр (15.01.2027)\n\nТалаптар ме
+ н құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#germ
+ aniya/universitetlar/jena
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#germaniya/universitetl
+ ar/jena
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Jena: жазғы семестр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Jena: жазғы семестр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e8281e53114d4a338b8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Jena: қысқы семестр
+DESCRIPTION:қысқы семестр (15.07.2027)\n\nТалаптар ме
+ н құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#germ
+ aniya/universitetlar/jena
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#germaniya/universitetl
+ ar/jena
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Jena: қысқы семестр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Jena: қысқы семестр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

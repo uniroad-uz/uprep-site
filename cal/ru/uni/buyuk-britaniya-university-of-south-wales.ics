@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · University of South Wales
+X-WR-CALDESC:University of South Wales: сроки подачи заяво
+ к. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:80b6329d215e84b58f59@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:University of South Wales: UCAS\, 18:00
+DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТребования и докум
+ енты: https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya
+ /universitetlar/university-of-south-wales
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/university-of-south-wales
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: University of South Wales: UCA
+ S\, 18:00
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: University of South Wales: UCAS\, 18:00
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

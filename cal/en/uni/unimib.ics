@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Bicocca
+X-WR-CALDESC:Bicocca: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:e71b6077579f6fb9c527@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Bicocca: 2027/28: open-admission programmes\, 1st call
+DESCRIPTION:2027/28: open-admission programmes\, 1st call (22.10 – 22.12.
+ 2026)\nApply: https://apply.unimib.it/\n\nRequirements and documents: http
+ s://uniroad-uz.github.io/uprep-site/?lang=en#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bicocca: 2027/28: open-admission programmes\, 1st 
+ call
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bicocca: 2027/28: open-admission programmes\, 1st cal
+ l
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b94d2a138509d2a40a28@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Bicocca: Language certificate (1st call)
+DESCRIPTION:Language certificate (1st call) (05.02.2027)\nApply: https://ap
+ ply.unimib.it/\n\nRequirements and documents: https://uniroad-uz.github.io
+ /uprep-site/?lang=en#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bicocca: Language certificate (1st call)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bicocca: Language certificate (1st call)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c59a374fd6767c9106da@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Bicocca: Programmes with limited places (for example Scienze biolog
+ iche)
+DESCRIPTION:Programmes with limited places (for example Scienze biologiche)
+  (11.01 – 08.03.2027)\nApply: https://apply.unimib.it/\n\nRequirements a
+ nd documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unimib/
+ qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bicocca: Programmes with limited places (for examp
+ le Scienze biologiche)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bicocca: Programmes with limited places (for example 
+ Scienze biologiche)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

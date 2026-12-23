@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Radboud
+X-WR-CALDESC:Radboud: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:0077c93438ffebec4025@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Radboud: Numerus fixus (kontenjanı sınırlı) programlar
+DESCRIPTION:Numerus fixus (kontenjanı sınırlı) programlar (15.01.2027)\
+ n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#
+ niderlandiya/universitetlar/radboud
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/radboud
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Radboud: Numerus fixus (kontenjanı sınırlı)
+  programlar
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Radboud: Numerus fixus (kontenjanı sınırlı) program
+ lar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e26463efeb01819168d4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Radboud: Avrupa dışından öğrenciler\, birçok program
+DESCRIPTION:Avrupa dışından öğrenciler\, birçok program (01.04.2027)\
+ n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#
+ niderlandiya/universitetlar/radboud
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/radboud
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Radboud: Avrupa dışından öğrenciler\, bir
+ çok program
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Radboud: Avrupa dışından öğrenciler\, birçok prog
+ ram
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Pavia
+X-WR-CALDESC:Pavia: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:177741a1b30101ea3a35@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Pavia: 2027/28: 1-й набор
+DESCRIPTION:2027/28: 1-й набор (12.11 – 18.11.2026)\nЗаявка: 
+ https://apply.unipv.eu/\n\nТребования и документы: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Pavia: 2027/28: 1-й набо
+ р
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Pavia: 2027/28: 1-й набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba2e7e2ec5de9956fd35@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Pavia: 2027/28: 2-й набор
+DESCRIPTION:2027/28: 2-й набор (12.01 – 20.01.2027)\nЗаявка: 
+ https://apply.unipv.eu/\n\nТребования и документы: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Pavia: 2027/28: 2-й набо
+ р
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Pavia: 2027/28: 2-й набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:39fcff37df5d3e047477@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Pavia: 2027/28: 3-й набор (если останутся мес
+ та)
+DESCRIPTION:2027/28: 3-й набор (если останутся мест
+ а) (12.03 – 22.03.2027)\nЗаявка: https://apply.unipv.eu/\n\nТр
+ ебования и документы: https://uniroad-uz.github.io/uprep
+ -site/?lang=ru#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Pavia: 2027/28: 3-й набо
+ р (если останутся места)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Pavia: 2027/28: 3-й набор (если ост
+ анутся места)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f66190514aef114097e9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Pavia: Pre-enrollment на Universitaly и виза (програм
+ мы со свободным приёмом)
+DESCRIPTION:Pre-enrollment на Universitaly и виза (программ
+ ы со свободным приёмом) (24.05.2027)\nЗаявка: htt
+ ps://apply.unipv.eu/\n\nТребования и документы: https:
+ //uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Pavia: Pre-enrollment на Uni
+ versitaly и виза (программы со свободным приё
+ мом)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Pavia: Pre-enrollment на Universitaly и виз
+ а (программы со свободным приёмом)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7acba614de909af109ad@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Pavia: 2027/28: 4-й набор (если останутся мес
+ та)
+DESCRIPTION:2027/28: 4-й набор (если останутся мест
+ а) (06.06 – 12.06.2027)\nЗаявка: https://apply.unipv.eu/\n\nТр
+ ебования и документы: https://uniroad-uz.github.io/uprep
+ -site/?lang=ru#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Pavia: 2027/28: 4-й набо
+ р (если останутся места)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Pavia: 2027/28: 4-й набор (если ост
+ анутся места)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eace227ac0d0a2712f59@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Pavia: Pre-enrollment для программ с ограничен
+ ным числом мест
+DESCRIPTION:Pre-enrollment для программ с ограниченн
+ ым числом мест (31.08.2027)\nЗаявка: https://apply.unipv
+ .eu/\n\nТребования и документы: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=ru#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Pavia: Pre-enrollment для 
+ программ с ограниченным числом мест
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Pavia: Pre-enrollment для программ с 
+ ограниченным числом мест
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

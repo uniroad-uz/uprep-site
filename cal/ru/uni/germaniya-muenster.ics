@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Münster
+X-WR-CALDESC:Münster: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:12abfc156e83e0968b04@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Münster: летний семестр\, без ограничени
+ я мест
+DESCRIPTION:летний семестр\, без ограничения м
+ ест (15.01.2027)\n\nТребования и документы: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetlar/muenste
+ r
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetl
+ ar/muenster
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Münster: летний сем
+ естр\, без ограничения мест
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Münster: летний семестр\, без о
+ граничения мест
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:017cee1b1a253bfb9d9b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Münster: зимний семестр
+DESCRIPTION:зимний семестр (31.05.2027)\n\nТребовани
+ я и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru
+ #germaniya/universitetlar/muenster
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetl
+ ar/muenster
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Münster: зимний сем
+ естр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Münster: зимний семестр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

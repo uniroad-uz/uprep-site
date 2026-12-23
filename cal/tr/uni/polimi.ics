@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Politecnico di Milano
+X-WR-CALDESC:Politecnico di Milano: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:90b6bae9e57c14015f70@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Politecnico di Milano: Yüksek lisans 2027/28: early bird (burs iç
+ in de)
+DESCRIPTION:Yüksek lisans 2027/28: early bird (burs için de) (01.10 – 0
+ 1.12.2026)\nBaşvuru: https://www.polimi.it/en/prospective-students/how-to
+ -apply/admission-to-laurea-magistrale/foreign-qualification/application\n\
+ nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#un
+ i-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Politecnico di Milano: Yüksek lisans 2027/28: 
+ early bird (burs için de)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Politecnico di Milano: Yüksek lisans 2027/28: early bi
+ rd (burs için de)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8a002e36b2adcf005cc5@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Politecnico di Milano: Yüksek lisans 2027/28: genel ilan
+DESCRIPTION:Yüksek lisans 2027/28: genel ilan (01.10.2026 – 28.01.2027)\
+ nBaşvuru: https://www.polimi.it/en/prospective-students/how-to-apply/admi
+ ssion-to-laurea-magistrale/foreign-qualification/application\n\nŞartlar v
+ e belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polimi/qa
+ bul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Politecnico di Milano: Yüksek lisans 2027/28: 
+ genel ilan
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Politecnico di Milano: Yüksek lisans 2027/28: genel il
+ an
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

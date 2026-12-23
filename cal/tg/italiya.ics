@@ -1,0 +1,896 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Италия
+X-WR-CALDESC:Италия: мӯҳлатҳои раводид\, стипен
+ дия ва ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:d8135a63825673316f55@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Сафорат: 2026/27: рӯзи охир барои раводи
+ ди донишҷӯӣ
+DESCRIPTION:2026/27: рӯзи охир барои раводиди дони
+ шҷӯӣ (то 30.11.2026)\n\nҲамаи мӯҳлатҳо: https://uniroad
+ -uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Сафорат: 2026/27: рӯзи охи
+ р барои раводиди донишҷӯӣ
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Сафорат: 2026/27: рӯзи охир баро
+ и раводиди донишҷӯӣ
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fc0b258c2493337ac03d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:PoliMi: Politecnico di Milano: early bird-и магистратур
+ а (барои стипендия низ)
+DESCRIPTION:Politecnico di Milano: early bird-и магистратура (
+ барои стипендия низ) (01.12.2026)\n\nҲамаи мӯҳл
+ атҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliMi: Politecnico di Milano: early bir
+ d-и магистратура (барои стипендия низ)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliMi: Politecnico di Milano: early bird-и маг
+ истратура (барои стипендия низ)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc81809b27342a7f4398@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:PoliMi: Пардохти аризаи қабули магистра
+ тура: шарти супоридан ба стипендияи merit (P
+ latinum 10 000 €\, Gold 8 000 €)
+DESCRIPTION:Пардохти аризаи қабули магистрату
+ ра: шарти супоридан ба стипендияи merit (Plati
+ num 10 000 €\, Gold 8 000 €) (то 01.12.2026)\n\nҲамаи мӯҳл
+ атҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliMi: Пардохти аризаи қ
+ абули магистратура: шарти супоридан ба с
+ типендияи merit (Platinum 10 000 €\, Gold 8 000 €)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliMi: Пардохти аризаи қабули 
+ магистратура: шарти супоридан ба стипен
+ дияи merit (Platinum 10 000 €\, Gold 8 000 €)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5eb3899f6275afeccce6@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:DiSCo: 2026/27: ISEEUP дар CAF\, ҳуҷҷатҳои permesso в
+ а enrollment
+DESCRIPTION:2026/27: ISEEUP дар CAF\, ҳуҷҷатҳои permesso ва e
+ nrollment (то 10.12.2026)\n\nҲамаи мӯҳлатҳо: https://uniroa
+ d-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: DiSCo: 2026/27: ISEEUP дар CAF\, ҳу
+ ҷҷатҳои permesso ва enrollment
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: DiSCo: 2026/27: ISEEUP дар CAF\, ҳуҷҷатҳ
+ ои permesso ва enrollment
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5df5790f08cc18763b4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:PoliMi: Аризаи стипендияи merit (2027/28\, маги
+ стратураи англисизабон)\, тавассути Online S
+ ervices
+DESCRIPTION:Аризаи стипендияи merit (2027/28\, магист
+ ратураи англисизабон)\, тавассути Online Servi
+ ces (то 15.12.2026\, соати 12:00)\n\nҲамаи мӯҳлатҳо: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliMi: Аризаи стипендия
+ и merit (2027/28\, магистратураи англисизабон)\,
+  тавассути Online Services
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliMi: Аризаи стипендияи merit (20
+ 27/28\, магистратураи англисизабон)\, тавас
+ сути Online Services
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b383c4d9021cc7d1e02a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Bicocca: Milano-Bicocca: барномаҳои қабули озод
+ \, даъвати 1 анҷом меёбад
+DESCRIPTION:Milano-Bicocca: барномаҳои қабули озод\, д
+ аъвати 1 анҷом меёбад (22.12.2026)\n\nҲамаи мӯҳл
+ атҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Bicocca: Milano-Bicocca: барнома
+ ҳои қабули озод\, даъвати 1 анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Bicocca: Milano-Bicocca: барномаҳои қа
+ були озод\, даъвати 1 анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c99ac04095eca26a175f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Болоня: Магистратура 2027/28: ҷараёни 1 б
+ а охир мерасад (танҳо non-EU\, ба ғайр аз Artific
+ ial Intelligence\, соати 13:00)
+DESCRIPTION:Магистратура 2027/28: ҷараёни 1 ба охи
+ р мерасад (танҳо non-EU\, ба ғайр аз Artificial Intel
+ ligence\, соати 13:00) (12.01.2027)\n\nҲамаи мӯҳлатҳо: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Болоня: Магистратура 2
+ 027/28: ҷараёни 1 ба охир мерасад (танҳо non-EU\,
+  ба ғайр аз Artificial Intelligence\, соати 13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Болоня: Магистратура 2027/28: ҷ
+ араёни 1 ба охир мерасад (танҳо non-EU\, ба ға
+ йр аз Artificial Intelligence\, соати 13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb23de426988cf1a6516@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Siena: Магистратураи Economics 2027/28: мӯҳлати
+  барвақт
+DESCRIPTION:Магистратураи Economics 2027/28: мӯҳлати б
+ арвақт (13.01.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-
+ uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Siena: Магистратураи Econom
+ ics 2027/28: мӯҳлати барвақт
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Siena: Магистратураи Economics 2027/28
+ : мӯҳлати барвақт
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85280349c37baea20f62@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ca' Foscari: Магистратура 2027/28: даври 1 анҷ
+ ом меёбад
+DESCRIPTION:Магистратура 2027/28: даври 1 анҷом ме
+ ёбад (14.01.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.g
+ ithub.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Ca' Foscari: Магистратура 20
+ 27/28: даври 1 анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Ca' Foscari: Магистратура 2027/28: да
+ ври 1 анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:69d50455e8df97482324@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Pavia: даъвати 2 анҷом меёбад
+DESCRIPTION:Pavia: даъвати 2 анҷом меёбад (20.01.2027)\n\
+ nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lan
+ g=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Pavia: даъвати 2 анҷом ме
+ ёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Pavia: даъвати 2 анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cdf8a4441db7ec0bb011@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: д
+ аври 2 анҷом меёбад
+DESCRIPTION:Global Governance (бакалавриат) 2027/28: даври 
+ 2 анҷом меёбад (21.01.2027)\n\nҲамаи мӯҳлатҳо: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Tor Vergata: Global Governance (бака
+ лавриат) 2027/28: даври 2 анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Tor Vergata: Global Governance (бакалаври
+ ат) 2027/28: даври 2 анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6bbd48c587982dc60c16@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:PoliMi: Politecnico di Milano: даъвати умумии маги
+ стратура анҷом меёбад
+DESCRIPTION:Politecnico di Milano: даъвати умумии магист
+ ратура анҷом меёбад (28.01.2027)\n\nҲамаи мӯҳла
+ тҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliMi: Politecnico di Milano: даъв
+ ати умумии магистратура анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliMi: Politecnico di Milano: даъвати ум
+ умии магистратура анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e5fb750495b508b368e1@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:PoliTo: Магистратура 2027/28: даъвати 1 анҷо
+ м меёбад (соати 14:00)
+DESCRIPTION:Магистратура 2027/28: даъвати 1 анҷом 
+ меёбад (соати 14:00) (28.01.2027)\n\nҲамаи мӯҳлатҳ
+ о: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliTo: Магистратура 2027/28
+ : даъвати 1 анҷом меёбад (соати 14:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliTo: Магистратура 2027/28: даъв
+ ати 1 анҷом меёбад (соати 14:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efe58838982801d35274@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:PoliTo: Магистратураи муҳандисии матем
+ атикӣ: 3 стипендия барои дорандагони дип
+ ломи хориҷӣ (ҳар кадом 16 000 €)\, 2027/28
+DESCRIPTION:Магистратураи муҳандисии математ
+ икӣ: 3 стипендия барои дорандагони дипло
+ ми хориҷӣ (ҳар кадом 16 000 €)\, 2027/28 (то 29.01.202
+ 7\, соати 23:55)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.g
+ ithub.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliTo: Магистратураи му
+ ҳандисии математикӣ: 3 стипендия барои д
+ орандагони дипломи хориҷӣ (ҳар кадом 16 000
+  €)\, 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliTo: Магистратураи муҳандис
+ ии математикӣ: 3 стипендия барои доранда
+ гони дипломи хориҷӣ (ҳар кадом 16 000 €)\, 2027
+ /28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5a213cfc16b097657d55@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:UniTo: Torino: даъвати 1-и магистратура анҷ
+ ом меёбад
+DESCRIPTION:Torino: даъвати 1-и магистратура анҷом
+  меёбад (29.01.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad
+ -uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: UniTo: Torino: даъвати 1-и ма
+ гистратура анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: UniTo: Torino: даъвати 1-и магистра
+ тура анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0df5419dd1253531abfd@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Pisa: мӯҳлати бисёр магистратураҳои ан
+ глисизабон
+DESCRIPTION:Pisa: мӯҳлати бисёр магистратураҳои 
+ англисизабон (01.02.2027)\n\nҲамаи мӯҳлатҳо: http
+ s://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Pisa: мӯҳлати бисёр маги
+ стратураҳои англисизабон
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Pisa: мӯҳлати бисёр магистрат
+ ураҳои англисизабон
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b2bc16395d981d3669ff@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Флоренсия: 2027/28: ҷараёни 1 анҷом меёба
+ д
+DESCRIPTION:2027/28: ҷараёни 1 анҷом меёбад (05.02.2027)\
+ n\nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?l
+ ang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Флоренсия: 2027/28: ҷараё
+ ни 1 анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Флоренсия: 2027/28: ҷараёни 1 ан
+ ҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b00cb7a3582731f8f9f4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:DiSCo: Ҳадди охири enrollment\, баъд аз он сти
+ пендия нест
+DESCRIPTION:Ҳадди охири enrollment\, баъд аз он стип
+ ендия нест (10.02.2027)\n\nҲамаи мӯҳлатҳо: https://u
+ niroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: DiSCo: Ҳадди охири enrollment\
+ , баъд аз он стипендия нест
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: DiSCo: Ҳадди охири enrollment\, баъд 
+ аз он стипендия нест
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:559e9a13b8ddfaa8b8c4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:L'Aquila: даъвати донишҷӯёни байналмила
+ лӣ анҷом меёбад (13:00)
+DESCRIPTION:L'Aquila: даъвати донишҷӯёни байналми
+ лалӣ анҷом меёбад (13:00) (17.02.2027)\n\nҲамаи мӯҳ
+ латҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: L'Aquila: даъвати донишҷӯ
+ ёни байналмилалӣ анҷом меёбад (13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: L'Aquila: даъвати донишҷӯёни ба
+ йналмилалӣ анҷом меёбад (13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60dc43b276b577b93d31@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: ҷараёни феврал 
+ ба охир мерасад
+DESCRIPTION:Foundation Year 2027/28: ҷараёни феврал ба ох
+ ир мерасад (26.02.2027)\n\nҲамаи мӯҳлатҳо: https://u
+ niroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Ca' Foscari: Foundation Year 2027/28: ҷ
+ араёни феврал ба охир мерасад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Ca' Foscari: Foundation Year 2027/28: ҷараён
+ и феврал ба охир мерасад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c07d9af08d1141182ec2@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ca' Foscari: Бакалавриат ва магистратура 2
+ 027/28: даври 2 анҷом меёбад
+DESCRIPTION:Бакалавриат ва магистратура 2027/28: 
+ даври 2 анҷом меёбад (04.03.2027)\n\nҲамаи мӯҳла
+ тҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Ca' Foscari: Бакалавриат ва
+  магистратура 2027/28: даври 2 анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Ca' Foscari: Бакалавриат ва магис
+ тратура 2027/28: даври 2 анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:715e45b68ca527d6a448@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:PoliMi: Бор кардани сертификати забони 
+ англисӣ барои стипендияи merit
+DESCRIPTION:Бор кардани сертификати забони ан
+ глисӣ барои стипендияи merit (то 04.03.2027)\n\nҲа
+ маи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#
+ kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliMi: Бор кардани серти
+ фикати забони англисӣ барои стипендияи m
+ erit
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliMi: Бор кардани сертификат
+ и забони англисӣ барои стипендияи merit
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:62d029816c56f992bae3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Trento: International Management ва магистратураҳо
+ и итолиёизабон 2027/28 (соати 12:00)
+DESCRIPTION:International Management ва магистратураҳои и
+ толиёизабон 2027/28 (соати 12:00) (04.03.2027)\n\nҲама
+ и мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kale
+ ndar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Trento: International Management ва м
+ агистратураҳои итолиёизабон 2027/28 (соати 
+ 12:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Trento: International Management ва магист
+ ратураҳои итолиёизабон 2027/28 (соати 12:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3980e5def426e114209@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: non-EU-и муқими хориҷ\, даъвати асос
+ ӣ анҷом меёбад
+DESCRIPTION:Padova: non-EU-и муқими хориҷ\, даъвати ас
+ осӣ анҷом меёбад (07.03.2027)\n\nҲамаи мӯҳлатҳо
+ : https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Padova: non-EU-и муқими хори
+ ҷ\, даъвати асосӣ анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Padova: non-EU-и муқими хориҷ\, даъ
+ вати асосӣ анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b8fdafe3b26161fcfe7a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Marche: 2027/28: ҷараёни 2 анҷом меёбад
+DESCRIPTION:2027/28: ҷараёни 2 анҷом меёбад (12.03.2027)\
+ n\nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?l
+ ang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Marche: 2027/28: ҷараёни 2 анҷ
+ ом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Marche: 2027/28: ҷараёни 2 анҷом меё
+ бад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25a57247eab01b456c4c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Palermo: Магистратура 2027/28: даъвати 1 анҷ
+ ом меёбад (non-EU)
+DESCRIPTION:Магистратура 2027/28: даъвати 1 анҷом 
+ меёбад (non-EU) (15.03.2027)\n\nҲамаи мӯҳлатҳо: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Palermo: Магистратура 2027/2
+ 8: даъвати 1 анҷом меёбад (non-EU)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Palermo: Магистратура 2027/28: даъв
+ ати 1 анҷом меёбад (non-EU)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2b357ca4a616547db69@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Messina: онҳое\, ки раводид лозим доранд\,
+  даъвати 1 анҷом меёбад
+DESCRIPTION:Messina: онҳое\, ки раводид лозим доран
+ д\, даъвати 1 анҷом меёбад (19.03.2027)\n\nҲамаи 
+ мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalenda
+ r
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Messina: онҳое\, ки раводи
+ д лозим доранд\, даъвати 1 анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Messina: онҳое\, ки раводид лози
+ м доранд\, даъвати 1 анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3cf0ddc14ab97ec6df11@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:PoliTo: Магистратура 2027/28: даъвати 2 анҷо
+ м меёбад (соати 14:00)
+DESCRIPTION:Магистратура 2027/28: даъвати 2 анҷом 
+ меёбад (соати 14:00) (31.03.2027)\n\nҲамаи мӯҳлатҳ
+ о: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliTo: Магистратура 2027/28
+ : даъвати 2 анҷом меёбад (соати 14:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliTo: Магистратура 2027/28: даъв
+ ати 2 анҷом меёбад (соати 14:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:32777105b8cb55948dd3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Камерино: Pre-admission 2027/28 анҷом меёбад (no
+ n-EU\, ки раводид лозим дорад)
+DESCRIPTION:Pre-admission 2027/28 анҷом меёбад (non-EU\, ки р
+ аводид лозим дорад) (31.03.2027)\n\nҲамаи мӯҳла
+ тҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Камерино: Pre-admission 2027/28 
+ анҷом меёбад (non-EU\, ки раводид лозим дора
+ д)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Камерино: Pre-admission 2027/28 анҷом 
+ меёбад (non-EU\, ки раводид лозим дорад)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdc4eb51fc9eea30f234@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: д
+ аври 3 анҷом меёбад
+DESCRIPTION:Global Governance (бакалавриат) 2027/28: даври 
+ 3 анҷом меёбад (06.04.2027)\n\nҲамаи мӯҳлатҳо: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Tor Vergata: Global Governance (бака
+ лавриат) 2027/28: даври 3 анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Tor Vergata: Global Governance (бакалаври
+ ат) 2027/28: даври 3 анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c4047e74e69c5a0af565@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Флоренсия: 2027/28: ҷараёни 2 анҷом меёба
+ д (барои non-EU охирин)
+DESCRIPTION:2027/28: ҷараёни 2 анҷом меёбад (барои n
+ on-EU охирин) (09.04.2027)\n\nҲамаи мӯҳлатҳо: https://u
+ niroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Флоренсия: 2027/28: ҷараё
+ ни 2 анҷом меёбад (барои non-EU охирин)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Флоренсия: 2027/28: ҷараёни 2 ан
+ ҷом меёбад (барои non-EU охирин)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd246d3c50a5ba0cb9a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:UniTo: Torino: даъвати бакалавриат ва барн
+ омаҳои қабули озоди 5–6-сола анҷом меёба
+ д
+DESCRIPTION:Torino: даъвати бакалавриат ва барном
+ аҳои қабули озоди 5–6-сола анҷом меёбад (1
+ 5.04.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/up
+ rep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: UniTo: Torino: даъвати бакал
+ авриат ва барномаҳои қабули озоди 5–6-со
+ ла анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: UniTo: Torino: даъвати бакалавриа
+ т ва барномаҳои қабули озоди 5–6-сола анҷ
+ ом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94f30634bb8cfff7711f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Sapienza: Интихоби пешакии MoveIn 2027/28 анҷом
+  меёбад (барои онҳое\, ки раводид лозим до
+ ранд)
+DESCRIPTION:Интихоби пешакии MoveIn 2027/28 анҷом ме
+ ёбад (барои онҳое\, ки раводид лозим дора
+ нд) (30.04.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.gith
+ ub.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Sapienza: Интихоби пешаки
+ и MoveIn 2027/28 анҷом меёбад (барои онҳое\, ки р
+ аводид лозим доранд)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Sapienza: Интихоби пешакии MoveIn 20
+ 27/28 анҷом меёбад (барои онҳое\, ки раводид
+  лозим доранд)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f03d696fe771cc4f78e0@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Раводид: 2027/28: рӯзи охири додани ариз
+ а ба раводиди донишҷӯӣ (бакалавриат ва м
+ агистратура)
+DESCRIPTION:2027/28: рӯзи охири додани ариза ба ра
+ водиди донишҷӯӣ (бакалавриат ва магистр
+ атура) (31.10.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-u
+ z.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Раводид: 2027/28: рӯзи охи
+ ри додани ариза ба раводиди донишҷӯӣ (ба
+ калавриат ва магистратура)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Раводид: 2027/28: рӯзи охири дод
+ ани ариза ба раводиди донишҷӯӣ (бакалавр
+ иат ва магистратура)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

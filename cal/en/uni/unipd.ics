@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Padova
+X-WR-CALDESC:Padova: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:f1376f6df2d268c287ac@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: 2027/28: non-EU living abroad\, main call (many programmes)
+DESCRIPTION:2027/28: non-EU living abroad\, main call (many programmes) (07
+ .01 – 07.03.2027)\nApply: https://apply.unipd.it/\n\nRequirements and do
+ cuments: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unipd/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unipd/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Padova: 2027/28: non-EU living abroad\, main call 
+ (many programmes)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Padova: 2027/28: non-EU living abroad\, main call (ma
+ ny programmes)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Messina (UniMe)
+X-WR-CALDESC:Messina (UniMe): сроки подачи заявок. Uniroad
+ .
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:0b122560ab9beabc1405@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Messina (UniMe): 2027/28: не из ЕС\, нуждающиеся 
+ в визе\, 1-й набор
+DESCRIPTION:2027/28: не из ЕС\, нуждающиеся в визе\, 
+ 1-й набор (02.02 – 19.03.2027)\nЗаявка: https://internationa
+ l.unime.it/study-us/application-and-admission\n\nТребования и 
+ документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-u
+ nime/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unime/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Messina (UniMe): 2027/28: не
+  из ЕС\, нуждающиеся в визе\, 1-й набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Messina (UniMe): 2027/28: не из ЕС\, нуж
+ дающиеся в визе\, 1-й набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49aebc18f76c929442c1@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Messina (UniMe): 2027/28: следующий набор
+DESCRIPTION:2027/28: следующий набор (08.04 – 08.05.2027)\n
+ Заявка: https://international.unime.it/study-us/application-and-admi
+ ssion\n\nТребования и документы: https://uniroad-uz.gi
+ thub.io/uprep-site/?lang=ru#uni-unime/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unime/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Messina (UniMe): 2027/28: сл
+ едующий набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Messina (UniMe): 2027/28: следующий на
+ бор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

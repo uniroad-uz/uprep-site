@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · TU Berlin
+X-WR-CALDESC:TU Berlin: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:21126949b9745a531a67@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TU Berlin: семестри тобистона
+DESCRIPTION:семестри тобистона (15.01.2027)\n\nТалаб
+ от ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=
+ tg#germaniya/universitetlar/tu-berlin
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#germaniya/universitetl
+ ar/tu-berlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: TU Berlin: семестри тобист
+ она
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: TU Berlin: семестри тобистона
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:24119da1df5a477f7a58@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:TU Berlin: семестри тобистона\, бе маҳдуд
+ ият
+DESCRIPTION:семестри тобистона\, бе маҳдудият (
+ 28.02.2027)\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.gi
+ thub.io/uprep-site/?lang=tg#germaniya/universitetlar/tu-berlin
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#germaniya/universitetl
+ ar/tu-berlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: TU Berlin: семестри тобист
+ она\, бе маҳдудият
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: TU Berlin: семестри тобистона\, б
+ е маҳдудият
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

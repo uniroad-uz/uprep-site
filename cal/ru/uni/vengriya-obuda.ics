@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Óbuda
+X-WR-CALDESC:Óbuda: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:6f3898ef9beb021da850@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Óbuda: осенний набор
+DESCRIPTION:осенний набор (30.04.2027)\n\nТребования 
+ и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#ve
+ ngriya/universitetlar/obuda
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#vengriya/universitetla
+ r/obuda
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Óbuda: осенний наб
+ ор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Óbuda: осенний набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

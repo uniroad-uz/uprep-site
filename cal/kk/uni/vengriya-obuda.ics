@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Óbuda
+X-WR-CALDESC:Óbuda: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:6f3898ef9beb021da850@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Óbuda: күзгі қабылдау
+DESCRIPTION:күзгі қабылдау (30.04.2027)\n\nТалаптар м
+ ен құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#ve
+ ngriya/universitetlar/obuda
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#vengriya/universitetla
+ r/obuda
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Óbuda: күзгі қабылдау
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Óbuda: күзгі қабылдау
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

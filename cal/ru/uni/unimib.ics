@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Bicocca
+X-WR-CALDESC:Bicocca: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:e71b6077579f6fb9c527@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Bicocca: 2027/28: программы со свободным при
+ ёмом\, 1-й набор
+DESCRIPTION:2027/28: программы со свободным приём
+ ом\, 1-й набор (22.10 – 22.12.2026)\nЗаявка: https://apply
+ .unimib.it/\n\nТребования и документы: https://uniroad
+ -uz.github.io/uprep-site/?lang=ru#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Bicocca: 2027/28: програ
+ ммы со свободным приёмом\, 1-й набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Bicocca: 2027/28: программы со сво
+ бодным приёмом\, 1-й набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b94d2a138509d2a40a28@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Bicocca: Языковой сертификат (1-й набор)
+DESCRIPTION:Языковой сертификат (1-й набор) (05.02.
+ 2027)\nЗаявка: https://apply.unimib.it/\n\nТребования и 
+ документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-u
+ nimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Bicocca: Языковой се
+ ртификат (1-й набор)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Bicocca: Языковой сертификат (1
+ -й набор)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c59a374fd6767c9106da@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Bicocca: Программы с ограниченным число
+ м мест (например\, Scienze biologiche)
+DESCRIPTION:Программы с ограниченным числом м
+ ест (например\, Scienze biologiche) (11.01 – 08.03.2027)\nЗ
+ аявка: https://apply.unimib.it/\n\nТребования и докум
+ енты: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unimib/qabu
+ l
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Bicocca: Программы с
+  ограниченным числом мест (например\, Scienz
+ e biologiche)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Bicocca: Программы с ограничен
+ ным числом мест (например\, Scienze biologiche)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Sapienza
+X-WR-CALDESC:Sapienza: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c388663d5d888002b5f9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Sapienza: Предварительный отбор MoveIn 2027/28 
+ (для тех\, кому нужна виза)
+DESCRIPTION:Предварительный отбор MoveIn 2027/28 (дл
+ я тех\, кому нужна виза) (15.12.2026 – 30.04.2027)\nЗ
+ аявка: https://sapienza.gomovein.com/\n\nТребования и до
+ кументы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-sapie
+ nza/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-sapienza/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Sapienza: Предварите
+ льный отбор MoveIn 2027/28 (для тех\, кому нужна 
+ виза)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Sapienza: Предварительный отбо
+ р MoveIn 2027/28 (для тех\, кому нужна виза)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22eeeef7cda7c6b1918f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Sapienza: Universitaly pre-enrollment (для прошедших о
+ тбор)
+DESCRIPTION:Universitaly pre-enrollment (для прошедших отбо
+ р) (15.06.2027)\nЗаявка: https://sapienza.gomovein.com/\n\nТреб
+ ования и документы: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=ru#uni-sapienza/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-sapienza/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Sapienza: Universitaly pre-enr
+ ollment (для прошедших отбор)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Sapienza: Universitaly pre-enrollment (для п
+ рошедших отбор)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

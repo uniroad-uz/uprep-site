@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Twente
+X-WR-CALDESC:Twente: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:11e8e18516a6a8139d1a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Twente: Барномаҳои бакалавриат
+DESCRIPTION:Барномаҳои бакалавриат (01.05.2027)\n\nТ
+ алабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=tg#niderlandiya/universitetlar/twente
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/twente
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Twente: Барномаҳои бакал
+ авриат
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Twente: Барномаҳои бакалавриат
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

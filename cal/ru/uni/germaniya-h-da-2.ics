@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Hochschule Darmstadt
+X-WR-CALDESC:Hochschule Darmstadt: сроки подачи заявок. Un
+ iroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:6202f608e81a5c1d010d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Hochschule Darmstadt: летний семестр
+DESCRIPTION:летний семестр (15.01.2027)\n\nТребовани
+ я и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru
+ #germaniya/universitetlar/h-da-2
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetl
+ ar/h-da-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Hochschule Darmstadt: летн
+ ий семестр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Hochschule Darmstadt: летний семестр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a245a2cc54b1819a73c8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Hochschule Darmstadt: зимний семестр
+DESCRIPTION:зимний семестр (15.07.2027)\n\nТребовани
+ я и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru
+ #germaniya/universitetlar/h-da-2
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetl
+ ar/h-da-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Hochschule Darmstadt: зимн
+ ий семестр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Hochschule Darmstadt: зимний семестр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

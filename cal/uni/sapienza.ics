@@ -23,13 +23,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Sapienza: MoveIn oldindan saralash 2027/28 (viza
   kerak bo'lganlar)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Sapienza: MoveIn oldindan saralash 2027/28 (viza kerak 
  bo'lganlar)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -47,13 +47,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Sapienza: Universitaly pre-enrollment (saralashd
  an o'tganlar)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Sapienza: Universitaly pre-enrollment (saralashdan o'tg
  anlar)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

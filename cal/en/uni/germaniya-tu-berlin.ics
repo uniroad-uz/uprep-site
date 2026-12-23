@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · TU Berlin
+X-WR-CALDESC:TU Berlin: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:21126949b9745a531a67@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TU Berlin: summer semester
+DESCRIPTION:summer semester (15.01.2027)\n\nRequirements and documents: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetlar/tu-
+ berlin
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/tu-berlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: TU Berlin: summer semester
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: TU Berlin: summer semester
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:24119da1df5a477f7a58@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:TU Berlin: summer semester\, open admission
+DESCRIPTION:summer semester\, open admission (28.02.2027)\n\nRequirements a
+ nd documents: https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/u
+ niversitetlar/tu-berlin
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/tu-berlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: TU Berlin: summer semester\, open admission
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: TU Berlin: summer semester\, open admission
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

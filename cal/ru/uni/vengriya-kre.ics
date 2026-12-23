@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · KRE
+X-WR-CALDESC:KRE: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dfdcc1e213d8dc014837@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:KRE: осенний набор
+DESCRIPTION:осенний набор (30.04.2027)\n\nТребования 
+ и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#ve
+ ngriya/universitetlar/kre
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#vengriya/universitetla
+ r/kre
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: KRE: осенний набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: KRE: осенний набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

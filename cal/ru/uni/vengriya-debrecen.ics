@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Debrecen
+X-WR-CALDESC:Debrecen: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7d3d6146246b91c89d53@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Debrecen: осенний набор
+DESCRIPTION:осенний набор (15.05.2027)\n\nТребования 
+ и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#ve
+ ngriya/universitetlar/debrecen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#vengriya/universitetla
+ r/debrecen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Debrecen: осенний на
+ бор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Debrecen: осенний набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

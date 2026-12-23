@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · OVGU
+X-WR-CALDESC:OVGU: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:6b79016ead23e51793bb@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:OVGU: kış dönemi
+DESCRIPTION:kış dönemi (15.07.2027)\n\nŞartlar ve belgeler: https://uni
+ road-uz.github.io/uprep-site/?lang=tr#germaniya/universitetlar/magdeburg
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetl
+ ar/magdeburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: OVGU: kış dönemi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: OVGU: kış dönemi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

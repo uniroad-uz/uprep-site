@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · TU Berlin
+X-WR-CALDESC:TU Berlin: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:21126949b9745a531a67@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TU Berlin: жазғы семестр
+DESCRIPTION:жазғы семестр (15.01.2027)\n\nТалаптар ме
+ н құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#germ
+ aniya/universitetlar/tu-berlin
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#germaniya/universitetl
+ ar/tu-berlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: TU Berlin: жазғы семестр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: TU Berlin: жазғы семестр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:24119da1df5a477f7a58@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:TU Berlin: жазғы семестр\, шектеусіз
+DESCRIPTION:жазғы семестр\, шектеусіз (28.02.2027)\n\n
+ Талаптар мен құжаттар: https://uniroad-uz.github.io/upr
+ ep-site/?lang=kk#germaniya/universitetlar/tu-berlin
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#germaniya/universitetl
+ ar/tu-berlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: TU Berlin: жазғы семестр\, 
+ шектеусіз
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: TU Berlin: жазғы семестр\, шектеу
+ сіз
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

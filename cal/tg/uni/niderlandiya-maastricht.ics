@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Maastricht
+X-WR-CALDESC:Maastricht: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:a2442d93d18843268e3b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Maastricht: University College Maastricht
+DESCRIPTION:University College Maastricht (01.02.2027)\n\nТалабот в
+ а ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#nide
+ rlandiya/universitetlar/maastricht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/maastricht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Maastricht: University College Maastrich
+ t
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Maastricht: University College Maastricht
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5d096cf97335ae7374c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Maastricht: Economics and Business Economics
+DESCRIPTION:Economics and Business Economics (15.03.2027)\n\nТалабот
+  ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#n
+ iderlandiya/universitetlar/maastricht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/maastricht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Maastricht: Economics and Business Econo
+ mics
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Maastricht: Economics and Business Economics
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8cc981b1fb0af9945753@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Maastricht: European Public Health\, Science Programme
+DESCRIPTION:European Public Health\, Science Programme (01.04.2027)\n\nТа
+ лабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/
+ ?lang=tg#niderlandiya/universitetlar/maastricht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/maastricht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Maastricht: European Public Health\, Sci
+ ence Programme
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Maastricht: European Public Health\, Science Progra
+ mme
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

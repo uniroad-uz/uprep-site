@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Siena
+X-WR-CALDESC:Siena: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:840bec363daeb4ec2d48@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Siena: Economics (магистратура) 2027/28: ранний 
+ срок
+DESCRIPTION:Economics (магистратура) 2027/28: ранний ср
+ ок (13.01.2027)\nЗаявка: https://apply.unisi.it/\n\nТребова
+ ния и документы: https://uniroad-uz.github.io/uprep-site/?lan
+ g=ru#uni-unisi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unisi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Siena: Economics (магист
+ ратура) 2027/28: ранний срок
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Siena: Economics (магистратура) 2027/
+ 28: ранний срок
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0d66e514710d7820db1b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Economics (магистратура) 2027/28: срок по
+ дачи заявки
+DESCRIPTION:Economics (магистратура) 2027/28: срок пода
+ чи заявки (05.05.2027)\nЗаявка: https://apply.unisi.it/\n\n
+ Требования и документы: https://uniroad-uz.github.io/u
+ prep-site/?lang=ru#uni-unisi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unisi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Siena: Economics (магист
+ ратура) 2027/28: срок подачи заявки
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Siena: Economics (магистратура) 2027/
+ 28: срок подачи заявки
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

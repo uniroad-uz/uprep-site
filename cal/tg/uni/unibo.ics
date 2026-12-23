@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Bologna (Unibo)
+X-WR-CALDESC:Bologna (Unibo): мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:5fa08c667d9cbd700a4c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Bologna (Unibo): Магистратура 2027/28: ҷараёни 1
+  (танҳо non-EU\, ба ғайр аз Artificial Intelligence)
+DESCRIPTION:Магистратура 2027/28: ҷараёни 1 (танҳо 
+ non-EU\, ба ғайр аз Artificial Intelligence) (охири нояб
+ ри 2026 – 12.01.2027)\nАриза: https://studenti.unibo.it/sol/welco
+ me.htm?siteLanguage=en\n\nТалабот ва ҳуҷҷатҳо: https://un
+ iroad-uz.github.io/uprep-site/?lang=tg#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Bologna (Unibo): Магистратур
+ а 2027/28: ҷараёни 1 (танҳо non-EU\, ба ғайр аз Artif
+ icial Intelligence)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Bologna (Unibo): Магистратура 2027/28: 
+ ҷараёни 1 (танҳо non-EU\, ба ғайр аз Artificial Intell
+ igence)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9d268d54a783f7bb1470@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Bologna (Unibo): Магистратура 2027/28: ҷараёни 3
+  ба охир мерасад
+DESCRIPTION:Магистратура 2027/28: ҷараёни 3 ба охи
+ р мерасад (08.04.2027)\nАриза: https://studenti.unibo.it/sol/
+ welcome.htm?siteLanguage=en\n\nТалабот ва ҳуҷҷатҳо: https
+ ://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Bologna (Unibo): Магистратур
+ а 2027/28: ҷараёни 3 ба охир мерасад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Bologna (Unibo): Магистратура 2027/28: 
+ ҷараёни 3 ба охир мерасад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:003151846bf25d83e235@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Bologna (Unibo): Магистратура 2027/28: ҷараёни 4
+  ба охир мерасад
+DESCRIPTION:Магистратура 2027/28: ҷараёни 4 ба охи
+ р мерасад (18.05.2027)\nАриза: https://studenti.unibo.it/sol/
+ welcome.htm?siteLanguage=en\n\nТалабот ва ҳуҷҷатҳо: https
+ ://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Bologna (Unibo): Магистратур
+ а 2027/28: ҷараёни 4 ба охир мерасад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Bologna (Unibo): Магистратура 2027/28: 
+ ҷараёни 4 ба охир мерасад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:940a31350cc16b5e886e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Bologna (Unibo): Магистратура 2027/28: ҷараёни 5
+  ба охир мерасад
+DESCRIPTION:Магистратура 2027/28: ҷараёни 5 ба охи
+ р мерасад (01.07.2027)\nАриза: https://studenti.unibo.it/sol/
+ welcome.htm?siteLanguage=en\n\nТалабот ва ҳуҷҷатҳо: https
+ ://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Bologna (Unibo): Магистратур
+ а 2027/28: ҷараёни 5 ба охир мерасад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Bologna (Unibo): Магистратура 2027/28: 
+ ҷараёни 5 ба охир мерасад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

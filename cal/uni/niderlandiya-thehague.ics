@@ -24,13 +24,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: The Hague UAS: Arizalar yopiladi (sahifada 2027-
  yil yozilmagan)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: The Hague UAS: Arizalar yopiladi (sahifada 2027-yil yoz
  ilmagan)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

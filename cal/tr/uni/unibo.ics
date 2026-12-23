@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Bologna (Unibo)
+X-WR-CALDESC:Bologna (Unibo): başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:5fa08c667d9cbd700a4c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Bologna (Unibo): Yüksek lisans 2027/28: 1. dönem (yalnızca AB d
+ ışı\, Artificial Intelligence hariç)
+DESCRIPTION:Yüksek lisans 2027/28: 1. dönem (yalnızca AB dışı\, Artif
+ icial Intelligence hariç) (Kasım 2026 sonu – 12.01.2027)\nBaşvuru: ht
+ tps://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nŞartlar ve bel
+ geler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Yüksek lisans 2027/28: 1. dö
+ nem (yalnızca AB dışı\, Artificial Intelligence hariç)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bologna (Unibo): Yüksek lisans 2027/28: 1. dönem (yal
+ nızca AB dışı\, Artificial Intelligence hariç)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9d268d54a783f7bb1470@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Bologna (Unibo): Yüksek lisans 2027/28: 3. dönem sona eriyor
+DESCRIPTION:Yüksek lisans 2027/28: 3. dönem sona eriyor (08.04.2027)\nBa
+ şvuru: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nŞart
+ lar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unib
+ o/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Yüksek lisans 2027/28: 3. dö
+ nem sona eriyor
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bologna (Unibo): Yüksek lisans 2027/28: 3. dönem sona
+  eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:003151846bf25d83e235@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Bologna (Unibo): Yüksek lisans 2027/28: 4. dönem sona eriyor
+DESCRIPTION:Yüksek lisans 2027/28: 4. dönem sona eriyor (18.05.2027)\nBa
+ şvuru: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nŞart
+ lar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unib
+ o/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Yüksek lisans 2027/28: 4. dö
+ nem sona eriyor
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bologna (Unibo): Yüksek lisans 2027/28: 4. dönem sona
+  eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:940a31350cc16b5e886e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Bologna (Unibo): Yüksek lisans 2027/28: 5. dönem sona eriyor
+DESCRIPTION:Yüksek lisans 2027/28: 5. dönem sona eriyor (01.07.2027)\nBa
+ şvuru: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nŞart
+ lar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unib
+ o/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Yüksek lisans 2027/28: 5. dö
+ nem sona eriyor
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bologna (Unibo): Yüksek lisans 2027/28: 5. dönem sona
+  eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -13,6 +13,9 @@
  */
 const PROTECTED = [/^\/content\//, /^\/media\/shablonlar\//, /^\/media\/uniroad-noldan/, /^\/cal\//];
 const SESSION_DAYS = 60;
+/* calendar feeds: /feed/<personal id>/[language/]<file>.ics. Google, Apple and Outlook read a feed without the visitor's
+ * login, so the address itself is the key. It opens calendar files only and dies when the code is revoked, unbound or deleted. */
+const FEED = /^\/feed\/([a-f0-9]{32})\/((?:(?:ru|en|kk|tg|tr)\/)?(?:uni\/)?[a-z0-9][\w-]*\.ics)$/i;
 const enc = new TextEncoder();
 
 function json(obj, status = 200, extra = {}) {
@@ -103,6 +106,26 @@ async function login(req, env) {
   return new Response(JSON.stringify({ ok: true, token: tok }), { status: 200, headers: h });
 }
 
+/* the signed-in visitor's own feed address (made once, kept with the code) */
+async function feedBase(env, s) {
+  const key = "code:" + s.c, rec = await env.CODES.get(key, "json");
+  if (!rec) return json({ ok: false }, 401);
+  if (!rec.feed) {
+    rec.feed = hex(crypto.getRandomValues(new Uint8Array(16)));
+    await env.CODES.put("feed:" + rec.feed, JSON.stringify({ c: s.c, u: s.u }));
+    await env.CODES.put(key, JSON.stringify(rec));
+  }
+  return json({ ok: true, base: "feed/" + rec.feed + "/" });
+}
+async function serveFeed(req, env, m) {
+  const f = await env.CODES.get("feed:" + m[1].toLowerCase(), "json");
+  if (!f || !(await sessionOk(env, f))) return new Response("Not found", { status: 404 });
+  const res = await env.ASSETS.fetch(new Request(new URL("/cal/" + m[2], req.url)));
+  if (!res.ok) return new Response("Not found", { status: 404 });
+  return new Response(res.body, { status: 200, headers: { "Content-Type": "text/calendar; charset=utf-8", "Cache-Control": "private, max-age=3600", "X-Robots-Tag": "noindex, nofollow" } });
+}
+async function dropFeed(env, rec) { if (rec.feed) { await env.CODES.delete("feed:" + rec.feed); delete rec.feed; } }
+
 /* ---------- owner: /admin ---------- */
 function adminOk(req, env) { const k = req.headers.get("X-Admin-Key") || ""; return !!env.ADMIN_KEY && env.ADMIN_KEY.length >= 12 && safeEq(k, env.ADMIN_KEY); }
 function newCode() {
@@ -115,7 +138,7 @@ async function admin(req, env, url) {
   const op = url.pathname.replace("/api/admin/", "");
   if (op === "codes" && req.method === "GET") {
     const out = []; let cursor;
-    do { const l = await env.CODES.list({ prefix: "code:", cursor }); for (const k of l.keys) { const v = await env.CODES.get(k.name, "json"); if (v) out.push({ code: pretty(k.name.slice(5)), ...v }); } cursor = l.list_complete ? null : l.cursor; } while (cursor);
+    do { const l = await env.CODES.list({ prefix: "code:", cursor }); for (const k of l.keys) { const v = await env.CODES.get(k.name, "json"); if (v) { delete v.feed; out.push({ code: pretty(k.name.slice(5)), ...v }); } } cursor = l.list_complete ? null : l.cursor; } while (cursor);
     out.sort((a, b) => String(b.created).localeCompare(String(a.created)));
     return json({ ok: true, codes: out });
   }
@@ -133,8 +156,8 @@ async function admin(req, env, url) {
   if (!rec) return json({ ok: false, error: "notfound" }, 404);
   if (op === "revoke") rec.revoked = true;
   else if (op === "restore") rec.revoked = false;
-  else if (op === "unbind") { rec.bound = null; rec.boundName = ""; rec.boundAt = null; }
-  else if (op === "delete") { await env.CODES.delete(key); CACHE.clear(); return json({ ok: true }); }
+  else if (op === "unbind") { await dropFeed(env, rec); rec.bound = null; rec.boundName = ""; rec.boundAt = null; }
+  else if (op === "delete") { await dropFeed(env, rec); await env.CODES.delete(key); CACHE.clear(); return json({ ok: true }); }
   else return json({ ok: false, error: "op" }, 400);
   await env.CODES.put(key, JSON.stringify(rec)); CACHE.clear();
   return json({ ok: true });
@@ -147,7 +170,9 @@ export default {
     if (p === "/api/login" && req.method === "POST") return login(req, env);
     if (p === "/api/logout") return json({ ok: true }, 200, { "Set-Cookie": cookieFor("", 0) });
     if (p === "/api/me") { const s = await readSession(env, req); return s && await sessionOk(env, s) ? json({ ok: true, code: pretty(s.c) }) : json({ ok: false }, 401); }
+    if (p === "/api/feed") { const s = await readSession(env, req); return s && await sessionOk(env, s) ? feedBase(env, s) : json({ ok: false }, 401); }
     if (p.startsWith("/api/admin/")) return admin(req, env, url);
+    const fm = p.match(FEED); if (fm) return serveFeed(req, env, fm);
     if (PROTECTED.some(r => r.test(p))) {
       const s = await readSession(env, req);
       if (!s || !(await sessionOk(env, s))) return json({ ok: false, error: "login" }, 401);

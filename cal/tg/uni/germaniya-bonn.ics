@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Bonn
+X-WR-CALDESC:Bonn: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:8e32aa11fa5e0a196fc1@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Bonn: семестри тобистона
+DESCRIPTION:семестри тобистона (15.01.2027)\n\nТалаб
+ от ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=
+ tg#germaniya/universitetlar/bonn
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#germaniya/universitetl
+ ar/bonn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Bonn: семестри тобистон
+ а
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Bonn: семестри тобистона
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1a60da568b4e93783ee3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Bonn: семестри зимистона
+DESCRIPTION:семестри зимистона (15.07.2027)\n\nТалаб
+ от ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=
+ tg#germaniya/universitetlar/bonn
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#germaniya/universitetl
+ ar/bonn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Bonn: семестри зимистон
+ а
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Bonn: семестри зимистона
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

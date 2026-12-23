@@ -25,13 +25,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Magistratura 2027/28: 1-oqim (f
  aqat non-EU\, Artificial Intelligence'dan tashqari)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Bologna (Unibo): Magistratura 2027/28: 1-oqim (faqat no
  n-EU\, Artificial Intelligence'dan tashqari)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -49,12 +49,12 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Magistratura 2027/28: 3-oqim tu
  gaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Bologna (Unibo): Magistratura 2027/28: 3-oqim tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -72,12 +72,12 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Magistratura 2027/28: 4-oqim tu
  gaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Bologna (Unibo): Magistratura 2027/28: 4-oqim tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -95,12 +95,12 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Magistratura 2027/28: 5-oqim tu
  gaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Bologna (Unibo): Magistratura 2027/28: 5-oqim tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

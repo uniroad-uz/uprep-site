@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Маҷористон
+X-WR-CALDESC:Маҷористон: мӯҳлатҳои раводид\, ст
+ ипендия ва ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c543d8e5391a564aff63@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Маҷористон: Stipendium Hungaricum 2027/28: қабули 
+ дархост анҷом меёбад (14:00\, вақти Аврупои 
+ Марказӣ)
+DESCRIPTION:Stipendium Hungaricum 2027/28: қабули дархост ан
+ ҷом меёбад (14:00\, вақти Аврупои Марказӣ) (15
+ .01.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/upr
+ ep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
+ cum 2027/28: қабули дархост анҷом меёбад (14:00\, 
+ вақти Аврупои Марказӣ)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum 2027/28
+ : қабули дархост анҷом меёбад (14:00\, вақти 
+ Аврупои Марказӣ)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3ba28a999cc92e2910c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Маҷористон: Stipendium Hungaricum: натиҷа то ҳа
+ мин сана эълон мешавад
+DESCRIPTION:Stipendium Hungaricum: натиҷа то ҳамин сана э
+ ълон мешавад (15.07.2027)\n\nҲамаи мӯҳлатҳо: https
+ ://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
+ cum: натиҷа то ҳамин сана эълон мешавад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum: нат
+ иҷа то ҳамин сана эълон мешавад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ce3d5e527156298f1d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Маҷористон: Stipendium Hungaricum: рӯзи охирин
+ и боркунии ҳуҷҷатҳои мавқуфгузошта
+DESCRIPTION:Stipendium Hungaricum: рӯзи охирини боркунии
+  ҳуҷҷатҳои мавқуфгузошта (01.08.2027)\n\nҲамаи 
+ мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalenda
+ r
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
+ cum: рӯзи охирини боркунии ҳуҷҷатҳои мавқ
+ уфгузошта
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum: рӯз
+ и охирини боркунии ҳуҷҷатҳои мавқуфгузо
+ шта
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71ba924facfcd6775d1b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Маҷористон: Stipendium Hungaricum: рӯзи охирин
+ и дархости раводид
+DESCRIPTION:Stipendium Hungaricum: рӯзи охирини дархости
+  раводид (31.08.2027)\n\nҲамаи мӯҳлатҳо: https://uniro
+ ad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
+ cum: рӯзи охирини дархости раводид
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum: рӯз
+ и охирини дархости раводид
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Macaristan
+X-WR-CALDESC:Macaristan: vize\, burs ve başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c543d8e5391a564aff63@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Macaristan: Stipendium Hungaricum 2027/28: başvuru biter (14:00\, 
+ Orta Avrupa saati)
+DESCRIPTION:Stipendium Hungaricum 2027/28: başvuru biter (14:00\, Orta Avr
+ upa saati) (15.01.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/upr
+ ep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Macaristan: Stipendium Hungaricum 2027/28: baş
+ vuru biter (14:00\, Orta Avrupa saati)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Macaristan: Stipendium Hungaricum 2027/28: başvuru bit
+ er (14:00\, Orta Avrupa saati)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3ba28a999cc92e2910c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Macaristan: Stipendium Hungaricum: sonuçlar bu tarihe kadar açık
+ lanır
+DESCRIPTION:Stipendium Hungaricum: sonuçlar bu tarihe kadar açıklanır (
+ 15.07.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lan
+ g=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Macaristan: Stipendium Hungaricum: sonuçlar bu
+  tarihe kadar açıklanır
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Macaristan: Stipendium Hungaricum: sonuçlar bu tarihe 
+ kadar açıklanır
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ce3d5e527156298f1d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Macaristan: Stipendium Hungaricum: ertelenen belgeleri yüklemenin 
+ son günü
+DESCRIPTION:Stipendium Hungaricum: ertelenen belgeleri yüklemenin son gün
+ ü (01.08.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/
+ ?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Macaristan: Stipendium Hungaricum: ertelenen be
+ lgeleri yüklemenin son günü
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Macaristan: Stipendium Hungaricum: ertelenen belgeleri 
+ yüklemenin son günü
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71ba924facfcd6775d1b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Macaristan: Stipendium Hungaricum: vize başvurusu için son gün
+DESCRIPTION:Stipendium Hungaricum: vize başvurusu için son gün (31.08.20
+ 27)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#kal
+ endar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Macaristan: Stipendium Hungaricum: vize başvur
+ usu için son gün
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Macaristan: Stipendium Hungaricum: vize başvurusu içi
+ n son gün
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

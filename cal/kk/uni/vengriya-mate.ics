@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · MATE
+X-WR-CALDESC:MATE: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4a75e0418daf6c41934f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:MATE: көп бағдарлама
+DESCRIPTION:көп бағдарлама (30.04.2027)\n\nТалаптар м
+ ен құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#ve
+ ngriya/universitetlar/mate
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#vengriya/universitetla
+ r/mate
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: MATE: көп бағдарлама
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: MATE: көп бағдарлама
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

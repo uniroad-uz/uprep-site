@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Германия
+X-WR-CALDESC:Германия: сроки виз\, стипендий и з
+ аявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:060b8bce8ed8a6e92836@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Германия: Летний семестр 2027: во многи
+ х университетах заканчивается приём на 
+ бакалавриат
+DESCRIPTION:Летний семестр 2027: во многих униве
+ рситетах заканчивается приём на бакалав
+ риат (15.01.2027)\n\nВсе сроки: https://uniroad-uz.github.io/u
+ prep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Германия: Летний
+  семестр 2027: во многих университетах зак
+ анчивается приём на бакалавриат
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Германия: Летний семестр 202
+ 7: во многих университетах заканчивается
+  приём на бакалавриат
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4f0700c4755c7839354@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Германия: Зимний семестр 2027/28: во мно
+ гих университетах заканчивается приём н
+ а бакалавриат
+DESCRIPTION:Зимний семестр 2027/28: во многих унив
+ ерситетах заканчивается приём на бакала
+ вриат (15.07.2027)\n\nВсе сроки: https://uniroad-uz.github.io
+ /uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Германия: Зимний
+  семестр 2027/28: во многих университетах за
+ канчивается приём на бакалавриат
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Германия: Зимний семестр 202
+ 7/28: во многих университетах заканчивает
+ ся приём на бакалавриат
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

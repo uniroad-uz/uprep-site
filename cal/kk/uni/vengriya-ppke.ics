@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · PPKE
+X-WR-CALDESC:PPKE: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:0213647535143303d098@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:PPKE: кейбір бағдарламалар
+DESCRIPTION:кейбір бағдарламалар (10.03.2027)\n\nТал
+ аптар мен құжаттар: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=kk#vengriya/universitetlar/ppke
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#vengriya/universitetla
+ r/ppke
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: PPKE: кейбір бағдарлама
+ лар
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: PPKE: кейбір бағдарламалар
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fd7d923bb2f6895fdcb5@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:PPKE: соңғы мерзім
+DESCRIPTION:соңғы мерзім (31.03.2027)\n\nТалаптар мен
+  құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#vengri
+ ya/universitetlar/ppke
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#vengriya/universitetla
+ r/ppke
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: PPKE: соңғы мерзім
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: PPKE: соңғы мерзім
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Palermo
+X-WR-CALDESC:Palermo: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:b05cb0d00d2bf28411fc@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Palermo: Магистратура 2027/28: даъвати 1 (non-EU
+ )
+DESCRIPTION:Магистратура 2027/28: даъвати 1 (non-EU) (15
+ .01 – 15.03.2027)\nАриза: https://www.unipa.it/mobilita/en/new-stud
+ ents/new-students---enrolment/enrolment-procedures-for-extra-eu-foreign-st
+ udents/\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.github
+ .io/uprep-site/?lang=tg#uni-unipa/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipa/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Palermo: Магистратура 2027/2
+ 8: даъвати 1 (non-EU)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Palermo: Магистратура 2027/28: даъв
+ ати 1 (non-EU)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

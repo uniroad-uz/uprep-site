@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Köln
+X-WR-CALDESC:Köln: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4d9e227db7d62986eb70@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Köln: summer semester
+DESCRIPTION:summer semester (15.01.2027)\n\nRequirements and documents: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetlar/koe
+ ln
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/koeln
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Köln: summer semester
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Köln: summer semester
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b70e69d1df9c179be7f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Köln: winter semester
+DESCRIPTION:winter semester (15.07.2027)\n\nRequirements and documents: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetlar/koe
+ ln
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/koeln
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Köln: winter semester
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Köln: winter semester
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

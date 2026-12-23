@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Sapienza
+X-WR-CALDESC:Sapienza: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c388663d5d888002b5f9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Sapienza: Интихоби пешакии MoveIn 2027/28 (баро
+ и онҳое\, ки раводид лозим доранд)
+DESCRIPTION:Интихоби пешакии MoveIn 2027/28 (барои он
+ ҳое\, ки раводид лозим доранд) (15.12.2026 – 30.0
+ 4.2027)\nАриза: https://sapienza.gomovein.com/\n\nТалабот ва
+  ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-sa
+ pienza/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-sapienza/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Sapienza: Интихоби пешаки
+ и MoveIn 2027/28 (барои онҳое\, ки раводид лозим 
+ доранд)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Sapienza: Интихоби пешакии MoveIn 20
+ 27/28 (барои онҳое\, ки раводид лозим доранд
+ )
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22eeeef7cda7c6b1918f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Sapienza: Universitaly pre-enrollment (онҳое\, ки аз ин
+ тихоб гузаштанд)
+DESCRIPTION:Universitaly pre-enrollment (онҳое\, ки аз интих
+ об гузаштанд) (15.06.2027)\nАриза: https://sapienza.gomove
+ in.com/\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.github
+ .io/uprep-site/?lang=tg#uni-sapienza/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-sapienza/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Sapienza: Universitaly pre-enrollment (
+ онҳое\, ки аз интихоб гузаштанд)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Sapienza: Universitaly pre-enrollment (онҳое\,
+  ки аз интихоб гузаштанд)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

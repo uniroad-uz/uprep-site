@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Semmelweis
+X-WR-CALDESC:Semmelweis: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:6bd1effff5781d30b621@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Semmelweis: тиб
+DESCRIPTION:тиб (31.05.2027)\n\nТалабот ва ҳуҷҷатҳо: ht
+ tps://uniroad-uz.github.io/uprep-site/?lang=tg#vengriya/universitetlar/sem
+ melweis
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#vengriya/universitetla
+ r/semmelweis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Semmelweis: тиб
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Semmelweis: тиб
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb9b1e7a6563cc70069d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Semmelweis: илмҳои тандурустӣ
+DESCRIPTION:илмҳои тандурустӣ (31.07.2027)\n\nТалабо
+ т ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg
+ #vengriya/universitetlar/semmelweis
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#vengriya/universitetla
+ r/semmelweis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Semmelweis: илмҳои тандуру
+ стӣ
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Semmelweis: илмҳои тандурустӣ
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Leiden
+X-WR-CALDESC:Leiden: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:48a8653c5214c0b352f3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Leiden: Numerus fixus programmes (limited places)
+DESCRIPTION:Numerus fixus programmes (limited places) (15.01.2027)\n\nRequi
+ rements and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#ni
+ derlandiya/universitetlar/leiden
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/leiden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Leiden: Numerus fixus programmes (limited places)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Leiden: Numerus fixus programmes (limited places)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3162c39966ac64de9f2a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Leiden: Students who need a visa
+DESCRIPTION:Students who need a visa (01.04.2027)\n\nRequirements and docum
+ ents: https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/univer
+ sitetlar/leiden
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/leiden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Leiden: Students who need a visa
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Leiden: Students who need a visa
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

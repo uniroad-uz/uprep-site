@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Tor Vergata
+X-WR-CALDESC:Tor Vergata: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:9f3abcdd97140e05fa01@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: д
+ аври 2
+DESCRIPTION:Global Governance (бакалавриат) 2027/28: даври 
+ 2 (11.12.2026 – 21.01.2027)\nАриза: https://web.uniroma2.it/en/perc
+ orso/admissions\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-u
+ z.github.io/uprep-site/?lang=tg#uni-torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Tor Vergata: Global Governance (бака
+ лавриат) 2027/28: даври 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Tor Vergata: Global Governance (бакалаври
+ ат) 2027/28: даври 2
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a05af3c087c541b84ac9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: д
+ аври 3
+DESCRIPTION:Global Governance (бакалавриат) 2027/28: даври 
+ 3 (26.01 – 06.04.2027)\nАриза: https://web.uniroma2.it/en/percorso/
+ admissions\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=tg#uni-torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Tor Vergata: Global Governance (бака
+ лавриат) 2027/28: даври 3
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Tor Vergata: Global Governance (бакалаври
+ ат) 2027/28: даври 3
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -25,12 +25,12 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Frankfurt University of Applied Sciences: yozgi 
  semestr
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Frankfurt University of Applied Sciences: yozgi semestr
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -49,13 +49,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Frankfurt University of Applied Sciences: qishki
   semestr
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Frankfurt University of Applied Sciences: qishki semest
  r
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Genova
+X-WR-CALDESC:Genova: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:3b4de3e8626964f7a498@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Genova: UniGeApply 2027/28 (санаи анҷом ҳоло тахм
+ инӣ аст)
+DESCRIPTION:UniGeApply 2027/28 (санаи анҷом ҳоло тахмин
+ ӣ аст) (14.12.2026 – охири марти 2027)\nАриза: https:
+ //unige.it/en/international-enrolment\n\nТалабот ва ҳуҷҷат
+ ҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unige/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Genova: UniGeApply 2027/28 (санаи 
+ анҷом ҳоло тахминӣ аст)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Genova: UniGeApply 2027/28 (санаи анҷом 
+ ҳоло тахминӣ аст)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

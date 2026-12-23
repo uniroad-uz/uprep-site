@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Sapienza
+X-WR-CALDESC:Sapienza: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c388663d5d888002b5f9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Sapienza: MoveIn алдын ала іріктеуі 2027/28 (виз
+ асы қажеттер)
+DESCRIPTION:MoveIn алдын ала іріктеуі 2027/28 (визасы
+  қажеттер) (15.12.2026 – 30.04.2027)\nӨтінім: https://sapi
+ enza.gomovein.com/\n\nТалаптар мен құжаттар: https://un
+ iroad-uz.github.io/uprep-site/?lang=kk#uni-sapienza/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-sapienza/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Sapienza: MoveIn алдын ала ір
+ іктеуі 2027/28 (визасы қажеттер)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Sapienza: MoveIn алдын ала іріктеуі
+  2027/28 (визасы қажеттер)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22eeeef7cda7c6b1918f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Sapienza: Universitaly pre-enrollment (іріктеуден өтк
+ ендер)
+DESCRIPTION:Universitaly pre-enrollment (іріктеуден өткенд
+ ер) (15.06.2027)\nӨтінім: https://sapienza.gomovein.com/\n\nТал
+ аптар мен құжаттар: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=kk#uni-sapienza/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-sapienza/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Sapienza: Universitaly pre-enrollment (
+ іріктеуден өткендер)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Sapienza: Universitaly pre-enrollment (ірікте
+ уден өткендер)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

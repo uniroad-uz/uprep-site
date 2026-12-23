@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Köln
+X-WR-CALDESC:Köln: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4d9e227db7d62986eb70@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Köln: семестри тобистона
+DESCRIPTION:семестри тобистона (15.01.2027)\n\nТалаб
+ от ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=
+ tg#germaniya/universitetlar/koeln
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#germaniya/universitetl
+ ar/koeln
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Köln: семестри тобистон
+ а
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Köln: семестри тобистона
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b70e69d1df9c179be7f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Köln: семестри зимистона
+DESCRIPTION:семестри зимистона (15.07.2027)\n\nТалаб
+ от ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=
+ tg#germaniya/universitetlar/koeln
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#germaniya/universitetl
+ ar/koeln
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Köln: семестри зимистон
+ а
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Köln: семестри зимистона
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Utrecht
+X-WR-CALDESC:Utrecht: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:e7199c70e1193b88bb15@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Utrecht: University College Utrecht
+DESCRIPTION:University College Utrecht (01.02.2027)\n\nТалаптар м
+ ен құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#ni
+ derlandiya/universitetlar/utrecht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/utrecht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Utrecht: University College Utrecht
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Utrecht: University College Utrecht
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5a03ebd36eaef3152dc@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Utrecht: Еуропадан тыс студенттер\, көпт
+ еген бағдарламалар
+DESCRIPTION:Еуропадан тыс студенттер\, көптеге
+ н бағдарламалар (01.04.2027)\n\nТалаптар мен құ
+ жаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiy
+ a/universitetlar/utrecht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/utrecht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Utrecht: Еуропадан тыс ст
+ уденттер\, көптеген бағдарламалар
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Utrecht: Еуропадан тыс студентт
+ ер\, көптеген бағдарламалар
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

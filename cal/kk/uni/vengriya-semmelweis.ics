@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Semmelweis
+X-WR-CALDESC:Semmelweis: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:6bd1effff5781d30b621@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Semmelweis: медицина
+DESCRIPTION:медицина (31.05.2027)\n\nТалаптар мен құж
+ аттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#vengriya/univ
+ ersitetlar/semmelweis
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#vengriya/universitetla
+ r/semmelweis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Semmelweis: медицина
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Semmelweis: медицина
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb9b1e7a6563cc70069d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Semmelweis: денсаулық сақтау ғылымдары
+DESCRIPTION:денсаулық сақтау ғылымдары (31.07.2027)
+ \n\nТалаптар мен құжаттар: https://uniroad-uz.github.io
+ /uprep-site/?lang=kk#vengriya/universitetlar/semmelweis
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#vengriya/universitetla
+ r/semmelweis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Semmelweis: денсаулық сақт
+ ау ғылымдары
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Semmelweis: денсаулық сақтау ғыл
+ ымдары
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

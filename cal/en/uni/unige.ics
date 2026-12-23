@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Genova
+X-WR-CALDESC:Genova: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:3b4de3e8626964f7a498@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Genova: UniGeApply 2027/28 (closing date is still approximate)
+DESCRIPTION:UniGeApply 2027/28 (closing date is still approximate) (14.12.2
+ 026 – end of March 2027)\nApply: https://unige.it/en/international-enrol
+ ment\n\nRequirements and documents: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=en#uni-unige/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Genova: UniGeApply 2027/28 (closing date is still 
+ approximate)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Genova: UniGeApply 2027/28 (closing date is still app
+ roximate)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

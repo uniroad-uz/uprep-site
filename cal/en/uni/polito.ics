@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Politecnico di Torino
+X-WR-CALDESC:Politecnico di Torino: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:da9af2547e207d156474@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Politecnico di Torino: Master's 2027/28: call 1
+DESCRIPTION:Master's 2027/28: call 1 (18.12.2026 – 28.01.2027)\nApply: ht
+ tps://www.polito.it/en/education/applying-studying-graduating/admissions-a
+ nd-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qual
+ ification\n\nRequirements and documents: https://uniroad-uz.github.io/upre
+ p-site/?lang=en#uni-polito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Politecnico di Torino: Master's 2027/28: call 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Politecnico di Torino: Master's 2027/28: call 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1af07a2289025270ca7@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Politecnico di Torino: Master's 2027/28: call 2
+DESCRIPTION:Master's 2027/28: call 2 (01.03 – 31.03.2027)\nApply: https:/
+ /www.polito.it/en/education/applying-studying-graduating/admissions-and-en
+ rolment/master-s-degree-programmes/applicants-with-a-non-italian-qualifica
+ tion\n\nRequirements and documents: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=en#uni-polito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Politecnico di Torino: Master's 2027/28: call 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Politecnico di Torino: Master's 2027/28: call 2
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d66cda020ad2435104b5@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Politecnico di Torino: Call 1 results
+DESCRIPTION:Call 1 results (07.04.2027)\nApply: https://www.polito.it/en/ed
+ ucation/applying-studying-graduating/admissions-and-enrolment/master-s-deg
+ ree-programmes/applicants-with-a-non-italian-qualification\n\nRequirements
+  and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polit
+ o/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Politecnico di Torino: Call 1 results
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Politecnico di Torino: Call 1 results
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f2a30b697f50b11a6645@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Politecnico di Torino: Call 2 results
+DESCRIPTION:Call 2 results (04.06.2027)\nApply: https://www.polito.it/en/ed
+ ucation/applying-studying-graduating/admissions-and-enrolment/master-s-deg
+ ree-programmes/applicants-with-a-non-italian-qualification\n\nRequirements
+  and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polit
+ o/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Politecnico di Torino: Call 2 results
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Politecnico di Torino: Call 2 results
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

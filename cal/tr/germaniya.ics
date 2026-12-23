@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Almanya
+X-WR-CALDESC:Almanya: vize\, burs ve başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:060b8bce8ed8a6e92836@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Almanya: 2027 yaz dönemi: birçok üniversitede lisans başvurusu 
+ biter
+DESCRIPTION:2027 yaz dönemi: birçok üniversitede lisans başvurusu biter
+  (15.01.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?l
+ ang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Almanya: 2027 yaz dönemi: birçok üniversited
+ e lisans başvurusu biter
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Almanya: 2027 yaz dönemi: birçok üniversitede lisans
+  başvurusu biter
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4f0700c4755c7839354@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Almanya: 2027/28 kış dönemi: birçok üniversitede lisans başvu
+ rusu biter
+DESCRIPTION:2027/28 kış dönemi: birçok üniversitede lisans başvurusu 
+ biter (15.07.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-si
+ te/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Almanya: 2027/28 kış dönemi: birçok üniver
+ sitede lisans başvurusu biter
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Almanya: 2027/28 kış dönemi: birçok üniversitede l
+ isans başvurusu biter
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

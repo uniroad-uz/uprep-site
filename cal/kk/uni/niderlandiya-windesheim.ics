@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Windesheim
+X-WR-CALDESC:Windesheim: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c8ac3535929240f28bc5@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Windesheim: Еуропадан тыс студенттер\, көп
+ теген бағдарламалар
+DESCRIPTION:Еуропадан тыс студенттер\, көптеге
+ н бағдарламалар (01.05.2027)\n\nТалаптар мен құ
+ жаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiy
+ a/universitetlar/windesheim
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/windesheim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Windesheim: Еуропадан тыс с
+ туденттер\, көптеген бағдарламалар
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Windesheim: Еуропадан тыс студен
+ ттер\, көптеген бағдарламалар
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · EKKE
+X-WR-CALDESC:EKKE: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7e8c396cb91514775b4b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:EKKE: güz alımı
+DESCRIPTION:güz alımı (30.06.2027)\n\nŞartlar ve belgeler: https://unir
+ oad-uz.github.io/uprep-site/?lang=tr#vengriya/universitetlar/eszterhazy
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#vengriya/universitetla
+ r/eszterhazy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: EKKE: güz alımı
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: EKKE: güz alımı
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

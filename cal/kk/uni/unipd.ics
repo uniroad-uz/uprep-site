@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Padova
+X-WR-CALDESC:Padova: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:f1376f6df2d268c287ac@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: 2027/28: шетелде тұратын non-EU\, негіз
+ гі хабарландыру (көп бағдарлама)
+DESCRIPTION:2027/28: шетелде тұратын non-EU\, негізгі 
+ хабарландыру (көп бағдарлама) (07.01 – 07.03.20
+ 27)\nӨтінім: https://apply.unipd.it/\n\nТалаптар мен құ
+ жаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipd/q
+ abul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipd/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Padova: 2027/28: шетелде тұра
+ тын non-EU\, негізгі хабарландыру (көп бағда
+ рлама)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Padova: 2027/28: шетелде тұратын non-
+ EU\, негізгі хабарландыру (көп бағдарлама)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

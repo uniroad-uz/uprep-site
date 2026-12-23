@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Pisa
+X-WR-CALDESC:Pisa: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7fd9a28a832ab8fe6387@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Pisa: English-taught master's 2027/28 (many programmes)
+DESCRIPTION:English-taught master's 2027/28 (many programmes) (01.02.2027)\
+ nApply: https://applymscenglish.unipi.it/\n\nRequirements and documents: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=en#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Pisa: English-taught master's 2027/28 (many progra
+ mmes)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Pisa: English-taught master's 2027/28 (many programme
+ s)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e77e23bd26430a63852@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Pisa: Results (Computer Science)
+DESCRIPTION:Results (Computer Science) (01.03.2027)\nApply: https://applyms
+ cenglish.unipi.it/\n\nRequirements and documents: https://uniroad-uz.githu
+ b.io/uprep-site/?lang=en#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Pisa: Results (Computer Science)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Pisa: Results (Computer Science)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:444901fed82288d9fe89@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Pisa: Master's in Economics (foreign degree)
+DESCRIPTION:Master's in Economics (foreign degree) (30.04.2027)\nApply: htt
+ ps://applymscenglish.unipi.it/\n\nRequirements and documents: https://unir
+ oad-uz.github.io/uprep-site/?lang=en#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Pisa: Master's in Economics (foreign degree)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Pisa: Master's in Economics (foreign degree)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

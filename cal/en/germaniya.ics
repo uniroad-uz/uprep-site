@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Germany
+X-WR-CALDESC:Germany: visa\, scholarship and application deadlines. Uniroad
+ .
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:060b8bce8ed8a6e92836@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Germany: Summer semester 2027: bachelor's applications close at man
+ y universities
+DESCRIPTION:Summer semester 2027: bachelor's applications close at many uni
+ versities (15.01.2027)\n\nAll deadlines: https://uniroad-uz.github.io/upre
+ p-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Germany: Summer semester 2027: bachelor's applicat
+ ions close at many universities
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Germany: Summer semester 2027: bachelor's application
+ s close at many universities
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4f0700c4755c7839354@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Germany: Winter semester 2027/28: bachelor's applications close at 
+ many universities
+DESCRIPTION:Winter semester 2027/28: bachelor's applications close at many 
+ universities (15.07.2027)\n\nAll deadlines: https://uniroad-uz.github.io/u
+ prep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Germany: Winter semester 2027/28: bachelor's appli
+ cations close at many universities
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Germany: Winter semester 2027/28: bachelor's applicat
+ ions close at many universities
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

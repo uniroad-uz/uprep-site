@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Corvinus
+X-WR-CALDESC:Corvinus: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:f5688e857d9bc57b5d4c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Corvinus: early application\, with a discount
+DESCRIPTION:early application\, with a discount (20.01.2027)\n\nRequirement
+ s and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#vengriya
+ /universitetlar/corvinus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#vengriya/universitetla
+ r/corvinus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Corvinus: early application\, with a discount
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Corvinus: early application\, with a discount
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0944da12d3d6bdd9da20@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Corvinus: final deadline
+DESCRIPTION:final deadline (24.05.2027)\n\nRequirements and documents: http
+ s://uniroad-uz.github.io/uprep-site/?lang=en#vengriya/universitetlar/corvi
+ nus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#vengriya/universitetla
+ r/corvinus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Corvinus: final deadline
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Corvinus: final deadline
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

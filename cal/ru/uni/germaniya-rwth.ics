@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · RWTH Aachen
+X-WR-CALDESC:RWTH Aachen: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:1a1a884335a5c7855b4c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:RWTH Aachen: летний семестр\, без ограниче
+ ния мест
+DESCRIPTION:летний семестр\, без ограничения м
+ ест (20.04.2027)\n\nТребования и документы: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetlar/rwth
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetl
+ ar/rwth
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: RWTH Aachen: летний се
+ местр\, без ограничения мест
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: RWTH Aachen: летний семестр\, без
+  ограничения мест
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:35980aaa208040d2f9b7@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:RWTH Aachen: зимний семестр
+DESCRIPTION:зимний семестр (15.07.2027)\n\nТребовани
+ я и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru
+ #germaniya/universitetlar/rwth
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetl
+ ar/rwth
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: RWTH Aachen: зимний се
+ местр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: RWTH Aachen: зимний семестр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

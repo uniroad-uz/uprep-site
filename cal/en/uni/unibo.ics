@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Bologna (Unibo)
+X-WR-CALDESC:Bologna (Unibo): application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:5fa08c667d9cbd700a4c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Bologna (Unibo): Master's 2027/28: 1st round (non-EU only\, except 
+ Artificial Intelligence)
+DESCRIPTION:Master's 2027/28: 1st round (non-EU only\, except Artificial In
+ telligence) (late November 2026 – 12.01.2027)\nApply: https://studenti.u
+ nibo.it/sol/welcome.htm?siteLanguage=en\n\nRequirements and documents: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bologna (Unibo): Master's 2027/28: 1st round (non-
+ EU only\, except Artificial Intelligence)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bologna (Unibo): Master's 2027/28: 1st round (non-EU 
+ only\, except Artificial Intelligence)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9d268d54a783f7bb1470@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Bologna (Unibo): Master's 2027/28: 3rd round closes
+DESCRIPTION:Master's 2027/28: 3rd round closes (08.04.2027)\nApply: https:/
+ /studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nRequirements and doc
+ uments: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bologna (Unibo): Master's 2027/28: 3rd round close
+ s
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bologna (Unibo): Master's 2027/28: 3rd round closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:003151846bf25d83e235@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Bologna (Unibo): Master's 2027/28: 4th round closes
+DESCRIPTION:Master's 2027/28: 4th round closes (18.05.2027)\nApply: https:/
+ /studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nRequirements and doc
+ uments: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bologna (Unibo): Master's 2027/28: 4th round close
+ s
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bologna (Unibo): Master's 2027/28: 4th round closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:940a31350cc16b5e886e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Bologna (Unibo): Master's 2027/28: 5th round closes
+DESCRIPTION:Master's 2027/28: 5th round closes (01.07.2027)\nApply: https:/
+ /studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nRequirements and doc
+ uments: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bologna (Unibo): Master's 2027/28: 5th round close
+ s
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bologna (Unibo): Master's 2027/28: 5th round closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Pavia
+X-WR-CALDESC:Pavia: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:177741a1b30101ea3a35@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Pavia: 2027/28: 1-хабарландыру
+DESCRIPTION:2027/28: 1-хабарландыру (12.11 – 18.11.2026)\nӨ
+ тінім: https://apply.unipv.eu/\n\nТалаптар мен құжат
+ тар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Pavia: 2027/28: 1-хабарландыр
+ у
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Pavia: 2027/28: 1-хабарландыру
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba2e7e2ec5de9956fd35@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Pavia: 2027/28: 2-хабарландыру
+DESCRIPTION:2027/28: 2-хабарландыру (12.01 – 20.01.2027)\nӨ
+ тінім: https://apply.unipv.eu/\n\nТалаптар мен құжат
+ тар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Pavia: 2027/28: 2-хабарландыр
+ у
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Pavia: 2027/28: 2-хабарландыру
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:39fcff37df5d3e047477@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Pavia: 2027/28: 3-хабарландыру (орын қалса)
+DESCRIPTION:2027/28: 3-хабарландыру (орын қалса) (12.0
+ 3 – 22.03.2027)\nӨтінім: https://apply.unipv.eu/\n\nТалапта
+ р мен құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=
+ kk#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Pavia: 2027/28: 3-хабарландыр
+ у (орын қалса)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Pavia: 2027/28: 3-хабарландыру (оры
+ н қалса)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f66190514aef114097e9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Pavia: Universitaly pre-enrollment және виза (еркін қ
+ абылдау бағдарламалары)
+DESCRIPTION:Universitaly pre-enrollment және виза (еркін қа
+ былдау бағдарламалары) (24.05.2027)\nӨтінім: htt
+ ps://apply.unipv.eu/\n\nТалаптар мен құжаттар: https://
+ uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Pavia: Universitaly pre-enrollment жә
+ не виза (еркін қабылдау бағдарламалары)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Pavia: Universitaly pre-enrollment және виз
+ а (еркін қабылдау бағдарламалары)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7acba614de909af109ad@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Pavia: 2027/28: 4-хабарландыру (орын қалса)
+DESCRIPTION:2027/28: 4-хабарландыру (орын қалса) (06.0
+ 6 – 12.06.2027)\nӨтінім: https://apply.unipv.eu/\n\nТалапта
+ р мен құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=
+ kk#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Pavia: 2027/28: 4-хабарландыр
+ у (орын қалса)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Pavia: 2027/28: 4-хабарландыру (оры
+ н қалса)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eace227ac0d0a2712f59@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Pavia: Шектеулі орынды бағдарламаларға
+  pre-enrollment
+DESCRIPTION:Шектеулі орынды бағдарламаларға pr
+ e-enrollment (31.08.2027)\nӨтінім: https://apply.unipv.eu/\n\nТал
+ аптар мен құжаттар: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=kk#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Pavia: Шектеулі орынды б
+ ағдарламаларға pre-enrollment
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Pavia: Шектеулі орынды бағдарл
+ амаларға pre-enrollment
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

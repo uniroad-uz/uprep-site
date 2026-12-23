@@ -22,12 +22,12 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Elchixona: 2026/27: talaba vizasi uchun oxirgi k
  un
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Elchixona: 2026/27: talaba vizasi uchun oxirgi kun
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -48,14 +48,14 @@ ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: PoliMi: Magistratura qabul arizasi to'lovi: meri
  t stipendiyasiga (Platinum 10 000 €\, Gold 8 000 €) topshirish uch
  un shart
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: PoliMi: Magistratura qabul arizasi to'lovi: merit stipe
  ndiyasiga (Platinum 10 000 €\, Gold 8 000 €) topshirish uchun shar
  t
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -74,13 +74,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: PoliMi: Politecnico di Milano: magistratura earl
  y bird (stipendiya uchun ham)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: PoliMi: Politecnico di Milano: magistratura early bird 
  (stipendiya uchun ham)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -98,13 +98,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: DiSCo: 2026/27: CAF'da ISEEUP\, permesso hujjatl
  ari va enrollment
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: DiSCo: 2026/27: CAF'da ISEEUP\, permesso hujjatlari va 
  enrollment
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -123,13 +123,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: PoliMi: Merit stipendiyasi arizasi (2027/28\, in
  gliz tilidagi magistratura)\, Online Services orqali
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: PoliMi: Merit stipendiyasi arizasi (2027/28\, ingliz ti
  lidagi magistratura)\, Online Services orqali
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -148,13 +148,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Bicocca: Milano-Bicocca: erkin qabul dasturlari\
  , 1-chaqiriq tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Bicocca: Milano-Bicocca: erkin qabul dasturlari\, 1-cha
  qiriq tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -173,13 +173,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Bolonya: Magistratura 2027/28: 1-oqim tugaydi (f
  aqat non-EU\, Artificial Intelligence'dan tashqari\, soat 13:00)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Bolonya: Magistratura 2027/28: 1-oqim tugaydi (faqat no
  n-EU\, Artificial Intelligence'dan tashqari\, soat 13:00)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -196,13 +196,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Siena: Economics magistraturasi 2027/28: oldinda
  n muddat
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Siena: Economics magistraturasi 2027/28: oldindan mudda
  t
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -219,12 +219,12 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Ca' Foscari: Magistratura 2027/28: 1-raund tugay
  di
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Ca' Foscari: Magistratura 2027/28: 1-raund tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -240,12 +240,12 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Pavia: 2-chaqiriq tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Pavia: 2-chaqiriq tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -262,13 +262,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Tor Vergata: Global Governance (bakalavr) 2027/2
  8: 2-raund tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Tor Vergata: Global Governance (bakalavr) 2027/28: 2-ra
  und tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -286,13 +286,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: PoliMi: Politecnico di Milano: magistratura umum
  iy chaqiriq tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: PoliMi: Politecnico di Milano: magistratura umumiy chaq
  iriq tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -309,13 +309,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: PoliTo: Magistratura 2027/28: 1-chaqiriq tugaydi
   (soat 14:00)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: PoliTo: Magistratura 2027/28: 1-chaqiriq tugaydi (soat 
  14:00)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -334,13 +334,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: PoliTo: Matematik muhandislik magistraturasi: ch
  et el diplomlilar uchun 3 ta stipendiya (har biri 16 000 €)\, 2027/28
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: PoliTo: Matematik muhandislik magistraturasi: chet el d
  iplomlilar uchun 3 ta stipendiya (har biri 16 000 €)\, 2027/28
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -356,12 +356,12 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: UniTo: Torino: magistratura 1-chaqiriq tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: UniTo: Torino: magistratura 1-chaqiriq tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -378,12 +378,12 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Pisa: ingliz tilidagi ko'p magistraturalar mudda
  ti
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Pisa: ingliz tilidagi ko'p magistraturalar muddati
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -399,12 +399,12 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Firenze: 2027/28: 1-oqim tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Firenze: 2027/28: 1-oqim tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -423,13 +423,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: DiSCo: Enrollment uchun oxirgi chegara\, undan k
  eyin stipendiya yo'q
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: DiSCo: Enrollment uchun oxirgi chegara\, undan keyin st
  ipendiya yo'q
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -447,12 +447,12 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: L'Aquila: xalqaro talabalar chaqirig'i tugaydi (
  13:00)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: L'Aquila: xalqaro talabalar chaqirig'i tugaydi (13:00)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -469,13 +469,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Ca' Foscari: Foundation Year 2027/28: fevral oqi
  mi tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Ca' Foscari: Foundation Year 2027/28: fevral oqimi tuga
  ydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -492,13 +492,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Ca' Foscari: Bakalavr va magistratura 2027/28: 2
  -raund tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Ca' Foscari: Bakalavr va magistratura 2027/28: 2-raund 
  tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -516,13 +516,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: PoliMi: Merit stipendiyasi uchun ingliz tili ser
  tifikatini yuklash
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: PoliMi: Merit stipendiyasi uchun ingliz tili sertifikat
  ini yuklash
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -541,13 +541,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Trento: International Management va italyan tili
  dagi magistraturalar 2027/28 (soat 12:00)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Trento: International Management va italyan tilidagi ma
  gistraturalar 2027/28 (soat 12:00)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -565,13 +565,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Padova: chet elda yashovchi non-EU\, asosiy chaq
  iriq tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Padova: chet elda yashovchi non-EU\, asosiy chaqiriq tu
  gaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -587,12 +587,12 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Marche: 2027/28: 2-oqim tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Marche: 2027/28: 2-oqim tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -609,13 +609,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Palermo: Magistratura 2027/28: 1-chaqiriq tugayd
  i (non-EU)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Palermo: Magistratura 2027/28: 1-chaqiriq tugaydi (non-
  EU)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -631,12 +631,12 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Messina: vizaga muhtojlar\, 1-chaqiriq tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Messina: vizaga muhtojlar\, 1-chaqiriq tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -654,13 +654,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Camerino: Pre-admission 2027/28 tugaydi (viza ke
  rak bo'lgan non-EU)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Camerino: Pre-admission 2027/28 tugaydi (viza kerak bo'
  lgan non-EU)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -677,13 +677,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: PoliTo: Magistratura 2027/28: 2-chaqiriq tugaydi
   (soat 14:00)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: PoliTo: Magistratura 2027/28: 2-chaqiriq tugaydi (soat 
  14:00)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -700,13 +700,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Tor Vergata: Global Governance (bakalavr) 2027/2
  8: 3-raund tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Tor Vergata: Global Governance (bakalavr) 2027/28: 3-ra
  und tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -723,13 +723,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Firenze: 2027/28: 2-oqim tugaydi (non-EU uchun o
  xirgisi)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Firenze: 2027/28: 2-oqim tugaydi (non-EU uchun oxirgisi
  )
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -748,13 +748,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: UniTo: Torino: bakalavr va 5–6 yillik erkin qa
  bul dasturlari chaqirig'i tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: UniTo: Torino: bakalavr va 5–6 yillik erkin qabul das
  turlari chaqirig'i tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -773,13 +773,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Sapienza: MoveIn oldindan saralash 2027/28 tugay
  di (viza kerak bo'lganlar)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Sapienza: MoveIn oldindan saralash 2027/28 tugaydi (viz
  a kerak bo'lganlar)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -798,13 +798,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Viza: 2027/28: talaba vizasiga ariza berishning 
  oxirgi kuni (bakalavr va magistratura)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Viza: 2027/28: talaba vizasiga ariza berishning oxirgi 
  kuni (bakalavr va magistratura)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

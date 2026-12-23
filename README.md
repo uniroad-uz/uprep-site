@@ -54,7 +54,7 @@ Brauzer kalitlari `uniroad-*` / `uniroad_state`; sobiq nom ostidagi ma'lumotlar 
 
 ## Bildirishnomalar va kalendar obunasi
 - Saytdagi qo'ng'iroqcha (`#bildirishnomalar`): yaqin 14 kundagi muddatlar (saqlangan universitetlar + umumiy kalendar), yangiliklar va oxirgi tashrifdan beri yangilari.
-- Kalendar obunalari: `cal/muhim.ics` (umumiy muddatlar) va `cal/uni/<id>.ics` (har bir universitet). Foydalanuvchi bir marta obuna bo'ladi, kalendari o'zi yangilanadi.
+- Kalendar obunalari: `cal/muhim.ics` (umumiy muddatlar), `cal/<davlat>.ics` va `cal/uni/<id>.ics` (har bir universitet); boshqa tillarda `cal/ru/…`, `cal/en/…`, `cal/kk/…`, `cal/tg/…`, `cal/tr/…`. Foydalanuvchi bir marta obuna bo'ladi, sana o'zgarsa kalendari ham yangilanadi. Eslatma 7 kun va 1 kun oldin, soat 9:00 ga qo'yilgan. Yopiq ilovada (Telegram) obuna shaxsiy maxfiy manzil orqali ochiladi: `/feed/<id>/…` (`deploy/app-worker.js`, test: `node tests/app-worker.test.mjs`).
 - Ma'lumot o'zgarganda: `python3 scripts/build_ics.py` (haftalik avtomatik tekshiruv buni o'zi bajaradi).
 
 ## Kod va xavfsizlik

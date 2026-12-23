@@ -1,0 +1,165 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Ca' Foscari
+X-WR-CALDESC:Ca' Foscari: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4d034cf6c7e8cde56a1e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ca' Foscari: Магистратура 2027/28: даври 1
+DESCRIPTION:Магистратура 2027/28: даври 1 (17.12.2026 – 
+ 14.01.2027)\nАриза: https://apply.unive.it/\n\nТалабот ва ҳ
+ уҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unive
+ /qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Ca' Foscari: Магистратура 20
+ 27/28: даври 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Ca' Foscari: Магистратура 2027/28: да
+ ври 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c696ae4b19b524ae108@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: ҷараёни феврал
+DESCRIPTION:Foundation Year 2027/28: ҷараёни феврал (12.02 –
+  26.02.2027)\nАриза: https://apply.unive.it/\n\nТалабот ва 
+ ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-uni
+ ve/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Ca' Foscari: Foundation Year 2027/28: ҷ
+ араёни феврал
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Ca' Foscari: Foundation Year 2027/28: ҷараён
+ и феврал
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f6a961282c35af963869@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ca' Foscari: Бакалавриат ва магистратура 2
+ 027/28: даври 2
+DESCRIPTION:Бакалавриат ва магистратура 2027/28: 
+ даври 2 (04.02 – 04.03.2027)\nАриза: https://apply.unive.it/\n
+ \nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep
+ -site/?lang=tg#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Ca' Foscari: Бакалавриат ва
+  магистратура 2027/28: даври 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Ca' Foscari: Бакалавриат ва магис
+ тратура 2027/28: даври 2
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:52ab563dec878ed2f6e8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: ҷараёни март
+DESCRIPTION:Foundation Year 2027/28: ҷараёни март (12.03 – 26.
+ 03.2027)\nАриза: https://apply.unive.it/\n\nТалабот ва ҳу
+ ҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unive/q
+ abul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Ca' Foscari: Foundation Year 2027/28: ҷ
+ араёни март
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Ca' Foscari: Foundation Year 2027/28: ҷараён
+ и март
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:47a8207fd97eb78ee086@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ca' Foscari: Бакалавриат (баъзе барномаҳо)
+  ва магистратура 2027/28: даври 3
+DESCRIPTION:Бакалавриат (баъзе барномаҳо) ва м
+ агистратура 2027/28: даври 3 (25.03 – 15.04.2027)\nАр
+ иза: https://apply.unive.it/\n\nТалабот ва ҳуҷҷатҳо: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Ca' Foscari: Бакалавриат (б
+ аъзе барномаҳо) ва магистратура 2027/28: дав
+ ри 3
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Ca' Foscari: Бакалавриат (баъзе б
+ арномаҳо) ва магистратура 2027/28: даври 3
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0fa43bc9f55b61019a8f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Ca' Foscari: Магистратура 2027/28: даври 4 (ба 
+ ғайр аз баъзе барномаҳо)
+DESCRIPTION:Магистратура 2027/28: даври 4 (ба ғайр 
+ аз баъзе барномаҳо) (29.04 – 20.05.2027)\nАриза: ht
+ tps://apply.unive.it/\n\nТалабот ва ҳуҷҷатҳо: https://uni
+ road-uz.github.io/uprep-site/?lang=tg#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Ca' Foscari: Магистратура 20
+ 27/28: даври 4 (ба ғайр аз баъзе барномаҳо)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Ca' Foscari: Магистратура 2027/28: да
+ ври 4 (ба ғайр аз баъзе барномаҳо)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

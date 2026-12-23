@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Hochschule für Technik und Wirtschaft Berlin
+X-WR-CALDESC:Hochschule für Technik und Wirtschaft Berlin: мӯҳлатҳ
+ ои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c71b776ae5ee302a824c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Hochschule für Technik und Wirtschaft Berlin: семестри т
+ обистона
+DESCRIPTION:семестри тобистона (31.12.2026)\n\nТалаб
+ от ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=
+ tg#germaniya/universitetlar/htw-berlin
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#germaniya/universitetl
+ ar/htw-berlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Hochschule für Technik und Wirtschaft B
+ erlin: семестри тобистона
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Hochschule für Technik und Wirtschaft Berlin: се
+ местри тобистона
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94b1031726f75958f588@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Hochschule für Technik und Wirtschaft Berlin: семестри з
+ имистона
+DESCRIPTION:семестри зимистона (30.06.2027)\n\nТалаб
+ от ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=
+ tg#germaniya/universitetlar/htw-berlin
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#germaniya/universitetl
+ ar/htw-berlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Hochschule für Technik und Wirtschaft B
+ erlin: семестри зимистона
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Hochschule für Technik und Wirtschaft Berlin: се
+ местри зимистона
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

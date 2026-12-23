@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Turin (UniTo)
+X-WR-CALDESC:Turin (UniTo): өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:3e043bdc7cbca2ee81c8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Turin (UniTo): 2027/28: магистратура\, 1-хабарла
+ ндыру
+DESCRIPTION:2027/28: магистратура\, 1-хабарландыру 
+ (25.11.2026 – 29.01.2027)\nӨтінім: https://apply.unito.it\n\nТа
+ лаптар мен құжаттар: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=kk#uni-unito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Turin (UniTo): 2027/28: магистра
+ тура\, 1-хабарландыру
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Turin (UniTo): 2027/28: магистратура\, 
+ 1-хабарландыру
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dfa998200d2c625bb33f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Turin (UniTo): 2027/28: бакалавриат және 5–6 жы
+ лдық еркін қабылдау бағдарламалары
+DESCRIPTION:2027/28: бакалавриат және 5–6 жылдық е
+ ркін қабылдау бағдарламалары (19.02 – 15.04.20
+ 27)\nӨтінім: https://apply.unito.it\n\nТалаптар мен құ
+ жаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unito/q
+ abul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Turin (UniTo): 2027/28: бакалавр
+ иат және 5–6 жылдық еркін қабылдау бағда
+ рламалары
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Turin (UniTo): 2027/28: бакалавриат жә
+ не 5–6 жылдық еркін қабылдау бағдарламал
+ ары
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e34545edcedc07b54b0c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Turin (UniTo): Universitaly pre-enrollment (виза)
+DESCRIPTION:Universitaly pre-enrollment (виза) (15.07.2027)\nӨтіні
+ м: https://apply.unito.it\n\nТалаптар мен құжаттар: ht
+ tps://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Turin (UniTo): Universitaly pre-enrollme
+ nt (виза)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Turin (UniTo): Universitaly pre-enrollment (виз
+ а)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

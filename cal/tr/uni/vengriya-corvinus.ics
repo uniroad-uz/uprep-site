@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Corvinus
+X-WR-CALDESC:Corvinus: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:f5688e857d9bc57b5d4c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Corvinus: erken başvuru\, indirimli
+DESCRIPTION:erken başvuru\, indirimli (20.01.2027)\n\nŞartlar ve belgeler
+ : https://uniroad-uz.github.io/uprep-site/?lang=tr#vengriya/universitetlar
+ /corvinus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#vengriya/universitetla
+ r/corvinus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Corvinus: erken başvuru\, indirimli
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Corvinus: erken başvuru\, indirimli
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0944da12d3d6bdd9da20@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Corvinus: son tarih
+DESCRIPTION:son tarih (24.05.2027)\n\nŞartlar ve belgeler: https://uniroad
+ -uz.github.io/uprep-site/?lang=tr#vengriya/universitetlar/corvinus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#vengriya/universitetla
+ r/corvinus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Corvinus: son tarih
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Corvinus: son tarih
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Tübingen
+X-WR-CALDESC:Tübingen: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c52f1efb9f9c2054b20d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Tübingen: летний семестр
+DESCRIPTION:летний семестр (15.01.2027)\n\nТребовани
+ я и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru
+ #germaniya/universitetlar/tuebingen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetl
+ ar/tuebingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Tübingen: летний сем
+ естр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Tübingen: летний семестр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c859b751b79f6ea77138@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Tübingen: зимний семестр
+DESCRIPTION:зимний семестр (15.07.2027)\n\nТребовани
+ я и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru
+ #germaniya/universitetlar/tuebingen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#germaniya/universitetl
+ ar/tuebingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Tübingen: зимний сем
+ естр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Tübingen: зимний семестр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

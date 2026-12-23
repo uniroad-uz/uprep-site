@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Inholland
+X-WR-CALDESC:Inholland: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:132287be6fa2b4f14a58@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Inholland: Önerilen tarih
+DESCRIPTION:Önerilen tarih (01.05.2027)\n\nŞartlar ve belgeler: https://u
+ niroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universitetlar/inholl
+ and
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/inholland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Inholland: Önerilen tarih
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Inholland: Önerilen tarih
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

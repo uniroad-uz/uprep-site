@@ -24,13 +24,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum 2027/28: ariza t
  ugaydi (14:00\, Markaziy Yevropa vaqti)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum 2027/28: ariza tugaydi 
  (14:00\, Markaziy Yevropa vaqti)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -49,13 +49,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum: natija shu sana
  gacha e'lon qilinadi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum: natija shu sanagacha e
  'lon qilinadi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -74,13 +74,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum: kechiktirilgan 
  hujjatlarni yuklash tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum: kechiktirilgan hujjatl
  arni yuklash tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -97,13 +97,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum: viza arizasi uc
  hun oxirgi kun
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum: viza arizasi uchun oxi
  rgi kun
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

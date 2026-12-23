@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · ELTE
+X-WR-CALDESC:ELTE: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4c68067029a573e831df@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:ELTE: аксари барномаҳо
+DESCRIPTION:аксари барномаҳо (31.05.2027)\n\nТалабот 
+ ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#ve
+ ngriya/universitetlar/elte
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#vengriya/universitetla
+ r/elte
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: ELTE: аксари барномаҳо
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: ELTE: аксари барномаҳо
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

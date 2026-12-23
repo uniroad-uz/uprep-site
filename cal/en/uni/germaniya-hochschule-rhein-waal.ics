@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Hochschule Rhein-Waal
+X-WR-CALDESC:Hochschule Rhein-Waal: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:9207e039a92604c4d458@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Hochschule Rhein-Waal: winter semester
+DESCRIPTION:winter semester (15.07.2027)\n\nRequirements and documents: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetlar/hoc
+ hschule-rhein-waal
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/hochschule-rhein-waal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hochschule Rhein-Waal: winter semester
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hochschule Rhein-Waal: winter semester
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

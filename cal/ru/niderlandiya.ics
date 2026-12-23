@@ -1,0 +1,209 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Нидерланды
+X-WR-CALDESC:Нидерланды: сроки виз\, стипендий 
+ и заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:886751ee123e687cf9ba@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Studielink: Заканчивается подача на прогр
+ аммы с ограниченным набором (numerus fixus) (23:59
+  по времени Нидерландов)
+DESCRIPTION:Заканчивается подача на программы
+  с ограниченным набором (numerus fixus) (23:59 по в
+ ремени Нидерландов) (15.01.2027)\n\nВсе сроки: ht
+ tps://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Studielink: Заканчива
+ ется подача на программы с ограниченным 
+ набором (numerus fixus) (23:59 по времени Нидерлан
+ дов)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Studielink: Заканчивается подач
+ а на программы с ограниченным набором (num
+ erus fixus) (23:59 по времени Нидерландов)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8389ce48a4bcf9e0769c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Radboud Scholarship: заканчивается приём заяв
+ ок для магистратуры (23:59\; заявка должна б
+ ыть полной)
+DESCRIPTION:Radboud Scholarship: заканчивается приём за
+ явок для магистратуры (23:59\; заявка должн
+ а быть полной) (14.02.2027)\n\nВсе сроки: https://uniro
+ ad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Radboud Scholarship: зака
+ нчивается приём заявок для магистратуры
+  (23:59\; заявка должна быть полной)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Radboud Scholarship: заканчивается 
+ приём заявок для магистратуры (23:59\; заяв
+ ка должна быть полной)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:55685590b46fc8450f8c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Studielink: Во многих исследовательских у
+ ниверситетах заканчивается подача для с
+ тудентов не из Европы
+DESCRIPTION:Во многих исследовательских униве
+ рситетах заканчивается подача для студе
+ нтов не из Европы (01.04.2027)\n\nВсе сроки: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Studielink: Во многих 
+ исследовательских университетах заканч
+ ивается подача для студентов не из Европ
+ ы
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Studielink: Во многих исследова
+ тельских университетах заканчивается п
+ одача для студентов не из Европы
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:33d73684f20ab9d96ff3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Twente: University of Twente Scholarship: заканчиваетс
+ я приём заявок для магистратуры (16:00)
+DESCRIPTION:University of Twente Scholarship: заканчивается п
+ риём заявок для магистратуры (16:00) (01.04.2027)
+ \n\nВсе сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#ka
+ lendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Twente: University of Twente S
+ cholarship: заканчивается приём заявок для ма
+ гистратуры (16:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Twente: University of Twente Scholarship: зак
+ анчивается приём заявок для магистратур
+ ы (16:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:24b8d8f18e535a943438@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Studielink: Numerus fixus: объявляют номера в ре
+ йтинге\, на ответ 2 недели
+DESCRIPTION:Numerus fixus: объявляют номера в рейтин
+ ге\, на ответ 2 недели (15.04.2027)\n\nВсе сроки: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Studielink: Numerus fixus: о
+ бъявляют номера в рейтинге\, на ответ 2 не
+ дели
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Studielink: Numerus fixus: объявляют н
+ омера в рейтинге\, на ответ 2 недели
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ace22f9dd30638ec8d93@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Saxion Talent Scholarship: заканчивается приём з
+ аявок
+DESCRIPTION:Saxion Talent Scholarship: заканчивается приё
+ м заявок (30.04.2027)\n\nВсе сроки: https://uniroad-uz.gith
+ ub.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Saxion Talent Scholarship: з
+ аканчивается приём заявок
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Saxion Talent Scholarship: заканчивает
+ ся приём заявок
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:77add615457adec187eb@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Studielink: Заканчивается подача на многи
+ е другие программы: дату проверьте на ст
+ ранице университета
+DESCRIPTION:Заканчивается подача на многие др
+ угие программы: дату проверьте на страни
+ це университета (01.05.2027)\n\nВсе сроки: https://u
+ niroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Studielink: Заканчива
+ ется подача на многие другие программы: 
+ дату проверьте на странице университета
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Studielink: Заканчивается подач
+ а на многие другие программы: дату прове
+ рьте на странице университета
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

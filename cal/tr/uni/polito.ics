@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Politecnico di Torino
+X-WR-CALDESC:Politecnico di Torino: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:da9af2547e207d156474@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Politecnico di Torino: Yüksek lisans 2027/28: 1. ilan
+DESCRIPTION:Yüksek lisans 2027/28: 1. ilan (18.12.2026 – 28.01.2027)\nBa
+ şvuru: https://www.polito.it/en/education/applying-studying-graduating/ad
+ missions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-it
+ alian-qualification\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/
+ uprep-site/?lang=tr#uni-polito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Politecnico di Torino: Yüksek lisans 2027/28: 
+ 1. ilan
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Politecnico di Torino: Yüksek lisans 2027/28: 1. ilan
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1af07a2289025270ca7@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Politecnico di Torino: Yüksek lisans 2027/28: 2. ilan
+DESCRIPTION:Yüksek lisans 2027/28: 2. ilan (01.03 – 31.03.2027)\nBaşvur
+ u: https://www.polito.it/en/education/applying-studying-graduating/admissi
+ ons-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian
+ -qualification\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep
+ -site/?lang=tr#uni-polito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Politecnico di Torino: Yüksek lisans 2027/28: 
+ 2. ilan
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Politecnico di Torino: Yüksek lisans 2027/28: 2. ilan
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d66cda020ad2435104b5@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Politecnico di Torino: 1. ilan sonuçları
+DESCRIPTION:1. ilan sonuçları (07.04.2027)\nBaşvuru: https://www.polito.
+ it/en/education/applying-studying-graduating/admissions-and-enrolment/mast
+ er-s-degree-programmes/applicants-with-a-non-italian-qualification\n\nŞar
+ tlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-pol
+ ito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Politecnico di Torino: 1. ilan sonuçları
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Politecnico di Torino: 1. ilan sonuçları
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f2a30b697f50b11a6645@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Politecnico di Torino: 2. ilan sonuçları
+DESCRIPTION:2. ilan sonuçları (04.06.2027)\nBaşvuru: https://www.polito.
+ it/en/education/applying-studying-graduating/admissions-and-enrolment/mast
+ er-s-degree-programmes/applicants-with-a-non-italian-qualification\n\nŞar
+ tlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-pol
+ ito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Politecnico di Torino: 2. ilan sonuçları
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Politecnico di Torino: 2. ilan sonuçları
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

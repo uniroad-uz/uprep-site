@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · PPKE
+X-WR-CALDESC:PPKE: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:0213647535143303d098@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:PPKE: некоторые программы
+DESCRIPTION:некоторые программы (10.03.2027)\n\nТреб
+ ования и документы: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=ru#vengriya/universitetlar/ppke
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#vengriya/universitetla
+ r/ppke
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PPKE: некоторые пр
+ ограммы
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PPKE: некоторые программы
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fd7d923bb2f6895fdcb5@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:PPKE: последний срок
+DESCRIPTION:последний срок (31.03.2027)\n\nТребовани
+ я и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru
+ #vengriya/universitetlar/ppke
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#vengriya/universitetla
+ r/ppke
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PPKE: последний ср
+ ок
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PPKE: последний срок
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

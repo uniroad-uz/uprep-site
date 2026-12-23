@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Erasmus Rotterdam
+X-WR-CALDESC:Erasmus Rotterdam: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eb147f23c7b5c2d63b43@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Erasmus Rotterdam: International Business Administration\, Psycholo
+ gy and other numerus fixus programmes
+DESCRIPTION:International Business Administration\, Psychology and other nu
+ merus fixus programmes (15.01.2027)\n\nRequirements and documents: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universitetlar/eras
+ mus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/erasmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Erasmus Rotterdam: International Business Administ
+ ration\, Psychology and other numerus fixus programmes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Erasmus Rotterdam: International Business Administrat
+ ion\, Psychology and other numerus fixus programmes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:876c9bc2152d8cba4aec@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Erasmus Rotterdam: International Bachelor History
+DESCRIPTION:International Bachelor History (01.04.2027)\n\nRequirements and
+  documents: https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/
+ universitetlar/erasmus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/erasmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Erasmus Rotterdam: International Bachelor History
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Erasmus Rotterdam: International Bachelor History
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

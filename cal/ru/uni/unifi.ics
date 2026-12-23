@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Firenze
+X-WR-CALDESC:Firenze: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:109b80dc8134934148aa@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Firenze: 2027/28: 1-й поток
+DESCRIPTION:2027/28: 1-й поток (10.12.2026 – 05.02.2027)\nЗаяв
+ ка: https://apply.unifi.it/\n\nТребования и документ
+ ы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unifi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unifi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Firenze: 2027/28: 1-й пот
+ ок
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Firenze: 2027/28: 1-й поток
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4fccb8a96761eb391e54@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Firenze: 2027/28: 2-й поток
+DESCRIPTION:2027/28: 2-й поток (15.02 – 09.04.2027)\nЗаявка: 
+ https://apply.unifi.it/\n\nТребования и документы: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unifi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unifi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Firenze: 2027/28: 2-й пот
+ ок
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Firenze: 2027/28: 2-й поток
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

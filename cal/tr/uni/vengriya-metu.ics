@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · METU
+X-WR-CALDESC:METU: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2decebedf17f55c63666@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:METU: güz alımı
+DESCRIPTION:güz alımı (31.03.2027)\n\nŞartlar ve belgeler: https://unir
+ oad-uz.github.io/uprep-site/?lang=tr#vengriya/universitetlar/metu
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#vengriya/universitetla
+ r/metu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: METU: güz alımı
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: METU: güz alımı
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

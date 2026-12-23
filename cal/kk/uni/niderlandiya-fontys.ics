@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Fontys
+X-WR-CALDESC:Fontys: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:e12c82d842ce029579e7@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Fontys: Қыркүйектегі қабылдау
+DESCRIPTION:Қыркүйектегі қабылдау (01.05.2027)\n\nТа
+ лаптар мен құжаттар: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=kk#niderlandiya/universitetlar/fontys
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/fontys
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Fontys: Қыркүйектегі қаб
+ ылдау
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Fontys: Қыркүйектегі қабылдау
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

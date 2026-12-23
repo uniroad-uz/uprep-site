@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · TU Delft
+X-WR-CALDESC:TU Delft: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4ba7b53e1206b5aab01c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TU Delft: Aerospace Engineering\, Computer Science and Engineering
+DESCRIPTION:Aerospace Engineering\, Computer Science and Engineering (15.01
+ .2027)\n\nRequirements and documents: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=en#niderlandiya/universitetlar/tudelft
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/tudelft
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: TU Delft: Aerospace Engineering\, Computer Science
+  and Engineering
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: TU Delft: Aerospace Engineering\, Computer Science an
+ d Engineering
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:991a098242175dc2136d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:TU Delft: Other programmes with an international diploma
+DESCRIPTION:Other programmes with an international diploma (01.04.2027)\n\n
+ Requirements and documents: https://uniroad-uz.github.io/uprep-site/?lang=
+ en#niderlandiya/universitetlar/tudelft
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/tudelft
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: TU Delft: Other programmes with an international d
+ iploma
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: TU Delft: Other programmes with an international dipl
+ oma
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

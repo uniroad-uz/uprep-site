@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Tilburg
+X-WR-CALDESC:Tilburg: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:b63a28995065a779cdf2@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Tilburg: Psychology
+DESCRIPTION:Psychology (15.01.2027)\n\nRequirements and documents: https://
+ uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universitetlar/tilbu
+ rg
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/tilburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Tilburg: Psychology
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tilburg: Psychology
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4e1ba87d37cc96b2af81@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Tilburg: Non-European students\, many programmes
+DESCRIPTION:Non-European students\, many programmes (01.04.2027)\n\nRequire
+ ments and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#nide
+ rlandiya/universitetlar/tilburg
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/tilburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Tilburg: Non-European students\, many programmes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tilburg: Non-European students\, many programmes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

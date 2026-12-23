@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Debrecen
+X-WR-CALDESC:Debrecen: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7d3d6146246b91c89d53@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Debrecen: autumn intake
+DESCRIPTION:autumn intake (15.05.2027)\n\nRequirements and documents: https
+ ://uniroad-uz.github.io/uprep-site/?lang=en#vengriya/universitetlar/debrec
+ en
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#vengriya/universitetla
+ r/debrecen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Debrecen: autumn intake
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Debrecen: autumn intake
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

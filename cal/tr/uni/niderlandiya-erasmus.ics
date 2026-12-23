@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Erasmus Rotterdam
+X-WR-CALDESC:Erasmus Rotterdam: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eb147f23c7b5c2d63b43@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Erasmus Rotterdam: International Business Administration\, Psycholo
+ gy ve diğer numerus fixus programları
+DESCRIPTION:International Business Administration\, Psychology ve diğer nu
+ merus fixus programları (15.01.2027)\n\nŞartlar ve belgeler: https://uni
+ road-uz.github.io/uprep-site/?lang=tr#niderlandiya/universitetlar/erasmus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/erasmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Erasmus Rotterdam: International Business Admin
+ istration\, Psychology ve diğer numerus fixus programları
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Erasmus Rotterdam: International Business Administratio
+ n\, Psychology ve diğer numerus fixus programları
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:876c9bc2152d8cba4aec@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Erasmus Rotterdam: International Bachelor History
+DESCRIPTION:International Bachelor History (01.04.2027)\n\nŞartlar ve belg
+ eler: https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/univer
+ sitetlar/erasmus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/erasmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Erasmus Rotterdam: International Bachelor Histo
+ ry
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Erasmus Rotterdam: International Bachelor History
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

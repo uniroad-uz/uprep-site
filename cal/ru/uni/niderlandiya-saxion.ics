@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Saxion
+X-WR-CALDESC:Saxion: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:3be8d4565fbb21ce363c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Saxion: Physiotherapy
+DESCRIPTION:Physiotherapy (01.04.2027)\n\nТребования и доку
+ менты: https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/
+ universitetlar/saxion
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universit
+ etlar/saxion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Saxion: Physiotherapy
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Saxion: Physiotherapy
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b63e04add12db45a3d12@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Saxion: Другие программы бакалавриата
+DESCRIPTION:Другие программы бакалавриата (01.06
+ .2027)\n\nТребования и документы: https://uniroad-uz.g
+ ithub.io/uprep-site/?lang=ru#niderlandiya/universitetlar/saxion
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universit
+ etlar/saxion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Saxion: Другие прог
+ раммы бакалавриата
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Saxion: Другие программы бака
+ лавриата
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

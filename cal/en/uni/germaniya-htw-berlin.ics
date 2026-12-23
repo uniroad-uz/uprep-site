@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Hochschule für Technik und Wirtschaft Berlin
+X-WR-CALDESC:Hochschule für Technik und Wirtschaft Berlin: application dea
+ dlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c71b776ae5ee302a824c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Hochschule für Technik und Wirtschaft Berlin: summer semester
+DESCRIPTION:summer semester (31.12.2026)\n\nRequirements and documents: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetlar/htw
+ -berlin
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/htw-berlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hochschule für Technik und Wirtschaft Berlin: sum
+ mer semester
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hochschule für Technik und Wirtschaft Berlin: summer
+  semester
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94b1031726f75958f588@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Hochschule für Technik und Wirtschaft Berlin: winter semester
+DESCRIPTION:winter semester (30.06.2027)\n\nRequirements and documents: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetlar/htw
+ -berlin
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/htw-berlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hochschule für Technik und Wirtschaft Berlin: win
+ ter semester
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hochschule für Technik und Wirtschaft Berlin: winter
+  semester
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

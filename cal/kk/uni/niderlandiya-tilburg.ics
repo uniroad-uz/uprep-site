@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Tilburg
+X-WR-CALDESC:Tilburg: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:b63a28995065a779cdf2@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Tilburg: Psychology
+DESCRIPTION:Psychology (15.01.2027)\n\nТалаптар мен құжатт
+ ар: https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/univer
+ sitetlar/tilburg
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/tilburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Tilburg: Psychology
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Tilburg: Psychology
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4e1ba87d37cc96b2af81@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Tilburg: Еуропадан тыс студенттер\, көпт
+ еген бағдарламалар
+DESCRIPTION:Еуропадан тыс студенттер\, көптеге
+ н бағдарламалар (01.04.2027)\n\nТалаптар мен құ
+ жаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiy
+ a/universitetlar/tilburg
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/tilburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Tilburg: Еуропадан тыс ст
+ уденттер\, көптеген бағдарламалар
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Tilburg: Еуропадан тыс студентт
+ ер\, көптеген бағдарламалар
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

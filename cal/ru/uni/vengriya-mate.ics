@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · MATE
+X-WR-CALDESC:MATE: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4a75e0418daf6c41934f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:MATE: большинство программ
+DESCRIPTION:большинство программ (30.04.2027)\n\nТре
+ бования и документы: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=ru#vengriya/universitetlar/mate
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#vengriya/universitetla
+ r/mate
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: MATE: большинство 
+ программ
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: MATE: большинство программ
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

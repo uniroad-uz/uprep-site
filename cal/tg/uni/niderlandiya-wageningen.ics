@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Wageningen
+X-WR-CALDESC:Wageningen: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:31df1f8cc7d126ba5f2f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Wageningen: Бақайдгирӣ дар Studielink (дар саҳи
+ фа сол навишта нашудааст)
+DESCRIPTION:Бақайдгирӣ дар Studielink (дар саҳифа с
+ ол навишта нашудааст) (15.04.2027)\n\nТалабот в
+ а ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#nide
+ rlandiya/universitetlar/wageningen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/wageningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Wageningen: Бақайдгирӣ дар 
+ Studielink (дар саҳифа сол навишта нашудааст)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Wageningen: Бақайдгирӣ дар Studielink 
+ (дар саҳифа сол навишта нашудааст)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

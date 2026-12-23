@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · HAN
+X-WR-CALDESC:HAN: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:be4662c88b5a9dd297ae@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:HAN: Еуропадан тыс студенттер\, көптег
+ ен бағдарламалар
+DESCRIPTION:Еуропадан тыс студенттер\, көптеге
+ н бағдарламалар (01.05.2027)\n\nТалаптар мен құ
+ жаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiy
+ a/universitetlar/han
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/han
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: HAN: Еуропадан тыс студ
+ енттер\, көптеген бағдарламалар
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: HAN: Еуропадан тыс студенттер
+ \, көптеген бағдарламалар
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · HAN
+X-WR-CALDESC:HAN: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:be4662c88b5a9dd297ae@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:HAN: Донишҷӯёни берун аз Аврупо\, бисёр
+  барномаҳо
+DESCRIPTION:Донишҷӯёни берун аз Аврупо\, бисёр 
+ барномаҳо (01.05.2027)\n\nТалабот ва ҳуҷҷатҳо: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universitetla
+ r/han
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/han
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: HAN: Донишҷӯёни берун а
+ з Аврупо\, бисёр барномаҳо
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: HAN: Донишҷӯёни берун аз Авру
+ по\, бисёр барномаҳо
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

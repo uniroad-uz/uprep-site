@@ -24,13 +24,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Germaniya: Yozgi semestr 2027: ko'p universitetl
  arda bakalavr arizasi tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Germaniya: Yozgi semestr 2027: ko'p universitetlarda ba
  kalavr arizasi tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -49,13 +49,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Germaniya: Qishki semestr 2027/28: ko'p universi
  tetlarda bakalavr arizasi tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Germaniya: Qishki semestr 2027/28: ko'p universitetlard
  a bakalavr arizasi tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

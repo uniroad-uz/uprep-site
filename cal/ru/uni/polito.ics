@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Politecnico di Torino
+X-WR-CALDESC:Politecnico di Torino: сроки подачи заявок. U
+ niroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:da9af2547e207d156474@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Politecnico di Torino: Магистратура 2027/28: 1-й на
+ бор
+DESCRIPTION:Магистратура 2027/28: 1-й набор (18.12.2026 
+ – 28.01.2027)\nЗаявка: https://www.polito.it/en/education/applying
+ -studying-graduating/admissions-and-enrolment/master-s-degree-programmes/a
+ pplicants-with-a-non-italian-qualification\n\nТребования и до
+ кументы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polit
+ o/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnico di Torino: Маг
+ истратура 2027/28: 1-й набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnico di Torino: Магистратура 2
+ 027/28: 1-й набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1af07a2289025270ca7@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Politecnico di Torino: Магистратура 2027/28: 2-й на
+ бор
+DESCRIPTION:Магистратура 2027/28: 2-й набор (01.03 – 31
+ .03.2027)\nЗаявка: https://www.polito.it/en/education/applying-study
+ ing-graduating/admissions-and-enrolment/master-s-degree-programmes/applica
+ nts-with-a-non-italian-qualification\n\nТребования и докум
+ енты: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polito/qabu
+ l
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnico di Torino: Маг
+ истратура 2027/28: 2-й набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnico di Torino: Магистратура 2
+ 027/28: 2-й набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d66cda020ad2435104b5@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Politecnico di Torino: Результаты 1-го набора
+DESCRIPTION:Результаты 1-го набора (07.04.2027)\nЗаяв
+ ка: https://www.polito.it/en/education/applying-studying-graduating/admi
+ ssions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-ital
+ ian-qualification\n\nТребования и документы: https://u
+ niroad-uz.github.io/uprep-site/?lang=ru#uni-polito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnico di Torino: Рез
+ ультаты 1-го набора
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnico di Torino: Результаты 1-г
+ о набора
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f2a30b697f50b11a6645@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Politecnico di Torino: Результаты 2-го набора
+DESCRIPTION:Результаты 2-го набора (04.06.2027)\nЗаяв
+ ка: https://www.polito.it/en/education/applying-studying-graduating/admi
+ ssions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-ital
+ ian-qualification\n\nТребования и документы: https://u
+ niroad-uz.github.io/uprep-site/?lang=ru#uni-polito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnico di Torino: Рез
+ ультаты 2-го набора
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnico di Torino: Результаты 2-г
+ о набора
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

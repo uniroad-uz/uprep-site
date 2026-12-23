@@ -24,13 +24,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Padova: 2027/28: chet elda yashovchi non-EU\, as
  osiy chaqiriq (ko'p dasturlar)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Padova: 2027/28: chet elda yashovchi non-EU\, asosiy ch
  aqiriq (ko'p dasturlar)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

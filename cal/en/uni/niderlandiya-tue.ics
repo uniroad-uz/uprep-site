@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · TU Eindhoven
+X-WR-CALDESC:TU Eindhoven: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4353840124391b5097f3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TU Eindhoven: Programmes with a selection
+DESCRIPTION:Programmes with a selection (15.01.2027)\n\nRequirements and do
+ cuments: https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/uni
+ versitetlar/tue
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/tue
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: TU Eindhoven: Programmes with a selection
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: TU Eindhoven: Programmes with a selection
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1806f7a8e87ffaf72d42@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:TU Eindhoven: Other bachelor's programmes\, 23:59
+DESCRIPTION:Other bachelor's programmes\, 23:59 (01.05.2027)\n\nRequirement
+ s and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#niderlan
+ diya/universitetlar/tue
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/tue
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: TU Eindhoven: Other bachelor's programmes\, 23:59
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: TU Eindhoven: Other bachelor's programmes\, 23:59
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Wageningen
+X-WR-CALDESC:Wageningen: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:31df1f8cc7d126ba5f2f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Wageningen: Регистрация в Studielink (год на ст
+ ранице не указан)
+DESCRIPTION:Регистрация в Studielink (год на страни
+ це не указан) (15.04.2027)\n\nТребования и докум
+ енты: https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/un
+ iversitetlar/wageningen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universit
+ etlar/wageningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Wageningen: Регистрац
+ ия в Studielink (год на странице не указан)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Wageningen: Регистрация в Studielink 
+ (год на странице не указан)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

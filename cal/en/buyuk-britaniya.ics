@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · United Kingdom
+X-WR-CALDESC:United Kingdom: visa\, scholarship and application deadlines. 
+ Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:38dc7d030468e306877e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:UCAS: Autumn 2027 entry: main application deadline (18:00\, UK time
+ )
+DESCRIPTION:Autumn 2027 entry: main application deadline (18:00\, UK time) 
+ (13.01.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?la
+ ng=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: UCAS: Autumn 2027 entry: main application deadline
+  (18:00\, UK time)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: UCAS: Autumn 2027 entry: main application deadline (1
+ 8:00\, UK time)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:223aff607828ec10deed@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:UCAS Extra opens: one more choice for applicants without an offer
+DESCRIPTION:UCAS Extra opens: one more choice for applicants without an off
+ er (25.02.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/
+ ?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: UCAS Extra opens: one more choice for applicants w
+ ithout an offer
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: UCAS Extra opens: one more choice for applicants with
+ out an offer
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8d48f9584839cd46a9b4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:UCAS: Last day to apply before Clearing (18:00\, UK time)
+DESCRIPTION:Last day to apply before Clearing (18:00\, UK time) (30.06.2027
+ )\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalen
+ dar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: UCAS: Last day to apply before Clearing (18:00\, U
+ K time)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: UCAS: Last day to apply before Clearing (18:00\, UK t
+ ime)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49d2a1202f9a94e7d8c4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:UCAS: The very last day to apply for 2027 entry (18:00\, UK time)
+DESCRIPTION:The very last day to apply for 2027 entry (18:00\, UK time) (23
+ .09.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=
+ en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: UCAS: The very last day to apply for 2027 entry (1
+ 8:00\, UK time)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: UCAS: The very last day to apply for 2027 entry (18:0
+ 0\, UK time)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Freiburg
+X-WR-CALDESC:Freiburg: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fcd2e778195a1aed5eae@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Freiburg: yaz dönemi\, kontenjan sınırı yok
+DESCRIPTION:yaz dönemi\, kontenjan sınırı yok (08.04.2027)\n\nŞartlar 
+ ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/un
+ iversitetlar/freiburg
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetl
+ ar/freiburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Freiburg: yaz dönemi\, kontenjan sınırı yok
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Freiburg: yaz dönemi\, kontenjan sınırı yok
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:08ab3de7b8897712e25b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Freiburg: kış dönemi
+DESCRIPTION:kış dönemi (15.07.2027)\n\nŞartlar ve belgeler: https://uni
+ road-uz.github.io/uprep-site/?lang=tr#germaniya/universitetlar/freiburg
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetl
+ ar/freiburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Freiburg: kış dönemi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Freiburg: kış dönemi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

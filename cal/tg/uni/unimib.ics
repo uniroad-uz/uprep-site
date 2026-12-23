@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Bicocca
+X-WR-CALDESC:Bicocca: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:e71b6077579f6fb9c527@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Bicocca: 2027/28: барномаҳои қабули озод\, да
+ ъвати 1
+DESCRIPTION:2027/28: барномаҳои қабули озод\, даъв
+ ати 1 (22.10 – 22.12.2026)\nАриза: https://apply.unimib.it/\n\n
+ Талабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=tg#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Bicocca: 2027/28: барномаҳои 
+ қабули озод\, даъвати 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Bicocca: 2027/28: барномаҳои қабули
+  озод\, даъвати 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b94d2a138509d2a40a28@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Bicocca: Сертификати забон (даъвати 1)
+DESCRIPTION:Сертификати забон (даъвати 1) (05.02.202
+ 7)\nАриза: https://apply.unimib.it/\n\nТалабот ва ҳуҷҷа
+ тҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Bicocca: Сертификати забо
+ н (даъвати 1)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Bicocca: Сертификати забон (даъ
+ вати 1)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c59a374fd6767c9106da@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Bicocca: Барномаҳои ҷойҳояшон маҳдуд (ма
+ салан\, Scienze biologiche)
+DESCRIPTION:Барномаҳои ҷойҳояшон маҳдуд (маса
+ лан\, Scienze biologiche) (11.01 – 08.03.2027)\nАриза: https://a
+ pply.unimib.it/\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-u
+ z.github.io/uprep-site/?lang=tg#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Bicocca: Барномаҳои ҷойҳо
+ яшон маҳдуд (масалан\, Scienze biologiche)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Bicocca: Барномаҳои ҷойҳояшон м
+ аҳдуд (масалан\, Scienze biologiche)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

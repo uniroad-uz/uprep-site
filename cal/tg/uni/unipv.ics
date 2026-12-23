@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Pavia
+X-WR-CALDESC:Pavia: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:177741a1b30101ea3a35@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Pavia: 2027/28: даъвати 1
+DESCRIPTION:2027/28: даъвати 1 (12.11 – 18.11.2026)\nАриза: h
+ ttps://apply.unipv.eu/\n\nТалабот ва ҳуҷҷатҳо: https://un
+ iroad-uz.github.io/uprep-site/?lang=tg#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Pavia: 2027/28: даъвати 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Pavia: 2027/28: даъвати 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba2e7e2ec5de9956fd35@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Pavia: 2027/28: даъвати 2
+DESCRIPTION:2027/28: даъвати 2 (12.01 – 20.01.2027)\nАриза: h
+ ttps://apply.unipv.eu/\n\nТалабот ва ҳуҷҷатҳо: https://un
+ iroad-uz.github.io/uprep-site/?lang=tg#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Pavia: 2027/28: даъвати 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Pavia: 2027/28: даъвати 2
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:39fcff37df5d3e047477@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Pavia: 2027/28: даъвати 3 (агар ҷой монад)
+DESCRIPTION:2027/28: даъвати 3 (агар ҷой монад) (12.03 
+ – 22.03.2027)\nАриза: https://apply.unipv.eu/\n\nТалабот в
+ а ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-
+ unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Pavia: 2027/28: даъвати 3 (ага
+ р ҷой монад)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Pavia: 2027/28: даъвати 3 (агар ҷой 
+ монад)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f66190514aef114097e9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Pavia: Pre-enrollment дар Universitaly ва раводид (ба
+ рномаҳои қабули озод)
+DESCRIPTION:Pre-enrollment дар Universitaly ва раводид (бар
+ номаҳои қабули озод) (24.05.2027)\nАриза: https://ap
+ ply.unipv.eu/\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.
+ github.io/uprep-site/?lang=tg#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Pavia: Pre-enrollment дар Universital
+ y ва раводид (барномаҳои қабули озод)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Pavia: Pre-enrollment дар Universitaly ва ра
+ водид (барномаҳои қабули озод)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7acba614de909af109ad@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Pavia: 2027/28: даъвати 4 (агар ҷой монад)
+DESCRIPTION:2027/28: даъвати 4 (агар ҷой монад) (06.06 
+ – 12.06.2027)\nАриза: https://apply.unipv.eu/\n\nТалабот в
+ а ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-
+ unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Pavia: 2027/28: даъвати 4 (ага
+ р ҷой монад)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Pavia: 2027/28: даъвати 4 (агар ҷой 
+ монад)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eace227ac0d0a2712f59@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Pavia: Pre-enrollment барои барномаҳои ҷойҳоя
+ шон маҳдуд
+DESCRIPTION:Pre-enrollment барои барномаҳои ҷойҳояшо
+ н маҳдуд (31.08.2027)\nАриза: https://apply.unipv.eu/\n\nТа
+ лабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/
+ ?lang=tg#uni-unipv/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipv/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Pavia: Pre-enrollment барои бар
+ номаҳои ҷойҳояшон маҳдуд
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Pavia: Pre-enrollment барои барномаҳо
+ и ҷойҳояшон маҳдуд
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

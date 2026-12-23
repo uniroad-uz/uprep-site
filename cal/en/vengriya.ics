@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Hungary
+X-WR-CALDESC:Hungary: visa\, scholarship and application deadlines. Uniroad
+ .
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c543d8e5391a564aff63@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Hungary: Stipendium Hungaricum 2027/28: applications close (14:00\,
+  Central European Time)
+DESCRIPTION:Stipendium Hungaricum 2027/28: applications close (14:00\, Cent
+ ral European Time) (15.01.2027)\n\nAll deadlines: https://uniroad-uz.githu
+ b.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hungary: Stipendium Hungaricum 2027/28: applicatio
+ ns close (14:00\, Central European Time)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hungary: Stipendium Hungaricum 2027/28: applications 
+ close (14:00\, Central European Time)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3ba28a999cc92e2910c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Hungary: Stipendium Hungaricum: results are announced by this date
+DESCRIPTION:Stipendium Hungaricum: results are announced by this date (15.0
+ 7.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en
+ #kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hungary: Stipendium Hungaricum: results are announ
+ ced by this date
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hungary: Stipendium Hungaricum: results are announced
+  by this date
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ce3d5e527156298f1d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Hungary: Stipendium Hungaricum: last day to upload postponed docume
+ nts
+DESCRIPTION:Stipendium Hungaricum: last day to upload postponed documents (
+ 01.08.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lan
+ g=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hungary: Stipendium Hungaricum: last day to upload
+  postponed documents
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hungary: Stipendium Hungaricum: last day to upload po
+ stponed documents
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71ba924facfcd6775d1b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Hungary: Stipendium Hungaricum: last day to apply for the visa
+DESCRIPTION:Stipendium Hungaricum: last day to apply for the visa (31.08.20
+ 27)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kal
+ endar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hungary: Stipendium Hungaricum: last day to apply 
+ for the visa
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hungary: Stipendium Hungaricum: last day to apply for
+  the visa
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

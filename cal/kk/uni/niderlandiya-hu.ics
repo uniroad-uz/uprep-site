@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · HU Utrecht
+X-WR-CALDESC:HU Utrecht: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:38b04539ed1fc69b4fe8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:HU Utrecht: Еуропадан тыс тұратын студент
+ тер
+DESCRIPTION:Еуропадан тыс тұратын студенттер (
+ 31.05.2027)\n\nТалаптар мен құжаттар: https://uniroad-u
+ z.github.io/uprep-site/?lang=kk#niderlandiya/universitetlar/hu
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/hu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: HU Utrecht: Еуропадан тыс т
+ ұратын студенттер
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: HU Utrecht: Еуропадан тыс тұраты
+ н студенттер
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

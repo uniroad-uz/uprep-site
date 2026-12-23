@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Великобритания
+X-WR-CALDESC:Великобритания: сроки виз\, стипен
+ дий и заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:38dc7d030468e306877e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:UCAS: Приём на осень 2027: основной срок п
+ одачи (18:00\, британское время)
+DESCRIPTION:Приём на осень 2027: основной срок по
+ дачи (18:00\, британское время) (13.01.2027)\n\nВсе 
+ сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: UCAS: Приём на осен
+ ь 2027: основной срок подачи (18:00\, британск
+ ое время)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: UCAS: Приём на осень 2027: основ
+ ной срок подачи (18:00\, британское время)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:223aff607828ec10deed@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:UCAS: Открывается UCAS Extra: дополнительны
+ й выбор для тех\, у кого нет предложений
+DESCRIPTION:Открывается UCAS Extra: дополнительный
+  выбор для тех\, у кого нет предложений (25.
+ 02.2027)\n\nВсе сроки: https://uniroad-uz.github.io/uprep-site/?la
+ ng=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: UCAS: Открывается U
+ CAS Extra: дополнительный выбор для тех\, у ко
+ го нет предложений
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: UCAS: Открывается UCAS Extra: допо
+ лнительный выбор для тех\, у кого нет пре
+ дложений
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8d48f9584839cd46a9b4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:UCAS: Последний день подачи до Clearing (18:00
+ \, британское время)
+DESCRIPTION:Последний день подачи до Clearing (18:00\,
+  британское время) (30.06.2027)\n\nВсе сроки: https
+ ://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: UCAS: Последний де
+ нь подачи до Clearing (18:00\, британское время)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: UCAS: Последний день подачи д
+ о Clearing (18:00\, британское время)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49d2a1202f9a94e7d8c4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:UCAS: Самый последний день подачи на 2027
+  год (18:00\, британское время)
+DESCRIPTION:Самый последний день подачи на 2027 
+ год (18:00\, британское время) (23.09.2027)\n\nВсе с
+ роки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: UCAS: Самый послед
+ ний день подачи на 2027 год (18:00\, британско
+ е время)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: UCAS: Самый последний день по
+ дачи на 2027 год (18:00\, британское время)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

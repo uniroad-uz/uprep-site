@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Ca' Foscari
+X-WR-CALDESC:Ca' Foscari: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4d034cf6c7e8cde56a1e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ca' Foscari: Master's 2027/28: round 1
+DESCRIPTION:Master's 2027/28: round 1 (17.12.2026 – 14.01.2027)\nApply: h
+ ttps://apply.unive.it/\n\nRequirements and documents: https://uniroad-uz.g
+ ithub.io/uprep-site/?lang=en#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Ca' Foscari: Master's 2027/28: round 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Ca' Foscari: Master's 2027/28: round 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c696ae4b19b524ae108@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: February round
+DESCRIPTION:Foundation Year 2027/28: February round (12.02 – 26.02.2027)\
+ nApply: https://apply.unive.it/\n\nRequirements and documents: https://uni
+ road-uz.github.io/uprep-site/?lang=en#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Ca' Foscari: Foundation Year 2027/28: February rou
+ nd
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Ca' Foscari: Foundation Year 2027/28: February round
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f6a961282c35af963869@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ca' Foscari: Bachelor's and master's 2027/28: round 2
+DESCRIPTION:Bachelor's and master's 2027/28: round 2 (04.02 – 04.03.2027)
+ \nApply: https://apply.unive.it/\n\nRequirements and documents: https://un
+ iroad-uz.github.io/uprep-site/?lang=en#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Ca' Foscari: Bachelor's and master's 2027/28: roun
+ d 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Ca' Foscari: Bachelor's and master's 2027/28: round 2
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:52ab563dec878ed2f6e8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: March round
+DESCRIPTION:Foundation Year 2027/28: March round (12.03 – 26.03.2027)\nAp
+ ply: https://apply.unive.it/\n\nRequirements and documents: https://uniroa
+ d-uz.github.io/uprep-site/?lang=en#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Ca' Foscari: Foundation Year 2027/28: March round
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Ca' Foscari: Foundation Year 2027/28: March round
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:47a8207fd97eb78ee086@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ca' Foscari: Bachelor's (some programmes) and master's 2027/28: rou
+ nd 3
+DESCRIPTION:Bachelor's (some programmes) and master's 2027/28: round 3 (25.
+ 03 – 15.04.2027)\nApply: https://apply.unive.it/\n\nRequirements and doc
+ uments: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Ca' Foscari: Bachelor's (some programmes) and mast
+ er's 2027/28: round 3
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Ca' Foscari: Bachelor's (some programmes) and master'
+ s 2027/28: round 3
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0fa43bc9f55b61019a8f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Ca' Foscari: Master's 2027/28: round 4 (except some programmes)
+DESCRIPTION:Master's 2027/28: round 4 (except some programmes) (29.04 – 2
+ 0.05.2027)\nApply: https://apply.unive.it/\n\nRequirements and documents: 
+ https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Ca' Foscari: Master's 2027/28: round 4 (except som
+ e programmes)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Ca' Foscari: Master's 2027/28: round 4 (except some p
+ rogrammes)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

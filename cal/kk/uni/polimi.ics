@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Politecnico di Milano
+X-WR-CALDESC:Politecnico di Milano: өтінім мерзімдері. Unir
+ oad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:90b6bae9e57c14015f70@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Politecnico di Milano: Магистратура 2027/28: early bird
+  (стипендия үшін де)
+DESCRIPTION:Магистратура 2027/28: early bird (стипенди
+ я үшін де) (01.10 – 01.12.2026)\nӨтінім: https://www.polimi
+ .it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/fo
+ reign-qualification/application\n\nТалаптар мен құжатта
+ р: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Politecnico di Milano: Магистра
+ тура 2027/28: early bird (стипендия үшін де)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Politecnico di Milano: Магистратура 202
+ 7/28: early bird (стипендия үшін де)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8a002e36b2adcf005cc5@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Politecnico di Milano: Магистратура 2027/28: жалпы
+  хабарландыру
+DESCRIPTION:Магистратура 2027/28: жалпы хабарланд
+ ыру (01.10.2026 – 28.01.2027)\nӨтінім: https://www.polimi.it/en
+ /prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-
+ qualification/application\n\nТалаптар мен құжаттар: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=kk#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Politecnico di Milano: Магистра
+ тура 2027/28: жалпы хабарландыру
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Politecnico di Milano: Магистратура 202
+ 7/28: жалпы хабарландыру
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

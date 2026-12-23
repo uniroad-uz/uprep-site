@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Trento
+X-WR-CALDESC:Trento: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:533bc92ff2bfe3db6950@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Trento: International Management (магистратура\, ағы
+ лшын тілінде) 2027/28
+DESCRIPTION:International Management (магистратура\, ағылш
+ ын тілінде) 2027/28 (22.12.2026 – 04.03.2027)\nӨтінім: ht
+ tps://international.unitn.it/\n\nТалаптар мен құжаттар:
+  https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unitn/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unitn/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Trento: International Management (маг
+ истратура\, ағылшын тілінде) 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Trento: International Management (магистра
+ тура\, ағылшын тілінде) 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:768b6614818f10528e3b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Trento: Итальян тіліндегі магистратура
+ лар 2027/28
+DESCRIPTION:Итальян тіліндегі магистратурала
+ р 2027/28 (04.03.2027)\nӨтінім: https://international.unitn.it/\n\n
+ Талаптар мен құжаттар: https://uniroad-uz.github.io/upr
+ ep-site/?lang=kk#uni-unitn/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unitn/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Trento: Итальян тіліндег
+ і магистратуралар 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Trento: Итальян тіліндегі маги
+ стратуралар 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b22a13a0024b9f2242b2@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Trento: Итальян тіліндегі бакалавриат 20
+ 27/28
+DESCRIPTION:Итальян тіліндегі бакалавриат 2027/2
+ 8 (22.03.2027)\nӨтінім: https://international.unitn.it/\n\nТала
+ птар мен құжаттар: https://uniroad-uz.github.io/uprep-site/
+ ?lang=kk#uni-unitn/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unitn/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Trento: Итальян тіліндег
+ і бакалавриат 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Trento: Итальян тіліндегі бака
+ лавриат 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

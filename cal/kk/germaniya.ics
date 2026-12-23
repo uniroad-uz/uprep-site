@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Германия
+X-WR-CALDESC:Германия: виза\, стипендия және өт
+ інім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:060b8bce8ed8a6e92836@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Германия: 2027 жазғы семестр: көп униве
+ рситетте бакалавриатқа өтінім аяқталад
+ ы
+DESCRIPTION:2027 жазғы семестр: көп университетт
+ е бакалавриатқа өтінім аяқталады (15.01.2027)
+ \n\nБарлық мерзімдер: https://uniroad-uz.github.io/uprep-si
+ te/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Германия: 2027 жазғы сем
+ естр: көп университетте бакалавриатқа ө
+ тінім аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Германия: 2027 жазғы семестр: 
+ көп университетте бакалавриатқа өтінім 
+ аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4f0700c4755c7839354@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Германия: 2027/28 қысқы семестр: көп уни
+ верситетте бакалавриатқа өтінім аяқтал
+ ады
+DESCRIPTION:2027/28 қысқы семестр: көп университе
+ тте бакалавриатқа өтінім аяқталады (15.07.2
+ 027)\n\nБарлық мерзімдер: https://uniroad-uz.github.io/upre
+ p-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Германия: 2027/28 қысқы с
+ еместр: көп университетте бакалавриатқа
+  өтінім аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Германия: 2027/28 қысқы семестр
+ : көп университетте бакалавриатқа өтіні
+ м аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

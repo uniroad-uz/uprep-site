@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Univet
+X-WR-CALDESC:Univet: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:29cd72eb7fc9134497e8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Univet: autumn intake
+DESCRIPTION:autumn intake (30.06.2027)\n\nRequirements and documents: https
+ ://uniroad-uz.github.io/uprep-site/?lang=en#vengriya/universitetlar/univet
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#vengriya/universitetla
+ r/univet
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Univet: autumn intake
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Univet: autumn intake
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

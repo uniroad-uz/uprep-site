@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · TU Eindhoven
+X-WR-CALDESC:TU Eindhoven: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4353840124391b5097f3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TU Eindhoven: Seçmeli programlar
+DESCRIPTION:Seçmeli programlar (15.01.2027)\n\nŞartlar ve belgeler: https
+ ://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universitetlar/tu
+ e
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/tue
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: TU Eindhoven: Seçmeli programlar
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: TU Eindhoven: Seçmeli programlar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1806f7a8e87ffaf72d42@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:TU Eindhoven: Diğer lisans programları\, 23:59
+DESCRIPTION:Diğer lisans programları\, 23:59 (01.05.2027)\n\nŞartlar ve 
+ belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/un
+ iversitetlar/tue
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/tue
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: TU Eindhoven: Diğer lisans programları\, 23:5
+ 9
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: TU Eindhoven: Diğer lisans programları\, 23:59
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

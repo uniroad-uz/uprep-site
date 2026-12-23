@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Utrecht
+X-WR-CALDESC:Utrecht: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:e7199c70e1193b88bb15@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Utrecht: University College Utrecht
+DESCRIPTION:University College Utrecht (01.02.2027)\n\nТалабот ва 
+ ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#niderla
+ ndiya/universitetlar/utrecht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/utrecht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Utrecht: University College Utrecht
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Utrecht: University College Utrecht
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5a03ebd36eaef3152dc@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Utrecht: Донишҷӯёни берун аз Аврупо\, бис
+ ёр барномаҳо
+DESCRIPTION:Донишҷӯёни берун аз Аврупо\, бисёр 
+ барномаҳо (01.04.2027)\n\nТалабот ва ҳуҷҷатҳо: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universitetla
+ r/utrecht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/utrecht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Utrecht: Донишҷӯёни берун
+  аз Аврупо\, бисёр барномаҳо
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Utrecht: Донишҷӯёни берун аз Ав
+ рупо\, бисёр барномаҳо
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

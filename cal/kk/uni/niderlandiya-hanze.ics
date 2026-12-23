@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Hanze
+X-WR-CALDESC:Hanze: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7a4e4de271a0bb275b48@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Hanze: Жекелеген бағдарламалар
+DESCRIPTION:Жекелеген бағдарламалар (01.05.2027)\n\n
+ Талаптар мен құжаттар: https://uniroad-uz.github.io/upr
+ ep-site/?lang=kk#niderlandiya/universitetlar/hanze
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/hanze
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Hanze: Жекелеген бағдарл
+ амалар
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Hanze: Жекелеген бағдарламала
+ р
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cc48d574a51606ab9a84@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Hanze: Еуропадан тыс студенттер\, көпте
+ ген бағдарламалар
+DESCRIPTION:Еуропадан тыс студенттер\, көптеге
+ н бағдарламалар (01.06.2027)\n\nТалаптар мен құ
+ жаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiy
+ a/universitetlar/hanze
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/hanze
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Hanze: Еуропадан тыс сту
+ денттер\, көптеген бағдарламалар
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Hanze: Еуропадан тыс студентте
+ р\, көптеген бағдарламалар
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

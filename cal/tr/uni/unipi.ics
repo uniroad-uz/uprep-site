@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Pisa
+X-WR-CALDESC:Pisa: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7fd9a28a832ab8fe6387@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Pisa: İngilizce yüksek lisans 2027/28 (birçok program)
+DESCRIPTION:İngilizce yüksek lisans 2027/28 (birçok program) (01.02.2027
+ )\nBaşvuru: https://applymscenglish.unipi.it/\n\nŞartlar ve belgeler: ht
+ tps://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Pisa: İngilizce yüksek lisans 2027/28 (birço
+ k program)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Pisa: İngilizce yüksek lisans 2027/28 (birçok progra
+ m)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e77e23bd26430a63852@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Pisa: Sonuçlar (Computer Science)
+DESCRIPTION:Sonuçlar (Computer Science) (01.03.2027)\nBaşvuru: https://ap
+ plymscenglish.unipi.it/\n\nŞartlar ve belgeler: https://uniroad-uz.github
+ .io/uprep-site/?lang=tr#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Pisa: Sonuçlar (Computer Science)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Pisa: Sonuçlar (Computer Science)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:444901fed82288d9fe89@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Pisa: Economics yüksek lisansı (yabancı diploma)
+DESCRIPTION:Economics yüksek lisansı (yabancı diploma) (30.04.2027)\nBa
+ şvuru: https://applymscenglish.unipi.it/\n\nŞartlar ve belgeler: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Pisa: Economics yüksek lisansı (yabancı dipl
+ oma)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Pisa: Economics yüksek lisansı (yabancı diploma)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Turin (UniTo)
+X-WR-CALDESC:Turin (UniTo): мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:3e043bdc7cbca2ee81c8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Turin (UniTo): 2027/28: магистратура\, даъвати 1
+DESCRIPTION:2027/28: магистратура\, даъвати 1 (25.11.202
+ 6 – 29.01.2027)\nАриза: https://apply.unito.it\n\nТалабот в
+ а ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-
+ unito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Turin (UniTo): 2027/28: магистра
+ тура\, даъвати 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Turin (UniTo): 2027/28: магистратура\, 
+ даъвати 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dfa998200d2c625bb33f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Turin (UniTo): 2027/28: бакалавриат ва барнома
+ ҳои қабули озоди 5–6-сола
+DESCRIPTION:2027/28: бакалавриат ва барномаҳои қа
+ були озоди 5–6-сола (19.02 – 15.04.2027)\nАриза: htt
+ ps://apply.unito.it\n\nТалабот ва ҳуҷҷатҳо: https://uniro
+ ad-uz.github.io/uprep-site/?lang=tg#uni-unito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Turin (UniTo): 2027/28: бакалавр
+ иат ва барномаҳои қабули озоди 5–6-сола
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Turin (UniTo): 2027/28: бакалавриат ва
+  барномаҳои қабули озоди 5–6-сола
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e34545edcedc07b54b0c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Turin (UniTo): Pre-enrollment дар Universitaly (раводид)
+DESCRIPTION:Pre-enrollment дар Universitaly (раводид) (15.07.2027
+ )\nАриза: https://apply.unito.it\n\nТалабот ва ҳуҷҷат
+ ҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Turin (UniTo): Pre-enrollment дар Uni
+ versitaly (раводид)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Turin (UniTo): Pre-enrollment дар Universitaly (
+ раводид)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

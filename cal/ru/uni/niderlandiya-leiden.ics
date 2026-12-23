@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Leiden
+X-WR-CALDESC:Leiden: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:48a8653c5214c0b352f3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Leiden: Программы numerus fixus (с ограниченны
+ м набором)
+DESCRIPTION:Программы numerus fixus (с ограниченным 
+ набором) (15.01.2027)\n\nТребования и документы
+ : https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universite
+ tlar/leiden
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universit
+ etlar/leiden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Leiden: Программы num
+ erus fixus (с ограниченным набором)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Leiden: Программы numerus fixus (с ог
+ раниченным набором)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3162c39966ac64de9f2a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Leiden: Студенты\, которым нужна виза
+DESCRIPTION:Студенты\, которым нужна виза (01.04.20
+ 27)\n\nТребования и документы: https://uniroad-uz.gith
+ ub.io/uprep-site/?lang=ru#niderlandiya/universitetlar/leiden
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universit
+ etlar/leiden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Leiden: Студенты\, к
+ оторым нужна виза
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Leiden: Студенты\, которым нуж
+ на виза
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

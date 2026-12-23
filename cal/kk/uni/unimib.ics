@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Bicocca
+X-WR-CALDESC:Bicocca: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:e71b6077579f6fb9c527@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Bicocca: 2027/28: еркін қабылдау бағдарлама
+ лары\, 1-хабарландыру
+DESCRIPTION:2027/28: еркін қабылдау бағдарламалар
+ ы\, 1-хабарландыру (22.10 – 22.12.2026)\nӨтінім: http
+ s://apply.unimib.it/\n\nТалаптар мен құжаттар: https://
+ uniroad-uz.github.io/uprep-site/?lang=kk#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Bicocca: 2027/28: еркін қабыл
+ дау бағдарламалары\, 1-хабарландыру
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Bicocca: 2027/28: еркін қабылдау ба
+ ғдарламалары\, 1-хабарландыру
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b94d2a138509d2a40a28@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Bicocca: Тіл сертификаты (1-хабарландыру)
+DESCRIPTION:Тіл сертификаты (1-хабарландыру) (05.
+ 02.2027)\nӨтінім: https://apply.unimib.it/\n\nТалаптар ме
+ н құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-
+ unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Bicocca: Тіл сертификаты (
+ 1-хабарландыру)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Bicocca: Тіл сертификаты (1-хаба
+ рландыру)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c59a374fd6767c9106da@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Bicocca: Шектеулі орынды бағдарламалар (
+ мысалы\, Scienze biologiche)
+DESCRIPTION:Шектеулі орынды бағдарламалар (мы
+ салы\, Scienze biologiche) (11.01 – 08.03.2027)\nӨтінім: https
+ ://apply.unimib.it/\n\nТалаптар мен құжаттар: https://u
+ niroad-uz.github.io/uprep-site/?lang=kk#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Bicocca: Шектеулі орынды 
+ бағдарламалар (мысалы\, Scienze biologiche)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Bicocca: Шектеулі орынды бағдар
+ ламалар (мысалы\, Scienze biologiche)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

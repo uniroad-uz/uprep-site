@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Corvinus
+X-WR-CALDESC:Corvinus: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:f5688e857d9bc57b5d4c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Corvinus: ерте өтінім\, жеңілдікпен
+DESCRIPTION:ерте өтінім\, жеңілдікпен (20.01.2027)\n\n
+ Талаптар мен құжаттар: https://uniroad-uz.github.io/upr
+ ep-site/?lang=kk#vengriya/universitetlar/corvinus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#vengriya/universitetla
+ r/corvinus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Corvinus: ерте өтінім\, жең
+ ілдікпен
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Corvinus: ерте өтінім\, жеңілдік
+ пен
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0944da12d3d6bdd9da20@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Corvinus: соңғы мерзім
+DESCRIPTION:соңғы мерзім (24.05.2027)\n\nТалаптар мен
+  құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#vengri
+ ya/universitetlar/corvinus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#vengriya/universitetla
+ r/corvinus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Corvinus: соңғы мерзім
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Corvinus: соңғы мерзім
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

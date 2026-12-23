@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Utrecht
+X-WR-CALDESC:Utrecht: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:e7199c70e1193b88bb15@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Utrecht: University College Utrecht
+DESCRIPTION:University College Utrecht (01.02.2027)\n\nŞartlar ve belgeler
+ : https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universite
+ tlar/utrecht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/utrecht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Utrecht: University College Utrecht
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Utrecht: University College Utrecht
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5a03ebd36eaef3152dc@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Utrecht: Avrupa dışından öğrenciler\, birçok program
+DESCRIPTION:Avrupa dışından öğrenciler\, birçok program (01.04.2027)\
+ n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#
+ niderlandiya/universitetlar/utrecht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/utrecht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Utrecht: Avrupa dışından öğrenciler\, bir
+ çok program
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Utrecht: Avrupa dışından öğrenciler\, birçok prog
+ ram
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

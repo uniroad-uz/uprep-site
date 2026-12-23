@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Британияи Кабир
+X-WR-CALDESC:Британияи Кабир: мӯҳлатҳои раводи
+ д\, стипендия ва ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:38dc7d030468e306877e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:UCAS: Қабули тирамоҳи 2027: мӯҳлати асоси
+ и дархост (18:00\, вақти Британия)
+DESCRIPTION:Қабули тирамоҳи 2027: мӯҳлати асосии
+  дархост (18:00\, вақти Британия) (13.01.2027)\n\nҲа
+ маи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#
+ kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: UCAS: Қабули тирамоҳи 2027
+ : мӯҳлати асосии дархост (18:00\, вақти Брит
+ ания)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: UCAS: Қабули тирамоҳи 2027: мӯҳл
+ ати асосии дархост (18:00\, вақти Британия)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:223aff607828ec10deed@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:UCAS Extra кушода мешавад: интихоби илова
+ гӣ барои онҳое\, ки пешниҳод нагирифтаан
+ д
+DESCRIPTION:UCAS Extra кушода мешавад: интихоби ило
+ вагӣ барои онҳое\, ки пешниҳод нагирифта
+ анд (25.02.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: UCAS Extra кушода мешавад: 
+ интихоби иловагӣ барои онҳое\, ки пешниҳ
+ од нагирифтаанд
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: UCAS Extra кушода мешавад: интих
+ оби иловагӣ барои онҳое\, ки пешниҳод наг
+ ирифтаанд
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8d48f9584839cd46a9b4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:UCAS: Рӯзи охирини дархост пеш аз Clearing (
+ 18:00\, вақти Британия)
+DESCRIPTION:Рӯзи охирини дархост пеш аз Clearing (18
+ :00\, вақти Британия) (30.06.2027)\n\nҲамаи мӯҳлат
+ ҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: UCAS: Рӯзи охирини дархо
+ ст пеш аз Clearing (18:00\, вақти Британия)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: UCAS: Рӯзи охирини дархост пеш
+  аз Clearing (18:00\, вақти Британия)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49d2a1202f9a94e7d8c4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:UCAS: Рӯзи охирини дархост барои қабул
+ и 2027 (18:00\, вақти Британия)
+DESCRIPTION:Рӯзи охирини дархост барои қабули 
+ 2027 (18:00\, вақти Британия) (23.09.2027)\n\nҲамаи мӯ
+ ҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: UCAS: Рӯзи охирини дархо
+ ст барои қабули 2027 (18:00\, вақти Британия)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: UCAS: Рӯзи охирини дархост бар
+ ои қабули 2027 (18:00\, вақти Британия)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

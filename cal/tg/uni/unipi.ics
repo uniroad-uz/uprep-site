@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Pisa
+X-WR-CALDESC:Pisa: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7fd9a28a832ab8fe6387@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Pisa: Магистратураи англисизабон 2027/28 (
+ бисёр барномаҳо)
+DESCRIPTION:Магистратураи англисизабон 2027/28 (б
+ исёр барномаҳо) (01.02.2027)\nАриза: https://applymsceng
+ lish.unipi.it/\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz
+ .github.io/uprep-site/?lang=tg#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Pisa: Магистратураи анг
+ лисизабон 2027/28 (бисёр барномаҳо)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Pisa: Магистратураи англисиза
+ бон 2027/28 (бисёр барномаҳо)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e77e23bd26430a63852@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Pisa: Натиҷаҳо (Computer Science)
+DESCRIPTION:Натиҷаҳо (Computer Science) (01.03.2027)\nАриза: h
+ ttps://applymscenglish.unipi.it/\n\nТалабот ва ҳуҷҷатҳо: 
+ https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Pisa: Натиҷаҳо (Computer Science
+ )
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Pisa: Натиҷаҳо (Computer Science)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:444901fed82288d9fe89@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Pisa: Магистратураи Economics (дипломи хори
+ ҷӣ)
+DESCRIPTION:Магистратураи Economics (дипломи хориҷ
+ ӣ) (30.04.2027)\nАриза: https://applymscenglish.unipi.it/\n\nТал
+ абот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?l
+ ang=tg#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Pisa: Магистратураи Economi
+ cs (дипломи хориҷӣ)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Pisa: Магистратураи Economics (дип
+ ломи хориҷӣ)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

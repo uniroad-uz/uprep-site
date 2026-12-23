@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Politecnico di Milano
+X-WR-CALDESC:Politecnico di Milano: сроки подачи заявок. U
+ niroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:90b6bae9e57c14015f70@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Politecnico di Milano: Магистратура 2027/28: early bird
+  (в том числе для стипендии)
+DESCRIPTION:Магистратура 2027/28: early bird (в том чис
+ ле для стипендии) (01.10 – 01.12.2026)\nЗаявка: http
+ s://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea
+ -magistrale/foreign-qualification/application\n\nТребования и 
+ документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-p
+ olimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnico di Milano: Маг
+ истратура 2027/28: early bird (в том числе для сти
+ пендии)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnico di Milano: Магистратура 2
+ 027/28: early bird (в том числе для стипендии)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8a002e36b2adcf005cc5@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Politecnico di Milano: Магистратура 2027/28: общий
+  набор
+DESCRIPTION:Магистратура 2027/28: общий набор (01.10.
+ 2026 – 28.01.2027)\nЗаявка: https://www.polimi.it/en/prospective-s
+ tudents/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/
+ application\n\nТребования и документы: https://uniroad
+ -uz.github.io/uprep-site/?lang=ru#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnico di Milano: Маг
+ истратура 2027/28: общий набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnico di Milano: Магистратура 2
+ 027/28: общий набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

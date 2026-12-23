@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Netherlands
+X-WR-CALDESC:Netherlands: visa\, scholarship and application deadlines. Uni
+ road.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:886751ee123e687cf9ba@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Studielink: Applications close for programmes with limited places (
+ numerus fixus) (23:59\, Dutch time)
+DESCRIPTION:Applications close for programmes with limited places (numerus 
+ fixus) (23:59\, Dutch time) (15.01.2027)\n\nAll deadlines: https://uniroad
+ -uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Studielink: Applications close for programmes with
+  limited places (numerus fixus) (23:59\, Dutch time)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Studielink: Applications close for programmes with li
+ mited places (numerus fixus) (23:59\, Dutch time)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8389ce48a4bcf9e0769c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Radboud Scholarship: master's applications close (23:59\; the appli
+ cation must be complete)
+DESCRIPTION:Radboud Scholarship: master's applications close (23:59\; the a
+ pplication must be complete) (14.02.2027)\n\nAll deadlines: https://uniroa
+ d-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Radboud Scholarship: master's applications close (
+ 23:59\; the application must be complete)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Radboud Scholarship: master's applications close (23:
+ 59\; the application must be complete)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:55685590b46fc8450f8c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Studielink: Applications close for non-European students at many re
+ search universities
+DESCRIPTION:Applications close for non-European students at many research u
+ niversities (01.04.2027)\n\nAll deadlines: https://uniroad-uz.github.io/up
+ rep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Studielink: Applications close for non-European st
+ udents at many research universities
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Studielink: Applications close for non-European stude
+ nts at many research universities
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:33d73684f20ab9d96ff3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Twente: University of Twente Scholarship: master's applications clo
+ se (16:00)
+DESCRIPTION:University of Twente Scholarship: master's applications close (
+ 16:00) (01.04.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Twente: University of Twente Scholarship: master's
+  applications close (16:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Twente: University of Twente Scholarship: master's ap
+ plications close (16:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:24b8d8f18e535a943438@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Studielink: Numerus fixus: ranking numbers are announced\, 2 weeks 
+ to reply
+DESCRIPTION:Numerus fixus: ranking numbers are announced\, 2 weeks to reply
+  (15.04.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?l
+ ang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Studielink: Numerus fixus: ranking numbers are ann
+ ounced\, 2 weeks to reply
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Studielink: Numerus fixus: ranking numbers are announ
+ ced\, 2 weeks to reply
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ace22f9dd30638ec8d93@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Saxion Talent Scholarship: applications close
+DESCRIPTION:Saxion Talent Scholarship: applications close (30.04.2027)\n\nA
+ ll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Saxion Talent Scholarship: applications close
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Saxion Talent Scholarship: applications close
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:77add615457adec187eb@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Studielink: Applications close for many other programmes: check the
+  date on the university's page
+DESCRIPTION:Applications close for many other programmes: check the date on
+  the university's page (01.05.2027)\n\nAll deadlines: https://uniroad-uz.g
+ ithub.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Studielink: Applications close for many other prog
+ rammes: check the date on the university's page
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Studielink: Applications close for many other program
+ mes: check the date on the university's page
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

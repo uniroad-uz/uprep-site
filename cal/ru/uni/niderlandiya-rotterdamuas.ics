@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Rotterdam UAS
+X-WR-CALDESC:Rotterdam UAS: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fd4032b49d1fe9fec505@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Rotterdam UAS: International Business
+DESCRIPTION:International Business (01.04.2027)\n\nТребования и 
+ документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#nider
+ landiya/universitetlar/rotterdamuas
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universit
+ etlar/rotterdamuas
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Rotterdam UAS: International B
+ usiness
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Rotterdam UAS: International Business
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

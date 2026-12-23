@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Utrecht
+X-WR-CALDESC:Utrecht: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:e7199c70e1193b88bb15@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Utrecht: University College Utrecht
+DESCRIPTION:University College Utrecht (01.02.2027)\n\nRequirements and doc
+ uments: https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/univ
+ ersitetlar/utrecht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/utrecht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Utrecht: University College Utrecht
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Utrecht: University College Utrecht
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5a03ebd36eaef3152dc@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Utrecht: Non-European students\, many programmes
+DESCRIPTION:Non-European students\, many programmes (01.04.2027)\n\nRequire
+ ments and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#nide
+ rlandiya/universitetlar/utrecht
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/utrecht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Utrecht: Non-European students\, many programmes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Utrecht: Non-European students\, many programmes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Ca' Foscari
+X-WR-CALDESC:Ca' Foscari: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4d034cf6c7e8cde56a1e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ca' Foscari: Магистратура 2027/28: 1-раунд
+DESCRIPTION:Магистратура 2027/28: 1-раунд (17.12.2026 – 
+ 14.01.2027)\nӨтінім: https://apply.unive.it/\n\nТалаптар м
+ ен құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#un
+ i-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Ca' Foscari: Магистратура 20
+ 27/28: 1-раунд
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Ca' Foscari: Магистратура 2027/28: 1-р
+ аунд
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c696ae4b19b524ae108@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: ақпан ағыны
+DESCRIPTION:Foundation Year 2027/28: ақпан ағыны (12.02 – 26.02
+ .2027)\nӨтінім: https://apply.unive.it/\n\nТалаптар мен 
+ құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-uni
+ ve/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Ca' Foscari: Foundation Year 2027/28: а
+ қпан ағыны
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Ca' Foscari: Foundation Year 2027/28: ақпан а
+ ғыны
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f6a961282c35af963869@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ca' Foscari: Бакалавриат және магистратур
+ а 2027/28: 2-раунд
+DESCRIPTION:Бакалавриат және магистратура 2027/2
+ 8: 2-раунд (04.02 – 04.03.2027)\nӨтінім: https://apply.unive.
+ it/\n\nТалаптар мен құжаттар: https://uniroad-uz.github
+ .io/uprep-site/?lang=kk#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Ca' Foscari: Бакалавриат жә
+ не магистратура 2027/28: 2-раунд
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Ca' Foscari: Бакалавриат және маг
+ истратура 2027/28: 2-раунд
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:52ab563dec878ed2f6e8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: наурыз ағыны
+DESCRIPTION:Foundation Year 2027/28: наурыз ағыны (12.03 – 26.
+ 03.2027)\nӨтінім: https://apply.unive.it/\n\nТалаптар мен
+  құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-un
+ ive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Ca' Foscari: Foundation Year 2027/28: н
+ аурыз ағыны
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Ca' Foscari: Foundation Year 2027/28: наурыз 
+ ағыны
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:47a8207fd97eb78ee086@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ca' Foscari: Бакалавриат (кейбір бағдарла
+ малар) және магистратура 2027/28: 3-раунд
+DESCRIPTION:Бакалавриат (кейбір бағдарламалар
+ ) және магистратура 2027/28: 3-раунд (25.03 – 15.04
+ .2027)\nӨтінім: https://apply.unive.it/\n\nТалаптар мен 
+ құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-uni
+ ve/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Ca' Foscari: Бакалавриат (к
+ ейбір бағдарламалар) және магистратура 2
+ 027/28: 3-раунд
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Ca' Foscari: Бакалавриат (кейбір 
+ бағдарламалар) және магистратура 2027/28: 3-
+ раунд
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0fa43bc9f55b61019a8f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Ca' Foscari: Магистратура 2027/28: 4-раунд (кей
+ бір бағдарламалардан басқа)
+DESCRIPTION:Магистратура 2027/28: 4-раунд (кейбір б
+ ағдарламалардан басқа) (29.04 – 20.05.2027)\nӨті
+ нім: https://apply.unive.it/\n\nТалаптар мен құжатта
+ р: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Ca' Foscari: Магистратура 20
+ 27/28: 4-раунд (кейбір бағдарламалардан бас
+ қа)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Ca' Foscari: Магистратура 2027/28: 4-р
+ аунд (кейбір бағдарламалардан басқа)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

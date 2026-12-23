@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Leiden
+X-WR-CALDESC:Leiden: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:48a8653c5214c0b352f3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Leiden: Барномаҳои numerus fixus (ҷояшон маҳду
+ д)
+DESCRIPTION:Барномаҳои numerus fixus (ҷояшон маҳдуд) 
+ (15.01.2027)\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.g
+ ithub.io/uprep-site/?lang=tg#niderlandiya/universitetlar/leiden
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/leiden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Leiden: Барномаҳои numerus fix
+ us (ҷояшон маҳдуд)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Leiden: Барномаҳои numerus fixus (ҷоя
+ шон маҳдуд)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3162c39966ac64de9f2a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Leiden: Донишҷӯёне\, ки раводид лозим до
+ ранд
+DESCRIPTION:Донишҷӯёне\, ки раводид лозим дора
+ нд (01.04.2027)\n\nТалабот ва ҳуҷҷатҳо: https://uniroad
+ -uz.github.io/uprep-site/?lang=tg#niderlandiya/universitetlar/leiden
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/leiden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Leiden: Донишҷӯёне\, ки ра
+ водид лозим доранд
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Leiden: Донишҷӯёне\, ки раводид 
+ лозим доранд
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

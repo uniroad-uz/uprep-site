@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Padova
+X-WR-CALDESC:Padova: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:f1376f6df2d268c287ac@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: 2027/28: non-EU-и муқими хориҷ\, даъвати
+  асосӣ (бисёр барномаҳо)
+DESCRIPTION:2027/28: non-EU-и муқими хориҷ\, даъвати а
+ сосӣ (бисёр барномаҳо) (07.01 – 07.03.2027)\nАриз
+ а: https://apply.unipd.it/\n\nТалабот ва ҳуҷҷатҳо: https
+ ://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipd/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipd/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Padova: 2027/28: non-EU-и муқими 
+ хориҷ\, даъвати асосӣ (бисёр барномаҳо)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Padova: 2027/28: non-EU-и муқими хориҷ\
+ , даъвати асосӣ (бисёр барномаҳо)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

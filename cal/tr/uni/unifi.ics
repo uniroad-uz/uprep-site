@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Firenze
+X-WR-CALDESC:Firenze: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:109b80dc8134934148aa@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Firenze: 2027/28: 1. dönem
+DESCRIPTION:2027/28: 1. dönem (10.12.2026 – 05.02.2027)\nBaşvuru: https
+ ://apply.unifi.it/\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/u
+ prep-site/?lang=tr#uni-unifi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unifi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Firenze: 2027/28: 1. dönem
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Firenze: 2027/28: 1. dönem
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4fccb8a96761eb391e54@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Firenze: 2027/28: 2. dönem
+DESCRIPTION:2027/28: 2. dönem (15.02 – 09.04.2027)\nBaşvuru: https://ap
+ ply.unifi.it/\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-
+ site/?lang=tr#uni-unifi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unifi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Firenze: 2027/28: 2. dönem
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Firenze: 2027/28: 2. dönem
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

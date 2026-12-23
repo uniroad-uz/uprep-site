@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Hotelschool The Hague
+X-WR-CALDESC:Hotelschool The Hague: өтінім мерзімдері. Unir
+ oad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:380b7cf9a1b569fdc039@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Hotelschool The Hague: Fast Track бағдарламасы
+DESCRIPTION:Fast Track бағдарламасы (01.04.2027)\n\nТалап
+ тар мен құжаттар: https://uniroad-uz.github.io/uprep-site/?l
+ ang=kk#niderlandiya/universitetlar/hotelschool
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/hotelschool
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Hotelschool The Hague: Fast Track бағ
+ дарламасы
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Hotelschool The Hague: Fast Track бағдарла
+ масы
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:08a52e07058f6760092e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Hotelschool The Hague: 4 жылдық бакалавриат
+DESCRIPTION:4 жылдық бакалавриат (01.05.2027)\n\nТала
+ птар мен құжаттар: https://uniroad-uz.github.io/uprep-site/
+ ?lang=kk#niderlandiya/universitetlar/hotelschool
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/hotelschool
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Hotelschool The Hague: 4 жылдық б
+ акалавриат
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Hotelschool The Hague: 4 жылдық бакала
+ вриат
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

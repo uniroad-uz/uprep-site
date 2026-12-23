@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Tilburg
+X-WR-CALDESC:Tilburg: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:b63a28995065a779cdf2@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Tilburg: Psychology
+DESCRIPTION:Psychology (15.01.2027)\n\nŞartlar ve belgeler: https://uniroa
+ d-uz.github.io/uprep-site/?lang=tr#niderlandiya/universitetlar/tilburg
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/tilburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Tilburg: Psychology
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Tilburg: Psychology
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4e1ba87d37cc96b2af81@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Tilburg: Avrupa dışından öğrenciler\, birçok program
+DESCRIPTION:Avrupa dışından öğrenciler\, birçok program (01.04.2027)\
+ n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#
+ niderlandiya/universitetlar/tilburg
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/tilburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Tilburg: Avrupa dışından öğrenciler\, bir
+ çok program
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Tilburg: Avrupa dışından öğrenciler\, birçok prog
+ ram
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

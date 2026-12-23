@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Turin (UniTo)
+X-WR-CALDESC:Turin (UniTo): başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:3e043bdc7cbca2ee81c8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Turin (UniTo): 2027/28: yüksek lisans\, 1. ilan
+DESCRIPTION:2027/28: yüksek lisans\, 1. ilan (25.11.2026 – 29.01.2027)\n
+ Başvuru: https://apply.unito.it\n\nŞartlar ve belgeler: https://uniroad-
+ uz.github.io/uprep-site/?lang=tr#uni-unito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Turin (UniTo): 2027/28: yüksek lisans\, 1. ila
+ n
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Turin (UniTo): 2027/28: yüksek lisans\, 1. ilan
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dfa998200d2c625bb33f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Turin (UniTo): 2027/28: lisans ve 5–6 yıllık serbest kabul prog
+ ramları
+DESCRIPTION:2027/28: lisans ve 5–6 yıllık serbest kabul programları (1
+ 9.02 – 15.04.2027)\nBaşvuru: https://apply.unito.it\n\nŞartlar ve belg
+ eler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Turin (UniTo): 2027/28: lisans ve 5–6 yıllı
+ k serbest kabul programları
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Turin (UniTo): 2027/28: lisans ve 5–6 yıllık serbes
+ t kabul programları
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e34545edcedc07b54b0c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Turin (UniTo): Universitaly pre-enrollment (vize)
+DESCRIPTION:Universitaly pre-enrollment (vize) (15.07.2027)\nBaşvuru: http
+ s://apply.unito.it\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/u
+ prep-site/?lang=tr#uni-unito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Turin (UniTo): Universitaly pre-enrollment (viz
+ e)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Turin (UniTo): Universitaly pre-enrollment (vize)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

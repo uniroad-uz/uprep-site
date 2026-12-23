@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · HAN
+X-WR-CALDESC:HAN: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:be4662c88b5a9dd297ae@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:HAN: Non-European students\, many programmes
+DESCRIPTION:Non-European students\, many programmes (01.05.2027)\n\nRequire
+ ments and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#nide
+ rlandiya/universitetlar/han
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/han
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: HAN: Non-European students\, many programmes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: HAN: Non-European students\, many programmes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

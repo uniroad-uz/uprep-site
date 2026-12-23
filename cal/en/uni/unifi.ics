@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Firenze
+X-WR-CALDESC:Firenze: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:109b80dc8134934148aa@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Firenze: 2027/28: 1st round
+DESCRIPTION:2027/28: 1st round (10.12.2026 – 05.02.2027)\nApply: https://
+ apply.unifi.it/\n\nRequirements and documents: https://uniroad-uz.github.i
+ o/uprep-site/?lang=en#uni-unifi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unifi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Firenze: 2027/28: 1st round
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Firenze: 2027/28: 1st round
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4fccb8a96761eb391e54@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Firenze: 2027/28: 2nd round
+DESCRIPTION:2027/28: 2nd round (15.02 – 09.04.2027)\nApply: https://apply
+ .unifi.it/\n\nRequirements and documents: https://uniroad-uz.github.io/upr
+ ep-site/?lang=en#uni-unifi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unifi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Firenze: 2027/28: 2nd round
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Firenze: 2027/28: 2nd round
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

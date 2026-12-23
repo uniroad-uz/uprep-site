@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · PTE
+X-WR-CALDESC:PTE: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:3ab9cc26382af1ac1580@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:PTE: аксари барномаҳо
+DESCRIPTION:аксари барномаҳо (15.06.2027)\n\nТалабот 
+ ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#ve
+ ngriya/universitetlar/pecs
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#vengriya/universitetla
+ r/pecs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PTE: аксари барномаҳо
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PTE: аксари барномаҳо
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

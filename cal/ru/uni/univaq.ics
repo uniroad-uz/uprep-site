@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · L'Aquila
+X-WR-CALDESC:L'Aquila: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bc0920266fb78db62685@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:L'Aquila: 2027/28: набор иностранных студент
+ ов
+DESCRIPTION:2027/28: набор иностранных студентов (
+ 17.02.2027)\nЗаявка: https://www.univaq.it/en/section.php?id=2065\n\
+ nТребования и документы: https://uniroad-uz.github.io/
+ uprep-site/?lang=ru#uni-univaq/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-univaq/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: L'Aquila: 2027/28: набор 
+ иностранных студентов
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: L'Aquila: 2027/28: набор иностранн
+ ых студентов
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

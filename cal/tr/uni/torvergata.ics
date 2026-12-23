@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Tor Vergata
+X-WR-CALDESC:Tor Vergata: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:9f3abcdd97140e05fa01@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Tor Vergata: Global Governance (lisans) 2027/28: 2. tur
+DESCRIPTION:Global Governance (lisans) 2027/28: 2. tur (11.12.2026 – 21.0
+ 1.2027)\nBaşvuru: https://web.uniroma2.it/en/percorso/admissions\n\nŞart
+ lar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-torv
+ ergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Tor Vergata: Global Governance (lisans) 2027/28
+ : 2. tur
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Tor Vergata: Global Governance (lisans) 2027/28: 2. tur
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a05af3c087c541b84ac9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Tor Vergata: Global Governance (lisans) 2027/28: 3. tur
+DESCRIPTION:Global Governance (lisans) 2027/28: 3. tur (26.01 – 06.04.202
+ 7)\nBaşvuru: https://web.uniroma2.it/en/percorso/admissions\n\nŞartlar v
+ e belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-torvergat
+ a/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Tor Vergata: Global Governance (lisans) 2027/28
+ : 3. tur
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Tor Vergata: Global Governance (lisans) 2027/28: 3. tur
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

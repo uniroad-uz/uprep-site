@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Camerino
+X-WR-CALDESC:Camerino: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:84e38fe5ec2a732fe9be@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Camerino: Pre-admission 2027/28 (non-EU\, которым нужна
+  виза)
+DESCRIPTION:Pre-admission 2027/28 (non-EU\, которым нужна ви
+ за) (31.03.2027)\nЗаявка: https://international.unicam.it/admissio
+ ns/pre-admissions-2026-2027\n\nТребования и документы:
+  https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unicam/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unicam/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Camerino: Pre-admission 2027/2
+ 8 (non-EU\, которым нужна виза)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Camerino: Pre-admission 2027/28 (non-EU\, кот
+ орым нужна виза)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

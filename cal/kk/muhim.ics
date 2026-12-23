@@ -1,0 +1,1362 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Негізгі мерзімдер
+X-WR-CALDESC:Италия\, Германия\, Венгрия\, Ұлыбр
+ итания\, Нидерланд: виза\, стипендия және 
+ өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:d8135a63825673316f55@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Елшілік: 2026/27: студенттік визаның соң
+ ғы күні
+DESCRIPTION:2026/27: студенттік визаның соңғы күн
+ і (30.11.2026 дейін)\n\nБарлық мерзімдер: https://uni
+ road-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Елшілік: 2026/27: студент
+ тік визаның соңғы күні
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Елшілік: 2026/27: студенттік ви
+ заның соңғы күні
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fc0b258c2493337ac03d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:PoliMi: Politecnico di Milano: магистратура early bird 
+ (стипендия үшін де)
+DESCRIPTION:Politecnico di Milano: магистратура early bird (с
+ типендия үшін де) (01.12.2026)\n\nБарлық мерзім
+ дер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: PoliMi: Politecnico di Milano: маги
+ стратура early bird (стипендия үшін де)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: PoliMi: Politecnico di Milano: магистрату
+ ра early bird (стипендия үшін де)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc81809b27342a7f4398@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:PoliMi: Магистратураға қабылдау өтінім
+ інің алымы: merit стипендиясына (Platinum 10 000 €
+ \, Gold 8 000 €) тапсыру үшін шарт
+DESCRIPTION:Магистратураға қабылдау өтінімін
+ ің алымы: merit стипендиясына (Platinum 10 000 €\, G
+ old 8 000 €) тапсыру үшін шарт (01.12.2026 дейін)\n\
+ nБарлық мерзімдер: https://uniroad-uz.github.io/uprep-site/
+ ?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: PoliMi: Магистратураға қ
+ абылдау өтінімінің алымы: merit стипендияс
+ ына (Platinum 10 000 €\, Gold 8 000 €) тапсыру үшін ша
+ рт
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: PoliMi: Магистратураға қабылда
+ у өтінімінің алымы: merit стипендиясына (Plat
+ inum 10 000 €\, Gold 8 000 €) тапсыру үшін шарт
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5eb3899f6275afeccce6@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:DiSCo: 2026/27: CAF-та ISEEUP\, permesso құжаттары жә
+ не enrollment
+DESCRIPTION:2026/27: CAF-та ISEEUP\, permesso құжаттары және
+  enrollment (10.12.2026 дейін)\n\nБарлық мерзімдер: ht
+ tps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: DiSCo: 2026/27: CAF-та ISEEUP\, permes
+ so құжаттары және enrollment
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: DiSCo: 2026/27: CAF-та ISEEUP\, permesso құжа
+ ттары және enrollment
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5df5790f08cc18763b4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:PoliMi: Merit стипендиясы өтінімі (2027/28\, ағ
+ ылшын тіліндегі магистратура)\, Online Services 
+ арқылы
+DESCRIPTION:Merit стипендиясы өтінімі (2027/28\, ағыл
+ шын тіліндегі магистратура)\, Online Services ар
+ қылы (15.12.2026\, 12:00 дейін)\n\nБарлық мерзімде
+ р: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: PoliMi: Merit стипендиясы ө
+ тінімі (2027/28\, ағылшын тіліндегі магистра
+ тура)\, Online Services арқылы
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: PoliMi: Merit стипендиясы өтінімі
+  (2027/28\, ағылшын тіліндегі магистратура)\, 
+ Online Services арқылы
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b383c4d9021cc7d1e02a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Bicocca: Milano-Bicocca: еркін қабылдау бағдарл
+ амалары\, 1-хабарландыру аяқталады
+DESCRIPTION:Milano-Bicocca: еркін қабылдау бағдарлам
+ алары\, 1-хабарландыру аяқталады (22.12.2026)\n\
+ nБарлық мерзімдер: https://uniroad-uz.github.io/uprep-site/
+ ?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Bicocca: Milano-Bicocca: еркін қа
+ былдау бағдарламалары\, 1-хабарландыру а
+ яқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Bicocca: Milano-Bicocca: еркін қабылда
+ у бағдарламалары\, 1-хабарландыру аяқтал
+ ады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c99ac04095eca26a175f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Болонья: Магистратура 2027/28: 1-ағын аяқ
+ талады (тек non-EU\, Artificial Intelligence-тен басқа\, 
+ сағат 13:00)
+DESCRIPTION:Магистратура 2027/28: 1-ағын аяқталады
+  (тек non-EU\, Artificial Intelligence-тен басқа\, сағат 1
+ 3:00) (12.01.2027)\n\nБарлық мерзімдер: https://uniroad-uz.
+ github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Болонья: Магистратура
+  2027/28: 1-ағын аяқталады (тек non-EU\, Artificial Intell
+ igence-тен басқа\, сағат 13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Болонья: Магистратура 2027/28: 1
+ -ағын аяқталады (тек non-EU\, Artificial Intelligence-те
+ н басқа\, сағат 13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb23de426988cf1a6516@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Siena: Economics магистратурасы 2027/28: ерте м
+ ерзім
+DESCRIPTION:Economics магистратурасы 2027/28: ерте мер
+ зім (13.01.2027)\n\nБарлық мерзімдер: https://uniroad-uz
+ .github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Siena: Economics магистратур
+ асы 2027/28: ерте мерзім
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Siena: Economics магистратурасы 2027/
+ 28: ерте мерзім
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:38dc7d030468e306877e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:UCAS: 2027 жылғы күзгі қабылдау: негізгі 
+ өтінім мерзімі (18:00\, Британия уақыты)
+DESCRIPTION:2027 жылғы күзгі қабылдау: негізгі ө
+ тінім мерзімі (18:00\, Британия уақыты) (13.01.2
+ 027)\n\nБарлық мерзімдер: https://uniroad-uz.github.io/upre
+ p-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: UCAS: 2027 жылғы күзгі қаб
+ ылдау: негізгі өтінім мерзімі (18:00\, Брита
+ ния уақыты)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: UCAS: 2027 жылғы күзгі қабылдау: 
+ негізгі өтінім мерзімі (18:00\, Британия уа
+ қыты)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85280349c37baea20f62@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ca' Foscari: Магистратура 2027/28: 1-раунд аяқ
+ талады
+DESCRIPTION:Магистратура 2027/28: 1-раунд аяқталад
+ ы (14.01.2027)\n\nБарлық мерзімдер: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Ca' Foscari: Магистратура 20
+ 27/28: 1-раунд аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Ca' Foscari: Магистратура 2027/28: 1-р
+ аунд аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:886751ee123e687cf9ba@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Studielink: Орны шектеулі (numerus fixus) бағдар
+ ламаларға өтінім аяқталады (23:59\, Нидерла
+ нд уақыты)
+DESCRIPTION:Орны шектеулі (numerus fixus) бағдарлама
+ ларға өтінім аяқталады (23:59\, Нидерланд у
+ ақыты) (15.01.2027)\n\nБарлық мерзімдер: https://uniro
+ ad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Studielink: Орны шектеулі (n
+ umerus fixus) бағдарламаларға өтінім аяқталад
+ ы (23:59\, Нидерланд уақыты)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Studielink: Орны шектеулі (numerus fixu
+ s) бағдарламаларға өтінім аяқталады (23:59\,
+  Нидерланд уақыты)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c543d8e5391a564aff63@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Венгрия: Stipendium Hungaricum 2027/28: өтінім аяқ
+ талады (14:00\, Орталық Еуропа уақыты)
+DESCRIPTION:Stipendium Hungaricum 2027/28: өтінім аяқталады 
+ (14:00\, Орталық Еуропа уақыты) (15.01.2027)\n\nБар
+ лық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=k
+ k#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum 20
+ 27/28: өтінім аяқталады (14:00\, Орталық Еуроп
+ а уақыты)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum 2027/28: өт
+ інім аяқталады (14:00\, Орталық Еуропа уақы
+ ты)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:060b8bce8ed8a6e92836@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Германия: 2027 жазғы семестр: көп униве
+ рситетте бакалавриатқа өтінім аяқталад
+ ы
+DESCRIPTION:2027 жазғы семестр: көп университетт
+ е бакалавриатқа өтінім аяқталады (15.01.2027)
+ \n\nБарлық мерзімдер: https://uniroad-uz.github.io/uprep-si
+ te/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Германия: 2027 жазғы сем
+ естр: көп университетте бакалавриатқа ө
+ тінім аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Германия: 2027 жазғы семестр: 
+ көп университетте бакалавриатқа өтінім 
+ аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:69d50455e8df97482324@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Pavia: 2-хабарландыру аяқталады
+DESCRIPTION:Pavia: 2-хабарландыру аяқталады (20.01.202
+ 7)\n\nБарлық мерзімдер: https://uniroad-uz.github.io/uprep-
+ site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Pavia: 2-хабарландыру аяқ
+ талады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Pavia: 2-хабарландыру аяқталад
+ ы
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cdf8a4441db7ec0bb011@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: 2-
+ раунд аяқталады
+DESCRIPTION:Global Governance (бакалавриат) 2027/28: 2-раун
+ д аяқталады (21.01.2027)\n\nБарлық мерзімдер: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Tor Vergata: Global Governance (бака
+ лавриат) 2027/28: 2-раунд аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Tor Vergata: Global Governance (бакалаври
+ ат) 2027/28: 2-раунд аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6bbd48c587982dc60c16@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:PoliMi: Politecnico di Milano: магистратура жалпы 
+ хабарландыруы аяқталады
+DESCRIPTION:Politecnico di Milano: магистратура жалпы ха
+ барландыруы аяқталады (28.01.2027)\n\nБарлық м
+ ерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalenda
+ r
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: PoliMi: Politecnico di Milano: маги
+ стратура жалпы хабарландыруы аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: PoliMi: Politecnico di Milano: магистрату
+ ра жалпы хабарландыруы аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e5fb750495b508b368e1@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:PoliTo: Магистратура 2027/28: 1-хабарландыр
+ у аяқталады (сағат 14:00)
+DESCRIPTION:Магистратура 2027/28: 1-хабарландыру а
+ яқталады (сағат 14:00) (28.01.2027)\n\nБарлық мерз
+ імдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: PoliTo: Магистратура 2027/28
+ : 1-хабарландыру аяқталады (сағат 14:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: PoliTo: Магистратура 2027/28: 1-хаб
+ арландыру аяқталады (сағат 14:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efe58838982801d35274@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:PoliTo: Математикалық инженерия магист
+ ратурасы: шетелдік дипломы барларға 3 ст
+ ипендия (әрқайсысы 16 000 €)\, 2027/28
+DESCRIPTION:Математикалық инженерия магистра
+ турасы: шетелдік дипломы барларға 3 стип
+ ендия (әрқайсысы 16 000 €)\, 2027/28 (29.01.2027\, 23:55 
+ дейін)\n\nБарлық мерзімдер: https://uniroad-uz.github.
+ io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: PoliTo: Математикалық ин
+ женерия магистратурасы: шетелдік диплом
+ ы барларға 3 стипендия (әрқайсысы 16 000 €)\,
+  2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: PoliTo: Математикалық инженери
+ я магистратурасы: шетелдік дипломы барл
+ арға 3 стипендия (әрқайсысы 16 000 €)\, 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5a213cfc16b097657d55@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:UniTo: Torino: магистратура 1-хабарландыру
+ ы аяқталады
+DESCRIPTION:Torino: магистратура 1-хабарландыруы 
+ аяқталады (29.01.2027)\n\nБарлық мерзімдер: https:
+ //uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: UniTo: Torino: магистратура 
+ 1-хабарландыруы аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: UniTo: Torino: магистратура 1-хаба
+ рландыруы аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0df5419dd1253531abfd@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Pisa: ағылшын тіліндегі көп магистрату
+ раның мерзімі
+DESCRIPTION:Pisa: ағылшын тіліндегі көп магистра
+ тураның мерзімі (01.02.2027)\n\nБарлық мерзімд
+ ер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Pisa: ағылшын тіліндегі 
+ көп магистратураның мерзімі
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Pisa: ағылшын тіліндегі көп ма
+ гистратураның мерзімі
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b2bc16395d981d3669ff@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Флоренция: 2027/28: 1-ағын аяқталады
+DESCRIPTION:2027/28: 1-ағын аяқталады (05.02.2027)\n\nБарл
+ ық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#
+ kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Флоренция: 2027/28: 1-ағын 
+ аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Флоренция: 2027/28: 1-ағын аяқта
+ лады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b00cb7a3582731f8f9f4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:DiSCo: Enrollment-тің соңғы шегі\, одан кейін 
+ стипендия жоқ
+DESCRIPTION:Enrollment-тің соңғы шегі\, одан кейін с
+ типендия жоқ (10.02.2027)\n\nБарлық мерзімдер: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: DiSCo: Enrollment-тің соңғы ше
+ гі\, одан кейін стипендия жоқ
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: DiSCo: Enrollment-тің соңғы шегі\, од
+ ан кейін стипендия жоқ
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8389ce48a4bcf9e0769c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Radboud Scholarship: магистратураға өтінім қа
+ былдау аяқталады (23:59\; өтінім толық болу
+ ы керек)
+DESCRIPTION:Radboud Scholarship: магистратураға өтінім 
+ қабылдау аяқталады (23:59\; өтінім толық бо
+ луы керек) (14.02.2027)\n\nБарлық мерзімдер: https:
+ //uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Radboud Scholarship: магистрат
+ ураға өтінім қабылдау аяқталады (23:59\; өт
+ інім толық болуы керек)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Radboud Scholarship: магистратураға 
+ өтінім қабылдау аяқталады (23:59\; өтінім т
+ олық болуы керек)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:559e9a13b8ddfaa8b8c4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:L'Aquila: халықаралық студенттер хабарл
+ андыруы аяқталады (13:00)
+DESCRIPTION:L'Aquila: халықаралық студенттер хаба
+ рландыруы аяқталады (13:00) (17.02.2027)\n\nБарлық
+  мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kale
+ ndar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: L'Aquila: халықаралық сту
+ денттер хабарландыруы аяқталады (13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: L'Aquila: халықаралық студентте
+ р хабарландыруы аяқталады (13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:223aff607828ec10deed@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:UCAS Extra ашылады: ұсыныс алмағандарға қ
+ осымша таңдау
+DESCRIPTION:UCAS Extra ашылады: ұсыныс алмағандарғ
+ а қосымша таңдау (25.02.2027)\n\nБарлық мерзімд
+ ер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: UCAS Extra ашылады: ұсыныс 
+ алмағандарға қосымша таңдау
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: UCAS Extra ашылады: ұсыныс алмағ
+ андарға қосымша таңдау
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60dc43b276b577b93d31@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: ақпан ағыны аяқ
+ талады
+DESCRIPTION:Foundation Year 2027/28: ақпан ағыны аяқталад
+ ы (26.02.2027)\n\nБарлық мерзімдер: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Ca' Foscari: Foundation Year 2027/28: а
+ қпан ағыны аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Ca' Foscari: Foundation Year 2027/28: ақпан а
+ ғыны аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c07d9af08d1141182ec2@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ca' Foscari: Бакалавриат және магистратур
+ а 2027/28: 2-раунд аяқталады
+DESCRIPTION:Бакалавриат және магистратура 2027/2
+ 8: 2-раунд аяқталады (04.03.2027)\n\nБарлық мерзі
+ мдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Ca' Foscari: Бакалавриат жә
+ не магистратура 2027/28: 2-раунд аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Ca' Foscari: Бакалавриат және маг
+ истратура 2027/28: 2-раунд аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:715e45b68ca527d6a448@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:PoliMi: Merit стипендиясы үшін ағылшын тіл
+ і сертификатын жүктеу
+DESCRIPTION:Merit стипендиясы үшін ағылшын тілі 
+ сертификатын жүктеу (04.03.2027 дейін)\n\nБарл
+ ық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#
+ kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: PoliMi: Merit стипендиясы ү
+ шін ағылшын тілі сертификатын жүктеу
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: PoliMi: Merit стипендиясы үшін ағ
+ ылшын тілі сертификатын жүктеу
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:62d029816c56f992bae3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Trento: International Management және итальян тілін
+ дегі магистратуралар 2027/28 (сағат 12:00)
+DESCRIPTION:International Management және итальян тілінде
+ гі магистратуралар 2027/28 (сағат 12:00) (04.03.2027
+ )\n\nБарлық мерзімдер: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Trento: International Management жән
+ е итальян тіліндегі магистратуралар 2027/2
+ 8 (сағат 12:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Trento: International Management және итал
+ ьян тіліндегі магистратуралар 2027/28 (саға
+ т 12:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3980e5def426e114209@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: шетелде тұратын non-EU\, негізгі ха
+ барландыру аяқталады
+DESCRIPTION:Padova: шетелде тұратын non-EU\, негізгі 
+ хабарландыру аяқталады (07.03.2027)\n\nБарлық 
+ мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalen
+ dar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Padova: шетелде тұратын no
+ n-EU\, негізгі хабарландыру аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Padova: шетелде тұратын non-EU\, не
+ гізгі хабарландыру аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b8fdafe3b26161fcfe7a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Marche: 2027/28: 2-ағын аяқталады
+DESCRIPTION:2027/28: 2-ағын аяқталады (12.03.2027)\n\nБарл
+ ық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#
+ kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Marche: 2027/28: 2-ағын аяқтал
+ ады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Marche: 2027/28: 2-ағын аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25a57247eab01b456c4c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Palermo: Магистратура 2027/28: 1-хабарландыр
+ у аяқталады (non-EU)
+DESCRIPTION:Магистратура 2027/28: 1-хабарландыру а
+ яқталады (non-EU) (15.03.2027)\n\nБарлық мерзімдер:
+  https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Palermo: Магистратура 2027/2
+ 8: 1-хабарландыру аяқталады (non-EU)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Palermo: Магистратура 2027/28: 1-хаб
+ арландыру аяқталады (non-EU)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2b357ca4a616547db69@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Messina: визасы қажеттер\, 1-хабарландыру
+  аяқталады
+DESCRIPTION:Messina: визасы қажеттер\, 1-хабарланды
+ ру аяқталады (19.03.2027)\n\nБарлық мерзімдер: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Messina: визасы қажеттер\,
+  1-хабарландыру аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Messina: визасы қажеттер\, 1-хаба
+ рландыру аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3cf0ddc14ab97ec6df11@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:PoliTo: Магистратура 2027/28: 2-хабарландыр
+ у аяқталады (сағат 14:00)
+DESCRIPTION:Магистратура 2027/28: 2-хабарландыру а
+ яқталады (сағат 14:00) (31.03.2027)\n\nБарлық мерз
+ імдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: PoliTo: Магистратура 2027/28
+ : 2-хабарландыру аяқталады (сағат 14:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: PoliTo: Магистратура 2027/28: 2-хаб
+ арландыру аяқталады (сағат 14:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:32777105b8cb55948dd3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Камерино: Pre-admission 2027/28 аяқталады (виз
+ асы қажет non-EU)
+DESCRIPTION:Pre-admission 2027/28 аяқталады (визасы қаже
+ т non-EU) (31.03.2027)\n\nБарлық мерзімдер: https://uniroa
+ d-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Камерино: Pre-admission 2027/28 
+ аяқталады (визасы қажет non-EU)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Камерино: Pre-admission 2027/28 аяқта
+ лады (визасы қажет non-EU)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:55685590b46fc8450f8c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Studielink: Көптеген зерттеу университет
+ терінде Еуропадан тыс студенттер үшін ө
+ тінім аяқталады
+DESCRIPTION:Көптеген зерттеу университеттері
+ нде Еуропадан тыс студенттер үшін өтіні
+ м аяқталады (01.04.2027)\n\nБарлық мерзімдер: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Studielink: Көптеген зертт
+ еу университеттерінде Еуропадан тыс сту
+ денттер үшін өтінім аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Studielink: Көптеген зерттеу уни
+ верситеттерінде Еуропадан тыс студентт
+ ер үшін өтінім аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:33d73684f20ab9d96ff3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Twente: University of Twente Scholarship: магистратура
+ ға өтінім қабылдау аяқталады (16:00)
+DESCRIPTION:University of Twente Scholarship: магистратураға 
+ өтінім қабылдау аяқталады (16:00) (01.04.2027)\n\n
+ Барлық мерзімдер: https://uniroad-uz.github.io/uprep-site/?
+ lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Twente: University of Twente Scholarship
+ : магистратураға өтінім қабылдау аяқтал
+ ады (16:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Twente: University of Twente Scholarship: маги
+ стратураға өтінім қабылдау аяқталады (16:
+ 00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdc4eb51fc9eea30f234@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: 3-
+ раунд аяқталады
+DESCRIPTION:Global Governance (бакалавриат) 2027/28: 3-раун
+ д аяқталады (06.04.2027)\n\nБарлық мерзімдер: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Tor Vergata: Global Governance (бака
+ лавриат) 2027/28: 3-раунд аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Tor Vergata: Global Governance (бакалаври
+ ат) 2027/28: 3-раунд аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c4047e74e69c5a0af565@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Флоренция: 2027/28: 2-ағын аяқталады (non-EU 
+ үшін соңғысы)
+DESCRIPTION:2027/28: 2-ағын аяқталады (non-EU үшін соң
+ ғысы) (09.04.2027)\n\nБарлық мерзімдер: https://uniroad
+ -uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Флоренция: 2027/28: 2-ағын 
+ аяқталады (non-EU үшін соңғысы)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Флоренция: 2027/28: 2-ағын аяқта
+ лады (non-EU үшін соңғысы)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:24b8d8f18e535a943438@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Studielink: Numerus fixus: орын нөмірлері жариял
+ анады\, жауапқа 2 апта
+DESCRIPTION:Numerus fixus: орын нөмірлері жарияланад
+ ы\, жауапқа 2 апта (15.04.2027)\n\nБарлық мерзімд
+ ер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Studielink: Numerus fixus: орын нө
+ мірлері жарияланады\, жауапқа 2 апта
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Studielink: Numerus fixus: орын нөмірле
+ рі жарияланады\, жауапқа 2 апта
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd246d3c50a5ba0cb9a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:UniTo: Torino: бакалавриат және 5–6 жылдық 
+ еркін қабылдау бағдарламаларының хабар
+ ландыруы аяқталады
+DESCRIPTION:Torino: бакалавриат және 5–6 жылдық ер
+ кін қабылдау бағдарламаларының хабарла
+ ндыруы аяқталады (15.04.2027)\n\nБарлық мерзім
+ дер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: UniTo: Torino: бакалавриат ж
+ әне 5–6 жылдық еркін қабылдау бағдарлама
+ ларының хабарландыруы аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: UniTo: Torino: бакалавриат және 5–
+ 6 жылдық еркін қабылдау бағдарламаларын
+ ың хабарландыруы аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94f30634bb8cfff7711f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Sapienza: MoveIn алдын ала іріктеуі 2027/28 аяқ
+ талады (визасы қажеттер)
+DESCRIPTION:MoveIn алдын ала іріктеуі 2027/28 аяқтал
+ ады (визасы қажеттер) (30.04.2027)\n\nБарлық мер
+ зімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Sapienza: MoveIn алдын ала ір
+ іктеуі 2027/28 аяқталады (визасы қажеттер)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Sapienza: MoveIn алдын ала іріктеуі
+  2027/28 аяқталады (визасы қажеттер)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ace22f9dd30638ec8d93@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Saxion Talent Scholarship: өтінім қабылдау аяқта
+ лады
+DESCRIPTION:Saxion Talent Scholarship: өтінім қабылдау аяқ
+ талады (30.04.2027)\n\nБарлық мерзімдер: https://unir
+ oad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Saxion Talent Scholarship: өтінім 
+ қабылдау аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Saxion Talent Scholarship: өтінім қабыл
+ дау аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:77add615457adec187eb@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Studielink: Басқа көптеген бағдарламалар
+ ға өтінім аяқталады: күнді университет б
+ етінен тексеріңіз
+DESCRIPTION:Басқа көптеген бағдарламаларға өт
+ інім аяқталады: күнді университет бетін
+ ен тексеріңіз (01.05.2027)\n\nБарлық мерзімдер:
+  https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Studielink: Басқа көптеген 
+ бағдарламаларға өтінім аяқталады: күнді
+  университет бетінен тексеріңіз
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Studielink: Басқа көптеген бағда
+ рламаларға өтінім аяқталады: күнді унив
+ ерситет бетінен тексеріңіз
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8d48f9584839cd46a9b4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:UCAS: Clearing алдындағы өтінім берудің со
+ ңғы күні (18:00\, Британия уақыты)
+DESCRIPTION:Clearing алдындағы өтінім берудің соң
+ ғы күні (18:00\, Британия уақыты) (30.06.2027)\n\nБа
+ рлық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang
+ =kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: UCAS: Clearing алдындағы өті
+ нім берудің соңғы күні (18:00\, Британия уақ
+ ыты)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: UCAS: Clearing алдындағы өтінім бе
+ рудің соңғы күні (18:00\, Британия уақыты)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3ba28a999cc92e2910c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Венгрия: Stipendium Hungaricum: нәтиже осы күнг
+ е дейін жарияланады
+DESCRIPTION:Stipendium Hungaricum: нәтиже осы күнге дейі
+ н жарияланады (15.07.2027)\n\nБарлық мерзімдер:
+  https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum: 
+ нәтиже осы күнге дейін жарияланады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum: нәтиже
+  осы күнге дейін жарияланады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4f0700c4755c7839354@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Германия: 2027/28 қысқы семестр: көп уни
+ верситетте бакалавриатқа өтінім аяқтал
+ ады
+DESCRIPTION:2027/28 қысқы семестр: көп университе
+ тте бакалавриатқа өтінім аяқталады (15.07.2
+ 027)\n\nБарлық мерзімдер: https://uniroad-uz.github.io/upre
+ p-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Германия: 2027/28 қысқы с
+ еместр: көп университетте бакалавриатқа
+  өтінім аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Германия: 2027/28 қысқы семестр
+ : көп университетте бакалавриатқа өтіні
+ м аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ce3d5e527156298f1d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Венгрия: Stipendium Hungaricum: кейінге қалдыр
+ ылған құжаттарды жүктеу аяқталады
+DESCRIPTION:Stipendium Hungaricum: кейінге қалдырылған қ
+ ұжаттарды жүктеу аяқталады (01.08.2027)\n\nБар
+ лық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=k
+ k#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum: 
+ кейінге қалдырылған құжаттарды жүктеу а
+ яқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum: кейінг
+ е қалдырылған құжаттарды жүктеу аяқтала
+ ды
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71ba924facfcd6775d1b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Венгрия: Stipendium Hungaricum: визаға өтінім б
+ ерудің соңғы күні
+DESCRIPTION:Stipendium Hungaricum: визаға өтінім берудің
+  соңғы күні (31.08.2027)\n\nБарлық мерзімдер: http
+ s://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum: 
+ визаға өтінім берудің соңғы күні
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum: визаға
+  өтінім берудің соңғы күні
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49d2a1202f9a94e7d8c4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:UCAS: 2027 жылғы қабылдауға ең соңғы өтін
+ ім күні (18:00\, Британия уақыты)
+DESCRIPTION:2027 жылғы қабылдауға ең соңғы өтіні
+ м күні (18:00\, Британия уақыты) (23.09.2027)\n\nБар
+ лық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=k
+ k#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: UCAS: 2027 жылғы қабылдауғ
+ а ең соңғы өтінім күні (18:00\, Британия уақ
+ ыты)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: UCAS: 2027 жылғы қабылдауға ең с
+ оңғы өтінім күні (18:00\, Британия уақыты)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f03d696fe771cc4f78e0@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Виза: 2027/28: студенттік визаға өтінім 
+ берудің соңғы күні (бакалавриат және маг
+ истратура)
+DESCRIPTION:2027/28: студенттік визаға өтінім бер
+ удің соңғы күні (бакалавриат және магист
+ ратура) (31.10.2027)\n\nБарлық мерзімдер: https://uni
+ road-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Виза: 2027/28: студенттік 
+ визаға өтінім берудің соңғы күні (бакала
+ вриат және магистратура)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Виза: 2027/28: студенттік визағ
+ а өтінім берудің соңғы күні (бакалавриат
+  және магистратура)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

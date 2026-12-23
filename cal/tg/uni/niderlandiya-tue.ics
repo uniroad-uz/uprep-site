@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · TU Eindhoven
+X-WR-CALDESC:TU Eindhoven: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4353840124391b5097f3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TU Eindhoven: Барномаҳои дорои интихоб
+DESCRIPTION:Барномаҳои дорои интихоб (15.01.2027)\n\n
+ Талабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=tg#niderlandiya/universitetlar/tue
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/tue
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: TU Eindhoven: Барномаҳои до
+ рои интихоб
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: TU Eindhoven: Барномаҳои дорои ин
+ тихоб
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1806f7a8e87ffaf72d42@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:TU Eindhoven: Дигар барномаҳои бакалавриа
+ т\, 23:59
+DESCRIPTION:Дигар барномаҳои бакалавриат\, 23:59 
+ (01.05.2027)\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.g
+ ithub.io/uprep-site/?lang=tg#niderlandiya/universitetlar/tue
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/tue
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: TU Eindhoven: Дигар барнома
+ ҳои бакалавриат\, 23:59
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: TU Eindhoven: Дигар барномаҳои ба
+ калавриат\, 23:59
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

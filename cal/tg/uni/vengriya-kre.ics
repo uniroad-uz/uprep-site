@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · KRE
+X-WR-CALDESC:KRE: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dfdcc1e213d8dc014837@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:KRE: қабули тирамоҳӣ
+DESCRIPTION:қабули тирамоҳӣ (30.04.2027)\n\nТалабот в
+ а ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#veng
+ riya/universitetlar/kre
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#vengriya/universitetla
+ r/kre
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: KRE: қабули тирамоҳӣ
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: KRE: қабули тирамоҳӣ
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

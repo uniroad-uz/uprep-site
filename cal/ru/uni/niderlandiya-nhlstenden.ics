@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · NHL Stenden
+X-WR-CALDESC:NHL Stenden: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:89946330be249120b6d3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:NHL Stenden: Студенты не из Европы\, многие
+  программы
+DESCRIPTION:Студенты не из Европы\, многие прог
+ раммы (31.05.2027)\n\nТребования и документы: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universitetlar/
+ nhlstenden
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universit
+ etlar/nhlstenden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: NHL Stenden: Студенты 
+ не из Европы\, многие программы
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: NHL Stenden: Студенты не из Евро
+ пы\, многие программы
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

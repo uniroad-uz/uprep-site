@@ -24,13 +24,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Studielink: O'rni cheklangan (numerus fixus) das
  turlarga ariza tugaydi (23:59\, Niderlandiya vaqti)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Studielink: O'rni cheklangan (numerus fixus) dasturlarg
  a ariza tugaydi (23:59\, Niderlandiya vaqti)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -49,13 +49,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Radboud Scholarship: magistratura uchun ariza tu
  gaydi (23:59\; ariza to'liq bo'lishi kerak)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Radboud Scholarship: magistratura uchun ariza tugaydi (
  23:59\; ariza to'liq bo'lishi kerak)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -74,13 +74,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Studielink: Ko'p tadqiqot universitetlarida Yevr
  opadan tashqari talabalar uchun ariza tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Studielink: Ko'p tadqiqot universitetlarida Yevropadan 
  tashqari talabalar uchun ariza tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -99,13 +99,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Twente: University of Twente Scholarship: magist
  ratura uchun ariza tugaydi (16:00)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Twente: University of Twente Scholarship: magistratura 
  uchun ariza tugaydi (16:00)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -124,13 +124,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Studielink: Numerus fixus: o'rin raqamlari e'lon
   qilinadi\, javob uchun 2 hafta
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Studielink: Numerus fixus: o'rin raqamlari e'lon qilina
  di\, javob uchun 2 hafta
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -146,12 +146,12 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Saxion Talent Scholarship: ariza tugaydi
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Saxion Talent Scholarship: ariza tugaydi
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -170,13 +170,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Studielink: Boshqa ko'p dasturlarga ariza tugayd
  i: sanani universitet sahifasidan tekshiring
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Studielink: Boshqa ko'p dasturlarga ariza tugaydi: sana
  ni universitet sahifasidan tekshiring
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

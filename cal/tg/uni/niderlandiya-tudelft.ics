@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · TU Delft
+X-WR-CALDESC:TU Delft: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4ba7b53e1206b5aab01c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TU Delft: Aerospace Engineering\, Computer Science and Engineering
+DESCRIPTION:Aerospace Engineering\, Computer Science and Engineering (15.01
+ .2027)\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.github.
+ io/uprep-site/?lang=tg#niderlandiya/universitetlar/tudelft
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/tudelft
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: TU Delft: Aerospace Engineering\, Comput
+ er Science and Engineering
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: TU Delft: Aerospace Engineering\, Computer Science 
+ and Engineering
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:991a098242175dc2136d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:TU Delft: Барномаҳои дигар бо дипломи хо
+ риҷӣ
+DESCRIPTION:Барномаҳои дигар бо дипломи хориҷ
+ ӣ (01.04.2027)\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-u
+ z.github.io/uprep-site/?lang=tg#niderlandiya/universitetlar/tudelft
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/tudelft
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: TU Delft: Барномаҳои дига
+ р бо дипломи хориҷӣ
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: TU Delft: Барномаҳои дигар бо ди
+ пломи хориҷӣ
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

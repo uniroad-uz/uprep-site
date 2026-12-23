@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Twente
+X-WR-CALDESC:Twente: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:11e8e18516a6a8139d1a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Twente: Бакалавриат бағдарламалары
+DESCRIPTION:Бакалавриат бағдарламалары (01.05.2027
+ )\n\nТалаптар мен құжаттар: https://uniroad-uz.github.i
+ o/uprep-site/?lang=kk#niderlandiya/universitetlar/twente
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/twente
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Twente: Бакалавриат бағд
+ арламалары
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Twente: Бакалавриат бағдарлама
+ лары
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · MATE
+X-WR-CALDESC:MATE: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4a75e0418daf6c41934f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:MATE: аксари барномаҳо
+DESCRIPTION:аксари барномаҳо (30.04.2027)\n\nТалабот 
+ ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#ve
+ ngriya/universitetlar/mate
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#vengriya/universitetla
+ r/mate
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: MATE: аксари барномаҳо
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: MATE: аксари барномаҳо
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

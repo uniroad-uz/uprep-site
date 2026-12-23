@@ -1,0 +1,798 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Italy
+X-WR-CALDESC:Italy: visa\, scholarship and application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:d8135a63825673316f55@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Embassy: 2026/27: last day for the student visa
+DESCRIPTION:2026/27: last day for the student visa (by 30.11.2026)\n\nAll d
+ eadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Embassy: 2026/27: last day for the student visa
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Embassy: 2026/27: last day for the student visa
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc81809b27342a7f4398@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:PoliMi: Master's admission application fee: required to apply for t
+ he merit scholarship (Platinum 10 000 €\, Gold 8 000 €)
+DESCRIPTION:Master's admission application fee: required to apply for the m
+ erit scholarship (Platinum 10 000 €\, Gold 8 000 €) (by 01.12.2026)\n\
+ nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliMi: Master's admission application fee: requir
+ ed to apply for the merit scholarship (Platinum 10 000 €\, Gold 8 000 
+ €)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliMi: Master's admission application fee: required 
+ to apply for the merit scholarship (Platinum 10 000 €\, Gold 8 000 €)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fc0b258c2493337ac03d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:PoliMi: Politecnico di Milano: master's early bird (also for the sc
+ holarship)
+DESCRIPTION:Politecnico di Milano: master's early bird (also for the schola
+ rship) (01.12.2026)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliMi: Politecnico di Milano: master's early bird
+  (also for the scholarship)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliMi: Politecnico di Milano: master's early bird (a
+ lso for the scholarship)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5eb3899f6275afeccce6@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:DiSCo: 2026/27: ISEEUP at a CAF\, permesso documents and enrollment
+DESCRIPTION:2026/27: ISEEUP at a CAF\, permesso documents and enrollment (b
+ y 10.12.2026)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?l
+ ang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: DiSCo: 2026/27: ISEEUP at a CAF\, permesso documen
+ ts and enrollment
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: DiSCo: 2026/27: ISEEUP at a CAF\, permesso documents 
+ and enrollment
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5df5790f08cc18763b4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:PoliMi: Merit scholarship application (2027/28\, English-taught mas
+ ter's)\, via Online Services
+DESCRIPTION:Merit scholarship application (2027/28\, English-taught master'
+ s)\, via Online Services (by 15.12.2026\, 12:00)\n\nAll deadlines: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliMi: Merit scholarship application (2027/28\, E
+ nglish-taught master's)\, via Online Services
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliMi: Merit scholarship application (2027/28\, Engl
+ ish-taught master's)\, via Online Services
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b383c4d9021cc7d1e02a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Bicocca: Milano-Bicocca: open-admission programmes\, 1st call close
+ s
+DESCRIPTION:Milano-Bicocca: open-admission programmes\, 1st call closes (22
+ .12.2026)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=
+ en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bicocca: Milano-Bicocca: open-admission programmes
+ \, 1st call closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bicocca: Milano-Bicocca: open-admission programmes\, 
+ 1st call closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c99ac04095eca26a175f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Bologna: Master's 2027/28: 1st round closes (non-EU only\, except A
+ rtificial Intelligence\, 13:00)
+DESCRIPTION:Master's 2027/28: 1st round closes (non-EU only\, except Artifi
+ cial Intelligence\, 13:00) (12.01.2027)\n\nAll deadlines: https://uniroad-
+ uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bologna: Master's 2027/28: 1st round closes (non-E
+ U only\, except Artificial Intelligence\, 13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bologna: Master's 2027/28: 1st round closes (non-EU o
+ nly\, except Artificial Intelligence\, 13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb23de426988cf1a6516@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Siena: Economics master's 2027/28: early deadline
+DESCRIPTION:Economics master's 2027/28: early deadline (13.01.2027)\n\nAll 
+ deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Siena: Economics master's 2027/28: early deadline
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Siena: Economics master's 2027/28: early deadline
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85280349c37baea20f62@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ca' Foscari: Master's 2027/28: round 1 closes
+DESCRIPTION:Master's 2027/28: round 1 closes (14.01.2027)\n\nAll deadlines:
+  https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Ca' Foscari: Master's 2027/28: round 1 closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Ca' Foscari: Master's 2027/28: round 1 closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:69d50455e8df97482324@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Pavia: 2nd call closes
+DESCRIPTION:Pavia: 2nd call closes (20.01.2027)\n\nAll deadlines: https://u
+ niroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Pavia: 2nd call closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Pavia: 2nd call closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cdf8a4441db7ec0bb011@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Tor Vergata: Global Governance (bachelor's) 2027/28: round 2 closes
+DESCRIPTION:Global Governance (bachelor's) 2027/28: round 2 closes (21.01.2
+ 027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#ka
+ lendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Tor Vergata: Global Governance (bachelor's) 2027/2
+ 8: round 2 closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tor Vergata: Global Governance (bachelor's) 2027/28: 
+ round 2 closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6bbd48c587982dc60c16@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:PoliMi: Politecnico di Milano: master's general call closes
+DESCRIPTION:Politecnico di Milano: master's general call closes (28.01.2027
+ )\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalen
+ dar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliMi: Politecnico di Milano: master's general ca
+ ll closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliMi: Politecnico di Milano: master's general call 
+ closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e5fb750495b508b368e1@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:PoliTo: Master's 2027/28: call 1 closes (at 14:00)
+DESCRIPTION:Master's 2027/28: call 1 closes (at 14:00) (28.01.2027)\n\nAll 
+ deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliTo: Master's 2027/28: call 1 closes (at 14:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliTo: Master's 2027/28: call 1 closes (at 14:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efe58838982801d35274@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:PoliTo: Master's in mathematical engineering: 3 scholarships for fo
+ reign-diploma holders (16 000 € each)\, 2027/28
+DESCRIPTION:Master's in mathematical engineering: 3 scholarships for foreig
+ n-diploma holders (16 000 € each)\, 2027/28 (by 29.01.2027\, 23:55)\n\nA
+ ll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliTo: Master's in mathematical engineering: 3 sc
+ holarships for foreign-diploma holders (16 000 € each)\, 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliTo: Master's in mathematical engineering: 3 schol
+ arships for foreign-diploma holders (16 000 € each)\, 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5a213cfc16b097657d55@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:UniTo: Torino: master's 1st call closes
+DESCRIPTION:Torino: master's 1st call closes (29.01.2027)\n\nAll deadlines:
+  https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: UniTo: Torino: master's 1st call closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: UniTo: Torino: master's 1st call closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0df5419dd1253531abfd@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Pisa: deadline for many English-taught master's
+DESCRIPTION:Pisa: deadline for many English-taught master's (01.02.2027)\n\
+ nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Pisa: deadline for many English-taught master's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Pisa: deadline for many English-taught master's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b2bc16395d981d3669ff@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Florence: 2027/28: intake 1 closes
+DESCRIPTION:2027/28: intake 1 closes (05.02.2027)\n\nAll deadlines: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Florence: 2027/28: intake 1 closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Florence: 2027/28: intake 1 closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b00cb7a3582731f8f9f4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:DiSCo: Final limit for enrollment\, after which there is no scholar
+ ship
+DESCRIPTION:Final limit for enrollment\, after which there is no scholarshi
+ p (10.02.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?
+ lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: DiSCo: Final limit for enrollment\, after which th
+ ere is no scholarship
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: DiSCo: Final limit for enrollment\, after which there
+  is no scholarship
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:559e9a13b8ddfaa8b8c4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:L'Aquila: international students call closes (13:00)
+DESCRIPTION:L'Aquila: international students call closes (13:00) (17.02.202
+ 7)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kale
+ ndar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: L'Aquila: international students call closes (13:0
+ 0)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: L'Aquila: international students call closes (13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60dc43b276b577b93d31@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: February round closes
+DESCRIPTION:Foundation Year 2027/28: February round closes (26.02.2027)\n\n
+ All deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Ca' Foscari: Foundation Year 2027/28: February rou
+ nd closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Ca' Foscari: Foundation Year 2027/28: February round 
+ closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c07d9af08d1141182ec2@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ca' Foscari: Bachelor's and master's 2027/28: round 2 closes
+DESCRIPTION:Bachelor's and master's 2027/28: round 2 closes (04.03.2027)\n\
+ nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Ca' Foscari: Bachelor's and master's 2027/28: roun
+ d 2 closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Ca' Foscari: Bachelor's and master's 2027/28: round 2
+  closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:715e45b68ca527d6a448@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:PoliMi: Upload of the English certificate for the merit scholarship
+DESCRIPTION:Upload of the English certificate for the merit scholarship (by
+  04.03.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?la
+ ng=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliMi: Upload of the English certificate for the 
+ merit scholarship
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliMi: Upload of the English certificate for the mer
+ it scholarship
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:62d029816c56f992bae3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Trento: International Management and Italian-taught master's progra
+ mmes 2027/28 (at 12:00)
+DESCRIPTION:International Management and Italian-taught master's programmes
+  2027/28 (at 12:00) (04.03.2027)\n\nAll deadlines: https://uniroad-uz.gith
+ ub.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Trento: International Management and Italian-taugh
+ t master's programmes 2027/28 (at 12:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Trento: International Management and Italian-taught m
+ aster's programmes 2027/28 (at 12:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3980e5def426e114209@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: non-EU living abroad\, main call closes
+DESCRIPTION:Padova: non-EU living abroad\, main call closes (07.03.2027)\n\
+ nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Padova: non-EU living abroad\, main call closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Padova: non-EU living abroad\, main call closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b8fdafe3b26161fcfe7a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Marche: 2027/28: intake 2 closes
+DESCRIPTION:2027/28: intake 2 closes (12.03.2027)\n\nAll deadlines: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Marche: 2027/28: intake 2 closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Marche: 2027/28: intake 2 closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25a57247eab01b456c4c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Palermo: Master's 2027/28: call 1 closes (non-EU)
+DESCRIPTION:Master's 2027/28: call 1 closes (non-EU) (15.03.2027)\n\nAll de
+ adlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Palermo: Master's 2027/28: call 1 closes (non-EU)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Palermo: Master's 2027/28: call 1 closes (non-EU)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2b357ca4a616547db69@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Messina: visa applicants\, 1st call closes
+DESCRIPTION:Messina: visa applicants\, 1st call closes (19.03.2027)\n\nAll 
+ deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Messina: visa applicants\, 1st call closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Messina: visa applicants\, 1st call closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:32777105b8cb55948dd3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Camerino: Pre-admission 2027/28 closes (non-EU applicants who need 
+ a visa)
+DESCRIPTION:Pre-admission 2027/28 closes (non-EU applicants who need a visa
+ ) (31.03.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?
+ lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Camerino: Pre-admission 2027/28 closes (non-EU app
+ licants who need a visa)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Camerino: Pre-admission 2027/28 closes (non-EU applic
+ ants who need a visa)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3cf0ddc14ab97ec6df11@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:PoliTo: Master's 2027/28: call 2 closes (at 14:00)
+DESCRIPTION:Master's 2027/28: call 2 closes (at 14:00) (31.03.2027)\n\nAll 
+ deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliTo: Master's 2027/28: call 2 closes (at 14:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliTo: Master's 2027/28: call 2 closes (at 14:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdc4eb51fc9eea30f234@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Tor Vergata: Global Governance (bachelor's) 2027/28: round 3 closes
+DESCRIPTION:Global Governance (bachelor's) 2027/28: round 3 closes (06.04.2
+ 027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#ka
+ lendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Tor Vergata: Global Governance (bachelor's) 2027/2
+ 8: round 3 closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tor Vergata: Global Governance (bachelor's) 2027/28: 
+ round 3 closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c4047e74e69c5a0af565@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Florence: 2027/28: intake 2 closes (the last one for non-EU)
+DESCRIPTION:2027/28: intake 2 closes (the last one for non-EU) (09.04.2027)
+ \n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalend
+ ar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Florence: 2027/28: intake 2 closes (the last one f
+ or non-EU)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Florence: 2027/28: intake 2 closes (the last one for 
+ non-EU)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd246d3c50a5ba0cb9a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:UniTo: Torino: call for bachelor's and 5–6 year open-admission pr
+ ogrammes closes
+DESCRIPTION:Torino: call for bachelor's and 5–6 year open-admission progr
+ ammes closes (15.04.2027)\n\nAll deadlines: https://uniroad-uz.github.io/u
+ prep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: UniTo: Torino: call for bachelor's and 5–6 year 
+ open-admission programmes closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: UniTo: Torino: call for bachelor's and 5–6 year ope
+ n-admission programmes closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94f30634bb8cfff7711f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Sapienza: MoveIn pre-selection 2027/28 closes (applicants who need 
+ a visa)
+DESCRIPTION:MoveIn pre-selection 2027/28 closes (applicants who need a visa
+ ) (30.04.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?
+ lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Sapienza: MoveIn pre-selection 2027/28 closes (app
+ licants who need a visa)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Sapienza: MoveIn pre-selection 2027/28 closes (applic
+ ants who need a visa)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f03d696fe771cc4f78e0@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Visa: 2027/28: last day to apply for the student visa (bachelor's a
+ nd master's)
+DESCRIPTION:2027/28: last day to apply for the student visa (bachelor's and
+  master's) (31.10.2027)\n\nAll deadlines: https://uniroad-uz.github.io/upr
+ ep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Visa: 2027/28: last day to apply for the student v
+ isa (bachelor's and master's)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Visa: 2027/28: last day to apply for the student visa
+  (bachelor's and master's)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

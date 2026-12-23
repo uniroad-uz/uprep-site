@@ -1,0 +1,908 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Италия
+X-WR-CALDESC:Италия: сроки виз\, стипендий и зая
+ вок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:d8135a63825673316f55@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Посольство: 2026/27: последний день для 
+ студенческой визы
+DESCRIPTION:2026/27: последний день для студенчес
+ кой визы (до 30.11.2026)\n\nВсе сроки: https://uniroad-uz
+ .github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Посольство: 2026/27:
+  последний день для студенческой визы
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Посольство: 2026/27: последний
+  день для студенческой визы
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fc0b258c2493337ac03d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:PoliMi: Politecnico di Milano: магистратура\, early bir
+ d (в том числе для стипендии)
+DESCRIPTION:Politecnico di Milano: магистратура\, early bird (
+ в том числе для стипендии) (01.12.2026)\n\nВсе с
+ роки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliMi: Politecnico di Milano:
+  магистратура\, early bird (в том числе для сти
+ пендии)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliMi: Politecnico di Milano: магистрат
+ ура\, early bird (в том числе для стипендии)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc81809b27342a7f4398@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:PoliMi: Оплата заявки на поступление в м
+ агистратуру: обязательное условие для п
+ одачи на стипендию за заслуги (Platinum 10 000 
+ €\, Gold 8 000 €)
+DESCRIPTION:Оплата заявки на поступление в маг
+ истратуру: обязательное условие для под
+ ачи на стипендию за заслуги (Platinum 10 000 €\, 
+ Gold 8 000 €) (до 01.12.2026)\n\nВсе сроки: https://uniroad-uz
+ .github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliMi: Оплата заяв
+ ки на поступление в магистратуру: обязат
+ ельное условие для подачи на стипендию з
+ а заслуги (Platinum 10 000 €\, Gold 8 000 €)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliMi: Оплата заявки на посту
+ пление в магистратуру: обязательное усл
+ овие для подачи на стипендию за заслуги (
+ Platinum 10 000 €\, Gold 8 000 €)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5eb3899f6275afeccce6@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:DiSCo: 2026/27: ISEEUP в CAF\, документы permesso и enro
+ llment
+DESCRIPTION:2026/27: ISEEUP в CAF\, документы permesso и enrollm
+ ent (до 10.12.2026)\n\nВсе сроки: https://uniroad-uz.github.io/u
+ prep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: DiSCo: 2026/27: ISEEUP в CAF\
+ , документы permesso и enrollment
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: DiSCo: 2026/27: ISEEUP в CAF\, документ
+ ы permesso и enrollment
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5df5790f08cc18763b4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:PoliMi: Заявка на стипендию за заслуги (2
+ 027/28\, магистратура на английском)\, через 
+ Online Services
+DESCRIPTION:Заявка на стипендию за заслуги (2027/
+ 28\, магистратура на английском)\, через Onli
+ ne Services (до 15.12.2026\, 12:00)\n\nВсе сроки: https://uniroa
+ d-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliMi: Заявка на ст
+ ипендию за заслуги (2027/28\, магистратура н
+ а английском)\, через Online Services
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliMi: Заявка на стипендию за
+  заслуги (2027/28\, магистратура на английск
+ ом)\, через Online Services
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b383c4d9021cc7d1e02a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Bicocca: Milano-Bicocca: программы со свободным
+  приёмом\, заканчивается 1-й набор
+DESCRIPTION:Milano-Bicocca: программы со свободным пр
+ иёмом\, заканчивается 1-й набор (22.12.2026)\n\nВ
+ се сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Bicocca: Milano-Bicocca: пр
+ ограммы со свободным приёмом\, заканчива
+ ется 1-й набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Bicocca: Milano-Bicocca: программы со 
+ свободным приёмом\, заканчивается 1-й наб
+ ор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c99ac04095eca26a175f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Болонья: Магистратура 2027/28: 1-й поток 
+ заканчивается (только non-EU\, кроме Artificial In
+ telligence\, 13:00)
+DESCRIPTION:Магистратура 2027/28: 1-й поток заканч
+ ивается (только non-EU\, кроме Artificial Intelligence\,
+  13:00) (12.01.2027)\n\nВсе сроки: https://uniroad-uz.github.io/up
+ rep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Болонья: Магистр
+ атура 2027/28: 1-й поток заканчивается (тольк
+ о non-EU\, кроме Artificial Intelligence\, 13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Болонья: Магистратура 2027/28:
+  1-й поток заканчивается (только non-EU\, кро
+ ме Artificial Intelligence\, 13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb23de426988cf1a6516@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Сиена: Магистратура Economics 2027/28: ранни
+ й срок
+DESCRIPTION:Магистратура Economics 2027/28: ранний сро
+ к (13.01.2027)\n\nВсе сроки: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Сиена: Магистрат
+ ура Economics 2027/28: ранний срок
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Сиена: Магистратура Economics 20
+ 27/28: ранний срок
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85280349c37baea20f62@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ca' Foscari: Магистратура 2027/28: 1-й раунд за
+ канчивается
+DESCRIPTION:Магистратура 2027/28: 1-й раунд заканч
+ ивается (14.01.2027)\n\nВсе сроки: https://uniroad-uz.githu
+ b.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Ca' Foscari: Магистра
+ тура 2027/28: 1-й раунд заканчивается
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Ca' Foscari: Магистратура 2027/28: 1-
+ й раунд заканчивается
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:69d50455e8df97482324@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Pavia: заканчивается 2-й набор
+DESCRIPTION:Pavia: заканчивается 2-й набор (20.01.2027)\
+ n\nВсе сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kal
+ endar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Pavia: заканчивает
+ ся 2-й набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Pavia: заканчивается 2-й набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cdf8a4441db7ec0bb011@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: 2-
+ й раунд заканчивается
+DESCRIPTION:Global Governance (бакалавриат) 2027/28: 2-й рау
+ нд заканчивается (21.01.2027)\n\nВсе сроки: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Tor Vergata: Global Governance
+  (бакалавриат) 2027/28: 2-й раунд заканчивает
+ ся
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Tor Vergata: Global Governance (бакалавр
+ иат) 2027/28: 2-й раунд заканчивается
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6bbd48c587982dc60c16@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:PoliMi: Politecnico di Milano: заканчивается общи
+ й набор в магистратуру
+DESCRIPTION:Politecnico di Milano: заканчивается общий н
+ абор в магистратуру (28.01.2027)\n\nВсе сроки: ht
+ tps://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliMi: Politecnico di Milano:
+  заканчивается общий набор в магистрату
+ ру
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliMi: Politecnico di Milano: заканчива
+ ется общий набор в магистратуру
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e5fb750495b508b368e1@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:PoliTo: Магистратура 2027/28: 1-й набор зака
+ нчивается (в 14:00)
+DESCRIPTION:Магистратура 2027/28: 1-й набор заканч
+ ивается (в 14:00) (28.01.2027)\n\nВсе сроки: https://uniro
+ ad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliTo: Магистратур
+ а 2027/28: 1-й набор заканчивается (в 14:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliTo: Магистратура 2027/28: 1-й н
+ абор заканчивается (в 14:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efe58838982801d35274@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:PoliTo: Магистратура по математической 
+ инженерии: 3 стипендии для обладателей и
+ ностранных дипломов (по 16 000 €)\, 2027/28
+DESCRIPTION:Магистратура по математической ин
+ женерии: 3 стипендии для обладателей ино
+ странных дипломов (по 16 000 €)\, 2027/28 (до 29.01.
+ 2027\, 23:55)\n\nВсе сроки: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliTo: Магистратур
+ а по математической инженерии: 3 стипенд
+ ии для обладателей иностранных дипломов
+  (по 16 000 €)\, 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliTo: Магистратура по матем
+ атической инженерии: 3 стипендии для обл
+ адателей иностранных дипломов (по 16 000 €)
+ \, 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5a213cfc16b097657d55@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:UniTo: Torino: заканчивается 1-й набор в маг
+ истратуру
+DESCRIPTION:Torino: заканчивается 1-й набор в маги
+ стратуру (29.01.2027)\n\nВсе сроки: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: UniTo: Torino: заканчи
+ вается 1-й набор в магистратуру
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: UniTo: Torino: заканчивается 1-й н
+ абор в магистратуру
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0df5419dd1253531abfd@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Pisa: срок для многих магистратур на ан
+ глийском
+DESCRIPTION:Pisa: срок для многих магистратур на 
+ английском (01.02.2027)\n\nВсе сроки: https://uniroad-uz
+ .github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Pisa: срок для мног
+ их магистратур на английском
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Pisa: срок для многих магистр
+ атур на английском
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b2bc16395d981d3669ff@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Флоренция: 2027/28: 1-й поток заканчивает
+ ся
+DESCRIPTION:2027/28: 1-й поток заканчивается (05.02.2027
+ )\n\nВсе сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#k
+ alendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Флоренция: 2027/28: 1
+ -й поток заканчивается
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Флоренция: 2027/28: 1-й поток за
+ канчивается
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b00cb7a3582731f8f9f4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:DiSCo: Крайний срок для enrollment\, после не
+ го стипендии нет
+DESCRIPTION:Крайний срок для enrollment\, после него
+  стипендии нет (10.02.2027)\n\nВсе сроки: https://unir
+ oad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: DiSCo: Крайний срок
+  для enrollment\, после него стипендии нет
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: DiSCo: Крайний срок для enrollment\
+ , после него стипендии нет
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:559e9a13b8ddfaa8b8c4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Л'Акуила: L'Aquila: заканчивается набор и
+ ностранных студентов (13:00)
+DESCRIPTION:L'Aquila: заканчивается набор иностра
+ нных студентов (13:00) (17.02.2027)\n\nВсе сроки: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Л'Акуила: L'Aquila: з
+ аканчивается набор иностранных студент
+ ов (13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Л'Акуила: L'Aquila: заканчивает
+ ся набор иностранных студентов (13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60dc43b276b577b93d31@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ca' Foscari: Foundation Year 2027/28: февральный пото
+ к заканчивается
+DESCRIPTION:Foundation Year 2027/28: февральный поток зак
+ анчивается (26.02.2027)\n\nВсе сроки: https://uniroad-uz
+ .github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Ca' Foscari: Foundation Year 2
+ 027/28: февральный поток заканчивается
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Ca' Foscari: Foundation Year 2027/28: февра
+ льный поток заканчивается
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c07d9af08d1141182ec2@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ca' Foscari: Бакалавриат и магистратура 202
+ 7/28: 2-й раунд заканчивается
+DESCRIPTION:Бакалавриат и магистратура 2027/28: 2-
+ й раунд заканчивается (04.03.2027)\n\nВсе сроки
+ : https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Ca' Foscari: Бакалавр
+ иат и магистратура 2027/28: 2-й раунд заканчи
+ вается
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Ca' Foscari: Бакалавриат и магис
+ тратура 2027/28: 2-й раунд заканчивается
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:715e45b68ca527d6a448@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:PoliMi: Загрузка сертификата по английс
+ кому для стипендии за заслуги
+DESCRIPTION:Загрузка сертификата по английско
+ му для стипендии за заслуги (до 04.03.2027)\n\nВ
+ се сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliMi: Загрузка се
+ ртификата по английскому для стипендии 
+ за заслуги
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliMi: Загрузка сертификата 
+ по английскому для стипендии за заслуги
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:62d029816c56f992bae3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Тренто: International Management и магистратуры 
+ на итальянском 2027/28 (в 12:00)
+DESCRIPTION:International Management и магистратуры на ит
+ альянском 2027/28 (в 12:00) (04.03.2027)\n\nВсе сроки: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Тренто: International Ma
+ nagement и магистратуры на итальянском 2027/28 (
+ в 12:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Тренто: International Management и маг
+ истратуры на итальянском 2027/28 (в 12:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3980e5def426e114209@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: не из ЕС\, проживающие за границе
+ й\, заканчивается основной набор
+DESCRIPTION:Padova: не из ЕС\, проживающие за грани
+ цей\, заканчивается основной набор (07.03.202
+ 7)\n\nВсе сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#
+ kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Padova: не из ЕС\, пр
+ оживающие за границей\, заканчивается ос
+ новной набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Padova: не из ЕС\, проживающие 
+ за границей\, заканчивается основной наб
+ ор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b8fdafe3b26161fcfe7a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Marche: 2027/28: 2-й поток заканчивается
+DESCRIPTION:2027/28: 2-й поток заканчивается (12.03.2027
+ )\n\nВсе сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#k
+ alendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Marche: 2027/28: 2-й пото
+ к заканчивается
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Marche: 2027/28: 2-й поток заканчив
+ ается
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25a57247eab01b456c4c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Палермо: Магистратура 2027/28: 1-й набор 
+ заканчивается (non-EU)
+DESCRIPTION:Магистратура 2027/28: 1-й набор заканч
+ ивается (non-EU) (15.03.2027)\n\nВсе сроки: https://uniroad
+ -uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Палермо: Магистр
+ атура 2027/28: 1-й набор заканчивается (non-EU)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Палермо: Магистратура 2027/28:
+  1-й набор заканчивается (non-EU)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2b357ca4a616547db69@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Messina: нуждающиеся в визе\, заканчивае
+ тся 1-й набор
+DESCRIPTION:Messina: нуждающиеся в визе\, заканчив
+ ается 1-й набор (19.03.2027)\n\nВсе сроки: https://unir
+ oad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Messina: нуждающиес
+ я в визе\, заканчивается 1-й набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Messina: нуждающиеся в визе\, з
+ аканчивается 1-й набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3cf0ddc14ab97ec6df11@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:PoliTo: Магистратура 2027/28: 2-й набор зака
+ нчивается (в 14:00)
+DESCRIPTION:Магистратура 2027/28: 2-й набор заканч
+ ивается (в 14:00) (31.03.2027)\n\nВсе сроки: https://uniro
+ ad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliTo: Магистратур
+ а 2027/28: 2-й набор заканчивается (в 14:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliTo: Магистратура 2027/28: 2-й н
+ абор заканчивается (в 14:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:32777105b8cb55948dd3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Камерино: Pre-admission 2027/28 заканчивается 
+ (non-EU\, которым нужна виза)
+DESCRIPTION:Pre-admission 2027/28 заканчивается (non-EU\, ко
+ торым нужна виза) (31.03.2027)\n\nВсе сроки: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Камерино: Pre-admissio
+ n 2027/28 заканчивается (non-EU\, которым нужна 
+ виза)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Камерино: Pre-admission 2027/28 зака
+ нчивается (non-EU\, которым нужна виза)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdc4eb51fc9eea30f234@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: 3-
+ й раунд заканчивается
+DESCRIPTION:Global Governance (бакалавриат) 2027/28: 3-й рау
+ нд заканчивается (06.04.2027)\n\nВсе сроки: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Tor Vergata: Global Governance
+  (бакалавриат) 2027/28: 3-й раунд заканчивает
+ ся
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Tor Vergata: Global Governance (бакалавр
+ иат) 2027/28: 3-й раунд заканчивается
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c4047e74e69c5a0af565@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Флоренция: 2027/28: 2-й поток заканчивает
+ ся (последний для non-EU)
+DESCRIPTION:2027/28: 2-й поток заканчивается (после
+ дний для non-EU) (09.04.2027)\n\nВсе сроки: https://uniroad
+ -uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Флоренция: 2027/28: 2
+ -й поток заканчивается (последний для non-E
+ U)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Флоренция: 2027/28: 2-й поток за
+ канчивается (последний для non-EU)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd246d3c50a5ba0cb9a@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:UniTo: Torino: заканчивается набор на бака
+ лавриат и программы со свободным приёмо
+ м на 5–6 лет
+DESCRIPTION:Torino: заканчивается набор на бакала
+ вриат и программы со свободным приёмом н
+ а 5–6 лет (15.04.2027)\n\nВсе сроки: https://uniroad-uz.gith
+ ub.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: UniTo: Torino: заканчи
+ вается набор на бакалавриат и программы 
+ со свободным приёмом на 5–6 лет
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: UniTo: Torino: заканчивается наб
+ ор на бакалавриат и программы со свободн
+ ым приёмом на 5–6 лет
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94f30634bb8cfff7711f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Sapienza: Предварительный отбор MoveIn 2027/28 
+ заканчивается (для тех\, кому нужна виза)
+DESCRIPTION:Предварительный отбор MoveIn 2027/28 зак
+ анчивается (для тех\, кому нужна виза) (30.04
+ .2027)\n\nВсе сроки: https://uniroad-uz.github.io/uprep-site/?lang
+ =ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Sapienza: Предварите
+ льный отбор MoveIn 2027/28 заканчивается (для т
+ ех\, кому нужна виза)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Sapienza: Предварительный отбо
+ р MoveIn 2027/28 заканчивается (для тех\, кому н
+ ужна виза)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f03d696fe771cc4f78e0@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Виза: 2027/28: последний день подачи на с
+ туденческую визу (бакалавриат и магистр
+ атура)
+DESCRIPTION:2027/28: последний день подачи на студ
+ енческую визу (бакалавриат и магистрату
+ ра) (31.10.2027)\n\nВсе сроки: https://uniroad-uz.github.io/upre
+ p-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Виза: 2027/28: после
+ дний день подачи на студенческую визу (б
+ акалавриат и магистратура)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Виза: 2027/28: последний день п
+ одачи на студенческую визу (бакалавриат 
+ и магистратура)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Tor Vergata
+X-WR-CALDESC:Tor Vergata: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:9f3abcdd97140e05fa01@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: 2-
+ й раунд
+DESCRIPTION:Global Governance (бакалавриат) 2027/28: 2-й рау
+ нд (11.12.2026 – 21.01.2027)\nЗаявка: https://web.uniroma2.it/en
+ /percorso/admissions\n\nТребования и документы: https:
+ //uniroad-uz.github.io/uprep-site/?lang=ru#uni-torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Tor Vergata: Global Governance
+  (бакалавриат) 2027/28: 2-й раунд
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Tor Vergata: Global Governance (бакалавр
+ иат) 2027/28: 2-й раунд
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a05af3c087c541b84ac9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: 3-
+ й раунд
+DESCRIPTION:Global Governance (бакалавриат) 2027/28: 3-й рау
+ нд (26.01 – 06.04.2027)\nЗаявка: https://web.uniroma2.it/en/perc
+ orso/admissions\n\nТребования и документы: https://uni
+ road-uz.github.io/uprep-site/?lang=ru#uni-torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Tor Vergata: Global Governance
+  (бакалавриат) 2027/28: 3-й раунд
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Tor Vergata: Global Governance (бакалавр
+ иат) 2027/28: 3-й раунд
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

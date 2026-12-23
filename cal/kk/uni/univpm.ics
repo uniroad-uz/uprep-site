@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Politecnica delle Marche
+X-WR-CALDESC:Politecnica delle Marche: өтінім мерзімдері. U
+ niroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:554fb5f23d329c6ad419@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Politecnica delle Marche: 2027/28: 1-ағын
+DESCRIPTION:2027/28: 1-ағын (03.12 – 22.12.2026)\nӨтінім: https
+ ://www.orienta.univpm.it/en/\n\nТалаптар мен құжаттар: 
+ https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-univpm/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-univpm/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Politecnica delle Marche: 2027/28: 1-а
+ ғын
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Politecnica delle Marche: 2027/28: 1-ағын
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42341455146cd0535255@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Politecnica delle Marche: 2027/28: 2-ағын
+DESCRIPTION:2027/28: 2-ағын (12.02 – 12.03.2027)\nӨтінім: https
+ ://www.orienta.univpm.it/en/\n\nТалаптар мен құжаттар: 
+ https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-univpm/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-univpm/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Politecnica delle Marche: 2027/28: 2-а
+ ғын
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Politecnica delle Marche: 2027/28: 2-ағын
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:373fd58b0caa5fa1427b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Politecnica delle Marche: 2027/28: 3-ағын
+DESCRIPTION:2027/28: 3-ағын (12.04 – 17.05.2027)\nӨтінім: https
+ ://www.orienta.univpm.it/en/\n\nТалаптар мен құжаттар: 
+ https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-univpm/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-univpm/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Politecnica delle Marche: 2027/28: 3-а
+ ғын
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Politecnica delle Marche: 2027/28: 3-ағын
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:172f3b8924d23cc13e66@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Politecnica delle Marche: Universitaly pre-enrollment (виза)
+DESCRIPTION:Universitaly pre-enrollment (виза) (15.09.2027)\nӨтіні
+ м: https://www.orienta.univpm.it/en/\n\nТалаптар мен құжа
+ ттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-univpm/qabu
+ l
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-univpm/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Politecnica delle Marche: Universitaly p
+ re-enrollment (виза)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Politecnica delle Marche: Universitaly pre-enrollme
+ nt (виза)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

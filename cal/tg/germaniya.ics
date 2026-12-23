@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Германия
+X-WR-CALDESC:Германия: мӯҳлатҳои раводид\, стип
+ ендия ва ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:060b8bce8ed8a6e92836@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Олмон: Семестри тобистонаи 2027: дар би
+ сёр донишгоҳҳо қабули дархости бакалавр
+ ӣ анҷом меёбад
+DESCRIPTION:Семестри тобистонаи 2027: дар бисёр 
+ донишгоҳҳо қабули дархости бакалаврӣ ан
+ ҷом меёбад (15.01.2027)\n\nҲамаи мӯҳлатҳо: https://u
+ niroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Олмон: Семестри тобис
+ тонаи 2027: дар бисёр донишгоҳҳо қабули да
+ рхости бакалаврӣ анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Олмон: Семестри тобистонаи 2
+ 027: дар бисёр донишгоҳҳо қабули дархости 
+ бакалаврӣ анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4f0700c4755c7839354@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Олмон: Семестри зимистонаи 2027/28: дар 
+ бисёр донишгоҳҳо қабули дархости бакала
+ врӣ анҷом меёбад
+DESCRIPTION:Семестри зимистонаи 2027/28: дар бисё
+ р донишгоҳҳо қабули дархости бакалаврӣ 
+ анҷом меёбад (15.07.2027)\n\nҲамаи мӯҳлатҳо: https
+ ://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Олмон: Семестри зимис
+ тонаи 2027/28: дар бисёр донишгоҳҳо қабули д
+ архости бакалаврӣ анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Олмон: Семестри зимистонаи 2
+ 027/28: дар бисёр донишгоҳҳо қабули дархост
+ и бакалаврӣ анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

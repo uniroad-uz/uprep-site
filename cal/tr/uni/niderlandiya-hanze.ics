@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Hanze
+X-WR-CALDESC:Hanze: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7a4e4de271a0bb275b48@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Hanze: Bazı programlar
+DESCRIPTION:Bazı programlar (01.05.2027)\n\nŞartlar ve belgeler: https://
+ uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universitetlar/hanze
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/hanze
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Hanze: Bazı programlar
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Hanze: Bazı programlar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cc48d574a51606ab9a84@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Hanze: Avrupa dışından öğrenciler\, birçok program
+DESCRIPTION:Avrupa dışından öğrenciler\, birçok program (01.06.2027)\
+ n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#
+ niderlandiya/universitetlar/hanze
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/hanze
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Hanze: Avrupa dışından öğrenciler\, birço
+ k program
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Hanze: Avrupa dışından öğrenciler\, birçok progra
+ m
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Wageningen
+X-WR-CALDESC:Wageningen: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:31df1f8cc7d126ba5f2f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Wageningen: Studielink'e kayıt (sayfada yıl yazmıyor)
+DESCRIPTION:Studielink'e kayıt (sayfada yıl yazmıyor) (15.04.2027)\n\nŞ
+ artlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#nider
+ landiya/universitetlar/wageningen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/wageningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Wageningen: Studielink'e kayıt (sayfada yıl y
+ azmıyor)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Wageningen: Studielink'e kayıt (sayfada yıl yazmıyor
+ )
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

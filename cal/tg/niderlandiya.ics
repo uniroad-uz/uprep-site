@@ -1,0 +1,209 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Нидерланд
+X-WR-CALDESC:Нидерланд: мӯҳлатҳои раводид\, сти
+ пендия ва ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:886751ee123e687cf9ba@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Studielink: Қабули ариза ба барномаҳои ҷо
+ яшон маҳдуд (numerus fixus) ба охир мерасад (23:59\
+ , вақти Нидерланд)
+DESCRIPTION:Қабули ариза ба барномаҳои ҷояшон 
+ маҳдуд (numerus fixus) ба охир мерасад (23:59\, вақ
+ ти Нидерланд) (15.01.2027)\n\nҲамаи мӯҳлатҳо: http
+ s://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Studielink: Қабули ариза ба
+  барномаҳои ҷояшон маҳдуд (numerus fixus) ба ох
+ ир мерасад (23:59\, вақти Нидерланд)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Studielink: Қабули ариза ба барно
+ маҳои ҷояшон маҳдуд (numerus fixus) ба охир мер
+ асад (23:59\, вақти Нидерланд)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8389ce48a4bcf9e0769c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Radboud Scholarship: қабули аризаҳо барои маг
+ истратура ба охир мерасад (23:59\; ариза боя
+ д пурра бошад)
+DESCRIPTION:Radboud Scholarship: қабули аризаҳо барои м
+ агистратура ба охир мерасад (23:59\; ариза б
+ ояд пурра бошад) (14.02.2027)\n\nҲамаи мӯҳлатҳо:
+  https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Radboud Scholarship: қабули ари
+ заҳо барои магистратура ба охир мерасад 
+ (23:59\; ариза бояд пурра бошад)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Radboud Scholarship: қабули аризаҳо б
+ арои магистратура ба охир мерасад (23:59\; а
+ риза бояд пурра бошад)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:55685590b46fc8450f8c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Studielink: Дар бисёр донишгоҳҳои тадқиқо
+ тӣ қабули ариза барои донишҷӯёни берун а
+ з Аврупо ба охир мерасад
+DESCRIPTION:Дар бисёр донишгоҳҳои тадқиқотӣ қ
+ абули ариза барои донишҷӯёни берун аз Ав
+ рупо ба охир мерасад (01.04.2027)\n\nҲамаи мӯҳл
+ атҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Studielink: Дар бисёр дониш
+ гоҳҳои тадқиқотӣ қабули ариза барои дон
+ ишҷӯёни берун аз Аврупо ба охир мерасад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Studielink: Дар бисёр донишгоҳҳо
+ и тадқиқотӣ қабули ариза барои донишҷӯё
+ ни берун аз Аврупо ба охир мерасад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:33d73684f20ab9d96ff3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Twente: University of Twente Scholarship: қабули аризаҳ
+ о барои магистратура ба охир мерасад (16:00
+ )
+DESCRIPTION:University of Twente Scholarship: қабули аризаҳо 
+ барои магистратура ба охир мерасад (16:00) (
+ 01.04.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/u
+ prep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Twente: University of Twente Scholarship
+ : қабули аризаҳо барои магистратура ба о
+ хир мерасад (16:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Twente: University of Twente Scholarship: қабу
+ ли аризаҳо барои магистратура ба охир ме
+ расад (16:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:24b8d8f18e535a943438@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Studielink: Numerus fixus: рақамҳои навбат эълон
+  мешаванд\, барои ҷавоб 2 ҳафта
+DESCRIPTION:Numerus fixus: рақамҳои навбат эълон меш
+ аванд\, барои ҷавоб 2 ҳафта (15.04.2027)\n\nҲамаи
+  мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalend
+ ar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Studielink: Numerus fixus: рақамҳ
+ ои навбат эълон мешаванд\, барои ҷавоб 2 ҳ
+ афта
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Studielink: Numerus fixus: рақамҳои нав
+ бат эълон мешаванд\, барои ҷавоб 2 ҳафта
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ace22f9dd30638ec8d93@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Saxion Talent Scholarship: қабули аризаҳо ба охи
+ р мерасад
+DESCRIPTION:Saxion Talent Scholarship: қабули аризаҳо ба о
+ хир мерасад (30.04.2027)\n\nҲамаи мӯҳлатҳо: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Saxion Talent Scholarship: қабули 
+ аризаҳо ба охир мерасад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Saxion Talent Scholarship: қабули ариза
+ ҳо ба охир мерасад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:77add615457adec187eb@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Studielink: Қабули ариза ба бисёр барнома
+ ҳои дигар ба охир мерасад: санаро аз саҳи
+ фаи донишгоҳ санҷед
+DESCRIPTION:Қабули ариза ба бисёр барномаҳои д
+ игар ба охир мерасад: санаро аз саҳифаи д
+ онишгоҳ санҷед (01.05.2027)\n\nҲамаи мӯҳлатҳо: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Studielink: Қабули ариза ба
+  бисёр барномаҳои дигар ба охир мерасад: 
+ санаро аз саҳифаи донишгоҳ санҷед
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Studielink: Қабули ариза ба бисёр
+  барномаҳои дигар ба охир мерасад: санар
+ о аз саҳифаи донишгоҳ санҷед
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

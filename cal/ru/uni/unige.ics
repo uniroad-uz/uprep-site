@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Genova
+X-WR-CALDESC:Genova: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:3b4de3e8626964f7a498@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Genova: UniGeApply 2027/28 (дата окончания пока о
+ риентировочная)
+DESCRIPTION:UniGeApply 2027/28 (дата окончания пока ори
+ ентировочная) (14.12.2026 – конец марта 2027)\nЗ
+ аявка: https://unige.it/en/international-enrolment\n\nТребова
+ ния и документы: https://uniroad-uz.github.io/uprep-site/?lan
+ g=ru#uni-unige/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Genova: UniGeApply 2027/28 (д
+ ата окончания пока ориентировочная)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Genova: UniGeApply 2027/28 (дата оконча
+ ния пока ориентировочная)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

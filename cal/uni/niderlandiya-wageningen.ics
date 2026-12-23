@@ -25,13 +25,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Wageningen: Studielink'da ro'yxatdan o'tish (sah
  ifada yil yozilmagan)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Wageningen: Studielink'da ro'yxatdan o'tish (sahifada y
  il yozilmagan)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

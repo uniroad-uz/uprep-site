@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Hotelschool The Hague
+X-WR-CALDESC:Hotelschool The Hague: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:380b7cf9a1b569fdc039@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Hotelschool The Hague: Fast Track programme
+DESCRIPTION:Fast Track programme (01.04.2027)\n\nRequirements and documents
+ : https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universite
+ tlar/hotelschool
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/hotelschool
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hotelschool The Hague: Fast Track programme
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hotelschool The Hague: Fast Track programme
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:08a52e07058f6760092e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Hotelschool The Hague: 4-year bachelor's
+DESCRIPTION:4-year bachelor's (01.05.2027)\n\nRequirements and documents: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universitetla
+ r/hotelschool
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/hotelschool
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hotelschool The Hague: 4-year bachelor's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hotelschool The Hague: 4-year bachelor's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

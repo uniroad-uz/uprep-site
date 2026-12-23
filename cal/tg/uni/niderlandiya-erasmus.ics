@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Erasmus Rotterdam
+X-WR-CALDESC:Erasmus Rotterdam: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eb147f23c7b5c2d63b43@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Erasmus Rotterdam: International Business Administration\, Psycholo
+ gy ва дигар барномаҳои numerus fixus
+DESCRIPTION:International Business Administration\, Psychology ва диг
+ ар барномаҳои numerus fixus (15.01.2027)\n\nТалабот в
+ а ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#nide
+ rlandiya/universitetlar/erasmus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/erasmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Erasmus Rotterdam: International Busines
+ s Administration\, Psychology ва дигар барномаҳои numerus
+  fixus
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Erasmus Rotterdam: International Business Administr
+ ation\, Psychology ва дигар барномаҳои numerus fixus
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:876c9bc2152d8cba4aec@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Erasmus Rotterdam: International Bachelor History
+DESCRIPTION:International Bachelor History (01.04.2027)\n\nТалабот 
+ ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#ni
+ derlandiya/universitetlar/erasmus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/erasmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Erasmus Rotterdam: International Bachelo
+ r History
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Erasmus Rotterdam: International Bachelor History
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

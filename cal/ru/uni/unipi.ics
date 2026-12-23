@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Pisa
+X-WR-CALDESC:Pisa: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7fd9a28a832ab8fe6387@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Pisa: Магистратура на английском 2027/28 (
+ многие программы)
+DESCRIPTION:Магистратура на английском 2027/28 (м
+ ногие программы) (01.02.2027)\nЗаявка: https://applyms
+ cenglish.unipi.it/\n\nТребования и документы: https://
+ uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Pisa: Магистратура
+  на английском 2027/28 (многие программы)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Pisa: Магистратура на англий
+ ском 2027/28 (многие программы)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e77e23bd26430a63852@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Pisa: Результаты (Computer Science)
+DESCRIPTION:Результаты (Computer Science) (01.03.2027)\nЗаяв
+ ка: https://applymscenglish.unipi.it/\n\nТребования и док
+ ументы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipi/q
+ abul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Pisa: Результаты (Co
+ mputer Science)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Pisa: Результаты (Computer Science)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:444901fed82288d9fe89@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Pisa: Магистратура Economics (иностранный д
+ иплом)
+DESCRIPTION:Магистратура Economics (иностранный ди
+ плом) (30.04.2027)\nЗаявка: https://applymscenglish.unipi.it/\n\
+ nТребования и документы: https://uniroad-uz.github.io/
+ uprep-site/?lang=ru#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Pisa: Магистратура
+  Economics (иностранный диплом)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Pisa: Магистратура Economics (ино
+ странный диплом)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Windesheim
+X-WR-CALDESC:Windesheim: сроки подачи заявок. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c8ac3535929240f28bc5@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Windesheim: Студенты не из Европы\, многие 
+ программы
+DESCRIPTION:Студенты не из Европы\, многие прог
+ раммы (01.05.2027)\n\nТребования и документы: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universitetlar/
+ windesheim
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universit
+ etlar/windesheim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Windesheim: Студенты 
+ не из Европы\, многие программы
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Windesheim: Студенты не из Европ
+ ы\, многие программы
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

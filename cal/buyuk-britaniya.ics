@@ -25,13 +25,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: UCAS: 2027-yil kuzgi qabul: asosiy ariza muddati
   (18:00\, Britaniya vaqti)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: UCAS: 2027-yil kuzgi qabul: asosiy ariza muddati (18:00
  \, Britaniya vaqti)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -49,13 +49,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: UCAS Extra ochiladi: taklif olmaganlar uchun qo'
  shimcha tanlov
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: UCAS Extra ochiladi: taklif olmaganlar uchun qo'shimcha
   tanlov
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -74,13 +74,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: UCAS: Clearing'dan oldin ariza berishning oxirgi
   kuni (18:00\, Britaniya vaqti)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: UCAS: Clearing'dan oldin ariza berishning oxirgi kuni (
  18:00\, Britaniya vaqti)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -99,13 +99,13 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: UCAS: 2027-yil qabuli uchun eng oxirgi ariza kun
  i (18:00\, Britaniya vaqti)
-TRIGGER:-P7D
+TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: UCAS: 2027-yil qabuli uchun eng oxirgi ariza kuni (18:0
  0\, Britaniya vaqti)
-TRIGGER:-P1D
+TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

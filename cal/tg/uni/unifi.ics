@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Firenze
+X-WR-CALDESC:Firenze: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:109b80dc8134934148aa@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Firenze: 2027/28: ҷараёни 1
+DESCRIPTION:2027/28: ҷараёни 1 (10.12.2026 – 05.02.2027)\nАриз
+ а: https://apply.unifi.it/\n\nТалабот ва ҳуҷҷатҳо: https
+ ://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unifi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unifi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Firenze: 2027/28: ҷараёни 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Firenze: 2027/28: ҷараёни 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4fccb8a96761eb391e54@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Firenze: 2027/28: ҷараёни 2
+DESCRIPTION:2027/28: ҷараёни 2 (15.02 – 09.04.2027)\nАриза: h
+ ttps://apply.unifi.it/\n\nТалабот ва ҳуҷҷатҳо: https://un
+ iroad-uz.github.io/uprep-site/?lang=tg#uni-unifi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unifi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Firenze: 2027/28: ҷараёни 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Firenze: 2027/28: ҷараёни 2
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

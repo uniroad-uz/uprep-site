@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Wageningen
+X-WR-CALDESC:Wageningen: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:31df1f8cc7d126ba5f2f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Wageningen: Studielink-те тіркелу (бетте жыл жа
+ зылмаған)
+DESCRIPTION:Studielink-те тіркелу (бетте жыл жазылм
+ аған) (15.04.2027)\n\nТалаптар мен құжаттар: https:
+ //uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universitetlar/wag
+ eningen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/wageningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Wageningen: Studielink-те тіркел
+ у (бетте жыл жазылмаған)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Wageningen: Studielink-те тіркелу (бет
+ те жыл жазылмаған)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
