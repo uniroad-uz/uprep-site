@@ -1342,9 +1342,24 @@
 "Mualliflar va litsenziyalar": "Authors and licences",
 "Hamma qadamlar bajarildi": "All steps are done",
 "Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.": "Every country has its own 8 steps. Choose a country first.",
-"Stipendiyalar davlatga qarab farq qiladi. Avval davlatni tanlang.": "Scholarships differ by country. Choose a country first."
+"Stipendiyalar davlatga qarab farq qiladi. Avval davlatni tanlang.": "Scholarships differ by country. Choose a country first.",
+"Shunda qadamlar, hujjatlar va muddatlar shu davlatga moslashadi.": "Then the steps, documents and deadlines will match that country.",
+"Qadamni ochish": "Open the step",
+"Hamma hujjatlar tayyor": "All documents are ready",
+"Hujjatlar ro'yxati": "Document list",
+"Tayyor hujjatlar": "Documents ready",
+"Ariza holati": "Application status",
+"Boshqa universitetlaringizga e'tibor bering. Keyingi bosqich ochilsa, qayta topshirish mumkin.": "Focus on your other universities. If another round opens, you can apply again."
 },
 "p": [
+[
+"^(\\d\\d\\.\\d\\d\\.\\d{4}) dan beri$",
+"since $1"
+],
+[
+"^Keyingi hujjat: (.+)$",
+"Next document: $1"
+],
 [
 "^kamida (.+) \\(fuori sede, davlat minimumi\\)$",
 "at least $1 (fuori sede, the national minimum)"

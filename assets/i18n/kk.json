@@ -1349,9 +1349,24 @@
 "Mualliflar va litsenziyalar": "Авторлар мен лицензиялар",
 "Hamma qadamlar bajarildi": "Барлық қадам орындалды",
 "Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.": "Әр елдің өз 8 қадамы бар. Алдымен елді таңдаңыз.",
-"Stipendiyalar davlatga qarab farq qiladi. Avval davlatni tanlang.": "Шәкіртақылар елге қарай әртүрлі. Алдымен елді таңдаңыз."
+"Stipendiyalar davlatga qarab farq qiladi. Avval davlatni tanlang.": "Шәкіртақылар елге қарай әртүрлі. Алдымен елді таңдаңыз.",
+"Shunda qadamlar, hujjatlar va muddatlar shu davlatga moslashadi.": "Сонда қадамдар, құжаттар мен мерзімдер осы елге бейімделеді.",
+"Qadamni ochish": "Қадамды ашу",
+"Hamma hujjatlar tayyor": "Барлық құжат дайын",
+"Hujjatlar ro'yxati": "Құжаттар тізімі",
+"Tayyor hujjatlar": "Дайын құжаттар",
+"Ariza holati": "Өтінім күйі",
+"Boshqa universitetlaringizga e'tibor bering. Keyingi bosqich ochilsa, qayta topshirish mumkin.": "Басқа университеттеріңізге көңіл бөліңіз. Келесі кезең ашылса, қайта өтінім беруге болады."
 },
 "p": [
+[
+"^(\\d\\d\\.\\d\\d\\.\\d{4}) dan beri$",
+"$1 бастап"
+],
+[
+"^Keyingi hujjat: (.+)$",
+"Келесі құжат: $1"
+],
 [
 "^kamida (.+) \\(fuori sede, davlat minimumi\\)$",
 "кемінде $1 (fuori sede, мемлекеттік минимум)"

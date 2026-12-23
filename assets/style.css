@@ -794,18 +794,6 @@ a.news-card:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--line-2),
 .caladd svg{width:14px;height:14px;color:var(--accent)}
 .caladd a:hover,.caladd button:hover{background:var(--surface-3)}
 /* ---------- Tracker ---------- */
-.trk{margin:12px 0 4px;padding:14px;border-radius:var(--r-md);background:var(--surface-2)}
-.trk-steps{display:flex;gap:4px;margin:0 0 12px;padding:0;list-style:none}
-.trk-steps li{flex:1}
-.trk-steps button{display:block;width:100%;height:10px;border:0;border-radius:6px;background:var(--line-2);cursor:pointer;padding:0}
-.trk-steps li.done button{background:var(--green)}
-.trk-steps li.cur button{background:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
-.trk-steps.rej li.cur button,.trk-steps.rej li.done button{background:var(--red)}
-.trk-info b{display:block;font-size:15px}
-.trk-info p{margin:6px 0 0;font-size:14px;color:var(--muted)}
-.trk-next{display:inline-flex;align-items:center;gap:6px;margin-top:6px;color:var(--accent);font-size:14px;font-weight:600;text-decoration:none}
-.trk-next svg{width:16px;height:16px;flex:none}
-.trk-act{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
 /* ---------- Journey ---------- */
 
 .onb-opts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
@@ -1020,7 +1008,7 @@ a.st-acc,a.hubtile,a.row,button.row{transition:transform .2s var(--ease), box-sh
 
 a:hover > .chev,button:hover > .chev{transform:translateX(4px);color:var(--accent)}
   .row.g:hover .chev{color:#fff}
-  .sec-head a:hover,.src:hover,.trk-next:hover,.nd-chip:hover{text-decoration:underline;text-underline-offset:3px}
+  .sec-head a:hover,.src:hover,.nd-chip:hover{text-decoration:underline;text-underline-offset:3px}
 }
 /* tap feedback on phones */
 a.lrow:active,a.hubtile:active,a.row:active,button.row:active,a.st-acc:active,.btn:active,.go:active,.chipf:active,.qz-opt:active,.qlinks a:active{transform:scale(.97);transition-duration:.08s}
@@ -1725,17 +1713,34 @@ main > .crumbs:first-child{margin-top:18px}
 .cq-r li small{display:block;font-size:14.5px;color:var(--muted)}
 
 /* my plan */
-.mylist{display:grid;gap:14px}
-.mine-u{padding:16px;border-radius:var(--r-md);background:var(--surface);border:1px solid var(--line)}
-.mu-h{display:flex;align-items:flex-start;gap:12px;margin-bottom:12px}
-.mu-h .flg{margin-top:5px}
-.mu-h .txt{flex:1;min-width:0}
-.mu-h h3{margin:0;font:900 18px/1.3 var(--display)}
-.mu-h h3 a{text-decoration:none}
-.mu-h h3 a:hover{text-decoration:underline;text-underline-offset:3px}
-.mu-h small{font-size:15px;color:var(--muted)}
-.mu-h .heart{position:static;margin:-8px -8px 0 0}
-@media (min-width:920px){ .mylist{grid-template-columns:repeat(2,minmax(0,1fr))} }
+.mylist{margin:0;padding:0;list-style:none;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--line);overflow:hidden}
+.mine-u{display:grid;grid-template-columns:84px minmax(0,1fr) 44px;align-items:start;gap:12px 14px;padding:16px}
+.mine-u + .mine-u{border-top:1px solid var(--line)}
+.mu-i{position:relative;aspect-ratio:4/3;border-radius:var(--r-sm);background:#14283F;overflow:hidden}
+.mu-i img{display:block;width:100%;height:100%;object-fit:cover}
+.mu-i .nopic{font-size:20px}
+.mu-i .flg{position:absolute;left:6px;bottom:6px;width:24px;height:16px;border-radius:2px;box-shadow:0 0 0 2px #fff}
+.mine-u .txt{min-width:0}
+.mine-u h3{margin:0;font:800 18px/1.3 var(--display);overflow-wrap:anywhere}
+.mine-u h3 a{color:var(--ink);text-decoration:none}
+.mine-u h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.mine-u .txt > small{display:block;font-size:15px;color:var(--muted)}
+.mu-d{display:flex;flex-wrap:wrap;gap:0 10px;margin:6px 0 0;font-size:15px;color:var(--muted)}
+.mu-d b{color:var(--ink)}
+.mu-d .left{font-weight:700}
+.mu-d .left.soon{color:var(--red)}
+.mu-n{display:block;grid-column:1/-1;margin:0;min-width:0;font-size:15px;line-height:1.45;color:var(--ink-2)}
+a.mu-n{padding:4px 0;font-weight:700;color:var(--accent);text-decoration:none}
+a.mu-n:hover{text-decoration:underline;text-underline-offset:3px}
+.mu-s{grid-column:1/-1;min-width:0}
+.mu-s .cityselect{width:100%;height:46px;padding-left:14px}
+.mu-s.rej .cityselect{color:var(--red)}
+.mu-s small{display:block;margin-top:4px;font-size:14px;color:var(--muted)}
+.mine-u .heart{position:static;grid-column:3;grid-row:1;margin:-8px 0 0}
+.mine-u .txt,.mu-n{overflow-wrap:anywhere}
+@media (max-width:420px){ .mine-u{grid-template-columns:64px minmax(0,1fr) 40px;gap:10px 12px} .mu-i .flg{left:4px;bottom:4px;width:20px;height:13px} }
+@media (max-width:359px){ .mine-u{grid-template-columns:minmax(0,1fr) 40px} .mu-i{display:none} .mine-u .heart{grid-column:2} }
+@media (min-width:960px){ .mine-u{grid-template-columns:128px minmax(0,1fr) minmax(200px,250px) 44px;gap:20px;padding:18px 20px} .mine-u{row-gap:2px} .mu-i{grid-row:1/3} .mu-n{grid-column:2;grid-row:2} .mu-s{grid-column:3;grid-row:1/3} .mine-u .heart{grid-column:4;margin:1px 0 0} }
 .empty{padding:22px;border-radius:var(--r-md);background:none;box-shadow:inset 0 0 0 1px var(--line-2);text-align:left;color:var(--ink-2);font-size:16px}
 .empty p{margin:0 0 14px}
 
@@ -1844,7 +1849,7 @@ main > .row{margin-top:28px}
 /* older inner pages, brought to the same quiet look */
 .lvc,.pf-card{border-left:0}
 .res-card.visa{background:var(--navy);box-shadow:none}
-.res-card.visa a,.res-card.visa .trk-next{color:var(--gold-2)}
+.res-card.visa a{color:var(--gold-2)}
 .fld textarea,.xat-out{width:100%;padding:12px 14px;border:0;border-radius:var(--r-sm);background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-2);font:400 16px/1.5 var(--body);resize:vertical}
 .fld textarea:focus,.xat-out:focus{box-shadow:inset 0 0 0 2px var(--gold)}
 
@@ -1946,3 +1951,10 @@ main > .row{margin-top:28px}
 .how.one + .faq{margin-top:14px}
 @media (max-width:999px){ .how.one{grid-template-columns:minmax(0,1fr)} }
 @media (min-width:1000px){ .how.one li + li{border-top:0;border-left:1px solid var(--line)} }
+/* my plan: two cards on top */
+.pcard .sb-h h2{font-size:clamp(19px,2vw,22px)}
+.pcard .pc-n{margin:14px 0 16px;font-size:16px;line-height:1.45;color:var(--ink-2);overflow-wrap:anywhere}
+.pcard .ic-btns{margin-top:auto}
+.sec > .btn.below{margin-top:14px}
+@media (min-width:860px){ .gcards.solo{grid-template-columns:minmax(0,1fr)} .gcard.pcard{padding-bottom:24px} }
+@media (max-width:480px){ .pcard .ic-btns .btn{flex:1 1 100%} }

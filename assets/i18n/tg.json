@@ -1349,9 +1349,24 @@
 "Mualliflar va litsenziyalar": "Муаллифон ва иҷозатномаҳо",
 "Hamma qadamlar bajarildi": "Ҳамаи қадамҳо иҷро шуданд",
 "Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.": "Ҳар кишвар 8 қадами худро дорад. Аввал кишварро интихоб кунед.",
-"Stipendiyalar davlatga qarab farq qiladi. Avval davlatni tanlang.": "Стипендияҳо дар ҳар кишвар фарқ мекунанд. Аввал кишварро интихоб кунед."
+"Stipendiyalar davlatga qarab farq qiladi. Avval davlatni tanlang.": "Стипендияҳо дар ҳар кишвар фарқ мекунанд. Аввал кишварро интихоб кунед.",
+"Shunda qadamlar, hujjatlar va muddatlar shu davlatga moslashadi.": "Он гоҳ қадамҳо, ҳуҷҷатҳо ва мӯҳлатҳо ба ҳамин кишвар мутобиқ мешаванд.",
+"Qadamni ochish": "Кушодани қадам",
+"Hamma hujjatlar tayyor": "Ҳамаи ҳуҷҷатҳо омодаанд",
+"Hujjatlar ro'yxati": "Рӯйхати ҳуҷҷатҳо",
+"Tayyor hujjatlar": "Ҳуҷҷатҳои тайёр",
+"Ariza holati": "Ҳолати ариза",
+"Boshqa universitetlaringizga e'tibor bering. Keyingi bosqich ochilsa, qayta topshirish mumkin.": "Ба донишгоҳҳои дигари худ таваҷҷуҳ кунед. Агар марҳилаи навбатӣ кушода шавад, дубора ариза додан мумкин аст."
 },
 "p": [
+[
+"^(\\d\\d\\.\\d\\d\\.\\d{4}) dan beri$",
+"аз $1"
+],
+[
+"^Keyingi hujjat: (.+)$",
+"Ҳуҷҷати навбатӣ: $1"
+],
 [
 "^kamida (.+) \\(fuori sede, davlat minimumi\\)$",
 "ҳадди ақал $1 (fuori sede, ҳадди ақали давлатӣ)"

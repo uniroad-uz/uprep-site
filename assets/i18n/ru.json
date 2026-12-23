@@ -1345,9 +1345,24 @@
 "Mualliflar va litsenziyalar": "Авторы и лицензии",
 "Hamma qadamlar bajarildi": "Все шаги выполнены",
 "Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.": "У каждой страны свои 8 шагов. Сначала выберите страну.",
-"Stipendiyalar davlatga qarab farq qiladi. Avval davlatni tanlang.": "Стипендии в каждой стране свои. Сначала выберите страну."
+"Stipendiyalar davlatga qarab farq qiladi. Avval davlatni tanlang.": "Стипендии в каждой стране свои. Сначала выберите страну.",
+"Shunda qadamlar, hujjatlar va muddatlar shu davlatga moslashadi.": "Тогда шаги, документы и сроки подстроятся под эту страну.",
+"Qadamni ochish": "Открыть шаг",
+"Hamma hujjatlar tayyor": "Все документы готовы",
+"Hujjatlar ro'yxati": "Список документов",
+"Tayyor hujjatlar": "Готовые документы",
+"Ariza holati": "Статус заявки",
+"Boshqa universitetlaringizga e'tibor bering. Keyingi bosqich ochilsa, qayta topshirish mumkin.": "Сосредоточьтесь на других своих университетах. Если откроется следующий этап, можно подать снова."
 },
 "p": [
+[
+"^(\\d\\d\\.\\d\\d\\.\\d{4}) dan beri$",
+"с $1"
+],
+[
+"^Keyingi hujjat: (.+)$",
+"Следующий документ: $1"
+],
 [
 "^kamida (.+) \\(fuori sede, davlat minimumi\\)$",
 "не менее $1 (fuori sede, государственный минимум)"
