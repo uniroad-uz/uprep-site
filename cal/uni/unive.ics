@@ -9,8 +9,30 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:4d034cf6c7e8cde56a1e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ca' Foscari: Magistratura 2027/28: 1-raund
+DESCRIPTION:Magistratura 2027/28: 1-raund (17.12.2026 – 14.01.2027)\nAriz
+ a: https://apply.unive.it/\n\nTalablar va hujjatlar: https://uniroad-uz.gi
+ thub.io/uprep-site/#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Ca' Foscari: Magistratura 2027/28: 1-raund
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Ca' Foscari: Magistratura 2027/28: 1-raund
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:8c696ae4b19b524ae108@uniroad
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Ca' Foscari: Foundation Year 2027/28: fevral oqimi
@@ -32,8 +54,31 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:f6a961282c35af963869@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ca' Foscari: Bakalavr va magistratura 2027/28: 2-raund
+DESCRIPTION:Bakalavr va magistratura 2027/28: 2-raund (04.02 – 04.03.2027
+ )\nAriza: https://apply.unive.it/\n\nTalablar va hujjatlar: https://uniroa
+ d-uz.github.io/uprep-site/#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Ca' Foscari: Bakalavr va magistratura 2027/28: 2
+ -raund
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Ca' Foscari: Bakalavr va magistratura 2027/28: 2-raund
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:52ab563dec878ed2f6e8@uniroad
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Ca' Foscari: Foundation Year 2027/28: mart oqimi
@@ -54,27 +99,52 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3f71c4446fe20cbc9369@uniroad
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20270731
-DTEND;VALUE=DATE:20270801
-SUMMARY:Ca' Foscari: Foundation Year 2027/28: Universitaly orqali viza so'r
- ovi
-DESCRIPTION:Foundation Year 2027/28: Universitaly orqali viza so'rovi (31.0
- 7.2027)\nAriza: https://apply.unive.it/\n\nTalablar va hujjatlar: https://
- uniroad-uz.github.io/uprep-site/#uni-unive/qabul
+UID:47a8207fd97eb78ee086@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ca' Foscari: Bakalavr (ayrim dasturlar) va magistratura 2027/28: 3-
+ raund
+DESCRIPTION:Bakalavr (ayrim dasturlar) va magistratura 2027/28: 3-raund (25
+ .03 – 15.04.2027)\nAriza: https://apply.unive.it/\n\nTalablar va hujjatl
+ ar: https://uniroad-uz.github.io/uprep-site/#uni-unive/qabul
 URL:https://uniroad-uz.github.io/uprep-site/#uni-unive/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Ca' Foscari: Foundation Year 2027/28: Universita
- ly orqali viza so'rovi
+DESCRIPTION:1 hafta qoldi: Ca' Foscari: Bakalavr (ayrim dasturlar) va magis
+ tratura 2027/28: 3-raund
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Ca' Foscari: Foundation Year 2027/28: Universitaly orqa
- li viza so'rovi
+DESCRIPTION:Ertaga: Ca' Foscari: Bakalavr (ayrim dasturlar) va magistratura
+  2027/28: 3-raund
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0fa43bc9f55b61019a8f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Ca' Foscari: Magistratura 2027/28: 4-raund (ayrim dasturlardan tash
+ qari)
+DESCRIPTION:Magistratura 2027/28: 4-raund (ayrim dasturlardan tashqari) (29
+ .04 – 20.05.2027)\nAriza: https://apply.unive.it/\n\nTalablar va hujjatl
+ ar: https://uniroad-uz.github.io/uprep-site/#uni-unive/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unive/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Ca' Foscari: Magistratura 2027/28: 4-raund (ayri
+ m dasturlardan tashqari)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Ca' Foscari: Magistratura 2027/28: 4-raund (ayrim dastu
+ rlardan tashqari)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT

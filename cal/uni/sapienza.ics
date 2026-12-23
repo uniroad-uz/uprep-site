@@ -8,4 +8,52 @@ X-WR-CALDESC:Sapienza: ariza muddatlari. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c388663d5d888002b5f9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Sapienza: MoveIn oldindan saralash 2027/28 (viza kerak bo'lganlar)
+DESCRIPTION:MoveIn oldindan saralash 2027/28 (viza kerak bo'lganlar) (15.12
+ .2026 – 30.04.2027)\nAriza: https://sapienza.gomovein.com/\n\nTalablar v
+ a hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-sapienza/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-sapienza/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Sapienza: MoveIn oldindan saralash 2027/28 (viza
+  kerak bo'lganlar)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Sapienza: MoveIn oldindan saralash 2027/28 (viza kerak 
+ bo'lganlar)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22eeeef7cda7c6b1918f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Sapienza: Universitaly pre-enrollment (saralashdan o'tganlar)
+DESCRIPTION:Universitaly pre-enrollment (saralashdan o'tganlar) (15.06.2027
+ )\nAriza: https://sapienza.gomovein.com/\n\nTalablar va hujjatlar: https:/
+ /uniroad-uz.github.io/uprep-site/#uni-sapienza/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-sapienza/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Sapienza: Universitaly pre-enrollment (saralashd
+ an o'tganlar)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Sapienza: Universitaly pre-enrollment (saralashdan o'tg
+ anlar)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR

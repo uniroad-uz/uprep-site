@@ -8,4 +8,28 @@ X-WR-CALDESC:Palermo: ariza muddatlari. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:b05cb0d00d2bf28411fc@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Palermo: Magistratura 2027/28: 1-chaqiriq (non-EU)
+DESCRIPTION:Magistratura 2027/28: 1-chaqiriq (non-EU) (15.01 – 15.03.2027
+ )\nAriza: https://www.unipa.it/mobilita/en/new-students/new-students---enr
+ olment/enrolment-procedures-for-extra-eu-foreign-students/\n\nTalablar va 
+ hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-unipa/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unipa/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Palermo: Magistratura 2027/28: 1-chaqiriq (non-E
+ U)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Palermo: Magistratura 2027/28: 1-chaqiriq (non-EU)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR

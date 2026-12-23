@@ -389,7 +389,8 @@
     var h = (location.hash || "").replace(/^#/, "").split("?")[0], m;
     try{ h = decodeURIComponent(h); }catch(e){}
     if(ALIAS.hasOwnProperty(h)) h = ALIAS[h];
-    if((m = h.match(/^italiya\/(.+)$/))) h = {yol:"qollanma", universitetlar:"universitetlar", stipendiya:"stipendiya"}[m[1]] || h;
+    if((m = h.match(/^italiya\/universitetlar\/([\w-]+(?:\/[a-z]+)?)$/))) h = "uni-" + m[1];
+    else if((m = h.match(/^italiya\/(.+)$/))) h = {yol:"qollanma", universitetlar:"universitetlar", stipendiya:"stipendiya"}[m[1]] || h;
     if(h === "") return {view:"home"};
     if(h === "oldindan-korish"){ try{ LS.setItem("uniroad-preview", "1"); }catch(e){} PREVIEW = !LIVE; location.replace("#kurs"); return {view:"course"}; }
     if(h === "italiya") return {view:"italy"};
@@ -2648,7 +2649,7 @@
     a.appendChild(ic("next", "chev")); return a;
   }
   function uniNext(u){
-    var list = arr(u.deadlines).map(function(d){ return {d:d.open ? null : deadline(d.date), x:d}; }).filter(function(o){ return o.d && daysLeft(o.d) >= 0; }).sort(function(a, b){ return a.d - b.d; });
+    var list = arr(u.deadlines).map(function(d){ return {d:d.open || d.info ? null : deadline(d.date), x:d}; }).filter(function(o){ return o.d && daysLeft(o.d) >= 0; }).sort(function(a, b){ return a.d - b.d; });
     return list[0] || null;
   }
   function mono(u){ return str(u.short || u.name).replace(/[^A-Za-z]/g, "").slice(0, 2).toUpperCase(); }
@@ -2791,7 +2792,7 @@
     function row(k, v, note, extra){ if(!str(v) && !extra) return; var d = el("div"); d.appendChild(el("dt", null, k)); var dd = el("dd"); if(str(v)) dd.appendChild(el("b", null, v)); if(note) dd.appendChild(el("small", null, note)); if(extra) dd.appendChild(extra); d.appendChild(dd); dl.appendChild(d); }
     row("Kontrakt", uFee(u) || (IT ? "Oila daromadiga qarab" : ""), IT ? u.tuition || "Aniq summani rasmiy saytda hisoblang. Stipendiya g'olibi to'lamaydi." : u.fee);
     var nx = uniNext(u); row("Ariza muddati", uDue(u), nx ? nx.x.label + " · " + leftLabel(daysLeft(nx.d)) : "", null);
-    var rq = str(u.req) || (IT ? str(u.english) : ""); row("Kirish talabi", rq, rq ? "" : "Bu universitet talabini hali tekshirib kiritmadik. Rasmiy ariza sahifasiga qarang.", null);
+    var rq = str(u.req) || (IT ? str(u.english) : ""); row("Kirish talabi", rq, rq ? str(u.reqNote) : "Bu universitet talabini hali tekshirib kiritmadik. Rasmiy ariza sahifasiga qarang.", null);
     if(!rq) dl.lastChild && dl.lastChild.classList.add("todo");
     if(IT) row("Ariza to'lovi", u.fee ? "" : "Rasmiy saytda", u.fee);
     if(!IT) row("Qayerga topshiriladi", "", u.apply);

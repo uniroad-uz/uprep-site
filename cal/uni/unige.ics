@@ -8,4 +8,29 @@ X-WR-CALDESC:Genova: ariza muddatlari. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:3b4de3e8626964f7a498@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Genova: UniGeApply 2027/28 (tugash sanasi hali taxminiy)
+DESCRIPTION:UniGeApply 2027/28 (tugash sanasi hali taxminiy) (14.12.2026 
+ – mart oxiri 2027)\nAriza: https://unige.it/en/international-enrolment\n
+ \nTalablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-unig
+ e/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Genova: UniGeApply 2027/28 (tugash sanasi hali t
+ axminiy)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Genova: UniGeApply 2027/28 (tugash sanasi hali taxminiy
+ )
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR

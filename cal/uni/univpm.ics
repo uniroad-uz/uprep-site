@@ -8,4 +8,94 @@ X-WR-CALDESC:Politecnica delle Marche: ariza muddatlari. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:554fb5f23d329c6ad419@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Politecnica delle Marche: 2027/28: 1-oqim
+DESCRIPTION:2027/28: 1-oqim (03.12 – 22.12.2026)\nAriza: https://www.orie
+ nta.univpm.it/en/\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/u
+ prep-site/#uni-univpm/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-univpm/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Politecnica delle Marche: 2027/28: 1-oqim
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Politecnica delle Marche: 2027/28: 1-oqim
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42341455146cd0535255@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Politecnica delle Marche: 2027/28: 2-oqim
+DESCRIPTION:2027/28: 2-oqim (12.02 – 12.03.2027)\nAriza: https://www.orie
+ nta.univpm.it/en/\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/u
+ prep-site/#uni-univpm/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-univpm/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Politecnica delle Marche: 2027/28: 2-oqim
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Politecnica delle Marche: 2027/28: 2-oqim
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:373fd58b0caa5fa1427b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Politecnica delle Marche: 2027/28: 3-oqim
+DESCRIPTION:2027/28: 3-oqim (12.04 – 17.05.2027)\nAriza: https://www.orie
+ nta.univpm.it/en/\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/u
+ prep-site/#uni-univpm/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-univpm/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Politecnica delle Marche: 2027/28: 3-oqim
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Politecnica delle Marche: 2027/28: 3-oqim
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:172f3b8924d23cc13e66@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Politecnica delle Marche: Universitaly pre-enrollment (viza)
+DESCRIPTION:Universitaly pre-enrollment (viza) (15.09.2027)\nAriza: https:/
+ /www.orienta.univpm.it/en/\n\nTalablar va hujjatlar: https://uniroad-uz.gi
+ thub.io/uprep-site/#uni-univpm/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-univpm/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Politecnica delle Marche: Universitaly pre-enrol
+ lment (viza)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Politecnica delle Marche: Universitaly pre-enrollment (
+ viza)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
