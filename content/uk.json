@@ -331,7 +331,7 @@
      "title": "Asosiy xarajatlar",
      "style": "bullets",
      "items": [
-      "Kontrakt (2027/28, Russell Group universitetlari bo'yicha tekshirilgan): yiliga taxminan £24 600 dan (Queen's University Belfast); eng qimmatlari Oxford (£66 580 gacha) va tibbiyot (Cambridge'da £70 554).",
+      "Kontrakt (2027/28, tekshirilgan universitetlar bo'yicha): Russell Group'da yiliga taxminan £24 600 dan (Queen's University Belfast); boshqa universitetlarda arzonroq kurslar bor, masalan Keele'da £17 800 dan, Brunel'da £17 920 dan. Eng qimmatlari Oxford (£66 580 gacha) va tibbiyot (Cambridge'da £70 554).",
       "Yashash uchun Home Office talab qiladigan summa: Londonda oyiga £1 570, London tashqarisida oyiga £1 203.",
       "Student visa: £558. Tibbiy yig'im: yiliga £776, viza bilan birga oldindan to'lanadi.",
       "UCAS ariza to'lovi: £34.50.",
@@ -772,7 +772,12 @@
    "city": "Aberystwyth",
    "land": "Uels",
    "category": "Universitet",
-   "web": "https://www.aber.ac.uk"
+   "web": "https://www.aber.ac.uk",
+   "fee": "Sentyabr 2027: gumanitar va ijtimoiy fanlar £20 400, tabiiy fanlar £23 255. Narx kirish yilida belgilanadi va keyingi yillarda oshmaydi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.aber.ac.uk/en/study-with-us/fees/undergrad/tuition-fees/",
+   "checked": "22.12.2026"
   },
   {
    "id": "anglia-ruskin-university",
@@ -812,7 +817,12 @@
    "city": "Birmingham",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.aston.ac.uk"
+   "web": "https://www.aston.ac.uk",
+   "fee": "2027 kirish, kurs sahifalari bo'yicha: masalan, Law LLB £22 575, International Business and Management BSc £23 500 (1-yil).",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.aston.ac.uk/study/courses/law-llb/september-2027",
+   "checked": "22.12.2026"
   },
   {
    "id": "bangor-university",
@@ -820,7 +830,12 @@
    "city": "Bangor",
    "land": "Uels",
    "category": "Universitet",
-   "web": "https://www.bangor.ac.uk"
+   "web": "https://www.bangor.ac.uk",
+   "fee": "Sentyabr 2027 uchun xalqaro narx hali e'lon qilinmagan (22.12.2026). Sentyabr 2026 narxi: yiliga £18 000–£21 000 (masalan, huquq £18 000, biznes £19 000, kompyuter fanlari £20 000).",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.bangor.ac.uk/international/fees",
+   "checked": "22.12.2026"
   },
   {
    "id": "bath-spa-university",
@@ -885,7 +900,12 @@
    "city": "Uxbridge",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.brunel.ac.uk"
+   "web": "https://www.brunel.ac.uk",
+   "fee": "2027/28, kurs sahifalari bo'yicha: masalan, Law LLB £17 920, International Business £19 895, Biomedical Science va muhandislik £22 445. Har yili ko'pi bilan 5% yoki RPI (qaysi biri yuqori bo'lsa) oshadi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.brunel.ac.uk/study/courses/law-llb",
+   "checked": "22.12.2026"
   },
   {
    "id": "canterbury-christ-church-university",
@@ -909,7 +929,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.citystgeorges.ac.uk"
+   "web": "https://www.citystgeorges.ac.uk",
+   "fee": "2027/28, kurs sahifalari bo'yicha: masalan, Physiotherapy £21 330, Computer Science £23 360, Biomedical Science £23 440; tibbiyot (MBBS) £47 380.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.citystgeorges.ac.uk/prospective-students/courses/undergraduate/medicine/2027",
+   "checked": "22.12.2026"
   },
   {
    "id": "coventry-university",
@@ -917,7 +942,12 @@
    "city": "Coventry",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.coventry.ac.uk"
+   "web": "https://www.coventry.ac.uk",
+   "fee": "2027-28: masalan, Mathematics BSc yiliga £19 680; ba'zi kurslarda 2027-28 narxi hali e'lon qilinmagan (2026-27 da £17 600).",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.coventry.ac.uk/course-structure/ug/eec/mathematics-bsc-hons/?term=2027-28",
+   "checked": "22.12.2026"
   },
   {
    "id": "cranfield-university",
@@ -975,7 +1005,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.gold.ac.uk"
+   "web": "https://www.gold.ac.uk",
+   "fee": "2027/28, kurs sahifalari bo'yicha: ko'p gumanitar va ijtimoiy kurslar £22 900 (masalan, English BA); Media & Communications va Computer Science £23 900; Fine Art £31 700.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.gold.ac.uk/ug/ba-english/",
+   "checked": "22.12.2026"
   },
   {
    "id": "harper-adams-university",
@@ -1007,7 +1042,12 @@
    "city": "Edinburgh",
    "land": "Shotlandiya",
    "category": "Universitet",
-   "web": "https://www.hw.ac.uk"
+   "web": "https://www.hw.ac.uk",
+   "fee": "Sentyabr 2027, kurs sahifalari bo'yicha: masalan, Mathematics with Statistics £20 880, International Business Management £22 040, Biological Sciences £26 840.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.hw.ac.uk/study/undergraduate/biological-sciences",
+   "checked": "22.12.2026"
   },
   {
    "id": "keele-university",
@@ -1015,7 +1055,12 @@
    "city": "Newcastle-under-Lyme",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.keele.ac.uk"
+   "web": "https://www.keele.ac.uk",
+   "fee": "2027-28: kursga qarab yiliga £17 800–£31 000 (7 ta narx guruhi); tibbiyot va veterinariya alohida narxda. 2028/29 da oshsa, ko'pi bilan 5%.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.keele.ac.uk/study/undergraduate/tuitionfeesandfunding/undergraduatetuitionfees/undergraduatetuitionfeesinternationalstudents/",
+   "checked": "22.12.2026"
   },
   {
    "id": "kingston-university",
@@ -1031,7 +1076,12 @@
    "city": "Lancaster",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.lancaster.ac.uk"
+   "web": "https://www.lancaster.ac.uk",
+   "fee": "2027 kirish, kurs sahifalari bo'yicha: masalan, Law LLB £26 300, Economics BA £27 100, Engineering MEng £31 700. Narx har yili qayta ko'rib chiqiladi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-study-abroad-llb-hons-m101/2027/",
+   "checked": "22.12.2026"
   },
   {
    "id": "leeds-arts-university",
@@ -1112,7 +1162,12 @@
    "city": "Loughborough",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.lboro.ac.uk"
+   "web": "https://www.lboro.ac.uk",
+   "fee": "2027 kirish: kursga qarab yiliga £25 500–£35 000 (6 ta narx guruhi). Xalqaro foundation yili £22 000.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/fees/",
+   "checked": "22.12.2026"
   },
   {
    "id": "manchester-metropolitan-university",
@@ -1152,7 +1207,12 @@
    "city": "Newcastle upon Tyne",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.northumbria.ac.uk"
+   "web": "https://www.northumbria.ac.uk",
+   "fee": "2027/28: ko'p yo'nalishlar (gumanitar, ijtimoiy fanlar, huquq, arxitektura, matematika, psixologiya) £19 850; biznes, kompyuter fanlari, muhandislik, amaliy fanlar va sport £21 500. Joyni tasdiqlash uchun £5 500 depozit.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.northumbria.ac.uk/study-at-northumbria/fees-funding/international-fees-funding/international-ug-fees/",
+   "checked": "22.12.2026"
   },
   {
    "id": "norwich-university-of-the-arts",
@@ -1248,7 +1308,12 @@
    "city": "Egham",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.royalholloway.ac.uk"
+   "web": "https://www.royalholloway.ac.uk",
+   "fee": "2027/28, kurs sahifalari bo'yicha: masalan, Politics BA £23 000, Business and Management BSc £24 600, Psychology BSc £27 900. Keyingi yillarda RPI bo'yicha, ko'pi bilan 7.5% oshadi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.royalholloway.ac.uk/studying-here/undergraduate/business-school/business-and-management/",
+   "checked": "22.12.2026"
   },
   {
    "id": "sheffield-hallam-university",
@@ -1264,7 +1329,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.soas.ac.uk"
+   "web": "https://www.soas.ac.uk",
+   "fee": "2027/28: BA, BSc va LLB kurslari yiliga £24 730. Keyingi yillarda 5% gacha oshishi mumkin.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.soas.ac.uk/study/find-course/ba-economics",
+   "checked": "22.12.2026"
   },
   {
    "id": "solent-university",
@@ -1288,7 +1358,12 @@
    "city": "Swansea",
    "land": "Uels",
    "category": "Universitet",
-   "web": "https://www.swansea.ac.uk"
+   "web": "https://www.swansea.ac.uk",
+   "fee": "Sentyabr 2027, kurs sahifasi bo'yicha: masalan, International Relations BA £20 950. Keyingi yillarda har yili 3% oshadi. Joyni tasdiqlash uchun kamida £4 000 depozit.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.swansea.ac.uk/undergraduate/courses/social-sciences/politics-philosophy-international-relations/ba-international-relations/",
+   "checked": "22.12.2026"
   },
   {
    "id": "teesside-university",
@@ -1329,7 +1404,12 @@
    "city": "Aberdeen",
    "land": "Shotlandiya",
    "category": "Universitet",
-   "web": "https://www.abdn.ac.uk"
+   "web": "https://www.abdn.ac.uk",
+   "fee": "2027/28: masalan, International Business £20 800, Engineering (MEng) £24 800. O'zi to'laydigan xalqaro talabalarga har yili £6 000 Aberdeen Global Scholarship beriladi (narx £14 800 va £18 800 bo'ladi).",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.abdn.ac.uk/study/undergraduate/degree-programmes/1139/N120/international-business-management/",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-the-arts-london",
@@ -1345,7 +1425,12 @@
    "city": "Bath",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.bath.ac.uk"
+   "web": "https://www.bath.ac.uk",
+   "fee": "2027/28: 1-guruh (gumanitar va ijtimoiy fanlar) £26 150; 2-guruh (iqtisod va menejment maktabi) £29 500; 3-guruh (tabiiy fanlar, muhandislik, sog'liq va psixologiya) £32 950. Har yili 8% gacha oshishi mumkin.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.bath.ac.uk/corporate-information/tuition-fees-for-undergraduate-students-starting-in-2027/",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-bedfordshire",
@@ -1417,7 +1502,12 @@
    "city": "Dundee",
    "land": "Shotlandiya",
    "category": "Universitet",
-   "web": "https://www.dundee.ac.uk"
+   "web": "https://www.dundee.ac.uk",
+   "fee": "2027/28, kurs sahifalari bo'yicha: ko'p kurslar yiliga £19 450; International Finance £23 150; stomatologiya £42 150 (£10 000 yig'im bilan).",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.dundee.ac.uk/corporate-information/fees",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-east-anglia",
@@ -1425,7 +1515,12 @@
    "city": "Norwich",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.uea.ac.uk"
+   "web": "https://www.uea.ac.uk",
+   "fee": "2027/28, kurs sahifalari bo'yicha: masalan, International Relations BA £24 250; muhandislik va laboratoriya fanlari £29 300. Har yili ko'pi bilan 4% yoki RPI-X (qaysi biri yuqori bo'lsa) oshadi. 2027 sentyabrdan xalqaro talabalarga merit stipendiyasi: yiliga £5 000–£10 000 chegirma.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.uea.ac.uk/course/undergraduate/ba-international-relations",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-east-london",
@@ -1441,7 +1536,12 @@
    "city": "Colchester",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.essex.ac.uk"
+   "web": "https://www.essex.ac.uk",
+   "fee": "2027-28: kursga qarab yiliga £22 575–£33 350 (5 ta narx guruhi; masalan, huquq, iqtisod va biznes £23 750, kompyuter fanlari £26 325). Keyingi yillarda har yili 5% gacha oshishi mumkin.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.essex.ac.uk/undergraduate/fees-and-funding/eu-and-international-fees",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-gloucestershire",
@@ -1489,7 +1589,12 @@
    "city": "Hull",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.hull.ac.uk"
+   "web": "https://www.hull.ac.uk",
+   "fee": "2027/28 xalqaro narxi universitet sahifalarida hali ko'rsatilmagan (22.12.2026): kurs sahifasini tekshiring. Laboratoriya va klinik kurslar odatda qimmatroq. Joyni tasdiqlash uchun odatda £4 000 depozit.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.hull.ac.uk/study/international-students/fees-and-funding/undergraduate",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-kent",
@@ -1497,7 +1602,12 @@
    "city": "Canterbury",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.kent.ac.uk"
+   "web": "https://www.kent.ac.uk",
+   "fee": "2027/28, kurs sahifalari bo'yicha: ko'p kurslar £21 950 (masalan, Law, Modern Languages); tabiiy fanlar £23 950 (masalan, Biology).",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.kent.ac.uk/courses/undergraduate/2027/255/biology",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-lancashire",
@@ -1521,7 +1631,12 @@
    "city": "Leicester",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://le.ac.uk"
+   "web": "https://le.ac.uk",
+   "fee": "2027 kirish, kurs sahifalari bo'yicha: masalan, English BA £20 950, Business Computing BSc £21 500, Biochemistry BSc £26 000.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://le.ac.uk/study/undergraduates/fees-funding/tuition-fees",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-lincoln",
@@ -1562,7 +1677,12 @@
    "city": "Portsmouth",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.port.ac.uk"
+   "web": "https://www.port.ac.uk",
+   "fee": "2027/28: ko'p kurslar yiliga £17 750–£20 950 (masalan, Education va Accounting and Finance £18 800); Dental Hygiene and Dental Therapy £26 700. Har yili ko'pi bilan 5% oshishi mumkin.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.port.ac.uk/study/international-students/tuition-fees",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-reading",
@@ -1570,7 +1690,12 @@
    "city": "Reading",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.reading.ac.uk"
+   "web": "https://www.reading.ac.uk",
+   "fee": "2027/28: laboratoriyasiz kurslar £26 850, laboratoriya kurslari £31 800; xalqaro foundation yili £23 850. Keyingi yillarda CPI bo'yicha, ko'pi bilan 4% oshadi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/fees-and-funding-ug/international-undergraduate-student-fees",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-roehampton",
@@ -1602,7 +1727,12 @@
    "city": "St Andrews",
    "land": "Shotlandiya",
    "category": "Universitet",
-   "web": "https://www.st-andrews.ac.uk"
+   "web": "https://www.st-andrews.ac.uk",
+   "fee": "2027/28: san'at, ilohiyot va tabiiy fanlar £34 910; tibbiyot £41 600. Narx har yili odatda 3–5% oshadi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.st-andrews.ac.uk/study/tuition-fees/undergraduate/",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-staffordshire",
@@ -1618,7 +1748,12 @@
    "city": "Stirling",
    "land": "Shotlandiya",
    "category": "Universitet",
-   "web": "https://www.stir.ac.uk"
+   "web": "https://www.stir.ac.uk",
+   "fee": "2027/28, kurs sahifalari bo'yicha: masalan, Liberal Arts va Psychology £20 000, Biology £23 700. Xalqaro bakalavrlar uchun narx kirish yilida belgilanadi va o'qish davomida oshmaydi. International Undergraduate Scholarship: jami £10 000 (yiliga £2 500).",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.stir.ac.uk/study/fees-funding/undergraduate-tuition-fees/",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-strathclyde",
@@ -1626,7 +1761,12 @@
    "city": "Glasgow",
    "land": "Shotlandiya",
    "category": "Universitet",
-   "web": "https://www.strath.ac.uk"
+   "web": "https://www.strath.ac.uk",
+   "fee": "2027/28, kurs sahifalari bo'yicha: masalan, Journalism, Media and Communication £24 100, Law (LLB) £26 650. Har yili ko'pi bilan 10% oshadi. 2027 sentyabrdan xalqaro talabalarga Dean's Excellence stipendiyasi: yiliga £5 000.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.strath.ac.uk/courses/undergraduate/law/",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-suffolk",
@@ -1650,7 +1790,12 @@
    "city": "Guildford",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.surrey.ac.uk"
+   "web": "https://www.surrey.ac.uk",
+   "fee": "2027 kirish: ko'p kurslar yiliga £22 700–£28 100; veterinariya £44 900; tibbiyot (bakalavr diplomi borlar uchun, Graduate Entry) £50 300.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/undergraduate-2027-entry",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-sussex",
@@ -1658,7 +1803,12 @@
    "city": "Brighton",
    "land": "Angliya",
    "category": "Universitet",
-   "web": "https://www.sussex.ac.uk"
+   "web": "https://www.sussex.ac.uk",
+   "fee": "2027 kirish: laboratoriyasiz kurslar £24 200, laboratoriya kurslari £28 100. Har yili 3% oshadi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.sussex.ac.uk/study/fees-funding/tuition-fees",
+   "checked": "22.12.2026"
   },
   {
    "id": "university-of-wales-trinity-saint-david",
@@ -2112,7 +2262,7 @@
    "web": "https://www.union.ac.uk"
   }
  ],
- "uniNote": "Ro'yxatda Home Office'ning talabalar homiylari registridagi (22.12.2026) \"Higher Education Institution\" turidagi 192 oliygohning hammasi bor: faqat shu registrdagi oliygohlar Student visa uchun CAS bera oladi. Russell Group'ning (24 ta yetakchi tadqiqot universiteti) 2027/28 xalqaro kontrakt narxi va ariza muddati tekshirildi; qolgan oliygohlarniki bosqichma-bosqich tekshirilmoqda, hozircha ularni universitet saytidan ko'ring. Registrda yana xususiy provayderlar (102), chet el universitetlarining Buyuk Britaniyadagi bo'limlari (28) va universitet qoshidagi xalqaro kollejlar (8) bor: ular bu ro'yxatga kiritilmagan.",
+ "uniNote": "Ro'yxatda Home Office'ning talabalar homiylari registridagi (22.12.2026) \"Higher Education Institution\" turidagi 192 oliygohning hammasi bor: faqat shu registrdagi oliygohlar Student visa uchun CAS bera oladi. 2027/28 xalqaro kontrakt narxi va ariza muddati tekshirilgan oliygohlarda \"Tekshirildi\" sanasi va manba havolasi bor: Russell Group'ning 24 ta yetakchi tadqiqot universitetidan boshlab tekshirdik. Qolganlariniki bosqichma-bosqich tekshirilmoqda, hozircha ularni universitet saytidan ko'ring. Registrda yana xususiy provayderlar (102), chet el universitetlarining Buyuk Britaniyadagi bo'limlari (28) va universitet qoshidagi xalqaro kollejlar (8) bor: ular bu ro'yxatga kiritilmagan.",
  "sources": [
   {
    "label": "Student visa (gov.uk)",
