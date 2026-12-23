@@ -1328,9 +1328,24 @@
 "Narx filtri universitetning eng past yillik kontrakti bo'yicha ishlaydi: siz tanlagan dastur qimmatroq bo'lishi mumkin.": "The fee filter uses the lowest yearly fee at each university: your programme may cost more.",
 "Bosh sahifadagi talabalar surati sun'iy intellekt yordamida yaratilgan.": "The picture of students on the home page was made with AI.",
 "Kontrakt, viza puli, ishlash": "Fees, visa funds, work",
-"Mamlakat": "Country"
+"Mamlakat": "Country",
+"Odatiy tartib": "Default order",
+"Saralash": "Sort",
+"Har qanday daraja": "Any level",
+"Universitet, dastur yoki shahar": "University, programme or city",
+"Yagona sikl (5–6 yil)": "Single-cycle (5–6 years)",
+"A'zo emas": "Not a member",
+"Hali hech narsa saqlanmagan. Kartadagi «Saqlash»ni bosing.": "Nothing saved yet. Tap «Save» on a card.",
+"Surat (kesilgan):": "Photo (cropped):",
+"Suratlar manbalari": "Photo credits",
+"Suratlar Wikimedia Commons'dan, har biri o'z litsenziyasi bilan. Kartaga sig'ishi uchun chetlari kesilgan.": "The photos come from Wikimedia Commons, each under its own licence. The edges are cropped to fit the card.",
+"Mualliflar va litsenziyalar": "Authors and licences"
 },
 "p": [
+[
+"^va yana (\\d+) ta dastur$",
+"and {1|more programme|more programmes|more programmes}"
+],
 [
 "^Britaniya narxlari filtrda yevroga o'girilgan: 1 £ = ([\\d,]+) € \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
 "For the filter, UK fees are converted to euros: £1 = €$1 (European Central Bank, $2)."

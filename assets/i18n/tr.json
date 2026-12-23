@@ -1334,9 +1334,24 @@
 "Narx filtri universitetning eng past yillik kontrakti bo'yicha ishlaydi: siz tanlagan dastur qimmatroq bo'lishi mumkin.": "Ücret filtresi üniversitenin en düşük yıllık ücretine göre çalışır: seçtiğiniz program daha pahalı olabilir.",
 "Bosh sahifadagi talabalar surati sun'iy intellekt yordamida yaratilgan.": "Ana sayfadaki öğrenci görseli yapay zekâ ile oluşturulmuştur.",
 "Kontrakt, viza puli, ishlash": "Ücret, vize parası, çalışma",
-"Mamlakat": "Ülke"
+"Mamlakat": "Ülke",
+"Odatiy tartib": "Varsayılan sıra",
+"Saralash": "Sırala",
+"Har qanday daraja": "Tüm düzeyler",
+"Universitet, dastur yoki shahar": "Üniversite, program veya şehir",
+"Yagona sikl (5–6 yil)": "Tek aşamalı (5–6 yıl)",
+"A'zo emas": "Üye değil",
+"Hali hech narsa saqlanmagan. Kartadagi «Saqlash»ni bosing.": "Henüz hiçbir şey kaydedilmedi. Karttaki «Kaydet» düğmesine basın.",
+"Surat (kesilgan):": "Fotoğraf (kırpılmış):",
+"Suratlar manbalari": "Fotoğraf kaynakları",
+"Suratlar Wikimedia Commons'dan, har biri o'z litsenziyasi bilan. Kartaga sig'ishi uchun chetlari kesilgan.": "Fotoğraflar Wikimedia Commons'tan alınmıştır, her biri kendi lisansıyla sunulur. Karta sığması için kenarları kırpılmıştır.",
+"Mualliflar va litsenziyalar": "Yazarlar ve lisanslar"
 },
 "p": [
+[
+"^va yana (\\d+) ta dastur$",
+"ve $1 program daha"
+],
 [
 "^Britaniya narxlari filtrda yevroga o'girilgan: 1 £ = ([\\d,]+) € \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
 "Birleşik Krallık ücretleri filtrede avroya çevrilmiştir: 1 £ = $1 € (Avrupa Merkez Bankası, $2)."

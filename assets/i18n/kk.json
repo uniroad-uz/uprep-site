@@ -1335,9 +1335,24 @@
 "Narx filtri universitetning eng past yillik kontrakti bo'yicha ishlaydi: siz tanlagan dastur qimmatroq bo'lishi mumkin.": "Баға сүзгісі университеттің ең төменгі жылдық ақысы бойынша жұмыс істейді: сіз таңдаған бағдарлама қымбатырақ болуы мүмкін.",
 "Bosh sahifadagi talabalar surati sun'iy intellekt yordamida yaratilgan.": "Басты беттегі студенттер суреті жасанды интеллект көмегімен жасалған.",
 "Kontrakt, viza puli, ishlash": "Оқу ақысы, виза қаражаты, жұмыс",
-"Mamlakat": "Ел"
+"Mamlakat": "Ел",
+"Odatiy tartib": "Әдепкі рет",
+"Saralash": "Сұрыптау",
+"Har qanday daraja": "Барлық деңгейлер",
+"Universitet, dastur yoki shahar": "Университет, бағдарлама немесе қала",
+"Yagona sikl (5–6 yil)": "Біртұтас цикл (5–6 жыл)",
+"A'zo emas": "Мүше емес",
+"Hali hech narsa saqlanmagan. Kartadagi «Saqlash»ni bosing.": "Әзірге ештеңе сақталмаған. Карточкадағы «Сақтау» түймесін басыңыз.",
+"Surat (kesilgan):": "Сурет (қиылған):",
+"Suratlar manbalari": "Суреттердің дереккөздері",
+"Suratlar Wikimedia Commons'dan, har biri o'z litsenziyasi bilan. Kartaga sig'ishi uchun chetlari kesilgan.": "Суреттер Wikimedia Commons сайтынан алынған, әрқайсысының өз лицензиясы бар. Карточкаға сыюы үшін шеттері қиылған.",
+"Mualliflar va litsenziyalar": "Авторлар мен лицензиялар"
 },
 "p": [
+[
+"^va yana (\\d+) ta dastur$",
+"және тағы $1 бағдарлама"
+],
 [
 "^Britaniya narxlari filtrda yevroga o'girilgan: 1 £ = ([\\d,]+) € \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
 "Британия бағалары сүзгіде еуроға айналдырылған: 1 £ = $1 € (Еуропа Орталық банкі, $2)."
