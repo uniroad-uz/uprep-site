@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Inholland
+X-WR-CALDESC:Inholland: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:132287be6fa2b4f14a58@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Inholland: Tavsiya qilingan sana
+DESCRIPTION:Tavsiya qilingan sana (01.05.2027)\n\nTalablar va hujjatlar: ht
+ tps://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/inholla
+ nd
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/in
+ holland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Inholland: Tavsiya qilingan sana
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Inholland: Tavsiya qilingan sana
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

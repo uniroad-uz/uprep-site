@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Univet
+X-WR-CALDESC:Univet: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:29cd72eb7fc9134497e8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Univet: kuzgi qabul
+DESCRIPTION:kuzgi qabul (30.06.2027)\n\nTalablar va hujjatlar: https://unir
+ oad-uz.github.io/uprep-site/#vengriya/universitetlar/univet
+URL:https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/univet
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Univet: kuzgi qabul
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Univet: kuzgi qabul
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · METU
+X-WR-CALDESC:METU: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2decebedf17f55c63666@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:METU: kuzgi qabul
+DESCRIPTION:kuzgi qabul (31.03.2027)\n\nTalablar va hujjatlar: https://unir
+ oad-uz.github.io/uprep-site/#vengriya/universitetlar/metu
+URL:https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/metu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: METU: kuzgi qabul
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: METU: kuzgi qabul
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

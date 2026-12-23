@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Wageningen
+X-WR-CALDESC:Wageningen: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:31df1f8cc7d126ba5f2f@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Wageningen: Studielink'da ro'yxatdan o'tish (sahifada yil yozilmaga
+ n)
+DESCRIPTION:Studielink'da ro'yxatdan o'tish (sahifada yil yozilmagan) (15.0
+ 4.2027)\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/
+ #niderlandiya/universitetlar/wageningen
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/wa
+ geningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Wageningen: Studielink'da ro'yxatdan o'tish (sah
+ ifada yil yozilmagan)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Wageningen: Studielink'da ro'yxatdan o'tish (sahifada y
+ il yozilmagan)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

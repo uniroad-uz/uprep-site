@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · FU Berlin
+X-WR-CALDESC:FU Berlin: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:5321912e8d322aa86787@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:FU Berlin: yozgi semestr
+DESCRIPTION:yozgi semestr (15.01.2027)\n\nTalablar va hujjatlar: https://un
+ iroad-uz.github.io/uprep-site/#germaniya/universitetlar/fu-berlin
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/fu-be
+ rlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: FU Berlin: yozgi semestr
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: FU Berlin: yozgi semestr
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

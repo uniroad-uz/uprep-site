@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Hotelschool The Hague
+X-WR-CALDESC:Hotelschool The Hague: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:380b7cf9a1b569fdc039@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Hotelschool The Hague: Fast Track dasturi
+DESCRIPTION:Fast Track dasturi (01.04.2027)\n\nTalablar va hujjatlar: https
+ ://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/hotelschoo
+ l
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/ho
+ telschool
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Hotelschool The Hague: Fast Track dasturi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Hotelschool The Hague: Fast Track dasturi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:08a52e07058f6760092e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Hotelschool The Hague: 4 yillik bakalavr
+DESCRIPTION:4 yillik bakalavr (01.05.2027)\n\nTalablar va hujjatlar: https:
+ //uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/hotelschool
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/ho
+ telschool
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Hotelschool The Hague: 4 yillik bakalavr
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Hotelschool The Hague: 4 yillik bakalavr
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

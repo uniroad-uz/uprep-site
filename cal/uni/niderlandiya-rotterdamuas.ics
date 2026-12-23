@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Rotterdam UAS
+X-WR-CALDESC:Rotterdam UAS: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fd4032b49d1fe9fec505@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Rotterdam UAS: International Business
+DESCRIPTION:International Business (01.04.2027)\n\nTalablar va hujjatlar: h
+ ttps://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/rotter
+ damuas
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/ro
+ tterdamuas
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Rotterdam UAS: International Business
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Rotterdam UAS: International Business
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

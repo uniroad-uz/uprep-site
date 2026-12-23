@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Szeged
+X-WR-CALDESC:Szeged: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:f94b2c84fa7edfdc8543@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Szeged: ko'p dasturlar
+DESCRIPTION:ko'p dasturlar (30.04.2027)\n\nTalablar va hujjatlar: https://u
+ niroad-uz.github.io/uprep-site/#vengriya/universitetlar/szeged
+URL:https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/szeged
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Szeged: ko'p dasturlar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Szeged: ko'p dasturlar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

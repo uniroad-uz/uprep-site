@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Builds subscribable calendar feeds (iCalendar .ics) from the site's data:
   cal/muhim.ics          - key dates from content/calendar.json (visa, Universitaly, DSU, big universities)
-  cal/uni/<id>.ics       - each university's application deadlines from content/universities.json
+  cal/<country>.ics      - the same dates for one country
+  cal/uni/<id>.ics       - each university's application deadlines (Italy: <id>, elsewhere: <country>-<id>)
 People subscribe once (Google / Apple / Outlook) and their calendar refreshes by itself when we update the data.
 Deterministic output: re-running without data changes produces identical files (no git churn).
 Run after editing content: python3 scripts/build_ics.py
@@ -11,6 +12,8 @@ import datetime, hashlib, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "cal")
 SITE = "https://uniroad-uz.github.io/uprep-site/"  # redirects to the custom domain once it is connected
+COUNTRIES = {"italiya": ("Italiya", None), "germaniya": ("Germaniya", "germany"), "vengriya": ("Vengriya", "hungary"),
+             "buyuk-britaniya": ("Buyuk Britaniya", "uk"), "niderlandiya": ("Niderlandiya", "netherlands")}
 KEEP_PAST_DAYS = 45  # recently passed dates stay visible for a while, older ones drop out
 
 
@@ -94,22 +97,29 @@ def main():
             continue
         tag = str(c.get("tag", "")).strip()
         title = (tag + ": " if tag and not str(c.get("text", "")).startswith(tag) else "") + str(c.get("text", "")).strip()
-        ev.append({"d": d, "title": title, "key": "cal|" + c.get("date", "") + "|" + c.get("text", ""),
+        ev.append({"c": c.get("ctry") or "italiya", "d": d, "title": title, "key": "cal|" + c.get("date", "") + "|" + c.get("text", ""),
                    "desc": str(c.get("text", "")) + " (" + str(c.get("date", "")) + ")\n\nBarcha muddatlar: " + SITE + "#kalendar",
                    "url": SITE + "#kalendar"})
-    changed += write(os.path.join(OUT, "muhim.ics"), calendar("Uniroad · Asosiy muddatlar", "Italiyada o'qish: viza, Universitaly, stipendiya va universitet muddatlari. Uniroad.", ev, stamp))
+    changed += write(os.path.join(OUT, "muhim.ics"), calendar("Uniroad · Asosiy muddatlar", "Italiya, Germaniya, Vengriya, Buyuk Britaniya va Niderlandiya: viza, stipendiya va ariza muddatlari. Uniroad.", ev, stamp))
+    for slug, (name, _) in COUNTRIES.items():
+        changed += write(os.path.join(OUT, slug + ".ics"), calendar("Uniroad · " + name, name + ": viza, stipendiya va ariza muddatlari. Uniroad.", [e for e in ev if e["c"] == slug], stamp))
 
     # 2. per university
     ids = []
-    for u in load("universities"):
-        uid = re.sub(r"[^\w-]", "-", str(u.get("id", "")))
-        if not uid:
+    todo = [(u, "", "#uni-%s/qabul") for u in load("universities")]
+    for slug, (_, f) in COUNTRIES.items():
+        if f:
+            todo += [(u, slug + "-", "#" + slug + "/universitetlar/%s") for u in load(f).get("unis") or []]
+    for u, pre, page in todo:
+        rid = re.sub(r"[^\w-]", "-", str(u.get("id", "")))
+        if not rid:
             continue
+        uid, page = pre + rid, SITE + page % rid
         ids.append(uid)
-        name = str(u.get("short") or u.get("name") or uid).strip()
+        name = str(u.get("short") or u.get("official") or u.get("name") or uid).strip()
         apply = u.get("applyUrl") or u.get("portalUrl") or ""
         ev = []
-        for x in u.get("deadlines") or []:
+        for x in u.get("deadlines") or u.get("due") or []:
             if x.get("open"):  # an opening date, not a deadline
                 continue
             d = last_date(x.get("date", ""))
@@ -119,8 +129,8 @@ def main():
             desc = label + " (" + str(x.get("date", "")) + ")"
             if apply:
                 desc += "\nAriza: " + apply
-            desc += "\n\nTalablar va hujjatlar: " + SITE + "#uni-" + uid + "/qabul"
-            ev.append({"d": d, "title": name + ": " + label, "key": "uni|" + uid + "|" + label + "|" + str(x.get("date", "")), "desc": desc, "url": SITE + "#uni-" + uid + "/qabul"})
+            desc += "\n\nTalablar va hujjatlar: " + page
+            ev.append({"d": d, "title": name + ": " + label, "key": "uni|" + uid + "|" + label + "|" + str(x.get("date", "")), "desc": desc, "url": page})
         changed += write(os.path.join(OUT, "uni", uid + ".ics"), calendar("Uniroad · " + name, name + ": ariza muddatlari. Uniroad.", ev, stamp))
 
     # remove feeds of universities that no longer exist
@@ -128,7 +138,7 @@ def main():
         if f.endswith(".ics") and f[:-4] not in ids:
             os.remove(os.path.join(OUT, "uni", f))
             changed += 1
-    print("ics feeds:", 1 + len(ids), "| changed:", changed)
+    print("ics feeds:", 1 + len(COUNTRIES) + len(ids), "| changed:", changed)
 
 
 if __name__ == "__main__":

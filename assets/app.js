@@ -71,6 +71,7 @@
     "phone": "<rect width=\"14\" height=\"20\" x=\"5\" y=\"2\" rx=\"2\" ry=\"2\" /> <path d=\"M12 18h.01\" />",
     "share": "<circle cx=\"18\" cy=\"5\" r=\"3\" /> <circle cx=\"6\" cy=\"12\" r=\"3\" /> <circle cx=\"18\" cy=\"19\" r=\"3\" /> <line x1=\"8.59\" x2=\"15.42\" y1=\"13.51\" y2=\"17.49\" /> <line x1=\"15.41\" x2=\"8.59\" y1=\"6.51\" y2=\"10.49\" />",
     "help": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\" /> <path d=\"M12 17h.01\" />",
+    "calplus": "<path d=\"M16 19h6\" /> <path d=\"M16 2v4\" /> <path d=\"M19 16v6\" /> <path d=\"M21 12.598V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.5\" /> <path d=\"M3 10h18\" /> <path d=\"M8 2v4\" />",
     "bell": "<path d=\"M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9\" /> <path d=\"M10.3 21a1.94 1.94 0 0 0 3.4 0\" />",
     "users": "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /> <circle cx=\"9\" cy=\"7\" r=\"4\" /> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /> <path d=\"M16 3.13a4 4 0 0 1 0 7.75\" />",
     "building": "<path d=\"M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z\" /> <path d=\"M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2\" /> <path d=\"M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2\" /> <path d=\"M10 6h4\" /> <path d=\"M10 10h4\" /> <path d=\"M10 14h4\" /> <path d=\"M10 18h4\" />"
@@ -416,7 +417,7 @@
     if(h === "taqqoslash") return {view:"cmp"};
     if(h === "fikrlar") return {view:"reviews"};
     if(h === "xabar") return {view:"feedback"};
-    if(h === "bildirishnomalar") return {view:"notif"};
+    if(h === "bildirishnomalar") return {view:MODE === "public" ? "news" : "notif"}; // the open site has no calendar data or feeds
     if(h === "maxfiylik") return {view:"privacy"};
     if(h === "foundation") return {view:"foundation"};
     if(h === "noldan") return {view:"noldan"};
@@ -898,6 +899,7 @@
   function uName(u){ return str(u.short || u.official || u.name); }
   function uFull(u){ return str(u.official || u.name); }
   function uFee(u){ var f = str(u.feeShort); return !f ? "" : /[\/]|ISEE/.test(f) || /^0 /.test(f) || !/\d/.test(f) ? f : f + " / yil"; }
+  function uFeed(u){ return "cal/uni/" + str(u.id).replace("/", "-") + ".ics"; }
   function uDue(u){ var n = uniNext(u); return n ? n.x.date.replace(/^.*[–-]\s*/, "") : str(u.dueNote) || (MODE === "public" && u.c === "italiya" ? "To'liq kursda" : "Hali e'lon qilinmagan"); }
   /* country files that the saved or compared universities need */
   function favFiles(){ var o = []; FAV.concat(CMP).forEach(function(id){ var c = str(id).split("/"), f = c.length > 1 && (CM[c[0]] || {}).file; if(f && o.indexOf(f) < 0) o.push(f); }); return o; }
@@ -953,7 +955,7 @@
     var ol = el("ol", "dues");
     list.forEach(function(x){
       var li = el("li"), a = el("a"); a.href = x.href || "#kalendar";
-      var d = el("span", "d-date"); d.appendChild(el("b", null, String(x.d.getDate()))); d.appendChild(el("small", null, T(MONTHS[x.d.getMonth()]).replace(/^(Iyu.|.{3}).*/, "$1"))); a.appendChild(d);
+      a.appendChild(dateTile(x.d));
       var t = el("span", "txt"); t.appendChild(el("b", null, x.tag)); t.appendChild(el("small", null, x.text)); a.appendChild(t);
       if(withFlag && x.c) a.appendChild(flag(x.c));
       var n = daysLeft(x.d); a.appendChild(el("span", "left" + (n <= 14 ? " soon" : ""), leftLabel(n))); li.appendChild(a); ol.appendChild(li);
@@ -1984,7 +1986,7 @@
 
     /* 5. Help and privacy */
     var c5 = card("Yordam"); c5.classList.add("wide"); var hl = el("div", "set-rows"); c5.appendChild(hl);
-    if(pub) row(hl, "bell", "Kalendarga obuna va bildirishnomalar", BELL);
+    if(pub) row(hl, "bell", "Yangiliklar", {href:"#yangiliklar"});
     row(hl, "send", "Telegram'da yozish", {sub:tgName(), href:tgUrl()});
     row(hl, "help", "Muammo haqida xabar berish", {sub:"Xato yoki ishlamayotgan joy", href:"#xabar?tur=xato"});
     row(hl, "chat", "Fikr yoki taklif bildirish", {href:"#xabar?tur=taklif"});
@@ -2158,10 +2160,7 @@
   }
   function newsItems(){ return arr(S.news).map(function(n){ return {n:n, d:deadline(n.date)}; }).sort(function(a, b){ return (b.d || 0) - (a.d || 0); }); }
   function urgentItems(days){
-    var L = [];
-    favDeadlines().forEach(function(x){ var n = daysLeft(x.d); if(n <= days) L.push({key:"u|" + x.u.id + "|" + x.x.label + "|" + x.x.date, d:x.d, n:n, title:(x.u.short || x.u.name) + ": " + x.x.label, href:uHref(x.u), u:x.u}); });
-    upcoming().forEach(function(c){ var n = daysLeft(c._d); if(n <= days) L.push({key:"c|" + c.date + "|" + c.text, d:c._d, n:n, title:(c.tag && str(c.text).indexOf(c.tag) !== 0 ? c.tag + ": " : "") + c.text, href:"#kalendar"}); });
-    return L.sort(function(a, b){ return a.d - b.d; });
+    return calEvents().map(function(x){ x.n = daysLeft(x.d); x.key = (x.own ? "o|" : x.fav ? "u|" : "c|") + x.date + "|" + x.tag + "|" + x.text; return x; }).filter(function(x){ return x.n >= 0 && x.n <= days; });
   }
   function isNewNews(x){
     if(!x.d) return false;
@@ -2181,14 +2180,7 @@
     pageHead(main, "Eslatmalar", "Yaqin muddatlar, yangiliklar va kalendaringizga avtomatik eslatmalar bir joyda.");
     var NI = newsItems(), U = urgentItems(14);
     /* 1. deadlines in the next 14 days */
-    var box = el("div", "list");
-    if(U.length) U.forEach(function(x){
-      var a = el("a", "lrow"); a.href = x.href;
-      if(x.u) a.appendChild(el("span", "u-mono", mono(x.u))); else { var ii = el("span", "ic"); ii.appendChild(ic("cal")); a.appendChild(ii); }
-      var t = el("span", "txt"); t.appendChild(el("b", null, x.title)); t.appendChild(el("small", null, x.d.toLocaleDateString("ru-RU"))); a.appendChild(t);
-      a.appendChild(el("span", "tag hot", leftLabel(x.n))); a.appendChild(ic("next", "chev")); box.appendChild(a);
-    });
-    else box.appendChild(el("div", "empty", "Keyingi 14 kunda muddat yo'q." + (FAV.length ? "" : " Universitet saqlasangiz, uning muddatlari ham shu yerda chiqadi.")));
+    var box = U.length ? dueList(U, true) : el("p", "empty", "Keyingi 14 kunda muddat yo'q." + (FAV.length ? "" : " Universitet saqlasangiz, uning muddatlari ham shu yerda chiqadi."));
     var hd1 = secHead("Yaqin 14 kun", "Kalendar", "kalendar", null, "Muddatlar", FAV.length ? "Saqlangan " + FAV.length + " ta universitetingiz va umumiy muddatlar." : "Umumiy muddatlar. Universitet saqlasangiz, uniki ham qo'shiladi.");
     main.appendChild(sec(hd1, box));
     /* 2. news */
@@ -2203,14 +2195,16 @@
     main.appendChild(sec(secHead("Yangiliklar", "Hammasi", "yangiliklar", null, "Yangi"), nl));
     /* 3. calendar subscriptions */
     var sb = el("div", "subs");
-    var c1 = el("div", "sub-card"); c1.appendChild(el("b", null, "Asosiy muddatlar")); c1.appendChild(el("small", null, "Viza, Universitaly, stipendiya va yirik universitetlar")); c1.appendChild(subLinks("cal/muhim.ics", "Asosiy muddatlar")); sb.appendChild(c1);
-    var favs = FAV.map(uniById).filter(Boolean);
-    favs.filter(function(u){ return u.c === "italiya"; }).forEach(function(u){ var c = el("div", "sub-card"); c.appendChild(el("b", null, u.short || u.name)); c.appendChild(el("small", null, arr(u.deadlines).length ? arr(u.deadlines).length + " ta muddat" : "Muddatlar e'lon qilinishi bilan qo'shiladi")); c.appendChild(subLinks("cal/uni/" + u.id + ".ics", u.short || u.name, true)); sb.appendChild(c); });
-    if(!favs.length){ var c2 = el("a", "sub-card more"); c2.href = "#universitetlar"; c2.appendChild(el("b", null, "Universitetlaringiz muddatlari")); c2.appendChild(el("small", null, "Universitetni saqlang (♥): uning muddatlariga ham obuna shu yerda chiqadi")); sb.appendChild(c2); }
+    function subCard(name, sub, path, f){ var c = el("div", "sub-card"), b = el("b"); if(f) b.appendChild(flag(f)); b.appendChild(el("span", null, name)); c.appendChild(b); c.appendChild(el("small", null, sub)); c.appendChild(subLinks(path, name, true)); sb.appendChild(c); }
+    var cc = curC(), favs = FAV.map(uniById).filter(Boolean);
+    if(cc) subCard(CM[cc].name, "Viza, stipendiya va ariza muddatlari", "cal/" + cc + ".ics", cc);
+    subCard("Hamma davlatlar", "5 davlatning viza, stipendiya va ariza muddatlari", "cal/muhim.ics");
+    favs.forEach(function(u){ subCard(uName(u), arr(u.deadlines).length ? arr(u.deadlines).length + " ta muddat" : "Muddatlar e'lon qilinishi bilan qo'shiladi", uFeed(u), u.c); });
+    if(!favs.length){ var c2 = el("a", "sub-card more"); c2.href = "#" + (cc ? CM[cc].unis : "qidiruv"); c2.appendChild(el("b", null, "Universitetlaringiz muddatlari")); c2.appendChild(el("small", null, "Universitetni saqlang (♥): uning muddatlariga ham obuna shu yerda chiqadi")); sb.appendChild(c2); }
     var how = el("ul", "sub-how");
     ["Bir marta obuna bo'lasiz: muddatlar telefoningiz yoki kompyuteringiz kalendariga o'zi tushadi.", "Biz sanani yangilasak yoki yangi muddat qo'shsak, kalendaringiz ham o'zi yangilanadi (odatda bir kun ichida).", "iPhone va Outlook 7 kun va 1 kun oldin eslatadi. Google Kalendarda eslatmani yoqish: Sozlamalar → shu kalendar → Bildirishnomalar."].forEach(function(t){ var li = el("li"); li.appendChild(ic("check")); li.appendChild(el("span", null, t)); how.appendChild(li); });
     main.appendChild(sec(secHead("Kalendaringizga avtomatik eslatma", null, null, "obuna", "Obuna", "Eslatmalar hech qanday ilovasiz, to'g'ridan-to'g'ri kalendaringizga keladi."), sb, how));
-    main.appendChild(el("p", "muted-note", "Ma'lumotlar har hafta rasmiy manbalardan (universitetlar, MUR, elchixona, DSU) AI yordamida tekshiriladi; har bir sana rasmiy manba bilan tasdiqlanganidan keyingina saytga va kalendar obunalariga qo'shiladi. Oxirgi yangilanish: " + (S.site.updated || "—") + "."));
+    main.appendChild(el("p", "muted-note", "Italiya muddatlari har hafta rasmiy manbalardan (universitetlar, MUR, elchixona, DSU) AI yordamida qayta tekshiriladi. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi. Oxirgi yangilanish: " + (S.site.updated || "—") + "."));
     /* everything shown here now counts as seen */
     NOTIF.seen = isoDay(TODAY); NOTIF.ack = urgentItems(7).map(function(x){ return x.key; }); saveNotif();
     setTimeout(updateBell, 0);
@@ -2999,7 +2993,8 @@
     var ds = arr(u.deadlines).map(function(d){ return {x:d, d:deadline(d.date)}; }).filter(function(o){ return o.d && daysLeft(o.d) >= 0; });
     if(str(u.deadline) || ds.length){
       var s = sec(secHead("Ariza muddatlari"), str(u.deadline) ? textBody(u.deadline) : null);
-      if(ds.length){ var ol = el("ol", "agenda"); ds.forEach(function(o){ var li = el("li"), w = el("div", "when", o.x.date); w.appendChild(el("span", "left", leftLabel(daysLeft(o.d)))); li.appendChild(w); var t = el("div"); t.appendChild(el("p", null, o.x.label)); if(MODE !== "public") t.appendChild(calAdd({title:uName(u) + ": " + o.x.label, d:o.d, details:o.x.label + " (" + o.x.date + ")"})); li.appendChild(t); ol.appendChild(li); }); s.appendChild(ol); }
+      if(ds.length){ var ol = el("ol", "agenda"); ds.forEach(function(o){ var li = el("li"), w = el("div", "when", o.x.date); w.appendChild(el("span", "left", leftLabel(daysLeft(o.d)))); li.appendChild(w); var t = el("div"); t.appendChild(el("p", null, o.x.label)); if(MODE !== "public") t.appendChild(calAdd({title:uName(u) + ": " + o.x.label, d:o.d, details:o.x.label + " (" + o.x.date + ")"})); li.appendChild(t); ol.appendChild(li); }); s.appendChild(ol);
+        if(MODE !== "public"){ var sl = el("div", "sub-line"); sl.appendChild(el("span", null, "Barcha muddatlarni kalendaringizga obuna qiling, yangilansa o'zi o'zgaradi:")); sl.appendChild(subLinks(uFeed(u), uName(u), true)); s.appendChild(sl); } }
       box.appendChild(s);
     }
     para("Kuchli yo'nalishlar", u.focus); para("Eslatma", u.note);
@@ -3074,7 +3069,7 @@
           var dp = el("div"); dp.appendChild(el("p", null, d.label)); if(dd && n >= 0) dp.appendChild(calAdd({title:(u.short || u.name) + ": " + d.label, d:dd, details:d.label + " (" + d.date + ")"})); li.appendChild(dp); ol.appendChild(li);
         });
         dc.appendChild(ol);
-        var sl = el("div", "sub-line"); sl.appendChild(el("span", null, "Barcha muddatlarni kalendaringizga obuna qiling, yangilansa o'zi o'zgaradi:")); sl.appendChild(subLinks("cal/uni/" + u.id + ".ics", u.short || u.name, true)); dc.appendChild(sl);
+        var sl = el("div", "sub-line"); sl.appendChild(el("span", null, "Barcha muddatlarni kalendaringizga obuna qiling, yangilansa o'zi o'zgaradi:")); sl.appendChild(subLinks(uFeed(u), uName(u), true)); dc.appendChild(sl);
       }
       if(u.deadlineNote) dc.appendChild(el("p", "note", u.deadlineNote));
       box.appendChild(dc);
@@ -3254,49 +3249,91 @@
   }
   /* ================= CALENDAR: month grid, list and the visitor's own dates ================= */
   var MONTHS = ["Yanvar", "Fevral", "Mart", "Aprel", "May", "Iyun", "Iyul", "Avgust", "Sentyabr", "Oktyabr", "Noyabr", "Dekabr"], WDAYS = ["Du", "Se", "Cho", "Pa", "Ju", "Sha", "Ya"];
-  var CALV = { c:null, q:"", past:false, y:0, m:0, day:"" };
+  var CALV = { c:null, y:0, m:0, day:"" };
   function dmy(d){ return String(d.getDate()).padStart(2, "0") + "." + String(d.getMonth() + 1).padStart(2, "0") + "." + d.getFullYear(); }
   function calEvents(){
-    var L = S.calendar.filter(function(x){ return x._d; }).map(function(x){ return {d:x._d, date:x.date, tag:x.tag, text:x.text, c:x.ctry || "italiya", grant:!!x.grant}; });
-    favDeadlines().forEach(function(x){ L.push({d:x.d, date:x.x.date, tag:uName(x.u), text:x.x.label, c:x.u.c, href:uHref(x.u), fav:true}); });
+    var L = S.calendar.filter(function(x){ return x._d; }).map(function(x){ return {d:x._d, date:x.date, tag:x.tag, text:x.text, c:x.ctry || "italiya", grant:!!x.grant, uni:x.uni || "", href:x.uni ? "#" + (x.uni.indexOf("/") < 0 ? "uni-" + x.uni : x.uni.replace("/", "/universitetlar/")) : ""}; });
+    /* a saved university's date that is already in the general list stays one row */
+    favDeadlines().forEach(function(x){
+      var same = L.filter(function(y){ return y.uni === x.u.id && !y.grant && +y.d === +x.d; })[0];
+      if(same){ same.fav = true; if(/[–-]/.test(x.x.date)) same.date = x.x.date; }
+      else L.push({d:x.d, date:x.x.date, tag:uName(x.u), text:x.x.label, c:x.u.c, href:uHref(x.u), fav:true});
+    });
     arr(STATE.notes).forEach(function(n){ var d = deadline(n.date); if(d) L.push({d:d, date:n.date, tag:"O'z sanam", text:n.text, own:n.id}); });
     return L.sort(function(a, b){ return a.d - b.d; });
   }
   function calView(main){
     var H = hero({cls:"compact"}); H.appendChild(heroTitle("Kalendar")); H.appendChild(el("p", "lead", "Ariza, stipendiya va viza muddatlari. O'z sanalaringizni ham qo'shing."));
-    if(CALV.c == null) CALV.c = curC(); if(!CALV.y){ var f = calEvents().filter(function(x){ return daysLeft(x.d) >= 0 && (!CALV.c || !x.c || x.c === CALV.c); })[0], d0 = f ? f.d : TODAY; CALV.y = d0.getFullYear(); CALV.m = d0.getMonth(); }
-    var chips = el("div", "chips"); [""].concat(COPEN).forEach(function(c){ var b = el("button", "chipf"); b.type = "button"; b._c = c; if(c) b.appendChild(flag(c)); b.appendChild(el("span", null, c ? CM[c].name : "Hammasi")); b.onclick = function(){ CALV.c = c; draw(); }; chips.appendChild(b); }); main.appendChild(chips);
-    var lay = el("div", "cal-lay"), grid = el("section", "mcal"), side = el("div", "cal-list"); lay.appendChild(grid); lay.appendChild(side); main.appendChild(lay);
+    function mine(x){ return x.fav || x.own; }
+    function inView(x){ return CALV.c === "me" ? mine(x) : !CALV.c || !x.c || x.c === CALV.c; }
+    /* open the month of the nearest date of this filter */
+    function near(){ var f = calEvents().filter(function(x){ return daysLeft(x.d) >= 0 && inView(x); })[0], d = f ? f.d : TODAY; CALV.y = d.getFullYear(); CALV.m = d.getMonth(); CALV.day = ""; }
+    if(CALV.c == null || (CALV.c === "me" && !calEvents().some(mine))) CALV.c = curC(); if(!CALV.y) near();
+
+    var chips = el("div", "chips one"); main.appendChild(chips);
+    var lay = el("div", "cal-lay"), grid = el("section", "mcal"), side = el("div", "cal-list"), own = el("section", "gcard cal-own"), feed = el("section", "gcard cal-feed"); [grid, side, own].forEach(function(x){ lay.appendChild(x); }); main.appendChild(lay); main.appendChild(feed);
     /* own date */
-    var fm = el("form", "ownform"), l1 = el("label", "fld"), i1 = el("input"), l2 = el("label", "fld"), i2 = el("input"), sb = el("button", "btn line"); i1.type = "date"; i1.required = true; i2.type = "text"; i2.required = true; i2.maxLength = 120; i2.placeholder = "Masalan: IELTS imtihoni"; sb.type = "submit"; sb.appendChild(el("span", null, "Sanani qo'shish"));
-    l1.appendChild(el("span", null, "Sana")); l1.appendChild(i1); l2.appendChild(el("span", null, "Nima bo'ladi?")); l2.appendChild(i2); fm.appendChild(l1); fm.appendChild(l2); fm.appendChild(sb);
+    var fm = el("form", "ownform"), l1 = el("label", "fld"), i1 = el("input"), l2 = el("label", "fld"), i2 = el("input"), sb = el("button", "btn gold"); i1.type = "date"; i1.required = true; i2.type = "text"; i2.required = true; i2.maxLength = 120; i2.placeholder = "Masalan: IELTS imtihoni"; sb.type = "submit"; sb.appendChild(el("span", null, "Sanani qo'shish"));
+    own.appendChild(el("h2", null, "O'z sanangizni qo'shing")); own.appendChild(el("p", "pc-n", "Faqat shu qurilmada saqlanadi."));
+    l1.appendChild(el("span", null, "Sana")); l1.appendChild(i1); l2.appendChild(el("span", null, "Nima bo'ladi?")); l2.appendChild(i2); fm.appendChild(l1); fm.appendChild(l2); fm.appendChild(sb); own.appendChild(fm);
     fm.onsubmit = function(e){ e.preventDefault(); var p = i1.value.split("-"); if(p.length !== 3 || !str(i2.value)) return; STATE.notes = arr(STATE.notes).concat([{id:String(Date.now()), date:p[2] + "." + p[1] + "." + p[0], text:str(i2.value)}]); stSave(); CALV.y = +p[0]; CALV.m = +p[1] - 1; CALV.day = ""; i1.value = i2.value = ""; toast("Sana qo'shildi"); draw(); };
-    main.appendChild(sec(secHead("O'z sanangizni qo'shing", null, null, null, null, "Faqat shu qurilmada saqlanadi."), fm));
-    main.appendChild(sec(secHead("Telefoningizga eslatma", "Eslatmalar", "bildirishnomalar", null, null, "Muddatlarga bir marta obuna bo'ling: sanalar kalendaringizda o'zi yangilanadi."), subLinks("cal/muhim.ics", "Asosiy muddatlar")));
+
     function draw(){
-      Array.prototype.forEach.call(chips.children, function(b){ var on = b._c === CALV.c; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
-      var E = calEvents().filter(function(x){ return !CALV.c || !x.c || x.c === CALV.c; }), by = {}; E.forEach(function(x){ var k = dmy(x.d); (by[k] = by[k] || []).push(x); });
-      grid.textContent = ""; var h = el("div", "mc-h"), t = el("h2"); t.appendChild(el("span", null, MONTHS[CALV.m])); t.appendChild(document.createTextNode(" " + CALV.y)); t.setAttribute("aria-live", "polite");
+      var ALL = calEvents(), hasMine = ALL.some(mine), E = ALL.filter(inView), by = {}; E.forEach(function(x){ var k = dmy(x.d); (by[k] = by[k] || []).push(x); });
+      chips.textContent = ""; [""].concat(hasMine ? ["me"] : [], COPEN).forEach(function(c){
+        var on = c === CALV.c, b = el("button", "chipf" + (on ? " on" : "")); b.type = "button"; b.setAttribute("aria-pressed", on ? "true" : "false"); if(CM[c]) b.appendChild(flag(c)); b.appendChild(el("span", null, c === "me" ? "Mening sanalarim" : c ? CM[c].name : "Hammasi"));
+        b.onclick = function(){ CALV.c = c; near(); draw(); chips.querySelector(".on").focus({preventScroll:true}); }; chips.appendChild(b); if(on) setTimeout(function(){ chips.scrollLeft = b.offsetLeft - chips.offsetLeft - 40; }, 0); });
+
+      grid.textContent = ""; var h = el("div", "mc-h"), t = el("h2"); t.appendChild(el("span", null, MONTHS[CALV.m])); t.appendChild(document.createTextNode(" " + CALV.y)); t.setAttribute("aria-live", "polite"); h.appendChild(t);
       [["back", "Oldingi oy", -1], ["next", "Keyingi oy", 1]].forEach(function(x){ var b = el("button", "iconbtn"); b.type = "button"; b.setAttribute("aria-label", x[1]); b.appendChild(ic(x[0])); b.onclick = function(){ var d = new Date(CALV.y, CALV.m + x[2], 1); CALV.y = d.getFullYear(); CALV.m = d.getMonth(); CALV.day = ""; draw(); grid.querySelectorAll(".mc-h .iconbtn")[x[2] < 0 ? 0 : 1].focus(); }; h.appendChild(b); });
-      h.insertBefore(t, h.lastChild); grid.appendChild(h);
+      grid.appendChild(h);
       var g = el("div", "mc-g"); WDAYS.forEach(function(w){ g.appendChild(el("span", "wd", w)); });
-      var first = (new Date(CALV.y, CALV.m, 1).getDay() + 6) % 7, days = new Date(CALV.y, CALV.m + 1, 0).getDate(); for(var i = 0; i < first; i++) g.appendChild(el("span"));
-      for(var n = 1; n <= days; n++){ (function(n){ var d = new Date(CALV.y, CALV.m, n), k = dmy(d), ev = by[k], today = d.getTime() === TODAY.getTime(), b = el(ev ? "button" : "span", "md" + (ev ? " ev" : "") + (today ? " today" : "") + (CALV.day === k ? " on" : ""), String(n)); if(ev){ b.type = "button"; b.setAttribute("aria-label", T(n + "-kun: " + ev.length + " ta sana")); b.setAttribute("aria-pressed", CALV.day === k ? "true" : "false"); b.onclick = function(){ CALV.day = CALV.day === k ? "" : k; draw(); }; } g.appendChild(b); })(n); }
-      grid.appendChild(g);
-      side.textContent = ""; var L = CALV.day ? by[CALV.day] || [] : E.filter(function(x){ return x.d.getFullYear() === CALV.y && x.d.getMonth() === CALV.m; }), nextL = !CALV.day ? E.filter(function(x){ return daysLeft(x.d) >= 0 && (x.d.getFullYear() > CALV.y || (x.d.getFullYear() === CALV.y && x.d.getMonth() > CALV.m)); }).slice(0, 5) : [];
-      if(!L.length) side.appendChild(el("p", "empty", "Bu oyda muddat yo'q."));
-      else side.appendChild(calList(L, draw));
-      if(nextL.length){ side.appendChild(el("h2", "mini-h", "Keyingi oylarda")); side.appendChild(calList(nextL, draw)); }
+      var first = (new Date(CALV.y, CALV.m, 1).getDay() + 6) % 7, days = new Date(CALV.y, CALV.m + 1, 0).getDate(), dots = false; for(var i = 0; i < first; i++) g.appendChild(el("span"));
+      function dayBtn(n){
+        var d = new Date(CALV.y, CALV.m, n), k = dmy(d), ev = by[k] || [], me = ev.some(mine), b = el("button", "md" + (ev.length ? " ev" : "") + (me ? " me" : "") + (d.getTime() === TODAY.getTime() ? " today" : "") + (CALV.day === k ? " on" : ""), String(n)); if(me) dots = true;
+        b.type = "button"; b.setAttribute("aria-label", T(n + "-kun: " + ev.length + " ta sana")); b.setAttribute("aria-pressed", CALV.day === k ? "true" : "false");
+        b.onclick = function(){ CALV.day = CALV.day === k ? "" : k; i1.value = CALV.day ? k.split(".").reverse().join("-") : ""; draw(); grid.querySelectorAll(".md")[n - 1].focus({preventScroll:true}); }; g.appendChild(b);
+      }
+      for(var n = 1; n <= days; n++) dayBtn(n);
+      grid.appendChild(g); if(dots) grid.appendChild(el("p", "mc-k", "Sizning sanalaringiz"));
+
+      side.textContent = ""; var sh = el("div", "cl-h"); sh.appendChild(el("h2", null, CALV.day || "Muddatlar")); side.appendChild(sh);
+      if(CALV.day){ var bk = el("button", "textbtn", "Butun oy"); bk.type = "button"; bk.onclick = function(){ CALV.day = ""; i1.value = ""; draw(); }; sh.appendChild(bk); }
+      var L = CALV.day ? by[CALV.day] || [] : E.filter(function(x){ return x.d.getFullYear() === CALV.y && x.d.getMonth() === CALV.m; }), soon = L.filter(function(x){ return daysLeft(x.d) >= 0; }), past = L.filter(function(x){ return daysLeft(x.d) < 0; }), end = new Date(CALV.y, CALV.m + 1, 0),
+        later = CALV.day ? [] : E.filter(function(x){ return daysLeft(x.d) >= 0 && x.d > end; }).slice(0, 5);
+      if(!L.length) side.appendChild(el("p", "empty", CALV.day ? "Bu kunda muddat yo'q." : "Bu oyda muddat yo'q."));
+      if(soon.length) side.appendChild(calList(soon, draw));
+      if(later.length){ side.appendChild(el("h2", "mini-h", "Keyingi oylarda")); side.appendChild(calList(later, draw)); }
+      if(past.length){ if(!CALV.day) side.appendChild(el("h2", "mini-h", "O'tgan sanalar")); side.appendChild(calList(past, draw)); }
+
+      feed.textContent = ""; feed.appendChild(el("h2", null, "Telefoningizga eslatma")); var one = CM[CALV.c], M = E.filter(function(x){ return daysLeft(x.d) >= 0; });
+      if(CALV.c === "me"){ feed.appendChild(el("p", "pc-n", "Saqlangan universitetlar va o'z sanalaringiz bitta faylda.")); if(M.length) feed.appendChild(btn("line", "cal", "Hammasini kalendarga qo'shish", null, function(){ icsDownload(M.map(calItem), "uniroad-muddatlar"); })); }
+      else { feed.appendChild(el("p", "pc-n", "Muddatlarga bir marta obuna bo'ling: sanalar kalendaringizda o'zi yangilanadi.")); feed.appendChild(subLinks("cal/" + (one ? CALV.c : "muhim") + ".ics", one ? one.name : "Asosiy muddatlar")); }
+      var al = el("a", "res-link"); al.href = "#bildirishnomalar"; al.appendChild(el("span", null, "Eslatmalar")); al.appendChild(ic("next")); feed.appendChild(al);
     }
     draw();
   }
+  function calItem(x){ return {title:(x.own ? "" : str(x.tag) + ": ") + str(x.text).slice(0, 90), d:x.d, details:str(x.text) + " (" + x.date + ")"}; }
+  /* put one date into the visitor's own calendar */
+  function calDialog(x){
+    var ev = calItem(x);
+    openDlg("Kalendarga qo'shish", function(b){
+      b.appendChild(el("p", "pc-n", ev.title));
+      b.appendChild(optRow(ic("cal"), "Google Kalendar", "", false, function(){ closeDlg(); window.open(gcalUrl(ev), "_blank", "noopener"); }));
+      b.appendChild(optRow(ic("cal"), "iPhone / Outlook", "Fayl (.ics) yuklanadi", false, function(){ closeDlg(); icsDownload([ev], "uniroad-muddat"); }));
+    });
+  }
+  function dateTile(d){ var t = el("span", "d-date"); t.appendChild(el("b", null, String(d.getDate()))); t.appendChild(el("small", null, T(MONTHS[d.getMonth()]).replace(/^(Iyu.|.{3}).*/, "$1"))); return t; }
   function calList(L, redraw){
-    var ul = el("ol", "agenda");
-    L.forEach(function(x){ var n = daysLeft(x.d), li = el("li", n < 0 ? "past" : ""), w = el("div", "when", x.date); w.appendChild(el("span", "left" + (n >= 0 && n <= 14 ? " soon" : ""), n < 0 ? "O'tdi" : leftLabel(n))); li.appendChild(w);
-      var t = el("div"), tg = el("span", "ag-t"); if(x.c) tg.appendChild(flag(x.c)); tg.appendChild(el(x.href ? "a" : "b", null, x.tag)); if(x.href) tg.lastChild.href = x.href; t.appendChild(tg); t.appendChild(el("p", null, x.text));
-      if(n >= 0) t.appendChild(calAdd({title:(x.own ? "" : str(x.tag) + ": ") + str(x.text).slice(0, 90), d:x.d, details:x.text}));
-      if(x.own){ var b = el("button", "textbtn", "O'chirish"); b.type = "button"; b.onclick = function(){ STATE.notes = arr(STATE.notes).filter(function(y){ return y.id !== x.own; }); stSave(); redraw(); }; t.appendChild(b); }
-      li.appendChild(t); ul.appendChild(li); });
+    var ul = el("ol", "dues");
+    L.forEach(function(x){
+      var n = daysLeft(x.d), li = el("li", "due" + (n < 0 ? " past" : "")), t = el("div", "txt"), h = el("b"), act = el("span", "due-a"); li.appendChild(dateTile(x.d));
+      if(x.c && !(CM[CALV.c])) h.appendChild(flag(x.c)); if(x.href){ var a = el("a", null, x.tag); a.href = x.href; h.appendChild(a); } else h.appendChild(el("span", null, x.tag)); t.appendChild(h); t.appendChild(el("small", null, x.text));
+      if(!/^\d\d\.\d\d\.\d{4}( gacha)?$/.test(x.date)) t.appendChild(el("small", "full", x.date)); li.appendChild(t);
+      li.appendChild(el("span", "left" + (n >= 0 && n <= 14 ? " soon" : ""), n < 0 ? "O'tdi" : leftLabel(n)));
+      if(n >= 0){ var c = el("button", "iconbtn"); c.type = "button"; c.title = T("Kalendarga qo'shish"); c.setAttribute("aria-label", T("Kalendarga qo'shish") + ": " + x.tag + ", " + dmy(x.d)); c.appendChild(ic("calplus")); c.onclick = function(){ calDialog(x); }; act.appendChild(c); }
+      if(x.own){ var b = el("button", "iconbtn"); b.type = "button"; b.title = T("O'chirish"); b.setAttribute("aria-label", T("O'chirish") + ": " + x.text); b.appendChild(ic("trash")); b.onclick = function(){ STATE.notes = arr(STATE.notes).filter(function(y){ return y.id !== x.own; }); stSave(); toast("Sana o'chirildi"); redraw(); }; act.appendChild(b); }
+      li.appendChild(act); ul.appendChild(li); });
     return ul;
   }
   /* ================= ACCOUNT ================= */

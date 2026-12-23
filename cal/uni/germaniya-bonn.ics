@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Bonn
+X-WR-CALDESC:Bonn: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:8e32aa11fa5e0a196fc1@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Bonn: yozgi semestr
+DESCRIPTION:yozgi semestr (15.01.2027)\n\nTalablar va hujjatlar: https://un
+ iroad-uz.github.io/uprep-site/#germaniya/universitetlar/bonn
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/bonn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Bonn: yozgi semestr
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Bonn: yozgi semestr
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1a60da568b4e93783ee3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Bonn: qishki semestr
+DESCRIPTION:qishki semestr (15.07.2027)\n\nTalablar va hujjatlar: https://u
+ niroad-uz.github.io/uprep-site/#germaniya/universitetlar/bonn
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/bonn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Bonn: qishki semestr
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Bonn: qishki semestr
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

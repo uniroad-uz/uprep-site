@@ -4,8 +4,8 @@ PRODID:-//Uniroad//Muddatlar//UZ
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Uniroad · Asosiy muddatlar
-X-WR-CALDESC:Italiyada o'qish: viza\, Universitaly\, stipendiya va universi
- tet muddatlari. Uniroad.
+X-WR-CALDESC:Italiya\, Germaniya\, Vengriya\, Buyuk Britaniya va Niderlandi
+ ya: viza\, stipendiya va ariza muddatlari. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
@@ -159,27 +159,27 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d40a9afa626e12db968c@uniroad
+UID:c99ac04095eca26a175f@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Bolonya: Magistratura 2027/28: 1-oqim tugaydi (faqat non-EU\, soat 
- 13:00)
-DESCRIPTION:Magistratura 2027/28: 1-oqim tugaydi (faqat non-EU\, soat 13:00
- ) (12.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-sit
- e/#kalendar
+SUMMARY:Bolonya: Magistratura 2027/28: 1-oqim tugaydi (faqat non-EU\, Artif
+ icial Intelligence'dan tashqari\, soat 13:00)
+DESCRIPTION:Magistratura 2027/28: 1-oqim tugaydi (faqat non-EU\, Artificial
+  Intelligence'dan tashqari\, soat 13:00) (12.01.2027)\n\nBarcha muddatlar:
+  https://uniroad-uz.github.io/uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Bolonya: Magistratura 2027/28: 1-oqim tugaydi (f
- aqat non-EU\, soat 13:00)
+ aqat non-EU\, Artificial Intelligence'dan tashqari\, soat 13:00)
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Bolonya: Magistratura 2027/28: 1-oqim tugaydi (faqat no
- n-EU\, soat 13:00)
+ n-EU\, Artificial Intelligence'dan tashqari\, soat 13:00)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -790,23 +790,26 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c6f3c976817691430c92@uniroad
+UID:32777105b8cb55948dd3@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Camerino: Pre-admission 2027/28 tugaydi
-DESCRIPTION:Pre-admission 2027/28 tugaydi (31.03.2027)\n\nBarcha muddatlar:
-  https://uniroad-uz.github.io/uprep-site/#kalendar
+SUMMARY:Camerino: Pre-admission 2027/28 tugaydi (viza kerak bo'lgan non-EU)
+DESCRIPTION:Pre-admission 2027/28 tugaydi (viza kerak bo'lgan non-EU) (31.0
+ 3.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kale
+ ndar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Camerino: Pre-admission 2027/28 tugaydi
+DESCRIPTION:1 hafta qoldi: Camerino: Pre-admission 2027/28 tugaydi (viza ke
+ rak bo'lgan non-EU)
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Camerino: Pre-admission 2027/28 tugaydi
+DESCRIPTION:Ertaga: Camerino: Pre-admission 2027/28 tugaydi (viza kerak bo'
+ lgan non-EU)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -955,23 +958,27 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4b2592ab342cf29ea98e@uniroad
+UID:7fd246d3c50a5ba0cb9a@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-SUMMARY:UniTo: Torino: bakalavr chaqirig'i tugaydi
-DESCRIPTION:Torino: bakalavr chaqirig'i tugaydi (15.04.2027)\n\nBarcha mudd
- atlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+SUMMARY:UniTo: Torino: bakalavr va 5–6 yillik erkin qabul dasturlari chaq
+ irig'i tugaydi
+DESCRIPTION:Torino: bakalavr va 5–6 yillik erkin qabul dasturlari chaqiri
+ g'i tugaydi (15.04.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io
+ /uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: UniTo: Torino: bakalavr chaqirig'i tugaydi
+DESCRIPTION:1 hafta qoldi: UniTo: Torino: bakalavr va 5–6 yillik erkin qa
+ bul dasturlari chaqirig'i tugaydi
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: UniTo: Torino: bakalavr chaqirig'i tugaydi
+DESCRIPTION:Ertaga: UniTo: Torino: bakalavr va 5–6 yillik erkin qabul das
+ turlari chaqirig'i tugaydi
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT

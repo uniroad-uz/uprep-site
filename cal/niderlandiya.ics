@@ -1,0 +1,182 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Niderlandiya
+X-WR-CALDESC:Niderlandiya: viza\, stipendiya va ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:886751ee123e687cf9ba@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Studielink: O'rni cheklangan (numerus fixus) dasturlarga ariza tuga
+ ydi (23:59\, Niderlandiya vaqti)
+DESCRIPTION:O'rni cheklangan (numerus fixus) dasturlarga ariza tugaydi (23:
+ 59\, Niderlandiya vaqti) (15.01.2027)\n\nBarcha muddatlar: https://uniroad
+ -uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Studielink: O'rni cheklangan (numerus fixus) das
+ turlarga ariza tugaydi (23:59\, Niderlandiya vaqti)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Studielink: O'rni cheklangan (numerus fixus) dasturlarg
+ a ariza tugaydi (23:59\, Niderlandiya vaqti)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8389ce48a4bcf9e0769c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Radboud Scholarship: magistratura uchun ariza tugaydi (23:59\; ariz
+ a to'liq bo'lishi kerak)
+DESCRIPTION:Radboud Scholarship: magistratura uchun ariza tugaydi (23:59\; 
+ ariza to'liq bo'lishi kerak) (14.02.2027)\n\nBarcha muddatlar: https://uni
+ road-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Radboud Scholarship: magistratura uchun ariza tu
+ gaydi (23:59\; ariza to'liq bo'lishi kerak)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Radboud Scholarship: magistratura uchun ariza tugaydi (
+ 23:59\; ariza to'liq bo'lishi kerak)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:55685590b46fc8450f8c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Studielink: Ko'p tadqiqot universitetlarida Yevropadan tashqari tal
+ abalar uchun ariza tugaydi
+DESCRIPTION:Ko'p tadqiqot universitetlarida Yevropadan tashqari talabalar u
+ chun ariza tugaydi (01.04.2027)\n\nBarcha muddatlar: https://uniroad-uz.gi
+ thub.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Studielink: Ko'p tadqiqot universitetlarida Yevr
+ opadan tashqari talabalar uchun ariza tugaydi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Studielink: Ko'p tadqiqot universitetlarida Yevropadan 
+ tashqari talabalar uchun ariza tugaydi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:33d73684f20ab9d96ff3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Twente: University of Twente Scholarship: magistratura uchun ariza 
+ tugaydi (16:00)
+DESCRIPTION:University of Twente Scholarship: magistratura uchun ariza tuga
+ ydi (16:00) (01.04.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io
+ /uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Twente: University of Twente Scholarship: magist
+ ratura uchun ariza tugaydi (16:00)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Twente: University of Twente Scholarship: magistratura 
+ uchun ariza tugaydi (16:00)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:24b8d8f18e535a943438@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Studielink: Numerus fixus: o'rin raqamlari e'lon qilinadi\, javob u
+ chun 2 hafta
+DESCRIPTION:Numerus fixus: o'rin raqamlari e'lon qilinadi\, javob uchun 2 h
+ afta (15.04.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-
+ site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Studielink: Numerus fixus: o'rin raqamlari e'lon
+  qilinadi\, javob uchun 2 hafta
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Studielink: Numerus fixus: o'rin raqamlari e'lon qilina
+ di\, javob uchun 2 hafta
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ace22f9dd30638ec8d93@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Saxion Talent Scholarship: ariza tugaydi
+DESCRIPTION:Saxion Talent Scholarship: ariza tugaydi (30.04.2027)\n\nBarcha
+  muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Saxion Talent Scholarship: ariza tugaydi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Saxion Talent Scholarship: ariza tugaydi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:77add615457adec187eb@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Studielink: Boshqa ko'p dasturlarga ariza tugaydi: sanani universit
+ et sahifasidan tekshiring
+DESCRIPTION:Boshqa ko'p dasturlarga ariza tugaydi: sanani universitet sahif
+ asidan tekshiring (01.05.2027)\n\nBarcha muddatlar: https://uniroad-uz.git
+ hub.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Studielink: Boshqa ko'p dasturlarga ariza tugayd
+ i: sanani universitet sahifasidan tekshiring
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Studielink: Boshqa ko'p dasturlarga ariza tugaydi: sana
+ ni universitet sahifasidan tekshiring
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -29,14 +29,16 @@
     "date": "01.12.2026",
     "text": "Politecnico di Milano: magistratura early bird (stipendiya uchun ham)",
     "tag": "PoliMi",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "polimi"
   },
   {
     "date": "01.12.2026 gacha",
     "tag": "PoliMi",
     "text": "Magistratura qabul arizasi to'lovi: merit stipendiyasiga (Platinum 10 000 €, Gold 8 000 €) topshirish uchun shart",
     "ctry": "italiya",
-    "grant": true
+    "grant": true,
+    "uni": "polimi"
   },
   {
     "date": "10.12.2026 gacha",
@@ -56,74 +58,86 @@
     "date": "22.12.2026",
     "text": "Milano-Bicocca: erkin qabul dasturlari, 1-chaqiriq tugaydi",
     "tag": "Bicocca",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unimib"
   },
   {
     "date": "12.01.2027",
     "tag": "Bolonya",
-    "text": "Magistratura 2027/28: 1-oqim tugaydi (faqat non-EU, soat 13:00)",
-    "ctry": "italiya"
+    "text": "Magistratura 2027/28: 1-oqim tugaydi (faqat non-EU, Artificial Intelligence'dan tashqari, soat 13:00)",
+    "ctry": "italiya",
+    "uni": "unibo"
   },
   {
     "date": "13.01.2027",
     "tag": "Siena",
     "text": "Economics magistraturasi 2027/28: oldindan muddat",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unisi"
   },
   {
     "date": "14.01.2027",
     "text": "Magistratura 2027/28: 1-raund tugaydi",
     "tag": "Ca' Foscari",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unive"
   },
   {
     "date": "20.01.2027",
     "text": "Pavia: 2-chaqiriq tugaydi",
     "tag": "Pavia",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unipv"
   },
   {
     "date": "21.01.2027",
     "text": "Global Governance (bakalavr) 2027/28: 2-raund tugaydi",
     "tag": "Tor Vergata",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "torvergata"
   },
   {
     "date": "28.01.2027",
     "text": "Politecnico di Milano: magistratura umumiy chaqiriq tugaydi",
     "tag": "PoliMi",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "polimi"
   },
   {
     "date": "28.01.2027",
     "text": "Magistratura 2027/28: 1-chaqiriq tugaydi (soat 14:00)",
     "tag": "PoliTo",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "polito"
   },
   {
     "date": "29.01.2027",
     "text": "Torino: magistratura 1-chaqiriq tugaydi",
     "tag": "UniTo",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unito"
   },
   {
     "date": "29.01.2027, 23:55 gacha",
     "tag": "PoliTo",
     "text": "Matematik muhandislik magistraturasi: chet el diplomlilar uchun 3 ta stipendiya (har biri 16 000 €), 2027/28",
     "ctry": "italiya",
-    "grant": true
+    "grant": true,
+    "uni": "polito"
   },
   {
     "date": "01.02.2027",
     "text": "Pisa: ingliz tilidagi ko'p magistraturalar muddati",
     "tag": "Pisa",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unipi"
   },
   {
     "date": "05.02.2027",
     "text": "2027/28: 1-oqim tugaydi",
     "tag": "Firenze",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unifi"
   },
   {
     "date": "10.02.2027",
@@ -136,92 +150,107 @@
     "date": "17.02.2027",
     "text": "L'Aquila: xalqaro talabalar chaqirig'i tugaydi (13:00)",
     "tag": "L'Aquila",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "univaq"
   },
   {
     "date": "26.02.2027",
     "tag": "Ca' Foscari",
     "text": "Foundation Year 2027/28: fevral oqimi tugaydi",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unive"
   },
   {
     "date": "04.03.2027 gacha",
     "tag": "PoliMi",
     "text": "Merit stipendiyasi uchun ingliz tili sertifikatini yuklash",
     "ctry": "italiya",
-    "grant": true
+    "grant": true,
+    "uni": "polimi"
   },
   {
     "date": "04.03.2027",
     "text": "International Management va italyan tilidagi magistraturalar 2027/28 (soat 12:00)",
     "tag": "Trento",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unitn"
   },
   {
     "date": "04.03.2027",
     "text": "Bakalavr va magistratura 2027/28: 2-raund tugaydi",
     "tag": "Ca' Foscari",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unive"
   },
   {
     "date": "07.03.2027",
     "text": "Padova: chet elda yashovchi non-EU, asosiy chaqiriq tugaydi",
     "tag": "Padova",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unipd"
   },
   {
     "date": "12.03.2027",
     "text": "2027/28: 2-oqim tugaydi",
     "tag": "Marche",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "univpm"
   },
   {
     "date": "15.03.2027",
     "text": "Magistratura 2027/28: 1-chaqiriq tugaydi (non-EU)",
     "tag": "Palermo",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unipa"
   },
   {
     "date": "19.03.2027",
     "text": "Messina: vizaga muhtojlar, 1-chaqiriq tugaydi",
     "tag": "Messina",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unime"
   },
   {
     "date": "31.03.2027",
-    "text": "Pre-admission 2027/28 tugaydi",
+    "text": "Pre-admission 2027/28 tugaydi (viza kerak bo'lgan non-EU)",
     "tag": "Camerino",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unicam"
   },
   {
     "date": "31.03.2027",
     "text": "Magistratura 2027/28: 2-chaqiriq tugaydi (soat 14:00)",
     "tag": "PoliTo",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "polito"
   },
   {
     "date": "06.04.2027",
     "text": "Global Governance (bakalavr) 2027/28: 3-raund tugaydi",
     "tag": "Tor Vergata",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "torvergata"
   },
   {
     "date": "09.04.2027",
     "text": "2027/28: 2-oqim tugaydi (non-EU uchun oxirgisi)",
     "tag": "Firenze",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unifi"
   },
   {
     "date": "15.04.2027",
-    "text": "Torino: bakalavr chaqirig'i tugaydi",
+    "text": "Torino: bakalavr va 5–6 yillik erkin qabul dasturlari chaqirig'i tugaydi",
     "tag": "UniTo",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "unito"
   },
   {
     "date": "30.04.2027",
     "text": "MoveIn oldindan saralash 2027/28 tugaydi (viza kerak bo'lganlar)",
     "tag": "Sapienza",
-    "ctry": "italiya"
+    "ctry": "italiya",
+    "uni": "sapienza"
   },
   {
     "date": "31.10.2027",
@@ -328,20 +357,23 @@
     "tag": "Radboud",
     "text": "Radboud Scholarship: magistratura uchun ariza tugaydi (23:59; ariza to'liq bo'lishi kerak)",
     "ctry": "niderlandiya",
-    "grant": true
+    "grant": true,
+    "uni": "niderlandiya/radboud"
   },
   {
     "date": "01.04.2027",
     "tag": "Twente",
     "text": "University of Twente Scholarship: magistratura uchun ariza tugaydi (16:00)",
     "ctry": "niderlandiya",
-    "grant": true
+    "grant": true,
+    "uni": "niderlandiya/twente"
   },
   {
     "date": "30.04.2027",
     "tag": "Saxion",
     "text": "Saxion Talent Scholarship: ariza tugaydi",
     "ctry": "niderlandiya",
-    "grant": true
+    "grant": true,
+    "uni": "niderlandiya/saxion"
   }
 ]

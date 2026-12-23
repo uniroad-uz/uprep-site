@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Edinburgh
+X-WR-CALDESC:Edinburgh: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:29bc0956861cec73cfd2@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Edinburgh: UCAS\, 18:00
+DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nTalablar va hujjatlar: https://uni
+ road-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/edinburgh
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /edinburgh
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Edinburgh: UCAS\, 18:00
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Edinburgh: UCAS\, 18:00
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

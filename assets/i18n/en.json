@@ -1349,9 +1349,27 @@
 "Hujjatlar ro'yxati": "Document list",
 "Tayyor hujjatlar": "Documents ready",
 "Ariza holati": "Application status",
-"Boshqa universitetlaringizga e'tibor bering. Keyingi bosqich ochilsa, qayta topshirish mumkin.": "Focus on your other universities. If another round opens, you can apply again."
+"Boshqa universitetlaringizga e'tibor bering. Keyingi bosqich ochilsa, qayta topshirish mumkin.": "Focus on your other universities. If another round opens, you can apply again.",
+"Mening sanalarim": "My dates",
+"Sizning sanalaringiz": "Your dates",
+"Butun oy": "Whole month",
+"Bu kunda muddat yo'q.": "No deadlines on this day.",
+"O'tgan sanalar": "Past dates",
+"Saqlangan universitetlar va o'z sanalaringiz bitta faylda.": "Your saved universities and your own dates in one file.",
+"Kalendarga qo'shish": "Add to calendar",
+"Google Kalendar": "Google Calendar",
+"iPhone / Outlook": "iPhone / Outlook",
+"Fayl (.ics) yuklanadi": "Downloads a file (.ics)",
+"Sana o'chirildi": "Date deleted",
+"Viza, stipendiya va ariza muddatlari": "Visa, scholarship and application deadlines",
+"Hamma davlatlar": "All countries",
+"5 davlatning viza, stipendiya va ariza muddatlari": "Visa, scholarship and application deadlines for 5 countries"
 },
 "p": [
+[
+"^Italiya muddatlari har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida qayta tekshiriladi\\. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
+"Italian deadlines are rechecked every week against official sources (universities, MUR, the embassy, DSU) with the help of AI. Other countries are not part of the weekly check yet: each university page shows the date it was last checked. A date is added only after an official source confirms it. Last update: $1"
+],
 [
 "^(\\d\\d\\.\\d\\d\\.\\d{4}) dan beri$",
 "since $1"
@@ -1643,10 +1661,6 @@
 [
 "^kamida (.+) / yil \\(fuori sede, eng kam daromadli oila, (.+)\\)$",
 "at least $1 / year (fuori sede, lowest-income family, $2)"
-],
-[
-"^Ma'lumotlar har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida tekshiriladi; har bir sana rasmiy manba bilan tasdiqlanganidan keyingina saytga va kalendar obunalariga qo'shiladi\\. Oxirgi yangilanish: (.+)$",
-"Data is checked every week against official sources (universities, MUR, embassy, DSU) with AI help; each date is added to the site and calendar subscriptions only after it is confirmed by an official source. Last updated: $1"
 ],
 [
 "^(\\d+) yil$",

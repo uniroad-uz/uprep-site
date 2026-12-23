@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Tilburg
+X-WR-CALDESC:Tilburg: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:b63a28995065a779cdf2@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Tilburg: Psychology
+DESCRIPTION:Psychology (15.01.2027)\n\nTalablar va hujjatlar: https://uniro
+ ad-uz.github.io/uprep-site/#niderlandiya/universitetlar/tilburg
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/ti
+ lburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Tilburg: Psychology
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Tilburg: Psychology
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4e1ba87d37cc96b2af81@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Tilburg: Yevropadan tashqari talabalar\, ko'p dasturlar
+DESCRIPTION:Yevropadan tashqari talabalar\, ko'p dasturlar (01.04.2027)\n\n
+ Talablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#niderlandi
+ ya/universitetlar/tilburg
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/ti
+ lburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Tilburg: Yevropadan tashqari talabalar\, ko'p da
+ sturlar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Tilburg: Yevropadan tashqari talabalar\, ko'p dasturlar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

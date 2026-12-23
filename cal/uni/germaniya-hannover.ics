@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Leibniz Uni
+X-WR-CALDESC:Leibniz Uni: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:302f3df48732378251b1@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Leibniz Uni: yozgi semestr\, cheklovsiz
+DESCRIPTION:yozgi semestr\, cheklovsiz (31.03.2027)\n\nTalablar va hujjatla
+ r: https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/hanno
+ ver
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/hanno
+ ver
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Leibniz Uni: yozgi semestr\, cheklovsiz
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Leibniz Uni: yozgi semestr\, cheklovsiz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1a19b10aa5e933b77e8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Leibniz Uni: qishki semestr
+DESCRIPTION:qishki semestr (15.07.2027)\n\nTalablar va hujjatlar: https://u
+ niroad-uz.github.io/uprep-site/#germaniya/universitetlar/hannover
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/hanno
+ ver
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Leibniz Uni: qishki semestr
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Leibniz Uni: qishki semestr
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

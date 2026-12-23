@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Frankfurt University of Applied Sciences
+X-WR-CALDESC:Frankfurt University of Applied Sciences: ariza muddatlari. Un
+ iroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:b3c407d7045294e48a33@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Frankfurt University of Applied Sciences: yozgi semestr
+DESCRIPTION:yozgi semestr (15.01.2027)\n\nTalablar va hujjatlar: https://un
+ iroad-uz.github.io/uprep-site/#germaniya/universitetlar/frankfurt-universi
+ ty
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/frank
+ furt-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Frankfurt University of Applied Sciences: yozgi 
+ semestr
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Frankfurt University of Applied Sciences: yozgi semestr
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:644a8cdb54c9ceb1405b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Frankfurt University of Applied Sciences: qishki semestr
+DESCRIPTION:qishki semestr (15.07.2027)\n\nTalablar va hujjatlar: https://u
+ niroad-uz.github.io/uprep-site/#germaniya/universitetlar/frankfurt-univers
+ ity
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/frank
+ furt-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Frankfurt University of Applied Sciences: qishki
+  semestr
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Frankfurt University of Applied Sciences: qishki semest
+ r
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Erasmus Rotterdam
+X-WR-CALDESC:Erasmus Rotterdam: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eb147f23c7b5c2d63b43@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Erasmus Rotterdam: International Business Administration\, Psycholo
+ gy va boshqa numerus fixus dasturlar
+DESCRIPTION:International Business Administration\, Psychology va boshqa nu
+ merus fixus dasturlar (15.01.2027)\n\nTalablar va hujjatlar: https://uniro
+ ad-uz.github.io/uprep-site/#niderlandiya/universitetlar/erasmus
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/er
+ asmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Erasmus Rotterdam: International Business Admini
+ stration\, Psychology va boshqa numerus fixus dasturlar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Erasmus Rotterdam: International Business Administratio
+ n\, Psychology va boshqa numerus fixus dasturlar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:876c9bc2152d8cba4aec@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Erasmus Rotterdam: International Bachelor History
+DESCRIPTION:International Bachelor History (01.04.2027)\n\nTalablar va hujj
+ atlar: https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetla
+ r/erasmus
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/er
+ asmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Erasmus Rotterdam: International Bachelor Histor
+ y
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Erasmus Rotterdam: International Bachelor History
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

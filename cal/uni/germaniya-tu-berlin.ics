@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · TU Berlin
+X-WR-CALDESC:TU Berlin: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:21126949b9745a531a67@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TU Berlin: yozgi semestr
+DESCRIPTION:yozgi semestr (15.01.2027)\n\nTalablar va hujjatlar: https://un
+ iroad-uz.github.io/uprep-site/#germaniya/universitetlar/tu-berlin
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/tu-be
+ rlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: TU Berlin: yozgi semestr
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: TU Berlin: yozgi semestr
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:24119da1df5a477f7a58@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:TU Berlin: yozgi semestr\, cheklovsiz
+DESCRIPTION:yozgi semestr\, cheklovsiz (28.02.2027)\n\nTalablar va hujjatla
+ r: https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/tu-be
+ rlin
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/tu-be
+ rlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: TU Berlin: yozgi semestr\, cheklovsiz
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: TU Berlin: yozgi semestr\, cheklovsiz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

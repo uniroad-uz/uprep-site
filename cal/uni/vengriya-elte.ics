@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · ELTE
+X-WR-CALDESC:ELTE: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4c68067029a573e831df@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:ELTE: ko'p dasturlar
+DESCRIPTION:ko'p dasturlar (31.05.2027)\n\nTalablar va hujjatlar: https://u
+ niroad-uz.github.io/uprep-site/#vengriya/universitetlar/elte
+URL:https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/elte
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: ELTE: ko'p dasturlar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: ELTE: ko'p dasturlar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Fontys
+X-WR-CALDESC:Fontys: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:e12c82d842ce029579e7@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Fontys: Sentyabrdagi qabul
+DESCRIPTION:Sentyabrdagi qabul (01.05.2027)\n\nTalablar va hujjatlar: https
+ ://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/fontys
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/fo
+ ntys
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Fontys: Sentyabrdagi qabul
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Fontys: Sentyabrdagi qabul
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

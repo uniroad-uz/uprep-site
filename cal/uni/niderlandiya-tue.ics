@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · TU Eindhoven
+X-WR-CALDESC:TU Eindhoven: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4353840124391b5097f3@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TU Eindhoven: Tanlovli dasturlar
+DESCRIPTION:Tanlovli dasturlar (15.01.2027)\n\nTalablar va hujjatlar: https
+ ://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/tue
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/tu
+ e
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: TU Eindhoven: Tanlovli dasturlar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: TU Eindhoven: Tanlovli dasturlar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1806f7a8e87ffaf72d42@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:TU Eindhoven: Boshqa bakalavr dasturlari\, 23:59
+DESCRIPTION:Boshqa bakalavr dasturlari\, 23:59 (01.05.2027)\n\nTalablar va 
+ hujjatlar: https://uniroad-uz.github.io/uprep-site/#niderlandiya/universit
+ etlar/tue
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/tu
+ e
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: TU Eindhoven: Boshqa bakalavr dasturlari\, 23:59
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: TU Eindhoven: Boshqa bakalavr dasturlari\, 23:59
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

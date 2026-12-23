@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Maastricht
+X-WR-CALDESC:Maastricht: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:a2442d93d18843268e3b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Maastricht: University College Maastricht
+DESCRIPTION:University College Maastricht (01.02.2027)\n\nTalablar va hujja
+ tlar: https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar
+ /maastricht
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/ma
+ astricht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Maastricht: University College Maastricht
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Maastricht: University College Maastricht
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5d096cf97335ae7374c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Maastricht: Economics and Business Economics
+DESCRIPTION:Economics and Business Economics (15.03.2027)\n\nTalablar va hu
+ jjatlar: https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitet
+ lar/maastricht
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/ma
+ astricht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Maastricht: Economics and Business Economics
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Maastricht: Economics and Business Economics
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8cc981b1fb0af9945753@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Maastricht: European Public Health\, Science Programme
+DESCRIPTION:European Public Health\, Science Programme (01.04.2027)\n\nTala
+ blar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#niderlandiya/u
+ niversitetlar/maastricht
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/ma
+ astricht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Maastricht: European Public Health\, Science Pro
+ gramme
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Maastricht: European Public Health\, Science Programme
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

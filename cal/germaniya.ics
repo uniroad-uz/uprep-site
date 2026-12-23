@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Germaniya
+X-WR-CALDESC:Germaniya: viza\, stipendiya va ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:060b8bce8ed8a6e92836@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Germaniya: Yozgi semestr 2027: ko'p universitetlarda bakalavr ariza
+ si tugaydi
+DESCRIPTION:Yozgi semestr 2027: ko'p universitetlarda bakalavr arizasi tuga
+ ydi (15.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-s
+ ite/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Germaniya: Yozgi semestr 2027: ko'p universitetl
+ arda bakalavr arizasi tugaydi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Germaniya: Yozgi semestr 2027: ko'p universitetlarda ba
+ kalavr arizasi tugaydi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4f0700c4755c7839354@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Germaniya: Qishki semestr 2027/28: ko'p universitetlarda bakalavr a
+ rizasi tugaydi
+DESCRIPTION:Qishki semestr 2027/28: ko'p universitetlarda bakalavr arizasi 
+ tugaydi (15.07.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/upr
+ ep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Germaniya: Qishki semestr 2027/28: ko'p universi
+ tetlarda bakalavr arizasi tugaydi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Germaniya: Qishki semestr 2027/28: ko'p universitetlard
+ a bakalavr arizasi tugaydi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

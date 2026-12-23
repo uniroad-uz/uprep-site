@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · EKKE
+X-WR-CALDESC:EKKE: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7e8c396cb91514775b4b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:EKKE: kuzgi qabul
+DESCRIPTION:kuzgi qabul (30.06.2027)\n\nTalablar va hujjatlar: https://unir
+ oad-uz.github.io/uprep-site/#vengriya/universitetlar/eszterhazy
+URL:https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/eszter
+ hazy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: EKKE: kuzgi qabul
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: EKKE: kuzgi qabul
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

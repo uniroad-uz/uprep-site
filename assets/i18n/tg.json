@@ -1356,9 +1356,27 @@
 "Hujjatlar ro'yxati": "Рӯйхати ҳуҷҷатҳо",
 "Tayyor hujjatlar": "Ҳуҷҷатҳои тайёр",
 "Ariza holati": "Ҳолати ариза",
-"Boshqa universitetlaringizga e'tibor bering. Keyingi bosqich ochilsa, qayta topshirish mumkin.": "Ба донишгоҳҳои дигари худ таваҷҷуҳ кунед. Агар марҳилаи навбатӣ кушода шавад, дубора ариза додан мумкин аст."
+"Boshqa universitetlaringizga e'tibor bering. Keyingi bosqich ochilsa, qayta topshirish mumkin.": "Ба донишгоҳҳои дигари худ таваҷҷуҳ кунед. Агар марҳилаи навбатӣ кушода шавад, дубора ариза додан мумкин аст.",
+"Mening sanalarim": "Санаҳои ман",
+"Sizning sanalaringiz": "Санаҳои шумо",
+"Butun oy": "Тамоми моҳ",
+"Bu kunda muddat yo'q.": "Дар ин рӯз мӯҳлат нест.",
+"O'tgan sanalar": "Санаҳои гузашта",
+"Saqlangan universitetlar va o'z sanalaringiz bitta faylda.": "Донишгоҳҳои нигоҳдошта ва санаҳои худатон дар як файл.",
+"Kalendarga qo'shish": "Ба тақвим илова кардан",
+"Google Kalendar": "Google Тақвим",
+"iPhone / Outlook": "iPhone / Outlook",
+"Fayl (.ics) yuklanadi": "Файл (.ics) бор мешавад",
+"Sana o'chirildi": "Сана нест карда шуд",
+"Viza, stipendiya va ariza muddatlari": "Мӯҳлатҳои виза, стипендия ва ариза",
+"Hamma davlatlar": "Ҳамаи кишварҳо",
+"5 davlatning viza, stipendiya va ariza muddatlari": "Мӯҳлатҳои виза, стипендия ва аризаи 5 кишвар"
 },
 "p": [
+[
+"^Italiya muddatlari har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida qayta tekshiriladi\\. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
+"Мӯҳлатҳои Италия ҳар ҳафта аз рӯи манбаъҳои расмӣ (донишгоҳҳо, MUR, сафорат, DSU) бо ёрии зеҳни сунъӣ аз нав санҷида мешаванд. Кишварҳои дигар ҳоло ба санҷиши ҳафтагӣ дохил нестанд: санаи санҷиши охирин дар саҳифаи донишгоҳ навишта шудааст. Ҳар сана танҳо пас аз тасдиқи манбаи расмӣ илова мешавад. Навсозии охирин: $1"
+],
 [
 "^(\\d\\d\\.\\d\\d\\.\\d{4}) dan beri$",
 "аз $1"
@@ -1650,10 +1668,6 @@
 [
 "^kamida (.+) / yil \\(fuori sede, eng kam daromadli oila, (.+)\\)$",
 "ҳадди ақал $1 / сол (fuori sede, оилаи камдаромадтарин, $2)"
-],
-[
-"^Ma'lumotlar har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida tekshiriladi; har bir sana rasmiy manba bilan tasdiqlanganidan keyingina saytga va kalendar obunalariga qo'shiladi\\. Oxirgi yangilanish: (.+)$",
-"Маълумот ҳар ҳафта аз манбаъҳои расмӣ (донишгоҳҳо, MUR, сафорат, DSU) бо кӯмаки AI санҷида мешавад; ҳар сана танҳо пас аз тасдиқ бо манбаи расмӣ ба сайт ва обунаҳои тақвим илова мешавад. Навсозии охирин: $1"
 ],
 [
 "^(\\d+) yil$",

@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Saxion
+X-WR-CALDESC:Saxion: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:3be8d4565fbb21ce363c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Saxion: Physiotherapy
+DESCRIPTION:Physiotherapy (01.04.2027)\n\nTalablar va hujjatlar: https://un
+ iroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/saxion
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/sa
+ xion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Saxion: Physiotherapy
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Saxion: Physiotherapy
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b63e04add12db45a3d12@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Saxion: Boshqa bakalavr dasturlari
+DESCRIPTION:Boshqa bakalavr dasturlari (01.06.2027)\n\nTalablar va hujjatla
+ r: https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/sa
+ xion
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/sa
+ xion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Saxion: Boshqa bakalavr dasturlari
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Saxion: Boshqa bakalavr dasturlari
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

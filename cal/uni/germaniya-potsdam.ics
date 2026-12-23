@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Potsdam
+X-WR-CALDESC:Potsdam: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:81572ae132a4b8296363@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Potsdam: yozgi semestr
+DESCRIPTION:yozgi semestr (15.01.2027)\n\nTalablar va hujjatlar: https://un
+ iroad-uz.github.io/uprep-site/#germaniya/universitetlar/potsdam
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/potsd
+ am
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Potsdam: yozgi semestr
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Potsdam: yozgi semestr
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

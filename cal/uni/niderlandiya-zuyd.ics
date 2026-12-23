@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Zuyd
+X-WR-CALDESC:Zuyd: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c4757fc4bd029e1df802@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Zuyd: Yevropadan tashqari talabalar\, ko'p dasturlar
+DESCRIPTION:Yevropadan tashqari talabalar\, ko'p dasturlar (01.06.2027)\n\n
+ Talablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#niderlandi
+ ya/universitetlar/zuyd
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/zu
+ yd
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Zuyd: Yevropadan tashqari talabalar\, ko'p dastu
+ rlar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Zuyd: Yevropadan tashqari talabalar\, ko'p dasturlar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

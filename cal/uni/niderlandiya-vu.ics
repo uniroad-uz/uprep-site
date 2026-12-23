@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · VU Amsterdam
+X-WR-CALDESC:VU Amsterdam: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ae483dd718801b29fc0d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:VU Amsterdam: Numerus fixus (o'rni cheklangan) dasturlar
+DESCRIPTION:Numerus fixus (o'rni cheklangan) dasturlar (15.01.2027)\n\nTala
+ blar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#niderlandiya/u
+ niversitetlar/vu
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/vu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: VU Amsterdam: Numerus fixus (o'rni cheklangan) d
+ asturlar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: VU Amsterdam: Numerus fixus (o'rni cheklangan) dasturla
+ r
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a726f0a2569b537b094e@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:VU Amsterdam: Yevropadan tashqari talabalar\, ko'p dasturlar
+DESCRIPTION:Yevropadan tashqari talabalar\, ko'p dasturlar (01.04.2027)\n\n
+ Talablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#niderlandi
+ ya/universitetlar/vu
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/vu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: VU Amsterdam: Yevropadan tashqari talabalar\, ko
+ 'p dasturlar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: VU Amsterdam: Yevropadan tashqari talabalar\, ko'p dast
+ urlar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

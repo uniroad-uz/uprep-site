@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · JGU Mainz
+X-WR-CALDESC:JGU Mainz: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:5a8eb3fb2ca3a96c2283@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:JGU Mainz: yozgi semestr
+DESCRIPTION:yozgi semestr (15.01.2027)\n\nTalablar va hujjatlar: https://un
+ iroad-uz.github.io/uprep-site/#germaniya/universitetlar/mainz
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/mainz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: JGU Mainz: yozgi semestr
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: JGU Mainz: yozgi semestr
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2e638e1f8fdcf1b13066@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:JGU Mainz: qishki semestr
+DESCRIPTION:qishki semestr (15.07.2027)\n\nTalablar va hujjatlar: https://u
+ niroad-uz.github.io/uprep-site/#germaniya/universitetlar/mainz
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/mainz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: JGU Mainz: qishki semestr
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: JGU Mainz: qishki semestr
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

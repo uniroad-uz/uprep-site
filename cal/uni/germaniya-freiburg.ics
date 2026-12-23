@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Freiburg
+X-WR-CALDESC:Freiburg: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fcd2e778195a1aed5eae@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Freiburg: yozgi semestr\, cheklovsiz
+DESCRIPTION:yozgi semestr\, cheklovsiz (08.04.2027)\n\nTalablar va hujjatla
+ r: https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/freib
+ urg
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/freib
+ urg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Freiburg: yozgi semestr\, cheklovsiz
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Freiburg: yozgi semestr\, cheklovsiz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:08ab3de7b8897712e25b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Freiburg: qishki semestr
+DESCRIPTION:qishki semestr (15.07.2027)\n\nTalablar va hujjatlar: https://u
+ niroad-uz.github.io/uprep-site/#germaniya/universitetlar/freiburg
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/freib
+ urg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Freiburg: qishki semestr
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Freiburg: qishki semestr
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

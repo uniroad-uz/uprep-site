@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · PPKE
+X-WR-CALDESC:PPKE: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:0213647535143303d098@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:PPKE: ayrim dasturlar
+DESCRIPTION:ayrim dasturlar (10.03.2027)\n\nTalablar va hujjatlar: https://
+ uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/ppke
+URL:https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/ppke
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: PPKE: ayrim dasturlar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: PPKE: ayrim dasturlar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fd7d923bb2f6895fdcb5@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:PPKE: oxirgi muddat
+DESCRIPTION:oxirgi muddat (31.03.2027)\n\nTalablar va hujjatlar: https://un
+ iroad-uz.github.io/uprep-site/#vengriya/universitetlar/ppke
+URL:https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/ppke
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: PPKE: oxirgi muddat
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: PPKE: oxirgi muddat
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

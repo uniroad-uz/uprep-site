@@ -1352,9 +1352,27 @@
 "Hujjatlar ro'yxati": "Список документов",
 "Tayyor hujjatlar": "Готовые документы",
 "Ariza holati": "Статус заявки",
-"Boshqa universitetlaringizga e'tibor bering. Keyingi bosqich ochilsa, qayta topshirish mumkin.": "Сосредоточьтесь на других своих университетах. Если откроется следующий этап, можно подать снова."
+"Boshqa universitetlaringizga e'tibor bering. Keyingi bosqich ochilsa, qayta topshirish mumkin.": "Сосредоточьтесь на других своих университетах. Если откроется следующий этап, можно подать снова.",
+"Mening sanalarim": "Мои даты",
+"Sizning sanalaringiz": "Ваши даты",
+"Butun oy": "Весь месяц",
+"Bu kunda muddat yo'q.": "В этот день сроков нет.",
+"O'tgan sanalar": "Прошедшие даты",
+"Saqlangan universitetlar va o'z sanalaringiz bitta faylda.": "Сохранённые университеты и ваши даты в одном файле.",
+"Kalendarga qo'shish": "Добавить в календарь",
+"Google Kalendar": "Google Календарь",
+"iPhone / Outlook": "iPhone / Outlook",
+"Fayl (.ics) yuklanadi": "Скачается файл (.ics)",
+"Sana o'chirildi": "Дата удалена",
+"Viza, stipendiya va ariza muddatlari": "Сроки визы, стипендий и подачи заявок",
+"Hamma davlatlar": "Все страны",
+"5 davlatning viza, stipendiya va ariza muddatlari": "Сроки визы, стипендий и подачи заявок пяти стран"
 },
 "p": [
+[
+"^Italiya muddatlari har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida qayta tekshiriladi\\. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
+"Сроки по Италии каждую неделю перепроверяются по официальным источникам (университеты, MUR, посольство, DSU) с помощью ИИ. Другие страны пока не входят в еженедельную проверку: дата последней проверки указана на странице университета. Каждая дата добавляется только после подтверждения официальным источником. Последнее обновление: $1"
+],
 [
 "^(\\d\\d\\.\\d\\d\\.\\d{4}) dan beri$",
 "с $1"
@@ -1646,10 +1664,6 @@
 [
 "^kamida (.+) / yil \\(fuori sede, eng kam daromadli oila, (.+)\\)$",
 "не менее $1 / год (fuori sede, семья с самым низким доходом, $2)"
-],
-[
-"^Ma'lumotlar har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida tekshiriladi; har bir sana rasmiy manba bilan tasdiqlanganidan keyingina saytga va kalendar obunalariga qo'shiladi\\. Oxirgi yangilanish: (.+)$",
-"Данные каждую неделю проверяются по официальным источникам (университеты, MUR, посольство, DSU) с помощью ИИ; каждая дата добавляется на сайт и в подписки календаря только после подтверждения официальным источником. Последнее обновление: $1"
 ],
 [
 "^(\\d+) yil$",

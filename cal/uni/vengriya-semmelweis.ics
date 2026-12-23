@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Semmelweis
+X-WR-CALDESC:Semmelweis: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:6bd1effff5781d30b621@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Semmelweis: tibbiyot
+DESCRIPTION:tibbiyot (31.05.2027)\n\nTalablar va hujjatlar: https://uniroad
+ -uz.github.io/uprep-site/#vengriya/universitetlar/semmelweis
+URL:https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/semmel
+ weis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Semmelweis: tibbiyot
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Semmelweis: tibbiyot
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb9b1e7a6563cc70069d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Semmelweis: sog'liqni saqlash fanlari
+DESCRIPTION:sog'liqni saqlash fanlari (31.07.2027)\n\nTalablar va hujjatlar
+ : https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/semmelw
+ eis
+URL:https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/semmel
+ weis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Semmelweis: sog'liqni saqlash fanlari
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Semmelweis: sog'liqni saqlash fanlari
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

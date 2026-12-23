@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Vengriya
+X-WR-CALDESC:Vengriya: viza\, stipendiya va ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c543d8e5391a564aff63@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Vengriya: Stipendium Hungaricum 2027/28: ariza tugaydi (14:00\, Mar
+ kaziy Yevropa vaqti)
+DESCRIPTION:Stipendium Hungaricum 2027/28: ariza tugaydi (14:00\, Markaziy 
+ Yevropa vaqti) (15.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github
+ .io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum 2027/28: ariza t
+ ugaydi (14:00\, Markaziy Yevropa vaqti)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum 2027/28: ariza tugaydi 
+ (14:00\, Markaziy Yevropa vaqti)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3ba28a999cc92e2910c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Vengriya: Stipendium Hungaricum: natija shu sanagacha e'lon qilinad
+ i
+DESCRIPTION:Stipendium Hungaricum: natija shu sanagacha e'lon qilinadi (15.
+ 07.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kal
+ endar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum: natija shu sana
+ gacha e'lon qilinadi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum: natija shu sanagacha e
+ 'lon qilinadi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ce3d5e527156298f1d@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Vengriya: Stipendium Hungaricum: kechiktirilgan hujjatlarni yuklash
+  tugaydi
+DESCRIPTION:Stipendium Hungaricum: kechiktirilgan hujjatlarni yuklash tugay
+ di (01.08.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-si
+ te/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum: kechiktirilgan 
+ hujjatlarni yuklash tugaydi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum: kechiktirilgan hujjatl
+ arni yuklash tugaydi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71ba924facfcd6775d1b@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Vengriya: Stipendium Hungaricum: viza arizasi uchun oxirgi kun
+DESCRIPTION:Stipendium Hungaricum: viza arizasi uchun oxirgi kun (31.08.202
+ 7)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum: viza arizasi uc
+ hun oxirgi kun
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum: viza arizasi uchun oxi
+ rgi kun
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

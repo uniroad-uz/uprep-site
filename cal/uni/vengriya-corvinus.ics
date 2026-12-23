@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Corvinus
+X-WR-CALDESC:Corvinus: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:f5688e857d9bc57b5d4c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Corvinus: erta ariza\, chegirma bilan
+DESCRIPTION:erta ariza\, chegirma bilan (20.01.2027)\n\nTalablar va hujjatl
+ ar: https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/corvi
+ nus
+URL:https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/corvin
+ us
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Corvinus: erta ariza\, chegirma bilan
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Corvinus: erta ariza\, chegirma bilan
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0944da12d3d6bdd9da20@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Corvinus: oxirgi muddat
+DESCRIPTION:oxirgi muddat (24.05.2027)\n\nTalablar va hujjatlar: https://un
+ iroad-uz.github.io/uprep-site/#vengriya/universitetlar/corvinus
+URL:https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/corvin
+ us
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Corvinus: oxirgi muddat
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Corvinus: oxirgi muddat
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

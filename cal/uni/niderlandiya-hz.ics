@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · HZ
+X-WR-CALDESC:HZ: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:67bc1f65a9bfcb7cd948@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:HZ: Yevropadan tashqari talabalar\, ko'p dasturlar
+DESCRIPTION:Yevropadan tashqari talabalar\, ko'p dasturlar (01.06.2027)\n\n
+ Talablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#niderlandi
+ ya/universitetlar/hz
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/hz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: HZ: Yevropadan tashqari talabalar\, ko'p dasturl
+ ar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: HZ: Yevropadan tashqari talabalar\, ko'p dasturlar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

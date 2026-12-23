@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Radboud
+X-WR-CALDESC:Radboud: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:0077c93438ffebec4025@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Radboud: Numerus fixus (o'rni cheklangan) dasturlar
+DESCRIPTION:Numerus fixus (o'rni cheklangan) dasturlar (15.01.2027)\n\nTala
+ blar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#niderlandiya/u
+ niversitetlar/radboud
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/ra
+ dboud
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Radboud: Numerus fixus (o'rni cheklangan) dastur
+ lar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Radboud: Numerus fixus (o'rni cheklangan) dasturlar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e26463efeb01819168d4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Radboud: Yevropadan tashqari talabalar\, ko'p dasturlar
+DESCRIPTION:Yevropadan tashqari talabalar\, ko'p dasturlar (01.04.2027)\n\n
+ Talablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#niderlandi
+ ya/universitetlar/radboud
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/ra
+ dboud
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Radboud: Yevropadan tashqari talabalar\, ko'p da
+ sturlar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Radboud: Yevropadan tashqari talabalar\, ko'p dasturlar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

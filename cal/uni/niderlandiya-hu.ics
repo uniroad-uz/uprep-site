@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · HU Utrecht
+X-WR-CALDESC:HU Utrecht: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:38b04539ed1fc69b4fe8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:HU Utrecht: Yevropadan tashqarida yashaydigan talabalar
+DESCRIPTION:Yevropadan tashqarida yashaydigan talabalar (31.05.2027)\n\nTal
+ ablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#niderlandiya/
+ universitetlar/hu
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/hu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: HU Utrecht: Yevropadan tashqarida yashaydigan ta
+ labalar
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: HU Utrecht: Yevropadan tashqarida yashaydigan talabalar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

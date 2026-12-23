@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Amsterdam UAS
+X-WR-CALDESC:Amsterdam UAS: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:83d25ccd68ea08e2b922@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Amsterdam UAS: Bakalavr dasturlari (viza kerak bo'lsa ancha oldin)
+DESCRIPTION:Bakalavr dasturlari (viza kerak bo'lsa ancha oldin) (01.05.2027
+ )\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#nider
+ landiya/universitetlar/auas
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/au
+ as
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Amsterdam UAS: Bakalavr dasturlari (viza kerak b
+ o'lsa ancha oldin)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Amsterdam UAS: Bakalavr dasturlari (viza kerak bo'lsa a
+ ncha oldin)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

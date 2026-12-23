@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Óbuda
+X-WR-CALDESC:Óbuda: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:6f3898ef9beb021da850@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Óbuda: kuzgi qabul
+DESCRIPTION:kuzgi qabul (30.04.2027)\n\nTalablar va hujjatlar: https://unir
+ oad-uz.github.io/uprep-site/#vengriya/universitetlar/obuda
+URL:https://uniroad-uz.github.io/uprep-site/#vengriya/universitetlar/obuda
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Óbuda: kuzgi qabul
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Óbuda: kuzgi qabul
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
