@@ -1104,7 +1104,7 @@
 "Avval arzoni": "Аввал арзонаш",
 "Avval davlatni tanlang": "Аввал кишварро интихоб кунед",
 "Bajarilgan qadamlar": "Қадамҳои иҷрошуда",
-"Barcha davlatlar": "Ҳамаи кишварҳо",
+"Barcha davlatlar": "Ҳама кишварҳо",
 "Bilib oling": "Донистан муҳим",
 "Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Панҷ кишвар паҳлӯ ба паҳлӯ аз рӯи саволҳои якхела. Ҳар рақам аз манбаи расмӣ гирифта шудааст.",
 "Bor": "Ҳаст",
@@ -1319,9 +1319,33 @@
 "Ma'lumotlarim": "Маълумоти ман",
 "Telefon almashtirsangiz, zaxira faylini yuklab oling va yangi qurilmada shu yerdan tiklang.": "Агар телефонро иваз кунед, файли нусхаи эҳтиётиро бор кунед ва дар дастгоҳи нав аз ҳамин ҷо барқарор кунед.",
 "Reklama va kuzatuv kodi yo'q": "Реклама ва коди пайгирӣ нест",
-"Uniroad: chet elda o'qish, o'zbek tilida": "Uniroad: таҳсил дар хориҷа бо забони содда"
+"Uniroad: chet elda o'qish, o'zbek tilida": "Uniroad: таҳсил дар хориҷа бо забони содда",
+"Har qanday narx": "Ҳар нарх",
+"1 000 € gacha": "то 1 000 €",
+"5 000 € gacha": "то 5 000 €",
+"10 000 € gacha": "то 10 000 €",
+"20 000 € gacha": "то 20 000 €",
+"Qidirish": "Ҷустуҷӯ",
+"Viza uchun mablag'": "Маблағ барои раводид",
+"Hamma universitetlar": "Ҳамаи донишгоҳҳо",
+"Italiyada ingliz tilidagi dasturlar": "Барномаҳои англисӣ дар Италия",
+"Italiya: viza puli va stipendiya": "Италия: маблағи раводид ва стипендия",
+"Nomi bo'yicha": "Аз рӯи ном",
+"Bunday universitet topilmadi. Boshqa davlat yoki kattaroq summani tanlab ko'ring.": "Чунин донишгоҳ ёфт нашуд. Кишвари дигар ё маблағи бештарро интихоб кунед.",
+"Narx filtri universitetning eng past yillik kontrakti bo'yicha ishlaydi: siz tanlagan dastur qimmatroq bo'lishi mumkin.": "Филтри нарх аз рӯи камтарин ҳаққи солонаи донишгоҳ кор мекунад: барномаи интихобкардаи шумо метавонад гаронтар бошад.",
+"Bosh sahifadagi talabalar surati sun'iy intellekt yordamida yaratilgan.": "Сурати донишҷӯён дар саҳифаи асосӣ бо ёрии зеҳни сунъӣ сохта шудааст.",
+"Kontrakt, viza puli, ishlash": "Ҳаққи таҳсил, маблағи раводид, кор",
+"Mamlakat": "Кишвар"
 },
 "p": [
+[
+"^Britaniya narxlari filtrda yevroga o'girilgan: 1 £ = ([\\d,]+) € \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
+"Нархҳои Британия дар филтр ба евро табдил дода шудаанд: 1 £ = $1 € (Бонки марказии Аврупо, $2)."
+],
+[
+"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"$1 донишгоҳи асосии 5 кишвар дар як рӯйхат."
+],
 [
 "^(.+), rejangizga qayting$",
 "$1, ба нақшаи худ баргардед"

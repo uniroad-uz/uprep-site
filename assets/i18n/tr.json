@@ -1318,9 +1318,33 @@
 "Ma'lumotlarim": "Verilerim",
 "Telefon almashtirsangiz, zaxira faylini yuklab oling va yangi qurilmada shu yerdan tiklang.": "Telefon değiştirirseniz yedek dosyasını indirin ve yeni cihazda buradan geri yükleyin.",
 "Reklama va kuzatuv kodi yo'q": "Reklam ve izleme kodu yok",
-"Uniroad: chet elda o'qish, o'zbek tilida": "Uniroad: yurt dışında eğitim, sade bir dille"
+"Uniroad: chet elda o'qish, o'zbek tilida": "Uniroad: yurt dışında eğitim, sade bir dille",
+"Har qanday narx": "Tüm ücretler",
+"1 000 € gacha": "1 000 €'ya kadar",
+"5 000 € gacha": "5 000 €'ya kadar",
+"10 000 € gacha": "10 000 €'ya kadar",
+"20 000 € gacha": "20 000 €'ya kadar",
+"Qidirish": "Ara",
+"Viza uchun mablag'": "Vize için gereken para",
+"Hamma universitetlar": "Tüm üniversiteler",
+"Italiyada ingliz tilidagi dasturlar": "İtalya'daki İngilizce programlar",
+"Italiya: viza puli va stipendiya": "İtalya: vize parası ve burs",
+"Nomi bo'yicha": "Ada göre",
+"Bunday universitet topilmadi. Boshqa davlat yoki kattaroq summani tanlab ko'ring.": "Böyle bir üniversite bulunamadı. Başka bir ülke veya daha yüksek bir tutar deneyin.",
+"Narx filtri universitetning eng past yillik kontrakti bo'yicha ishlaydi: siz tanlagan dastur qimmatroq bo'lishi mumkin.": "Ücret filtresi üniversitenin en düşük yıllık ücretine göre çalışır: seçtiğiniz program daha pahalı olabilir.",
+"Bosh sahifadagi talabalar surati sun'iy intellekt yordamida yaratilgan.": "Ana sayfadaki öğrenci görseli yapay zekâ ile oluşturulmuştur.",
+"Kontrakt, viza puli, ishlash": "Ücret, vize parası, çalışma",
+"Mamlakat": "Ülke"
 },
 "p": [
+[
+"^Britaniya narxlari filtrda yevroga o'girilgan: 1 £ = ([\\d,]+) € \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
+"Birleşik Krallık ücretleri filtrede avroya çevrilmiştir: 1 £ = $1 € (Avrupa Merkez Bankası, $2)."
+],
+[
+"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"5 ülkedeki $1 başlıca üniversite tek listede."
+],
 [
 "^(.+), rejangizga qayting$",
 "$1, planınıza dönün"

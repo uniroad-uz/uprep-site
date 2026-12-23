@@ -1319,9 +1319,33 @@
 "Ma'lumotlarim": "Деректерім",
 "Telefon almashtirsangiz, zaxira faylini yuklab oling va yangi qurilmada shu yerdan tiklang.": "Телефон ауыстырсаңыз, сақтық көшірме файлын жүктеп алып, жаңа құрылғыда осы жерден қалпына келтіріңіз.",
 "Reklama va kuzatuv kodi yo'q": "Жарнама да, бақылау коды да жоқ",
-"Uniroad: chet elda o'qish, o'zbek tilida": "Uniroad: шетелде оқу қарапайым тілмен"
+"Uniroad: chet elda o'qish, o'zbek tilida": "Uniroad: шетелде оқу қарапайым тілмен",
+"Har qanday narx": "Барлық бағалар",
+"1 000 € gacha": "1 000 € дейін",
+"5 000 € gacha": "5 000 € дейін",
+"10 000 € gacha": "10 000 € дейін",
+"20 000 € gacha": "20 000 € дейін",
+"Qidirish": "Іздеу",
+"Viza uchun mablag'": "Виза үшін қаражат",
+"Hamma universitetlar": "Барлық университеттер",
+"Italiyada ingliz tilidagi dasturlar": "Италиядағы ағылшын тіліндегі бағдарламалар",
+"Italiya: viza puli va stipendiya": "Италия: виза қаражаты және шәкіртақы",
+"Nomi bo'yicha": "Атауы бойынша",
+"Bunday universitet topilmadi. Boshqa davlat yoki kattaroq summani tanlab ko'ring.": "Мұндай университет табылмады. Басқа елді немесе үлкенірек соманы таңдап көріңіз.",
+"Narx filtri universitetning eng past yillik kontrakti bo'yicha ishlaydi: siz tanlagan dastur qimmatroq bo'lishi mumkin.": "Баға сүзгісі университеттің ең төменгі жылдық ақысы бойынша жұмыс істейді: сіз таңдаған бағдарлама қымбатырақ болуы мүмкін.",
+"Bosh sahifadagi talabalar surati sun'iy intellekt yordamida yaratilgan.": "Басты беттегі студенттер суреті жасанды интеллект көмегімен жасалған.",
+"Kontrakt, viza puli, ishlash": "Оқу ақысы, виза қаражаты, жұмыс",
+"Mamlakat": "Ел"
 },
 "p": [
+[
+"^Britaniya narxlari filtrda yevroga o'girilgan: 1 £ = ([\\d,]+) € \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
+"Британия бағалары сүзгіде еуроға айналдырылған: 1 £ = $1 € (Еуропа Орталық банкі, $2)."
+],
+[
+"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"5 елдегі $1 негізгі университет бір тізімде."
+],
 [
 "^(.+), rejangizga qayting$",
 "$1, жоспарыңызға оралыңыз"
