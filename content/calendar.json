@@ -286,5 +286,29 @@
     "tag": "UCAS",
     "text": "2027-yil qabuli uchun eng oxirgi ariza kuni (18:00, Britaniya vaqti)",
     "ctry": "buyuk-britaniya"
+  },
+  {
+    "date": "15.01.2027",
+    "tag": "Studielink",
+    "text": "O'rni cheklangan (numerus fixus) dasturlarga ariza tugaydi (23:59, Niderlandiya vaqti)",
+    "ctry": "niderlandiya"
+  },
+  {
+    "date": "01.04.2027",
+    "tag": "Studielink",
+    "text": "Ko'p tadqiqot universitetlarida Yevropadan tashqari talabalar uchun ariza tugaydi",
+    "ctry": "niderlandiya"
+  },
+  {
+    "date": "15.04.2027",
+    "tag": "Studielink",
+    "text": "Numerus fixus: o'rin raqamlari e'lon qilinadi, javob uchun 2 hafta",
+    "ctry": "niderlandiya"
+  },
+  {
+    "date": "01.05.2027",
+    "tag": "Studielink",
+    "text": "Boshqa ko'p dasturlarga ariza tugaydi: sanani universitet sahifasidan tekshiring",
+    "ctry": "niderlandiya"
   }
 ]

@@ -181,7 +181,7 @@
      page texts trimmed by scripts/build_dist.mjs); "app" = the full course inside Telegram, served by the Cloudflare worker
      only to people with a personal code (deploy/app-worker.js). */
   var MODE = str(CFG.mode);
-  var PUBLIC_FILES = ["site", "stages", "cities", "universities", "news", "guide", "about", "parents", "privacy", "italy", "countries", "dsu", "germany", "hungary", "uk"];
+  var PUBLIC_FILES = ["site", "stages", "cities", "universities", "news", "guide", "about", "parents", "privacy", "italy", "countries", "dsu", "germany", "hungary", "uk", "netherlands"];
   var PUBLIC_VIEWS = ["home", "guide", "stage", "italy", "unis", "parents", "about", "privacy", "news", "feedback", "settings", "notif", "locked", "notfound", "country", "cuni", "ccmp", "cquiz"];
   var LIVE = !!(str(CFG.supabaseUrl) && str(CFG.supabaseAnonKey));
   var A = { sb:null, user:null, paid:false, ready:!LIVE };
@@ -365,7 +365,7 @@
   /* which page texts a hash needs before it can be drawn */
   function needsFor(){
     var h = (location.hash || "").replace(/^#/, "").split("?")[0]; if(ALIAS.hasOwnProperty(h)) h = ALIAS[h];
-    var m = { qollanma:["guide"], kurs:["guide"], yashash:["living"], foundation:["foundation"], testlar:["tests"], noldan:["noldan"], "biz-haqimizda":["about"], "ota-onalar":["parents"], maxfiylik:["privacy"], materiallar:["library"], italiya:["italy"], germaniya:["germany"], vengriya:["hungary"], "buyuk-britaniya":["uk"], rejam:favFiles().concat((CM[curC()] || {}).file || []), taqqoslash:favFiles().concat((CM[curC()] || {}).file || []), kalendar:favFiles(), bildirishnomalar:favFiles() }[h.split("/")[0]] || (/^m-\d+$/.test(h) ? ["library"] : []);
+    var m = { qollanma:["guide"], kurs:["guide"], yashash:["living"], foundation:["foundation"], testlar:["tests"], noldan:["noldan"], "biz-haqimizda":["about"], "ota-onalar":["parents"], maxfiylik:["privacy"], materiallar:["library"], italiya:["italy"], germaniya:["germany"], vengriya:["hungary"], "buyuk-britaniya":["uk"], niderlandiya:["netherlands"], rejam:favFiles().concat((CM[curC()] || {}).file || []), taqqoslash:favFiles().concat((CM[curC()] || {}).file || []), kalendar:favFiles(), bildirishnomalar:favFiles() }[h.split("/")[0]] || (/^m-\d+$/.test(h) ? ["library"] : []);
     return m.filter(function(n){ return !LZok[n]; });
   }
 
@@ -396,7 +396,7 @@
     if(h === "italiya") return {view:"italy"};
     if(h === "davlatlar") return {view:"ccmp"};
     if(h === "mos-davlat") return {view:"cquiz"};
-    if((m = h.match(/^(germaniya|vengriya|buyuk-britaniya)(?:\/([\w-]+)(?:\/([\w-]+))?)?$/))){
+    if((m = h.match(/^(germaniya|vengriya|buyuk-britaniya|niderlandiya)(?:\/([\w-]+)(?:\/([\w-]+))?)?$/))){
       if(m[2] === "universitetlar" && m[3]){ var fu = uniById(m[1] + "/" + m[3]); if(fu) return {view:"cuni", c:m[1], u:fu}; }
       if(m[2] === "yol" && m[3]){ var fs = cSteps(m[1]).filter(function(s){ return s.id === m[3]; })[0]; if(fs) return {view:"stage", st:fs, c:m[1]}; }
       return {view:"country", c:m[1], tab:m[2] || ""};
@@ -579,14 +579,16 @@
     italiya:{code:"IT", name:"Italiya", home:"italiya", t:"Italiyada o'qish", stepsT:"Italiyaga 8 qadam", unisT:"Italiya universitetlari", grantsT:"Italiyadagi stipendiyalar", steps:"qollanma", unis:"universitetlar", grants:"stipendiya"},
     germaniya:{code:"DE", name:"Germaniya", file:"germany", home:"germaniya", t:"Germaniyada o'qish", stepsT:"Germaniyaga 8 qadam", unisT:"Germaniya universitetlari", grantsT:"Germaniyadagi stipendiyalar", steps:"germaniya/yol", unis:"germaniya/universitetlar", grants:"germaniya/stipendiya"},
     vengriya:{code:"HU", name:"Vengriya", file:"hungary", home:"vengriya", t:"Vengriyada o'qish", stepsT:"Vengriyaga 8 qadam", unisT:"Vengriya universitetlari", grantsT:"Vengriyadagi stipendiyalar", steps:"vengriya/yol", unis:"vengriya/universitetlar", grants:"vengriya/stipendiya"},
-    "buyuk-britaniya":{code:"GB", name:"Buyuk Britaniya", brief:"Britaniya", file:"uk", home:"buyuk-britaniya", t:"Buyuk Britaniyada o'qish", stepsT:"Buyuk Britaniyaga 8 qadam", unisT:"Buyuk Britaniya universitetlari", grantsT:"Buyuk Britaniyadagi stipendiyalar", steps:"buyuk-britaniya/yol", unis:"buyuk-britaniya/universitetlar", grants:"buyuk-britaniya/stipendiya"}
+    "buyuk-britaniya":{code:"GB", name:"Buyuk Britaniya", brief:"Britaniya", file:"uk", home:"buyuk-britaniya", t:"Buyuk Britaniyada o'qish", stepsT:"Buyuk Britaniyaga 8 qadam", unisT:"Buyuk Britaniya universitetlari", grantsT:"Buyuk Britaniyadagi stipendiyalar", steps:"buyuk-britaniya/yol", unis:"buyuk-britaniya/universitetlar", grants:"buyuk-britaniya/stipendiya"},
+    niderlandiya:{code:"NL", name:"Niderlandiya", file:"netherlands", home:"niderlandiya", t:"Niderlandiyada o'qish", stepsT:"Niderlandiyaga 8 qadam", unisT:"Niderlandiya universitetlari", grantsT:"Niderlandiyadagi stipendiyalar", steps:"niderlandiya/yol", unis:"niderlandiya/universitetlar", grants:"niderlandiya/stipendiya"}
   };
-  var COPEN = ["italiya", "germaniya", "vengriya", "buyuk-britaniya"];
+  var COPEN = ["italiya", "germaniya", "vengriya", "buyuk-britaniya", "niderlandiya"];
   var FLAGS = {
     IT:'<path fill="#009246" d="M0 0h8v16H0z"/><path fill="#fff" d="M8 0h8v16H8z"/><path fill="#ce2b37" d="M16 0h8v16h-8z"/>',
     DE:'<path fill="#000" d="M0 0h24v5.34H0z"/><path fill="#d00" d="M0 5.33h24v5.34H0z"/><path fill="#ffce00" d="M0 10.66h24V16H0z"/>',
     HU:'<path fill="#ce2939" d="M0 0h24v5.34H0z"/><path fill="#fff" d="M0 5.33h24v5.34H0z"/><path fill="#477050" d="M0 10.66h24V16H0z"/>',
-    GB:'<path fill="#012169" d="M0 0h24v16H0z"/><path stroke="#fff" stroke-width="3.2" d="M0 0l24 16M24 0L0 16"/><path stroke="#c8102e" stroke-width="1.3" d="M0 0l24 16M24 0L0 16"/><path stroke="#fff" stroke-width="5.4" d="M12 0v16M0 8h24"/><path stroke="#c8102e" stroke-width="3.2" d="M12 0v16M0 8h24"/>'
+    GB:'<path fill="#012169" d="M0 0h24v16H0z"/><path stroke="#fff" stroke-width="3.2" d="M0 0l24 16M24 0L0 16"/><path stroke="#c8102e" stroke-width="1.3" d="M0 0l24 16M24 0L0 16"/><path stroke="#fff" stroke-width="5.4" d="M12 0v16M0 8h24"/><path stroke="#c8102e" stroke-width="3.2" d="M12 0v16M0 8h24"/>',
+    NL:'<path fill="#ae1c28" d="M0 0h24v5.34H0z"/><path fill="#fff" d="M0 5.33h24v5.34H0z"/><path fill="#21468b" d="M0 10.66h24V16H0z"/>'
   };
   function flag(c){ var s = el("span", "flg"); s.setAttribute("aria-hidden", "true"); s.innerHTML = '<svg viewBox="0 0 24 16" focusable="false">' + (FLAGS[(CM[c] || {}).code] || "") + "</svg>"; return s; }
   function curC(){ return CM[STATE.country] ? STATE.country : ""; }
@@ -745,7 +747,7 @@
     setTimeout(function(){ t.classList.add("hide"); setTimeout(function(){ t.remove(); }, 400); }, 3600);
   }
   /* public site: what the full course (Telegram app) contains and how to get a code */
-  var COURSE_IN = ["8 qadamning to'liq matni: har bir hujjat, muddat va rasmiy manba", "4 davlatdagi 130 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar", "20 viloyat stipendiyasi: summa, muddat va kerakli oila hujjatlari", "Pul kalkulyatori, profil tahlili, «Mening rejam» va hujjatlar ro'yxati", "Shablonlar (CV, homiylik xati), motivatsion xat yordamchisi va PDF qo'llanma"];
+  var COURSE_IN = ["8 qadamning to'liq matni: har bir hujjat, muddat va rasmiy manba", "5 davlatdagi 159 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar", "20 viloyat stipendiyasi: summa, muddat va kerakli oila hujjatlari", "Pul kalkulyatori, profil tahlili, «Mening rejam» va hujjatlar ro'yxati", "Shablonlar (CV, homiylik xati), motivatsion xat yordamchisi va PDF qo'llanma"];
   function courseAd(compact){
     var c = el("section", "price course-ad");
     var top = el("div", "price-top"); var l = el("div");
@@ -959,7 +961,7 @@
   function factCell(f){ var d = el("div", "fv"); if(!f) return d; d.appendChild(el("b", null, f.v)); if(f.n) d.appendChild(el("small", null, f.n)); var l = srcLink(f.src); if(l) d.appendChild(l); return d; }
   function ccmpView(main){
     var H = hero({cls:"compact"}); H.appendChild(heroTitle("Davlatlarni taqqoslash"));
-    H.appendChild(el("p", "lead", "Bir xil savollar bo'yicha to'rtta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan."));
+    H.appendChild(el("p", "lead", "Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan."));
     var t = el("div", "ctable"), h = el("div", "ct-row head"); h.appendChild(el("div", "ct-k"));
     COPEN.forEach(function(c){ var a = el("a", "ct-h"); a.href = "#" + c; a.appendChild(flag(c)); a.appendChild(el("b", null, CM[c].name)); h.appendChild(a); }); t.appendChild(h);
     FKEYS.forEach(function(k){
@@ -994,6 +996,7 @@
       if(c === "germaniya"){ add(low ? 3 : 2, "fee"); add(en ? (ma ? 1 : -3) : 2, "tongue"); if(!ma && CQZ.edu === "s") add(-1, "after"); add(low ? -1 : 0.5, "funds"); }
       if(c === "vengriya"){ if(CQZ.pay === "0") add(3, "grant"); add(CQZ.pay === "0" ? 0.5 : 1, "fee"); add(en ? 2 : 1, "tongue"); if(!ma && CQZ.edu === "s") add(1, "after"); }
       if(c === "buyuk-britaniya"){ add(low ? -4 : CQZ.pay === "15" ? -1 : 2, "fee"); add(en ? 2 : 0.5, "tongue"); if(!ma && CQZ.edu === "s") add(-1, "after"); if(ma) add(0.5, "grant"); }
+      if(c === "niderlandiya"){ add(low ? -3 : CQZ.pay === "15" ? 1 : 1.5, "fee"); add(en ? 2 : 0.5, "tongue"); if(!ma && CQZ.edu === "s") add(0.5, "after"); if(low || CQZ.pay === "15") add(-0.5, "funds"); if(ma) add(0.5, "grant"); }
       return {c:c, p:p, R:R};
     }
     function draw(){
@@ -2655,7 +2658,7 @@
   function mono(u){ return str(u.short || u.name).replace(/[^A-Za-z]/g, "").slice(0, 2).toUpperCase(); }
   var MONO_SKIP = /^(universit\S*|hochschule\S*|fachhochschule|technische|staatliche|akademie|der|die|des|f\u00fcr|und|zu|in|im|am|an|of|for|the|and|university|applied|sciences|college|school|sz\S*|egyetem\S*|budapesti|national)$/i;
   /* ---------- university rows: same columns in every country ---------- */
-  var THIRD = { italiya:["Ingliz tilidagi dasturlar", function(u){ return enN(u) ? enN(u) + " ta" : ""; }], germaniya:["Turi", function(u){ return u.category; }], vengriya:["Davlat stipendiyasi", function(u){ return u.sh ? "Bor" : ""; }], "buyuk-britaniya":["Russell Group", function(u){ return u.rg ? "A'zo" : ""; }] };
+  var THIRD = { italiya:["Ingliz tilidagi dasturlar", function(u){ return enN(u) ? enN(u) + " ta" : ""; }], germaniya:["Turi", function(u){ return u.category; }], vengriya:["Davlat stipendiyasi", function(u){ return u.sh ? "Bor" : ""; }], "buyuk-britaniya":["Russell Group", function(u){ return u.rg ? "A'zo" : ""; }], niderlandiya:["Turi", function(u){ return u.category; }] };
   function uniHead(c){ var h = el("div", "urow uhead"); h.setAttribute("aria-hidden", "true"); ["Universitet", "Kontrakt", "Ariza muddati", THIRD[c][0], ""].forEach(function(x){ h.appendChild(el("span", null, x)); }); return h; }
   function heartBtn(u){
     var b = el("button", "heart"); b.type = "button";

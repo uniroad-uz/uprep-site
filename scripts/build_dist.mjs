@@ -32,7 +32,7 @@ function copy(src, dst, skip) {
 }
 
 // ---------------- what the open site keeps ----------------
-const PUBLIC_FILES = new Set(["site", "stages", "cities", "universities", "news", "guide", "about", "parents", "privacy", "italy", "countries", "dsu", "germany", "hungary", "uk"]);
+const PUBLIC_FILES = new Set(["site", "stages", "cities", "universities", "news", "guide", "about", "parents", "privacy", "italy", "countries", "dsu", "germany", "hungary", "uk", "netherlands"]);
 const pick = (o, keys) => Object.fromEntries(Object.entries(o || {}).filter(([k]) => keys.includes(k)));
 const UNI_KEYS = ["id", "short", "name", "city", "type", "founded", "rank", "enCount", "web", "intro", "levels", "english", "req", "feeShort"];
 const CITY_KEYS = ["id", "name", "region", "image", "intro"];
@@ -59,6 +59,7 @@ const TRIM = {
   germany: (d, base) => countryTrim(d, base),
   hungary: (d, base) => countryTrim(d, base),
   uk: (d, base) => countryTrim(d, base),
+  netherlands: (d, base) => countryTrim(d, base),
 };
 function countryTrim(d, base) {
   if (!d || typeof d !== "object") return d;
