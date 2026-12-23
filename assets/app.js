@@ -2821,7 +2821,7 @@
       tabs.forEach(function(t){ var a = el("a", t[0] === tab ? "on" : "", t[1]); a.href = "#uni-" + u.id + (t[0] ? "/" + t[0] : ""); if(t[0] === tab) a.setAttribute("aria-current", "page"); tb.appendChild(a); }); box.appendChild(tb);
       if(tab === "yonalishlar") programmesPanel(box, u); else if(tab === "qabul") admissionPanel(box, u); else if(tab === "hujjatlar") docsPanel(box, u); else overviewPanel(box, u, city);
     } else foreignPanel(box, u);
-    var so = el("div"); srcList(so, "", IT ? u.sources : [].concat(u.src || []).map(function(x){ return {url:x}; }).concat(u.semsrc ? [{url:u.semsrc, label:"Semestr to'lovi"}] : []).concat(safeUrl(u.web) ? [{url:u.web, label:"Universitet sayti"}] : []));
+    var so = el("div"); srcList(so, "", IT ? u.sources : [].concat(u.src || []).map(function(x){ return {url:x}; }).concat(u.reqsrc ? [{url:u.reqsrc, label:"Kirish talabi"}] : []).concat(u.semsrc ? [{url:u.semsrc, label:"Semestr to'lovi"}] : []).concat(safeUrl(u.web) ? [{url:u.web, label:"Universitet sayti"}] : []));
     if(so.firstChild) box.appendChild(sec(secHead("Rasmiy manbalar"), so));
   }
   function foreignPanel(box, u){

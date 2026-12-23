@@ -415,7 +415,10 @@
    "rg": true,
    "feeShort": "£39 620–£66 580",
    "fy": 39620,
-   "dueNote": "Muddat o'tib ketgan"
+   "dueNote": "Muddat o'tib ketgan",
+   "req": "Qo'shimcha malaka + IELTS 7.5",
+   "reqNote": "Bakalavr: attestatning o'zi yetmaydi, A level yoki IB kabi qo'shimcha malaka kerak. IELTS: umumiy 7.5, har qismdan kamida 7.0. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.ox.ac.uk/admissions/undergraduate/applying/for-international-students/english-language-requirements-visas"
   },
   {
    "id": "cambridge",
@@ -433,7 +436,10 @@
    "rg": true,
    "feeShort": "£30 798–£70 554",
    "fy": 30798,
-   "dueNote": "Muddat o'tib ketgan"
+   "dueNote": "Muddat o'tib ketgan",
+   "req": "IELTS 7.5",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Qozog'iston attestatining o'zi yetmaydi, Turkiya Lise diplomasidan kamida 85 so'raladi. IELTS: umumiy 7.5, har qismdan kamida 7.0.",
+   "reqsrc": "https://www.undergraduate.study.cam.ac.uk/international-students/international-entry-requirements"
   },
   {
    "id": "imperial",
@@ -456,7 +462,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.5–7.0",
+   "reqNote": "Foundation dasturlaridan faqat UCL (UPCSE) va Warwick (IFP) dasturlari qabul qilinadi. Bakalavr uchun attestat talabini topmadik: arizadan oldin qabul bo'limidan so'rang. Magistratura: bakalavr diplomida 85%, Specialist Diploma'da 4.5/5. IELTS: umumiy 6.5, har qismdan kamida 6.0. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.imperial.ac.uk/study/apply/postgraduate-taught/entry-requirements/accepted-qualifications/"
   },
   {
    "id": "ucl",
@@ -479,7 +488,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Universitetda 2 yil + IELTS 6.5",
+   "reqNote": "Bakalavr: universitetda 2 yil, o'rtacha 86%. Magistratura: diplomdagi 86% Britaniyaning 2:1 darajasiga, 71% esa 2:2 darajasiga teng. IELTS: umumiy 6.5, har qismdan kamida 6.0. Ba'zi kurslar yuqoriroq ball so'raydi. Baholar 2024/25 jadvalidan: yangisini universitetdan so'rang. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.ucl.ac.uk/prospective-students/international/uzbekistan"
   },
   {
    "id": "lse",
@@ -502,7 +514,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Qo'shimcha malaka + IELTS 7.0",
+   "reqNote": "Bakalavr: attestatning o'zi yetmaydi, A level yoki IB kabi qo'shimcha malaka kerak. Magistratura: diplomda kamida 80% yoki 4.0/5. IELTS: umumiy 7.0, har qismdan kamida 7.0. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.lse.ac.uk/study-at-lse/international-students/country-pages/uzbekistan"
   },
   {
    "id": "kcl",
@@ -525,7 +540,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 6.0–7.5",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Universitetning o'z foundation yoki tayyorlov dasturi bor. Magistraturaga Qozog'iston diplomidan odatda 3.33/4, Turkiya diplomidan 3.0/4 so'raladi (2:1 darajasi). IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
+   "reqsrc": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements"
   },
   {
    "id": "edinburgh",
@@ -548,7 +566,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Attestat 70% + foundation + IELTS 6.5",
+   "reqNote": "Bakalavr: attestatda kamida 70% va bir yillik foundation dasturi kerak. IELTS: umumiy 6.5, har qismdan kamida 5.5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.ed.ac.uk/studying/international/country/asia/central-west-asia/uzbekistan"
   },
   {
    "id": "manchester",
@@ -571,7 +592,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.5",
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Biznes magistraturalariga Specialist Diploma kamida 80%. IELTS: umumiy 6.5, har qismdan kamida 6.0. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.socialsciences.manchester.ac.uk/study/international-students/country-specific-information/asia/"
   },
   {
    "id": "bristol",
@@ -594,7 +618,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation; IELTS kursga qarab",
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Magistratura: diplomda kamida 80% yoki 4.2/5. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.bristol.ac.uk/international/countries/uzbekistan.html"
   },
   {
    "id": "warwick",
@@ -617,7 +644,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.0–6.5",
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. IELTS magistraturaga: umumiy 6.5, har qismdan kamida 6.0. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://warwick.ac.uk/study/international/admissions/entry-requirements/uzbekistan/"
   },
   {
    "id": "glasgow",
@@ -640,7 +670,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.5",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Universitetning o'z foundation yoki tayyorlov dasturi bor. IELTS: umumiy 6.5, har qismdan kamida 6.0. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
+   "reqsrc": "https://www.gla.ac.uk/international/englishlanguage/requirements/"
   },
   {
    "id": "durham",
@@ -663,7 +696,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.0–7.0",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Universitetning o'z foundation yoki tayyorlov dasturi bor. IELTS: umumiy 6.5, har qismdan kamida 6.0. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
+   "reqsrc": "https://www.durham.ac.uk/study/international/entry-requirements/english-language-requirements/"
   },
   {
    "id": "birmingham",
@@ -686,7 +722,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.0–7.0",
+   "reqNote": "Bakalavr: foundation dasturi yoki vatanda 2 yil universitet kerak. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.birmingham.ac.uk/international/students/country/uzbekistan"
   },
   {
    "id": "southampton",
@@ -709,7 +748,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.5",
+   "reqNote": "Foundation yili: attestatda kamida 4/5, IELTS 5.5. IELTS: umumiy 6.5, har qismdan kamida 6.0. Qozog'iston attestatidan 4.0/5, Turkiya Lise diplomasidan 3.5/5 yoki 70% so'raladi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies"
   },
   {
    "id": "leeds",
@@ -732,7 +774,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.0",
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Magistratura: diplomdagi 80% yoki 4.0/5 Britaniyaning 2:1 darajasiga, 70% yoki 3.0/5 esa 2:2 darajasiga teng. IELTS: bakalavrga 6.0, magistraturaga 6.5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.leeds.ac.uk/dir-record/profiles/21952/uzbekistan"
   },
   {
    "id": "sheffield",
@@ -755,7 +800,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.5",
+   "reqNote": "International Year One: attestatda kamida 4.0 va yana 1 yil o'qish. IELTS: umumiy 6.5, har qismdan kamida 6.0. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://sheffield.ac.uk/undergraduate/apply/international-qualifications"
   },
   {
    "id": "nottingham",
@@ -778,7 +826,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.0",
+   "reqNote": "Bakalavr: foundation dasturi yoki vatanda 1–2 yil universitet kerak. Universitet yo'lida o'rtacha baho: ijtimoiy fanlarga 4, tabiiy fan va muhandislikka 3. IELTS: umumiy 6.0, har qismdan kamida 5.5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/uzbekistan.aspx"
   },
   {
    "id": "qmul",
@@ -801,7 +852,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation; IELTS kursga qarab",
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Magistratura: diplomdagi 80% yoki 4.0/5 Britaniyaning 2:1 darajasiga, 71% yoki 3.5/5 esa 2:2 darajasiga teng. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.qmul.ac.uk/international-students/regions/turkiye-caucasus-and-central-asia/entry-requirements/uzbekistan/"
   },
   {
    "id": "exeter",
@@ -824,7 +878,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.5",
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Universitetning birinchi yilini bitirganlar International Year One'ga topshiradi. Magistratura: diplomda kamida 86%. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.exeter.ac.uk/international-students/uzbekistan/"
   },
   {
    "id": "york",
@@ -847,7 +904,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.5",
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Magistratura: diplomdagi 80% yoki 4.0/5 Britaniyaning 2:1 darajasiga, 70% yoki 3.0/5 esa 2:2 darajasiga teng. IELTS: umumiy 6.5, har qismdan kamida 6.0. Ba'zi muhandislik kurslariga IELTS 6.0 yetadi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.york.ac.uk/study/international/your-country/uzbekistan/"
   },
   {
    "id": "newcastle",
@@ -870,7 +930,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.5",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Universitetning o'z foundation yoki tayyorlov dasturi bor. IELTS: umumiy 6.5, har qismdan kamida 5.5. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
+   "reqsrc": "https://www.ncl.ac.uk/international/language/"
   },
   {
    "id": "liverpool",
@@ -893,7 +956,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.0–7.0",
+   "reqNote": "Bakalavr: foundation tavsiya etiladi; A level, IB (28 ball) yoki SAT bilan to'g'ridan-to'g'ri topshirish mumkin. Magistratura: diplomda kamida 75% yoki 3.5/5. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.liverpool.ac.uk/international/countries/uzbekistan.php"
   },
   {
    "id": "cardiff",
@@ -916,7 +982,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Attestat 4.0/5 + foundation + IELTS 6.5",
+   "reqNote": "Bakalavr: attestatda kamida 4.0/5 va bir yillik foundation dasturi kerak. Magistratura: diplomda taxminan 80% yoki 4.0/5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.cardiff.ac.uk/study/international/your-country/asia/uzbekistan/entry-requirements-uzbekistan"
   },
   {
    "id": "qub",
@@ -939,7 +1008,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.5",
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Magistratura: diplomdagi 80% Britaniyaning 2:1 darajasiga, 75% esa 2:2 darajasiga teng. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.qub.ac.uk/Study/international-students/your-country/uzbekistan/"
   },
   {
    "id": "york-st-john-university",
@@ -960,7 +1032,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.0",
+   "reqNote": "Foundation yili: attestatda 4/5 yoki 75%, akademik litsey diplomida 55%. 1-kursga foundation orqali kiriladi. Magistratura talabini universitetdan so'rang. IELTS: umumiy 6.0, har qismdan kamida 5.5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.yorksj.ac.uk/international/how-to-apply/your-country/uzbekistan/"
   },
   {
    "id": "queen-margaret-university",
@@ -981,7 +1056,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 6.0–6.5",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. IELTS magistraturaga: umumiy 6.5, har qismdan kamida 6.0. Ba'zi kurslar yuqoriroq ball so'raydi.",
+   "reqsrc": "https://www.qmu.ac.uk/study-here/international-students/english-language-requirements"
   },
   {
    "id": "wrexham-university",
@@ -1002,7 +1080,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 6.0",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.0, har qismdan kamida 5.5.",
+   "reqsrc": "https://wrexham.ac.uk/international-students/english-language-requirements/"
   },
   {
    "id": "edge-hill-university",
@@ -1023,7 +1104,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 6.0",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. IELTS magistraturaga: umumiy 6.5, har qismdan kamida 6.0.",
+   "reqsrc": "https://www.edgehill.ac.uk/departments/support/international/english-language-requirements/"
   },
   {
    "id": "university-of-chester",
@@ -1044,7 +1128,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.0",
+   "reqNote": "Foundation yili: attestatda kamida 3/5 yoki 60%. Bakalavr: attestat va foundation (55%) yoki universitetning birinchi yili (65%). Magistratura: bakalavr diplomida 70%, Specialist Diploma'da 65%. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. IELTS magistraturaga: umumiy 6.5, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.chester.ac.uk/international/countries/uzbekistan/"
   },
   {
    "id": "plymouth-marjon-university",
@@ -1065,7 +1152,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 6.0–6.5",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: bakalavrga 6.0, magistraturaga 6.5. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
+   "reqsrc": "https://www.marjon.ac.uk/courses/business-management-and-enterprise/"
   },
   {
    "id": "cardiff-metropolitan-university",
@@ -1086,7 +1176,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 6.0",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
+   "reqsrc": "https://www.cardiffmet.ac.uk/international-students/english-language-requirements/"
   },
   {
    "id": "liverpool-hope-university",
@@ -1107,7 +1200,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 6.0",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: o'qish va yozishdan 6.0, qolgan qismlardan 5.5.",
+   "reqsrc": "https://www.hope.ac.uk/englishlanguagerequirements/"
   },
   {
    "id": "university-of-bradford",
@@ -1128,7 +1224,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.0",
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Magistratura: diplomdagi 80% Britaniyaning 2:1 darajasiga, 70% esa 2:2 darajasiga teng. IELTS: umumiy 6.0, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.bradford.ac.uk/international/country/uzbekistan/"
   },
   {
    "id": "university-of-salford",
@@ -1149,7 +1248,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 6.0",
+   "reqNote": "Bakalavr uchun attestat talabini topmadik: arizadan oldin qabul bo'limidan so'rang. Magistratura: Specialist Diploma kamida 65%. Toshkentdagi WIUT bitiruvchilariga 2:2 darajasi yetadi. Foundation yiliga IELTS 4.5 yetadi. IELTS: umumiy 6.0, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.salford.ac.uk/international/your-country-or-region/salford-and-uzbekistan"
   },
   {
    "id": "teesside-university",
@@ -1170,7 +1272,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 5.5–6.5",
+   "reqNote": "Universitetning birinchi yilini kamida 65% bilan bitirgan bo'lsangiz, 1-kursga topshirasiz. Magistratura: Specialist Diploma kamida 65%. Toshkentdagi WIUT bitiruvchilariga 2:2 darajasi yetadi. IELTS: bakalavrga 5.5–6.0, magistraturaga 6.0–6.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.tees.ac.uk/sections/international/country_details.cfm?country_id=123"
   },
   {
    "id": "leeds-beckett-university",
@@ -1191,7 +1296,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "Foundation + IELTS 6.0",
+   "reqNote": "Foundation yili: attestatda 3.0. International Year One: 4.0. IELTS: umumiy 6.0, har qismdan kamida 5.5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.leedsbeckett.ac.uk/international-students/english-language-requirements/"
   },
   {
    "id": "university-of-huddersfield",
@@ -1212,7 +1320,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 6.0",
+   "reqNote": "Attestat talabi London kampusi sahifasidan: foundation yoki Year One yo'li uchun 4.0. Magistratura: diplomda kamida 70%. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.hud.ac.uk/international/courses-and-entry-requirements/international-entry-requirements/"
   },
   {
    "id": "university-of-south-wales",
@@ -1233,7 +1344,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 6.0",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.0, har qismdan kamida 5.5.",
+   "reqsrc": "https://www.southwales.ac.uk/international/english-language-programmes/requirements/"
   },
   {
    "id": "university-of-portsmouth",
@@ -1254,7 +1368,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 6.0",
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.0, har qismdan kamida 5.5. Ba'zi kurslar yuqoriroq ball so'raydi.",
+   "reqsrc": "https://www.port.ac.uk/study/international-students/english-language-requirements"
   },
   {
    "id": "university-of-hertfordshire",
@@ -1275,7 +1392,10 @@
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
     }
-   ]
+   ],
+   "req": "IELTS 6.0",
+   "reqNote": "Bakalavr: akademik litsey diplomi 4.0 yoki kollej diplomi 4.0 (60%), matematikadan ijobiy baho. Magistratura: diplomdagi 80% Britaniyaning 2:1 darajasiga, 70% esa 2:2 darajasiga teng. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. IELTS magistraturaga: 6.0–6.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.herts.ac.uk/international/guidance-for-your-region/europe-and-central-asia/uzbekistan"
   }
  ],
  "uniNote": "Ro'yxatda 40 ta asosiy universitet bor: yetakchi tadqiqot universitetlari birlashmasi Russell Group'ning 24 ta a'zosi va kontrakti nisbatan arzon 16 ta universitet. Hammasi Home Office'ning talabalar homiylari registrida (22.12.2026), ya'ni Student visa uchun CAS bera oladi. Narx va muddatlar har bir universitetning o'z saytida tekshirilgan: sana va manba havolasi universitet sahifasida. Buyuk Britaniyada boshqa homiy oliygohlar ham bor: to'liq ro'yxat registrda.",
