@@ -547,7 +547,6 @@
 "Nimalar qilgansiz: fanlar, loyiha, olimpiada, ish": "Не істедіңіз: пәндер, жоба, олимпиада, жұмыс",
 "Bundan nima natija yoki ko'nikma oldingiz": "Бұдан қандай нәтиже не дағды алдыңыз",
 "Nega aynan shu universitet? 2 ta aniq sabab": "Неге дәл осы университет? 2 нақты себеп",
-"Nega Italiya?": "Неге Италия?",
 "O'qishdan keyingi maqsadingiz": "Оқудан кейінгі мақсатыңыз",
 "Bepul · 10 daqiqa": "Тегін · 10 минут",
 "Savollarga ingliz tilida javob bering: sayt ularni to'g'ri tuzilmadagi xatga yig'adi. Keyin xatni o'zingiz tahrirlaysiz va boyitasiz.": "Сұрақтарға ағылшын тілінде жауап беріңіз: сайт оларды дұрыс құрылымдағы хатқа жинайды. Кейін хатты өзіңіз өңдеп, толықтырасыз.",
@@ -702,12 +701,8 @@
 "11 yillik attestat bo'lsa: OTMda 1 yil o'qiganingiz haqida ma'lumotnoma": "11 жылдық аттестат болса: ЖОО-да 1 жыл оқығаныңыз туралы анықтама",
 "Ingliz tili sertifikati (Foundation uchun ko'pincha B1 yetarli)": "Ағылшын тілі сертификаты (Foundation үшін көбіне B1 жеткілікті)",
 "Ingliz tili sertifikati (odatda B2: IELTS, TOEFL va boshqalar)": "Ағылшын тілі сертификаты (әдетте B2: IELTS, TOEFL және басқалар)",
-"1. Universitetga ariza": "1. Университетке өтінім",
 "Attestat/diplom va transcript'ga apostil": "Аттестат/диплом және транскриптке апостиль",
 "CIMEA DiploMe akkaunti, rangli skanlar va to'lov (150 € yoki 300 €)": "CIMEA DiploMe аккаунты, түрлі түсті сканерлер және төлем (150 € немесе 300 €)",
-"2. Diplomni tasdiqlash (": "2. Дипломды растау (",
-"4. Talaba vizasi": "4. Студенттік виза",
-"5. Stipendiya (oila hujjatlari, O'zbekistonda)": "5. Стипендия (отбасы құжаттары, Қазақстанда)",
 "PDF qilib saqlash": "PDF ретінде сақтау",
 "Ro'yxat umumiy talablarga asoslangan. Universitetingiz yoki elchixona qo'shimcha hujjat so'rashi mumkin: har doim ularning rasmiy ro'yxatini ham tekshiring.": "Тізім жалпы талаптарға негізделген. Университетіңіз немесе елшілік қосымша құжат сұрауы мүмкін: әрқашан олардың ресми тізімін де тексеріңіз.",
 "Davlat qo'llanmasi": "Мемлекеттік нұсқаулық",
@@ -974,7 +969,6 @@
 "O'zbekchaga o'tish": "O'zbekchaga o'tish",
 "Tenge (₸)": "Теңге (₸)",
 "Video": "Бейне",
-"3. Universitaly pre-enrollment": "3. Universitaly pre-enrollment",
 "Universitaly pre-enrollment": "Universitaly pre-enrollment",
 "Transport": "Көлік",
 "Astana": "Астана",
@@ -1414,9 +1408,36 @@
 "Davlat stipendiyasiga mos kelasizmi?": "Мемлекеттік стипендияға сай келесіз бе?",
 "DSU stipendiyasi oila daromadi va mulkiga qarab beriladi (ISEE parificato). Taxminiy raqamlarni kiriting.": "DSU стипендиясы отбасы табысы мен мүлкіне қарай беріледі (ISEE parificato). Шамамен сандарды енгізіңіз.",
 "Xarajatlar kalkulyatori, profil tahlili, «Mening rejam» va hujjatlar ro'yxati": "Шығын калькуляторы, профиль талдауы, «Менің жоспарым» және құжаттар тізімі",
-"Kontraktning eng past narxi olindi, dasturingiz qimmatroq bo'lishi mumkin.": "Оқу ақысының ең төмені алынды, бағдарламаңыз қымбатырақ болуы мүмкін."
+"Kontraktning eng past narxi olindi, dasturingiz qimmatroq bo'lishi mumkin.": "Оқу ақысының ең төмені алынды, бағдарламаңыз қымбатырақ болуы мүмкін.",
+"Universitetga ariza": "Университетке өтінім",
+"Talaba vizasi": "Студенттік виза",
+"Stipendiya (oila hujjatlari, O'zbekistonda)": "Стипендия (отбасы құжаттары, Қазақстанда)",
+"Hamma asosiy hujjatlar tayyor": "Барлық негізгі құжат дайын",
+"Holat": "Күйі",
+"Hujjat nomi": "Құжат атауы",
+"Javobingizga qarab ro'yxat o'zgaradi": "Тізім жауабыңызға қарай өзгереді",
+"Keyingisi:": "Келесісі:",
+"Nima kerakligini ko'ring va tayyor bo'lganini belgilang. Belgilar shu qurilmada saqlanadi va qadamlarda ham ko'rinadi.": "Не керегін көріп, дайын болғанын белгілеңіз. Белгілер осы құрылғыда сақталады және қадамдарда да көрінеді.",
+"O'zim qo'shgan hujjatlar": "Өзім қосқан құжаттар",
+"Pul homiydan": "қаражат демеушіден",
+"Pul o'zimniki": "қаражат өзімдікі",
+"Stipendiyaga topshiraman": "стипендияға тапсырамын",
+"Stipendiyasiz": "стипендиясыз",
+"Qo'shish": "Қосу",
+"Saqlangan universitetlaringiz so'raydi": "Сақталған университеттеріңіз сұрайды",
+"Shablon": "Үлгі",
+"Talabini rasmiy sahifadan ko'ring": "Талабын ресми беттен қараңыз",
+"masalan, GRE natijasi": "мысалы, GRE нәтижесі",
+"Nega aynan shu davlat?": "Неге дәл осы ел?",
+"Faqat sizga tegishli bo'lsa": "Тек сізге қатысты болса",
+"Ariza uchun": "Өтініш үшін",
+"Word va PDF": "Word және PDF"
 },
 "p": [
+[
+"^Hujjatlarim: (.+)$",
+"Құжаттарым: $1"
+],
 [
 "^Eng pasti: (.+)$",
 "Ең төмені: $1"
@@ -2134,8 +2155,8 @@
 "Қаражат дәлелі: жылына $1 заңды, қадағаланатын шотта"
 ],
 [
-"^(\\d+)\\. Diplomni tasdiqlash \\((.+)\\)$",
-"$1. Дипломды растау ($2)"
+"^Diplomni tasdiqlash \\((.+)\\)$",
+"Дипломды растау ($1)"
 ],
 [
 "^(\\d+)\\. (.+)$",

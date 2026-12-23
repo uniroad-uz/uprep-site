@@ -547,7 +547,6 @@
 "Nimalar qilgansiz: fanlar, loyiha, olimpiada, ish": "Что вы делали: предметы, проекты, олимпиады, работа",
 "Bundan nima natija yoki ko'nikma oldingiz": "Какой результат или навык вы из этого получили",
 "Nega aynan shu universitet? 2 ta aniq sabab": "Почему именно этот университет? 2 конкретные причины",
-"Nega Italiya?": "Почему Италия?",
 "O'qishdan keyingi maqsadingiz": "Ваша цель после учёбы",
 "Bepul · 10 daqiqa": "Бесплатно · 10 минут",
 "Savollarga ingliz tilida javob bering: sayt ularni to'g'ri tuzilmadagi xatga yig'adi. Keyin xatni o'zingiz tahrirlaysiz va boyitasiz.": "Отвечайте на вопросы на английском: сайт соберёт их в письмо с правильной структурой. Потом вы сами отредактируете и дополните письмо.",
@@ -703,13 +702,8 @@
 "11 yillik attestat bo'lsa: OTMda 1 yil o'qiganingiz haqida ma'lumotnoma": "Если аттестат за 11 лет: справка об 1 годе учёбы в вузе",
 "Ingliz tili sertifikati (Foundation uchun ko'pincha B1 yetarli)": "Сертификат по английскому (для Foundation часто достаточно B1)",
 "Ingliz tili sertifikati (odatda B2: IELTS, TOEFL va boshqalar)": "Сертификат по английскому (обычно B2: IELTS, TOEFL и другие)",
-"1. Universitetga ariza": "1. Заявка в университет",
 "Attestat/diplom va transcript'ga apostil": "Апостиль на аттестат/диплом и transcript",
 "CIMEA DiploMe akkaunti, rangli skanlar va to'lov (150 € yoki 300 €)": "Аккаунт CIMEA DiploMe, цветные сканы и оплата (150 € или 300 €)",
-"2. Diplomni tasdiqlash (": "2. Подтверждение диплома (",
-"3. Universitaly pre-enrollment": "3. Pre-enrollment на Universitaly",
-"4. Talaba vizasi": "4. Студенческая виза",
-"5. Stipendiya (oila hujjatlari, O'zbekistonda)": "5. Стипендия (семейные документы, в Узбекистане)",
 "PDF qilib saqlash": "Сохранить в PDF",
 "Ro'yxat umumiy talablarga asoslangan. Universitetingiz yoki elchixona qo'shimcha hujjat so'rashi mumkin: har doim ularning rasmiy ro'yxatini ham tekshiring.": "Список основан на общих требованиях. Ваш университет или посольство могут запросить дополнительные документы: всегда проверяйте и их официальный список.",
 "Davlat qo'llanmasi": "Государственное руководство",
@@ -1410,9 +1404,36 @@
 "Davlat stipendiyasiga mos kelasizmi?": "Подходите ли вы для государственной стипендии?",
 "DSU stipendiyasi oila daromadi va mulkiga qarab beriladi (ISEE parificato). Taxminiy raqamlarni kiriting.": "Стипендию DSU дают по доходу и имуществу семьи (ISEE parificato). Введите примерные суммы.",
 "Xarajatlar kalkulyatori, profil tahlili, «Mening rejam» va hujjatlar ro'yxati": "Калькулятор расходов, анализ профиля, «Мой план» и список документов",
-"Kontraktning eng past narxi olindi, dasturingiz qimmatroq bo'lishi mumkin.": "Взята самая низкая стоимость обучения, ваша программа может стоить дороже."
+"Kontraktning eng past narxi olindi, dasturingiz qimmatroq bo'lishi mumkin.": "Взята самая низкая стоимость обучения, ваша программа может стоить дороже.",
+"Universitetga ariza": "Заявка в университет",
+"Talaba vizasi": "Студенческая виза",
+"Stipendiya (oila hujjatlari, O'zbekistonda)": "Стипендия (семейные документы, в Узбекистане)",
+"Hamma asosiy hujjatlar tayyor": "Все основные документы готовы",
+"Holat": "Состояние",
+"Hujjat nomi": "Название документа",
+"Javobingizga qarab ro'yxat o'zgaradi": "Список меняется по вашим ответам",
+"Keyingisi:": "Дальше:",
+"Nima kerakligini ko'ring va tayyor bo'lganini belgilang. Belgilar shu qurilmada saqlanadi va qadamlarda ham ko'rinadi.": "Посмотрите, что нужно, и отмечайте готовое. Отметки хранятся на этом устройстве и видны в шагах.",
+"O'zim qo'shgan hujjatlar": "Мои дополнительные документы",
+"Pul homiydan": "деньги от спонсора",
+"Pul o'zimniki": "деньги свои",
+"Stipendiyaga topshiraman": "подаю на стипендию",
+"Stipendiyasiz": "без стипендии",
+"Qo'shish": "Добавить",
+"Saqlangan universitetlaringiz so'raydi": "Что просят ваши сохранённые университеты",
+"Shablon": "Шаблон",
+"Talabini rasmiy sahifadan ko'ring": "Требования смотрите на официальной странице",
+"masalan, GRE natijasi": "например, результат GRE",
+"Nega aynan shu davlat?": "Почему именно эта страна?",
+"Faqat sizga tegishli bo'lsa": "Только если это касается вас",
+"Ariza uchun": "Для заявки",
+"Word va PDF": "Word и PDF"
 },
 "p": [
+[
+"^Hujjatlarim: (.+)$",
+"Мои документы: $1"
+],
 [
 "^Eng pasti: (.+)$",
 "Самая низкая: $1"
@@ -2130,8 +2151,8 @@
 "Подтверждение средств: $1 в год на законном, прослеживаемом счёте"
 ],
 [
-"^(\\d+)\\. Diplomni tasdiqlash \\((.+)\\)$",
-"$1. Подтверждение диплома ($2)"
+"^Diplomni tasdiqlash \\((.+)\\)$",
+"Подтверждение диплома ($1)"
 ],
 [
 "^(\\d+)\\. (.+)$",

@@ -1,7 +1,7 @@
 {
   "title": "Vengriyada o'qish",
   "lead": "Vengriya hukumatining Stipendium Hungaricum dasturi kontraktni to'liq yopadi, oylik stipendiya, yotoqxona yoki ijara puli va tibbiy sug'urta beradi. O'zbekiston, Qozog'iston, Tojikiston va Turkiya fuqarolari ariza bera oladi. 2027/28 o'quv yili uchun ariza 15-yanvar 2027 gacha.",
-  "updated": "22.12.2026",
+  "updated": "23.12.2026",
   "inOne": "Stipendium Hungaricum'ga 15-yanvar 2027 gacha onlayn ariza berasiz va o'z davlatingiz vazirligidan tavsiya (nominatsiya) olasiz; bahorda universitet imtihoni yoki suhbati bo'ladi, natija 15-iyulgacha, o'qish sentyabrda.",
   "stats": [
     {
@@ -154,7 +154,7 @@
       "blocks": [
         {
           "type": "list",
-          "title": "Majburiy hujjatlar (2027/28 chaqiruvi)",
+          "title": "Stipendium Hungaricum arizasi uchun (2027/28)",
           "style": "checklist",
           "items": [
             "Onlayn ariza formasi, ingliz tilida, so'nggi 2 yildagi rasm bilan",
@@ -251,6 +251,15 @@
             "Universitetdan qabul xati (acceptance letter) olasiz: u viza uchun kerak.",
             "Kechikkan hujjatlaringiz bo'lsa (attestat, til sertifikati, pasport), ularni 1-avgustgacha yuklang."
           ]
+        },
+        {
+          "type": "list",
+          "title": "G'olib bo'lsangiz kerak bo'ladi",
+          "style": "checklist",
+          "items": [
+            "Universitetning qabul xati (acceptance letter)",
+            "Tibbiy ma'lumotnoma: 1-noyabr 2026 dan keyin berilgan, Vengriyaga o'zingiz bilan olib borasiz"
+          ]
         }
       ]
     },
@@ -284,6 +293,7 @@
             "Yashash joyi: yotoqxona bo'lsa qabul xatida yoziladi, ijara bo'lsa shartnoma va mulk hujjati",
             "Moliyaviy kafolat: 3 oylik bank ko'chirmasi, ota-ona homiylik xati va ularning ish joyi ma'lumotnomasi (inglizcha notarial tarjima bilan) yoki stipendiya tasdig'i",
             "Butun Shengen hududida amal qiladigan, kamida 30 000 € lik tibbiy sug'urta",
+            "# Faqat sizga tegishli bo'lsa",
             "18 yoshgacha bo'lsangiz: ikkala ota-onaning notarial ruxsatnomasi"
           ]
         },
@@ -1064,5 +1074,6 @@
       "label": "Debretsen universiteti: 2027 umumiy qabul ma'lumoti (felvi.hu, 15.02.2027)",
       "url": "https://unideb.hu/hu/page/altalanos-tajekoztato"
     }
-  ]
+  ],
+  "docsNote": "Bu ro'yxat Stipendium Hungaricum uchun. O'z hisobingizdan o'qisangiz, ariza hujjatlarini har bir universitet o'z portalida so'raydi: universitet sahifasidagi «Qayerga topshiriladi» qatoriga qarang. Viza hujjatlari ikkala yo'lda ham kerak."
 }

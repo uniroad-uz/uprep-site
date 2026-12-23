@@ -548,7 +548,6 @@
 "Nimalar qilgansiz: fanlar, loyiha, olimpiada, ish": "Чӣ корҳо кардаед: фанҳо, лоиҳа, олимпиада, кор",
 "Bundan nima natija yoki ko'nikma oldingiz": "Аз ин чӣ натиҷа ё малака гирифтед",
 "Nega aynan shu universitet? 2 ta aniq sabab": "Чаро маҳз ҳамин донишгоҳ? 2 сабаби аниқ",
-"Nega Italiya?": "Чаро Италия?",
 "O'qishdan keyingi maqsadingiz": "Ҳадафи шумо пас аз таҳсил",
 "Bepul · 10 daqiqa": "Ройгон · 10 дақиқа",
 "Savollarga ingliz tilida javob bering: sayt ularni to'g'ri tuzilmadagi xatga yig'adi. Keyin xatni o'zingiz tahrirlaysiz va boyitasiz.": "Ба саволҳо бо забони англисӣ ҷавоб диҳед: сайт онҳоро ба номаи бо сохтори дуруст ҷамъ мекунад. Баъд номаро худатон таҳрир ва пурра мекунед.",
@@ -703,12 +702,8 @@
 "11 yillik attestat bo'lsa: OTMda 1 yil o'qiganingiz haqida ma'lumotnoma": "Агар аттестати 11-сола бошад: маълумотнома дар бораи 1 сол таҳсил дар донишгоҳ",
 "Ingliz tili sertifikati (Foundation uchun ko'pincha B1 yetarli)": "Сертификати забони англисӣ (барои Foundation аксар вақт B1 кифоя аст)",
 "Ingliz tili sertifikati (odatda B2: IELTS, TOEFL va boshqalar)": "Сертификати забони англисӣ (одатан B2: IELTS, TOEFL ва дигарон)",
-"1. Universitetga ariza": "1. Ариза ба донишгоҳ",
 "Attestat/diplom va transcript'ga apostil": "Апостил ба аттестат/диплом ва transcript",
 "CIMEA DiploMe akkaunti, rangli skanlar va to'lov (150 € yoki 300 €)": "Аккаунти CIMEA DiploMe, скани рангаба ва пардохт (150 € ё 300 €)",
-"2. Diplomni tasdiqlash (": "2. Тасдиқи диплом (",
-"4. Talaba vizasi": "4. Раводиди донишҷӯӣ",
-"5. Stipendiya (oila hujjatlari, O'zbekistonda)": "5. Стипендия (ҳуҷҷатҳои оила, дар Тоҷикистон)",
 "PDF qilib saqlash": "Ҳамчун PDF нигоҳ доштан",
 "Ro'yxat umumiy talablarga asoslangan. Universitetingiz yoki elchixona qo'shimcha hujjat so'rashi mumkin: har doim ularning rasmiy ro'yxatini ham tekshiring.": "Рӯйхат ба талаботи умумӣ асос ёфтааст. Донишгоҳ ё сафорат метавонад ҳуҷҷати иловагӣ талаб кунад: ҳамеша рӯйхати расмии онҳоро низ санҷед.",
 "Davlat qo'llanmasi": "Дастури давлатӣ",
@@ -975,7 +970,6 @@
 "O'zbekchaga o'tish": "O'zbekchaga o'tish",
 "Somoni (TJS)": "Сомонӣ (TJS)",
 "Video": "Видео",
-"3. Universitaly pre-enrollment": "3. Universitaly pre-enrollment",
 "Universitaly pre-enrollment": "Universitaly pre-enrollment",
 "Transport": "Нақлиёт",
 "Qozoqcha, tojikcha va turkcha versiyalar o'sha mamlakat talabalariga moslangan: viza va hujjatlar qismi o'sha yerdagi Italiya elchixonasi talablari bo'yicha. Tarjimalar sun'iy intellekt yordamida qilingan.": "Версияҳои қазоқӣ, тоҷикӣ ва туркӣ барои донишҷӯёни ҳамон кишварҳо мутобиқ карда шудаанд: қисми раводид ва ҳуҷҷатҳо мувофиқи талаботи сафорати Италия дар он ҷо. Тарҷумаҳо бо ёрии зеҳни сунъӣ анҷом дода шудаанд.",
@@ -1414,9 +1408,36 @@
 "Davlat stipendiyasiga mos kelasizmi?": "Оё ба стипендияи давлатӣ мувофиқед?",
 "DSU stipendiyasi oila daromadi va mulkiga qarab beriladi (ISEE parificato). Taxminiy raqamlarni kiriting.": "Стипендияи DSU вобаста ба даромад ва амволи оила дода мешавад (ISEE parificato). Рақамҳои тахминиро ворид кунед.",
 "Xarajatlar kalkulyatori, profil tahlili, «Mening rejam» va hujjatlar ro'yxati": "Ҳисобкунаки хароҷот, таҳлили профил, «Нақшаи ман» ва рӯйхати ҳуҷҷатҳо",
-"Kontraktning eng past narxi olindi, dasturingiz qimmatroq bo'lishi mumkin.": "Пули таҳсили пасттарин гирифта шуд, барномаи шумо метавонад гаронтар бошад."
+"Kontraktning eng past narxi olindi, dasturingiz qimmatroq bo'lishi mumkin.": "Пули таҳсили пасттарин гирифта шуд, барномаи шумо метавонад гаронтар бошад.",
+"Universitetga ariza": "Ариза ба донишгоҳ",
+"Talaba vizasi": "Раводиди донишҷӯӣ",
+"Stipendiya (oila hujjatlari, O'zbekistonda)": "Стипендия (ҳуҷҷатҳои оила, дар Тоҷикистон)",
+"Hamma asosiy hujjatlar tayyor": "Ҳамаи ҳуҷҷатҳои асосӣ тайёранд",
+"Holat": "Ҳолат",
+"Hujjat nomi": "Номи ҳуҷҷат",
+"Javobingizga qarab ro'yxat o'zgaradi": "Рӯйхат мувофиқи ҷавобҳои шумо тағйир меёбад",
+"Keyingisi:": "Навбатӣ:",
+"Nima kerakligini ko'ring va tayyor bo'lganini belgilang. Belgilar shu qurilmada saqlanadi va qadamlarda ham ko'rinadi.": "Бинед, чӣ лозим аст, ва тайёрашро қайд кунед. Қайдҳо дар ҳамин дастгоҳ нигоҳ дошта мешаванд ва дар қадамҳо ҳам намоёнанд.",
+"O'zim qo'shgan hujjatlar": "Ҳуҷҷатҳое, ки худам илова кардам",
+"Pul homiydan": "пул аз сарпараст",
+"Pul o'zimniki": "пули худам",
+"Stipendiyaga topshiraman": "ба стипендия месупорам",
+"Stipendiyasiz": "бе стипендия",
+"Qo'shish": "Илова кардан",
+"Saqlangan universitetlaringiz so'raydi": "Донишгоҳҳои нигоҳдоштаи шумо мепурсанд",
+"Shablon": "Намуна",
+"Talabini rasmiy sahifadan ko'ring": "Талаботро дар саҳифаи расмӣ бинед",
+"masalan, GRE natijasi": "масалан, натиҷаи GRE",
+"Nega aynan shu davlat?": "Чаро маҳз ҳамин кишвар?",
+"Faqat sizga tegishli bo'lsa": "Танҳо агар ба шумо дахл дошта бошад",
+"Ariza uchun": "Барои ариза",
+"Word va PDF": "Word ва PDF"
 },
 "p": [
+[
+"^Hujjatlarim: (.+)$",
+"Ҳуҷҷатҳои ман: $1"
+],
 [
 "^Eng pasti: (.+)$",
 "Пасттаринаш: $1"
@@ -2134,8 +2155,8 @@
 "Далели маблағ: дар як сол $1 дар ҳисоби қонунӣ ва пайгиришаванда"
 ],
 [
-"^(\\d+)\\. Diplomni tasdiqlash \\((.+)\\)$",
-"$1. Тасдиқи диплом ($2)"
+"^Diplomni tasdiqlash \\((.+)\\)$",
+"Тасдиқи диплом ($1)"
 ],
 [
 "^(\\d+)\\. (.+)$",

@@ -769,12 +769,9 @@ a.news-card:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--line-2),
 .test-card .tf{margin:0;font-size:14.5px;color:var(--muted)}
 .test-card .ic-rows{margin:0}
 .test-card .btn{align-self:flex-start;height:42px;font-size:14px}
-.docs-out{display:grid;gap:12px;margin-top:16px}
-.docs-head{display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;padding:16px 18px;border-radius:var(--r-lg);background:var(--surface);box-shadow:0 0 0 1px var(--line), var(--sh-2)}
 .docs-meter{flex:1;min-width:200px}
 .docs-meter b{font:800 20px/1.2 var(--display)}
 .docs-meter .meter{max-width:none;height:8px}
-.docs-g .ic-h small{font-size:13px;letter-spacing:0;text-transform:none}
 
 /* ---------- Calendar add ---------- */
 .caladd{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
@@ -898,7 +895,7 @@ a.news-card:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--line-2),
 @media print{
   .appbar,.tabbar,.hero,.foot,.no-print,.crumbs,.toast{display:none!important}
   body{background:#fff}
-  .card,.docs-head{box-shadow:none;border:1px solid #ccc;break-inside:avoid}
+  .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid}
   main.wrap{padding:0}
 }
 
@@ -2074,3 +2071,60 @@ main > .row{margin-top:28px}
 @media (max-width:1023px){ .cost .split{grid-template-columns:minmax(0,1fr)} }
 .cost-bar b,.cost .res-card > b{min-width:0;overflow-wrap:anywhere}
 @media (max-width:380px){ .cost .res-card,.cost .calc-form{padding:20px 16px} .cost .res-card > b{font-size:26px} }
+/* my documents: numbered groups that open one at a time, the state of the list beside them */
+.docs{margin-top:16px}
+.docs .split-main{display:grid;gap:12px;min-width:0}
+.docs .split-main > .sec{margin-top:18px}
+.docs .split-side > .tiles{grid-template-columns:minmax(0,1fr)}
+.docs-st{padding:20px 22px 22px}
+.docs-meter b{font:800 22px/1.2 var(--display)}
+.docs-meter .meter{margin-top:12px}
+.docs-nx{margin:14px 0 16px;font-size:15px;line-height:1.45;color:var(--ink-2);overflow-wrap:anywhere}
+.docs-nx span{color:var(--muted)}
+.docs-st .btn{width:100%}
+.docs-q{padding:14px 22px}
+.docs-l{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.docs-l p{margin:0;min-width:0;font-size:15px;font-weight:600;line-height:1.45}
+.docs-a > span:not(:last-child)::after{content:", "}
+.docs-l .textbtn{flex:none}
+.docs-q .calc-grid{margin:8px 0 10px;gap:14px}
+.docs-g{padding:0;overflow:hidden}
+.dg-t{margin:0;font:inherit}
+.dg-h{display:flex;align-items:center;gap:14px;width:100%;min-height:68px;padding:12px 22px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.dg-h:hover{background:var(--surface-2)}
+.dg-h:focus-visible{outline-offset:-3px}
+.dg-n{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line-2);font:700 15px/1 var(--display)}
+.dg-n svg{width:17px;height:17px;stroke-width:3}
+.docs-g.ok .dg-n{background:var(--green);color:#fff;box-shadow:none}
+.dg-h .txt{flex:1;min-width:0;overflow-wrap:anywhere}
+.dg-h .txt b{display:block;font:700 17px/1.3 var(--display)}
+.dg-h .txt small{display:block;margin-top:2px;font-size:13.5px;line-height:1.4;color:var(--muted)}
+.dg-c{flex:none;font-size:14px;font-weight:700;color:var(--muted);white-space:nowrap}
+.dg-h .chev{flex:none;width:20px;height:20px;color:var(--muted);transition:transform .2s}
+.dg-h[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.dg-b{padding:4px 12px 16px;border-top:1px solid var(--line)}
+.dg-b .grp{margin:14px 10px 4px;font-size:13.5px;font-weight:700;color:var(--muted);letter-spacing:0;text-transform:none}
+.docs-r{display:flex;align-items:flex-start;gap:8px}
+.docs-r .doc{flex:1;min-width:0;min-height:46px}
+.docs-r .lbl{min-width:0;overflow-wrap:anywhere}
+.docs-r.mine .doc{background:var(--gold-soft)}
+.docs-hp{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 10px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none}
+.docs-hp:hover{text-decoration:underline;text-underline-offset:3px}
+.docs-r .iconbtn{flex:none}
+.dg-b > .res-link{margin:8px 10px 0}
+.docs-own{display:flex;gap:10px;margin:10px 10px 0}
+.docs-own input{flex:1;min-width:0;height:48px;padding:0 14px;border:0;border-radius:14px;background:var(--surface-2);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line);font:400 16px/1 var(--body)}
+.docs-own .btn{flex:none}
+.docs-u{border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--line);overflow:hidden}
+.docs-u a{display:flex;align-items:center;gap:12px;padding:14px 20px;color:inherit;text-decoration:none}
+.docs-u a + a{border-top:1px solid var(--line)}
+.docs-u a:hover{background:var(--surface-2)}
+.docs-u .txt{flex:1;min-width:0;overflow-wrap:anywhere}
+.docs-u b{display:block;font-size:16px}
+.docs-u small{display:block;margin-top:2px;font-size:14px;line-height:1.45;color:var(--ink-2)}
+.docs-u .chev{flex:none;width:18px;height:18px;color:var(--muted)}
+.print-only{display:none}
+@media (min-width:1024px){ .docs .split-side{top:calc(92px / var(--z,1))} }
+@media (max-width:1023px){ .docs.split{grid-template-columns:minmax(0,1fr)} .docs .split-side{display:contents} .docs .split-side > .tiles{order:2} .docs-st{order:-1;display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;padding:14px 18px 16px} .docs-meter{display:contents} .docs-meter b{flex:1 0 auto;white-space:nowrap} .docs-meter .meter{flex:0 0 100%;order:2;margin:0} .docs-st .btn{width:auto;flex:0 1 auto;order:1;padding-inline:16px} .docs-nx{flex:0 0 100%;order:3;margin:2px 0 0} }
+@media (max-width:480px){ .dg-h{padding:12px 16px;gap:12px} .dg-b{padding:4px 6px 14px} .docs-q{padding:12px 16px} .docs-st{padding-inline:16px} .docs-meter b{font-size:19px} .docs-st .btn{padding-inline:12px;font-size:14px} .docs-own{flex-wrap:wrap} .docs-own .btn{flex:1 1 100%} }
+@media print{ .print-only{display:block;margin:0 0 6mm;font-size:20pt} .docs.split{display:block} .docs-g{break-inside:auto;margin-bottom:5mm} .dg-b[hidden]{display:block!important} .dg-h .chev{display:none} .docs-r{break-inside:avoid} .doc .box{print-color-adjust:exact;-webkit-print-color-adjust:exact} .callout{break-inside:avoid} }

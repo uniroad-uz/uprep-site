@@ -547,7 +547,6 @@
 "Nimalar qilgansiz: fanlar, loyiha, olimpiada, ish": "Neler yaptınız: dersler, proje, olimpiyat, iş",
 "Bundan nima natija yoki ko'nikma oldingiz": "Bundan ne sonuç veya beceri edindiniz",
 "Nega aynan shu universitet? 2 ta aniq sabab": "Neden tam olarak bu üniversite? 2 somut neden",
-"Nega Italiya?": "Neden İtalya?",
 "O'qishdan keyingi maqsadingiz": "Mezuniyet sonrası hedefiniz",
 "Bepul · 10 daqiqa": "Ücretsiz · 10 dakika",
 "Savollarga ingliz tilida javob bering: sayt ularni to'g'ri tuzilmadagi xatga yig'adi. Keyin xatni o'zingiz tahrirlaysiz va boyitasiz.": "Soruları İngilizce yanıtlayın: site bunları doğru yapıda bir mektuba dönüştürür. Sonra mektubu kendiniz düzenler ve zenginleştirirsiniz.",
@@ -702,12 +701,8 @@
 "11 yillik attestat bo'lsa: OTMda 1 yil o'qiganingiz haqida ma'lumotnoma": "11 yıllık okul diploması varsa: üniversitede 1 yıl okuduğunuza dair belge",
 "Ingliz tili sertifikati (Foundation uchun ko'pincha B1 yetarli)": "İngilizce sertifikası (Foundation için çoğu zaman B1 yeterli)",
 "Ingliz tili sertifikati (odatda B2: IELTS, TOEFL va boshqalar)": "İngilizce sertifikası (genellikle B2: IELTS, TOEFL ve diğerleri)",
-"1. Universitetga ariza": "1. Üniversite başvurusu",
 "Attestat/diplom va transcript'ga apostil": "Diploma ve transkripte apostil",
 "CIMEA DiploMe akkaunti, rangli skanlar va to'lov (150 € yoki 300 €)": "CIMEA DiploMe hesabı, renkli taramalar ve ödeme (150 € veya 300 €)",
-"2. Diplomni tasdiqlash (": "2. Diploma tanıma (",
-"4. Talaba vizasi": "4. Öğrenci vizesi",
-"5. Stipendiya (oila hujjatlari, O'zbekistonda)": "5. Burs (aile belgeleri, Türkiye'de)",
 "PDF qilib saqlash": "PDF olarak kaydet",
 "Ro'yxat umumiy talablarga asoslangan. Universitetingiz yoki elchixona qo'shimcha hujjat so'rashi mumkin: har doim ularning rasmiy ro'yxatini ham tekshiring.": "Liste genel şartlara dayanır. Üniversiteniz veya konsolosluk ek belge isteyebilir: her zaman onların resmî listesini de kontrol edin.",
 "Davlat qo'llanmasi": "Devlet rehberi",
@@ -975,7 +970,6 @@
 "Istanbul": "İstanbul",
 "Türk lirası (₺)": "Türk lirası (₺)",
 "Video": "Video",
-"3. Universitaly pre-enrollment": "3. Universitaly pre-enrollment",
 "Universitaly pre-enrollment": "Universitaly pre-enrollment",
 "Transport": "Ulaşım",
 "Qozoqcha, tojikcha va turkcha versiyalar o'sha mamlakat talabalariga moslangan: viza va hujjatlar qismi o'sha yerdagi Italiya elchixonasi talablari bo'yicha. Tarjimalar sun'iy intellekt yordamida qilingan.": "Kazakça, Tacikçe ve Türkçe sürümler o ülkenin öğrencilerine uyarlanmıştır: vize ve belgeler kısmı oradaki İtalyan temsilciliğinin şartlarına göredir. Çeviriler yapay zekâ yardımıyla yapılmıştır.",
@@ -1413,9 +1407,36 @@
 "Davlat stipendiyasiga mos kelasizmi?": "Devlet bursuna uygun musunuz?",
 "DSU stipendiyasi oila daromadi va mulkiga qarab beriladi (ISEE parificato). Taxminiy raqamlarni kiriting.": "DSU bursu ailenin gelirine ve malvarlığına göre verilir (ISEE parificato). Yaklaşık rakamları girin.",
 "Xarajatlar kalkulyatori, profil tahlili, «Mening rejam» va hujjatlar ro'yxati": "Masraf hesaplayıcı, profil analizi, «Planım» ve belge listesi",
-"Kontraktning eng past narxi olindi, dasturingiz qimmatroq bo'lishi mumkin.": "En düşük öğrenim ücreti alındı, programınız daha pahalı olabilir."
+"Kontraktning eng past narxi olindi, dasturingiz qimmatroq bo'lishi mumkin.": "En düşük öğrenim ücreti alındı, programınız daha pahalı olabilir.",
+"Universitetga ariza": "Üniversite başvurusu",
+"Talaba vizasi": "Öğrenci vizesi",
+"Stipendiya (oila hujjatlari, O'zbekistonda)": "Burs (aile belgeleri, Türkiye'de)",
+"Hamma asosiy hujjatlar tayyor": "Tüm temel belgeler hazır",
+"Holat": "Durum",
+"Hujjat nomi": "Belge adı",
+"Javobingizga qarab ro'yxat o'zgaradi": "Liste cevaplarınıza göre değişir",
+"Keyingisi:": "Sıradaki:",
+"Nima kerakligini ko'ring va tayyor bo'lganini belgilang. Belgilar shu qurilmada saqlanadi va qadamlarda ham ko'rinadi.": "Neyin gerektiğini görün, hazır olanı işaretleyin. İşaretler bu cihazda saklanır ve adımlarda da görünür.",
+"O'zim qo'shgan hujjatlar": "Kendi eklediğim belgeler",
+"Pul homiydan": "para sponsordan",
+"Pul o'zimniki": "para kendimin",
+"Stipendiyaga topshiraman": "bursa başvuruyorum",
+"Stipendiyasiz": "burssuz",
+"Qo'shish": "Ekle",
+"Saqlangan universitetlaringiz so'raydi": "Kaydettiğiniz üniversiteler ne istiyor",
+"Shablon": "Şablon",
+"Talabini rasmiy sahifadan ko'ring": "Şartlarına resmî sayfadan bakın",
+"masalan, GRE natijasi": "örneğin GRE sonucu",
+"Nega aynan shu davlat?": "Neden bu ülke?",
+"Faqat sizga tegishli bo'lsa": "Yalnızca sizi ilgilendiriyorsa",
+"Ariza uchun": "Başvuru için",
+"Word va PDF": "Word ve PDF"
 },
 "p": [
+[
+"^Hujjatlarim: (.+)$",
+"Belgelerim: $1"
+],
 [
 "^Eng pasti: (.+)$",
 "En düşüğü: $1"
@@ -2133,8 +2154,8 @@
 "Para kanıtı: yılda $1, yasal ve izlenebilir bir hesapta"
 ],
 [
-"^(\\d+)\\. Diplomni tasdiqlash \\((.+)\\)$",
-"$1. Diploma tanıma ($2)"
+"^Diplomni tasdiqlash \\((.+)\\)$",
+"Diploma tanıma ($1)"
 ],
 [
 "^(\\d+)\\. (.+)$",

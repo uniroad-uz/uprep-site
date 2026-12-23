@@ -95,6 +95,7 @@
           "Ta'lim muassasasidan ma'lumotnoma (hozir o'qiyotgan bo'lsangiz: qayerda va qaysi sinf yoki kursda o'qishingiz)",
           "Transcript (baholar varaqasi)",
           "Til sertifikati (odatda B2)",
+          "# Faqat sizga tegishli bo'lsa",
           "Dastur so'rasa: CV, motivatsion xat, SAT / CEnT-S / TOLC / GMAT natijasi",
           "Ixtiyoriy: tavsiyanoma"
         ]
@@ -493,6 +494,7 @@
           "Har bir a'zoning 2024-yilgi daromadi. Ishlamasa, buni aniq yozgan hujjat",
           "Uy-joy: oila a'zolari nomida mulk bor-yo'qligi va maydoni (kadastr ma'lumotnomasi)",
           "Bank: 31.12.2024 holatiga har bir a'zoning bankdagi jamg'armasi (yo'q bo'lsa, yo'qligi haqida hujjat)",
+          "# Faqat sizga tegishli bo'lsa",
           "Ijara shartnomasi, faqat oila ijarada yashasa"
         ]
       },
@@ -570,6 +572,7 @@
           "Codice fiscale",
           "Bank hisobi (IBAN)",
           "Butun muddatga sog'liq sug'urtasi",
+          "# Faqat sizga tegishli bo'lsa",
           "Ixtiyoriy: tessera sanitaria"
         ]
       },

@@ -169,6 +169,7 @@
             "Pasport.",
             "Attestat yoki diplom va baholar varaqasi (ingliz tiliga rasmiy tarjimasi bilan). 11-sinfda o'qiyotgan bo'lsangiz, hozirgi baholaringiz.",
             "Ingliz tili natijasi: IELTS Academic, TOEFL yoki Cambridge (aniq ro'yxat universitet saytida).",
+            "# Faqat sizga tegishli bo'lsa",
             "Motivatsion xat va CV, agar dastur so'rasa.",
             "Tug'ilganlik guvohnomasi: kelganingizdan keyin shahar hokimiyatida ro'yxatdan o'tishda kerak bo'lishi mumkin."
           ]
@@ -240,7 +241,19 @@
           "items": [
             "O'z nomingizdagi bank hisobi: 12 oylik summa, erkin yechib olinadigan, hujjat 3 oydan eski emas.",
             "Yoki pulni universitet hisobiga o'tkazasiz, kelganingizdan keyin u sizga qaytaradi.",
-            "Yoki stipendiya xati, yoki homiyning daromad hujjatlari."
+            "Yoki stipendiya xati: summasi, boshlanish va tugash sanasi yozilgan.",
+            "Yoki chet eldagi homiy: 12 oylik summa uning bank hisobida turadi va u IND'ning 7668-shaklini imzolaydi."
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Pul isboti uchun hujjatlar",
+          "style": "checklist",
+          "items": [
+            "Bank ko'chirmasi, 3 oydan eski emas: sana, ism-familiya, hisob raqami, qoldiq va bankning aloqa ma'lumoti ko'rinsin",
+            "# Faqat sizga tegishli bo'lsa",
+            "Pul chet eldagi homiydan bo'lsa: imzolangan 7668-shakl va homiyning bank ko'chirmasi (ikkalasi ham 3 oydan eski emas), homiy pasportining nusxasi",
+            "Stipendiya olsangiz: stipendiya tasdig'i, unda ismingiz, summa, boshlanish va tugash sanasi bo'lsin"
           ]
         },
         {
@@ -277,6 +290,19 @@
             "Qozog'iston: Niderlandiyaning Ostonadagi elchixonasi.",
             "Turkiya: Anqaradagi elchixona yoki Istanbuldagi bosh konsullik.",
             "Faqat IND xatida yozilgan joydan olish mumkin: borishdan oldin xatni tekshiring."
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Elchixonaga borganda olib borasiz",
+          "style": "checklist",
+          "items": [
+            "Pasport: uchrashuv kunidan kamida yana 6 oy amal qilsin, 2 ta bo'sh sahifasi bo'lsin. Suratli sahifasining nusxasi ham",
+            "Niderlandiya talabiga mos pasport surati",
+            "Universitetning V-raqamingiz yozilgan xati (email ham bo'ladi)",
+            "IND xatida yozilgan boshqa hujjatlar va har birining nusxasi",
+            "# Faqat sizga tegishli bo'lsa",
+            "Turgan davlatingiz fuqarosi bo'lmasangiz: u yerdagi yashash ruxsatnomangiz va nusxasi"
           ]
         },
         {

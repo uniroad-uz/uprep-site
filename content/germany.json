@@ -1,7 +1,7 @@
 {
   "title": "Germaniyada o'qish",
   "lead": "Davlat universitetlarida ko'pincha kontrakt yo'q, diplom butun dunyoda tan olinadi, o'qishdan keyin ish qidirish uchun 18 oy beriladi. Biz yo'lni attestatdan Germaniyadagi birinchi haftagacha oddiy tilda tushuntiramiz.",
-  "updated": "22.12.2026",
+  "updated": "23.12.2026",
   "inOne": "Attestat bilan avval Studienkolleg (1 yillik tayyorlov) o'qiysiz yoki vataningizda 1 yil universitetda o'qib, to'g'ridan-to'g'ri universitetga kirasiz; keyin bloklangan hisobga 11 904 € qo'yib, talaba vizasini olasiz.",
   "stats": [
     {
@@ -209,12 +209,13 @@
           "items": [
             "# Asosiy",
             "Attestat va baholar varaqasi (yoki diplom va ilova)",
-            "Universitetda o'qigan bo'lsangiz: o'qilgan yillar haqida akademik ma'lumotnoma",
             "Pasport",
             "Til sertifikati",
             "# Ariza uchun",
             "Tarjimai hol (CV, Lebenslauf)",
             "Motivatsion xat",
+            "# Faqat sizga tegishli bo'lsa",
+            "Universitetda o'qigan bo'lsangiz: o'qilgan yillar haqida akademik ma'lumotnoma",
             "Tavsiyanomalar (ko'pincha magistratura uchun)"
           ]
         },
@@ -359,6 +360,15 @@
             "Davlat sug'urtasiga yoziling va universitetga rasman yoziling (Immatrikulation).",
             "Viza muddati tugashidan oldin chet elliklar idorasida (Ausländerbehörde) yashash ruxsatnomasini oling.",
             "Soliq raqamingiz (Steuer-ID) pochta orqali keladi: uni saqlab qo'ying, ishlashda kerak bo'ladi."
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Manzilni ro'yxatdan o'tkazish uchun (Anmeldung)",
+          "style": "checklist",
+          "items": [
+            "Amaldagi pasport (viza bilan)",
+            "Uy egasining yozma tasdig'i (Wohnungsgeberbestätigung): unda uy egasi, manzil, ko'chib kirgan sana va ismingiz yozilgan bo'ladi"
           ]
         },
         {
@@ -1727,6 +1737,10 @@
     {
       "label": "TK: talabalar uchun sug'urta to'lovi 2027 (18.12.2026 holati)",
       "url": "https://www.tk.de/techniker/versicherung/gut-versichert-in-jeder-lebenslage/versichert-als-studierende/krankenversicherung-und-studium/beitrag-studierende-2131472"
+    },
+    {
+      "label": "Ro'yxatdan o'tish qonuni (BMG) 17, 19, 23-moddalar: manzil va uy egasining tasdig'i (buzer.de)",
+      "url": "https://www.buzer.de/19_BMG.htm"
     }
   ],
   "uniSources": [

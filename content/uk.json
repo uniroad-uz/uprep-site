@@ -1,7 +1,7 @@
 {
  "title": "Buyuk Britaniyada o'qish",
  "lead": "Buyuk Britaniyada bakalavr odatda 3 yil (Shotlandiyada 4 yil), magistratura ko'pincha 1 yil. O'qish pullik: Russell Group universitetlarida 2027/28 xalqaro kontrakt yiliga taxminan £24 600 dan boshlanadi. 2027-yil sentyabr uchun UCAS orqali asosiy ariza muddati 13-yanvar 2027, 18:00 (Buyuk Britaniya vaqti).",
- "updated": "22.12.2026",
+ "updated": "23.12.2026",
  "inOne": "Kurs tanlab UCAS orqali 13-yanvar 2027 gacha ariza berasiz, taklif (offer) va CAS raqamini olasiz, kontrakt va yashash uchun pulni 28 kun bankda ko'rsatib, Student visa olasiz: yig'im £558 va yiliga £776 tibbiy yig'im.",
  "notice": "1-yanvar 2027 dan Graduate visa (o'qishdan keyin ishlash vizasi) 2 yildan 18 oyga qisqaradi; PhD uchun 3 yil qoladi. Oxford, Cambridge va tibbiyot kurslarining 2027 yilgi UCAS muddati (15-oktyabr 2026) o'tib ketdi.",
  "stats": [
@@ -285,8 +285,10 @@
       "Universitetdan CAS.",
       "Pul yetarliligini ko'rsatuvchi hujjat (holatingizga qarab).",
       "TB testi natijasi (O'zbekiston, Qozog'iston, Tojikiston fuqarolari va rezidentlari uchun).",
+      "# Faqat sizga tegishli bo'lsa",
       "18 yoshdan kichik bo'lsangiz: ikkala ota-onaning yozma roziligi va tug'ilganlik guvohnomasi.",
-      "Kursingiz va fuqaroligingiz talab qilsa: ATAS sertifikati."
+      "Kursingiz va fuqaroligingiz talab qilsa: ATAS sertifikati.",
+      "So'nggi 12 oyda kontrakt va yashash pulingizni homiy (masalan, stipendiya tashkiloti) to'lagan bo'lsa: uning viza arizangizga yozma roziligi"
      ]
     },
     {
@@ -1447,6 +1449,10 @@
   {
    "label": "Chevening: talablar",
    "url": "https://www.chevening.org/apply/eligibility/"
+  },
+  {
+   "label": "GOV.UK: Student visa uchun hujjatlar (23.12.2026 da tekshirildi)",
+   "url": "https://www.gov.uk/student-visa/documents-you-must-provide"
   }
  ],
  "uniSources": [
