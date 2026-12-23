@@ -1,8 +1,15 @@
 {
-  "langs": ["uz", "ru", "en", "kk", "tg", "tr"],
+  "langs": [
+    "uz",
+    "ru",
+    "en",
+    "kk",
+    "tg",
+    "tr"
+  ],
   "eyebrow": "Uniroad · 2027/28 qabuli",
-  "title": "Chet elda o'qishga yo'l",
-  "lead": "Davlat va universitet tanlashdan boshlab, viza va birinchi kunlargacha. Hammasi o'zbek tilida, rasmiy manbalar asosida.",
+  "title": "Qaysi davlatda o'qimoqchisiz?",
+  "lead": "Universitet, stipendiya, ariza muddati va viza bir joyda: oddiy tilda, rasmiy manbalar asosida.",
   "facts": {
     "viza": "10 179,85 €",
     "vizaYil": "2026/27 va 2027/28",
@@ -15,7 +22,7 @@
     "8 bosqichli to'liq yo'riqnoma: arizadan full enrollment'gacha",
     "«Mening yo'lim» paneli, ariza kuzatuvchi va muddat eslatmalari",
     "Hujjatlar checklist'i, profil tahlili va pul kalkulyatori",
-    "82 ta universitet va viloyat stipendiyalari bo'yicha ma'lumot"
+    "4 davlatdagi 130 ta asosiy universitet va stipendiyalar bo'yicha ma'lumot"
   ],
   "footer": "Umumiy ma'lumot, kafolat emas. Talablar va sanalar har yili, universitet va viloyatga qarab o'zgaradi. Topshirishdan oldin rasmiy manbani tekshiring.",
   "heroImage": "media/hero-rome.jpg",
@@ -52,7 +59,7 @@
         "8 bosqichli to'liq yo'riqnoma: arizadan full enrollment'gacha",
         "«Mening yo'lim» paneli, ariza kuzatuvchi va muddat eslatmalari",
         "Hujjatlar checklist'i, profil tahlili va pul kalkulyatori",
-        "82 ta universitet va viloyat stipendiyalari bo'yicha ma'lumot"
+        "4 davlatdagi 130 ta asosiy universitet va stipendiyalar bo'yicha ma'lumot"
       ],
       "cta": "Hozir foydalanish"
     },

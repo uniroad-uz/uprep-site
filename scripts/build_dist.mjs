@@ -34,7 +34,7 @@ function copy(src, dst, skip) {
 // ---------------- what the open site keeps ----------------
 const PUBLIC_FILES = new Set(["site", "stages", "cities", "universities", "news", "guide", "about", "parents", "privacy", "italy", "countries", "dsu", "germany", "hungary", "uk"]);
 const pick = (o, keys) => Object.fromEntries(Object.entries(o || {}).filter(([k]) => keys.includes(k)));
-const UNI_KEYS = ["id", "short", "name", "city", "type", "founded", "rank", "enCount", "web", "intro", "levels", "english"];
+const UNI_KEYS = ["id", "short", "name", "city", "type", "founded", "rank", "enCount", "web", "intro", "levels", "english", "feeShort"];
 const CITY_KEYS = ["id", "name", "region", "image", "intro"];
 const STAGE_KEYS = ["id", "title", "sub", "icon", "free", "when", "intro", "inOne"];
 const TRIM = {

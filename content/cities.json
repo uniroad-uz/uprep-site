@@ -10,58 +10,8 @@
     "cons": []
   },
   {
-    "id": "chieti-pescara",
-    "name": "Chieti va Pescara",
-    "region": "Abruzzo",
-    "dsu": "ADSU (L'Aquila, Chieti-Pescara, Teramo)",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "teramo",
-    "name": "Teramo",
-    "region": "Abruzzo",
-    "dsu": "ADSU (L'Aquila, Chieti-Pescara, Teramo)",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "potenza",
-    "name": "Potenza va Matera",
-    "region": "Basilicata",
-    "dsu": "ARDSU Basilicata",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "catanzaro",
-    "name": "Catanzaro",
-    "region": "Calabria",
-    "dsu": "Universitetning o'zi",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
     "id": "rende",
     "name": "Rende (Kozentsa)",
-    "region": "Calabria",
-    "dsu": "Universitetning o'zi",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "reggio-calabria",
-    "name": "Reggio-Kalabriya",
     "region": "Calabria",
     "dsu": "Universitetning o'zi",
     "intro": "",
@@ -108,36 +58,6 @@
     }
   },
   {
-    "id": "benevento",
-    "name": "Benevento",
-    "region": "Campania",
-    "dsu": "ADISURC",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "caserta",
-    "name": "Kazerta",
-    "region": "Campania",
-    "dsu": "ADISURC",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "salerno",
-    "name": "Salerno",
-    "region": "Campania",
-    "dsu": "ADISURC",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
     "id": "bologna",
     "name": "Bolonya",
     "region": "Emilia-Romagna",
@@ -180,26 +100,6 @@
     }
   },
   {
-    "id": "ferrara",
-    "name": "Ferrara",
-    "region": "Emilia-Romagna",
-    "dsu": "ER.GO",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "modena",
-    "name": "Modena va Reggio-Emiliya",
-    "region": "Emilia-Romagna",
-    "dsu": "ER.GO",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
     "id": "parma",
     "name": "Parma",
     "region": "Emilia-Romagna",
@@ -210,28 +110,8 @@
     "cons": []
   },
   {
-    "id": "piacenza",
-    "name": "Pyachensa",
-    "region": "Emilia-Romagna",
-    "dsu": "ER.GO",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
     "id": "trieste",
     "name": "Triyest",
-    "region": "Friuli-Venezia Giulia",
-    "dsu": "ARDIS",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "udine",
-    "name": "Udine",
     "region": "Friuli-Venezia Giulia",
     "dsu": "ARDIS",
     "intro": "",
@@ -296,16 +176,6 @@
   {
     "id": "cassino",
     "name": "Kassino",
-    "region": "Lazio",
-    "dsu": "DiSCo",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "viterbo",
-    "name": "Viterbo",
     "region": "Lazio",
     "dsu": "DiSCo",
     "intro": "",
@@ -384,26 +254,6 @@
     }
   },
   {
-    "id": "bergamo",
-    "name": "Bergamo",
-    "region": "Lombardia",
-    "dsu": "Universitetning o'zi",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "brescia",
-    "name": "Breshiya",
-    "region": "Lombardia",
-    "dsu": "Universitetning o'zi",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
     "id": "pavia",
     "name": "Paviya",
     "region": "Lombardia",
@@ -428,36 +278,6 @@
     ]
   },
   {
-    "id": "varese",
-    "name": "Varese va Komo",
-    "region": "Lombardia",
-    "dsu": "Universitetning o'zi",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "castellanza",
-    "name": "Kastellansa",
-    "region": "Lombardia",
-    "dsu": "Universitetning o'zi",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "cremona",
-    "name": "Kremona",
-    "region": "Lombardia",
-    "dsu": "Universitetning o'zi",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
     "id": "ancona",
     "name": "Ankona",
     "region": "Marche",
@@ -472,46 +292,6 @@
     "name": "Kamerino",
     "region": "Marche",
     "dsu": "ERDIS",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "macerata",
-    "name": "Macherata",
-    "region": "Marche",
-    "dsu": "ERDIS",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "urbino",
-    "name": "Urbino",
-    "region": "Marche",
-    "dsu": "ERDIS",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "campobasso",
-    "name": "Kampobasso",
-    "region": "Molise",
-    "dsu": "ESU Molise",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "pozzilli",
-    "name": "Potsilli",
-    "region": "Molise",
-    "dsu": "ESU Molise",
     "intro": "",
     "points": [],
     "pros": [],
@@ -568,88 +348,8 @@
     }
   },
   {
-    "id": "novara",
-    "name": "Novara, Vercelli va Alessandriya",
-    "region": "Piemonte",
-    "dsu": "EDISU Piemonte",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "pollenzo",
-    "name": "Pollenso",
-    "region": "Piemonte",
-    "dsu": "EDISU Piemonte",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "bari",
-    "name": "Bari",
-    "region": "Puglia",
-    "dsu": "ADISU Puglia",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "casamassima",
-    "name": "Kasamassima",
-    "region": "Puglia",
-    "dsu": "ADISU Puglia",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "foggia",
-    "name": "Fodjiya",
-    "region": "Puglia",
-    "dsu": "ADISU Puglia",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "lecce",
-    "name": "Lechche",
-    "region": "Puglia",
-    "dsu": "ADISU Puglia",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "taranto",
-    "name": "Taranto",
-    "region": "Puglia",
-    "dsu": "ADISU Puglia",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
     "id": "cagliari",
     "name": "Kalyari",
-    "region": "Sardegna",
-    "dsu": "ERSU (Cagliari, Sassari)",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "sassari",
-    "name": "Sassari",
     "region": "Sardegna",
     "dsu": "ERSU (Cagliari, Sassari)",
     "intro": "",
@@ -688,16 +388,6 @@
       "Janubda yashash odatda arzonroq.",
       "ERSU stipendiyasi 2026/27 da 8 246 € gacha."
     ],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "enna",
-    "name": "Enna",
-    "region": "Sicilia",
-    "dsu": "ERSU (Palermo, Catania, Messina, Enna)",
-    "intro": "",
-    "points": [],
     "pros": [],
     "cons": []
   },
@@ -824,30 +514,10 @@
     ]
   },
   {
-    "id": "bolzano",
-    "name": "Bolsano",
-    "region": "Trentino-Alto Adige",
-    "dsu": "Trento: Opera Universitaria; Bolzano: viloyat idorasi",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
     "id": "perugia",
     "name": "Peruja",
     "region": "Umbria",
     "dsu": "ADiSU",
-    "intro": "",
-    "points": [],
-    "pros": [],
-    "cons": []
-  },
-  {
-    "id": "aosta",
-    "name": "Aosta",
-    "region": "Valle d'Aosta",
-    "dsu": "Viloyat stipendiya idorasi",
     "intro": "",
     "points": [],
     "pros": [],

@@ -32,27 +32,6 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d3636cdb045df57fa95a@uniroad
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Macerata: 1-oqim tugaydi (2027/28)
-DESCRIPTION:Macerata: 1-oqim tugaydi (2027/28) (30.11.2026)\n\nBarcha mudda
- tlar: https://uniroad-uz.github.io/uprep-site/#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Macerata: 1-oqim tugaydi (2027/28)
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ertaga: Macerata: 1-oqim tugaydi (2027/28)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:dc81809b27342a7f4398@uniroad
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -102,31 +81,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: PoliMi: Politecnico di Milano: magistratura early bird 
  (stipendiya uchun ham)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:4de7a3ada12a3b156da5@uniroad
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Valle d'Aosta: VDA2 stipendiya bandosi (2026/27): ISEE 44 968 €
-  gacha\, onlayn
-DESCRIPTION:VDA2 stipendiya bandosi (2026/27): ISEE 44 968 € gacha\, on
- layn (04.12.2026\, 12:00 gacha)\n\nBarcha muddatlar: https://uniroad-uz.gi
- thub.io/uprep-site/#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Valle d'Aosta: VDA2 stipendiya bandosi (2026/27)
- : ISEE 44 968 € gacha\, onlayn
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ertaga: Valle d'Aosta: VDA2 stipendiya bandosi (2026/27): ISEE 
- 44 968 € gacha\, onlayn
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -205,27 +159,6 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8b4f9ec7cf6e5236497a@uniroad
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Macerata: 2-oqim tugaydi
-DESCRIPTION:Macerata: 2-oqim tugaydi (08.01.2027)\n\nBarcha muddatlar: http
- s://uniroad-uz.github.io/uprep-site/#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Macerata: 2-oqim tugaydi
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ertaga: Macerata: 2-oqim tugaydi
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:d40a9afa626e12db968c@uniroad
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20270112
@@ -274,48 +207,77 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:37e28700648846b23b33@uniroad
+UID:38dc7d030468e306877e@uniroad
 DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Bergamo: magistratura oldindan baholash tugaydi
-DESCRIPTION:Bergamo: magistratura oldindan baholash tugaydi (15.01.2027)\n\
- nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:UCAS: 2027-yil kuzgi qabul: asosiy ariza muddati (18:00\, Britaniya
+  vaqti)
+DESCRIPTION:2027-yil kuzgi qabul: asosiy ariza muddati (18:00\, Britaniya v
+ aqti) (13.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep
+ -site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Bergamo: magistratura oldindan baholash tugaydi
+DESCRIPTION:1 hafta qoldi: UCAS: 2027-yil kuzgi qabul: asosiy ariza muddati
+  (18:00\, Britaniya vaqti)
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Bergamo: magistratura oldindan baholash tugaydi
+DESCRIPTION:Ertaga: UCAS: 2027-yil kuzgi qabul: asosiy ariza muddati (18:00
+ \, Britaniya vaqti)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:52806dd20ce2369f589d@uniroad
+UID:060b8bce8ed8a6e92836@uniroad
 DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:Bocconi: xalqaro nomzodlar uchun onlayn testga yozilishning oxirgi 
- kuni (2027/28)
-DESCRIPTION:Bocconi: xalqaro nomzodlar uchun onlayn testga yozilishning oxi
- rgi kuni (2027/28) (19.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.gi
- thub.io/uprep-site/#kalendar
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Germaniya: Yozgi semestr 2027: ko'p universitetlarda bakalavr ariza
+ si tugaydi
+DESCRIPTION:Yozgi semestr 2027: ko'p universitetlarda bakalavr arizasi tuga
+ ydi (15.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-s
+ ite/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Bocconi: xalqaro nomzodlar uchun onlayn testga y
- ozilishning oxirgi kuni (2027/28)
+DESCRIPTION:1 hafta qoldi: Germaniya: Yozgi semestr 2027: ko'p universitetl
+ arda bakalavr arizasi tugaydi
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Bocconi: xalqaro nomzodlar uchun onlayn testga yozilish
- ning oxirgi kuni (2027/28)
+DESCRIPTION:Ertaga: Germaniya: Yozgi semestr 2027: ko'p universitetlarda ba
+ kalavr arizasi tugaydi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c543d8e5391a564aff63@uniroad
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Vengriya: Stipendium Hungaricum 2027/28: ariza tugaydi (14:00\, Mar
+ kaziy Yevropa vaqti)
+DESCRIPTION:Stipendium Hungaricum 2027/28: ariza tugaydi (14:00\, Markaziy 
+ Yevropa vaqti) (15.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github
+ .io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum 2027/28: ariza t
+ ugaydi (14:00\, Markaziy Yevropa vaqti)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum 2027/28: ariza tugaydi 
+ (14:00\, Markaziy Yevropa vaqti)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -458,49 +420,6 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b9b974be4f227205750f@uniroad
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:LUISS: bakalavr (non-EU) arizasi tugaydi
-DESCRIPTION:LUISS: bakalavr (non-EU) arizasi tugaydi (10.02.2027)\n\nBarcha
-  muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: LUISS: bakalavr (non-EU) arizasi tugaydi
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ertaga: LUISS: bakalavr (non-EU) arizasi tugaydi
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:573f1697b7a1d700dc80@uniroad
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270218
-SUMMARY:Cattolica: Economics and Management (BSc) muddati
-DESCRIPTION:Cattolica: Economics and Management (BSc) muddati (17.02.2027)\
- n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Cattolica: Economics and Management (BSc) muddat
- i
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ertaga: Cattolica: Economics and Management (BSc) muddati
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:559e9a13b8ddfaa8b8c4@uniroad
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20270217
@@ -520,6 +439,30 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: L'Aquila: xalqaro talabalar chaqirig'i tugaydi (13:00)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:223aff607828ec10deed@uniroad
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:UCAS Extra ochiladi: taklif olmaganlar uchun qo'shimcha tanlov
+DESCRIPTION:UCAS Extra ochiladi: taklif olmaganlar uchun qo'shimcha tanlov 
+ (25.02.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/
+ #kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: UCAS Extra ochiladi: taklif olmaganlar uchun qo'
+ shimcha tanlov
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: UCAS Extra ochiladi: taklif olmaganlar uchun qo'shimcha
+  tanlov
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -637,24 +580,150 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8db7984127a07e0aac16@uniroad
+UID:8d48f9584839cd46a9b4@uniroad
 DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20270422
-DTEND;VALUE=DATE:20270423
-SUMMARY:IULM: ikki yillik magistraturalar muddati (2027/28)
-DESCRIPTION:IULM: ikki yillik magistraturalar muddati (2027/28) (22.04.2027
- )\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:UCAS: Clearing'dan oldin ariza berishning oxirgi kuni (18:00\, Brit
+ aniya vaqti)
+DESCRIPTION:Clearing'dan oldin ariza berishning oxirgi kuni (18:00\, Britan
+ iya vaqti) (30.06.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/
+ uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: IULM: ikki yillik magistraturalar muddati (2027/
- 28)
+DESCRIPTION:1 hafta qoldi: UCAS: Clearing'dan oldin ariza berishning oxirgi
+  kuni (18:00\, Britaniya vaqti)
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: IULM: ikki yillik magistraturalar muddati (2027/28)
+DESCRIPTION:Ertaga: UCAS: Clearing'dan oldin ariza berishning oxirgi kuni (
+ 18:00\, Britaniya vaqti)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4f0700c4755c7839354@uniroad
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Germaniya: Qishki semestr 2027/28: ko'p universitetlarda bakalavr a
+ rizasi tugaydi
+DESCRIPTION:Qishki semestr 2027/28: ko'p universitetlarda bakalavr arizasi 
+ tugaydi (15.07.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/upr
+ ep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Germaniya: Qishki semestr 2027/28: ko'p universi
+ tetlarda bakalavr arizasi tugaydi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Germaniya: Qishki semestr 2027/28: ko'p universitetlard
+ a bakalavr arizasi tugaydi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3ba28a999cc92e2910c@uniroad
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Vengriya: Stipendium Hungaricum: natija shu sanagacha e'lon qilinad
+ i
+DESCRIPTION:Stipendium Hungaricum: natija shu sanagacha e'lon qilinadi (15.
+ 07.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kal
+ endar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum: natija shu sana
+ gacha e'lon qilinadi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum: natija shu sanagacha e
+ 'lon qilinadi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ce3d5e527156298f1d@uniroad
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Vengriya: Stipendium Hungaricum: kechiktirilgan hujjatlarni yuklash
+  tugaydi
+DESCRIPTION:Stipendium Hungaricum: kechiktirilgan hujjatlarni yuklash tugay
+ di (01.08.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-si
+ te/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum: kechiktirilgan 
+ hujjatlarni yuklash tugaydi
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum: kechiktirilgan hujjatl
+ arni yuklash tugaydi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71ba924facfcd6775d1b@uniroad
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Vengriya: Stipendium Hungaricum: viza arizasi uchun oxirgi kun
+DESCRIPTION:Stipendium Hungaricum: viza arizasi uchun oxirgi kun (31.08.202
+ 7)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum: viza arizasi uc
+ hun oxirgi kun
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum: viza arizasi uchun oxi
+ rgi kun
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49d2a1202f9a94e7d8c4@uniroad
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:UCAS: 2027-yil qabuli uchun eng oxirgi ariza kuni (18:00\, Britaniy
+ a vaqti)
+DESCRIPTION:2027-yil qabuli uchun eng oxirgi ariza kuni (18:00\, Britaniya 
+ vaqti) (23.09.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/upre
+ p-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: UCAS: 2027-yil qabuli uchun eng oxirgi ariza kun
+ i (18:00\, Britaniya vaqti)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: UCAS: 2027-yil qabuli uchun eng oxirgi ariza kuni (18:0
+ 0\, Britaniya vaqti)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT

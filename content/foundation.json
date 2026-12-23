@@ -45,14 +45,6 @@
       "url": "https://www.unipd.it/en/news/al-il-foundation-year-attrarre-talenti-internazionali"
     },
     {
-      "uni": "luiss",
-      "name": "LUISS (Rim)",
-      "cost": "7 500 € (4 500 € + 3 000 €), 2026/27",
-      "when": "2026/27 da arizalar 11.09.2026 gacha",
-      "note": "Ijtimoiy fanlar bo'yicha Foundation (xususiy universitet).",
-      "url": "https://www.luiss.it/en/courses-and-masters/foundation-programme"
-    },
-    {
       "uni": "unime",
       "name": "Messina",
       "cost": "5 000 € (1 000 + 2 000 + 2 000 €), 2026/27",
@@ -69,36 +61,12 @@
       "url": "https://web.uniroma2.it/en/percorso/admissions/sezione/foundation-course-in-english"
     },
     {
-      "uni": "unibs",
-      "name": "Brescia",
-      "cost": "STAR stipendiyalari bilan",
-      "when": "Foundation + italyan tilidagi bakalavr uchun STAR stipendiyasi",
-      "note": "Non-EU talabalarga universitet stipendiyasi bilan Foundation yili.",
-      "url": "https://www.unibs.it/en/education/our-educational-offer/foundation-year/how-enroll"
-    },
-    {
       "uni": "unito",
       "name": "Torino",
       "cost": "Rasmiy sahifada",
       "when": "Rasmiy sahifada",
       "note": "12 yildan kam maktab ta'limi bo'lganlar uchun qo'shimcha Foundation Programme.",
       "url": "https://en.unito.it/studying-unito/international-degree-seeking-students/application-international-students"
-    },
-    {
-      "uni": "unicatt",
-      "name": "Cattolica (Milan)",
-      "cost": "Rasmiy sahifada",
-      "when": "2027/28 arizalari 2026-yil kuzida ochiladi",
-      "note": "12-sinf o'rnini bosuvchi Foundation Programme (xususiy universitet).",
-      "url": "https://international.unicatt.it/ucscinternational-study-foundation-programme"
-    },
-    {
-      "uni": "unint",
-      "name": "UNINT (Rim)",
-      "cost": "Rasmiy sahifada",
-      "when": "Rasmiy sahifada",
-      "note": "Foundation yili qoidalari e'lon qilingan (xususiy universitet).",
-      "url": "https://www.unint.eu/en/international/foundation-year-regulations-at-unit/"
     },
     {
       "uni": "unive",

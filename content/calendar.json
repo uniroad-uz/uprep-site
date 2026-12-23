@@ -2,171 +2,217 @@
   {
     "date": "22.12.2025 – 15.05.2026",
     "tag": "Sapienza",
-    "text": "MoveIn: pre-selection arizalari (2026/27, o'tgan yil)"
+    "text": "MoveIn: pre-selection arizalari (2026/27, o'tgan yil)",
+    "ctry": "italiya"
   },
   {
     "date": "30.06.2026 gacha",
     "tag": "Universitaly",
-    "text": "Pre-enrollment (2026/27, o'tgan yil)"
+    "text": "Pre-enrollment (2026/27, o'tgan yil)",
+    "ctry": "italiya"
   },
   {
     "date": "10.06 – 22.07.2026",
     "tag": "DiSCo",
-    "text": "Stipendiya arizasi, 1-bosqich (2026/27, o'tgan yil; 12:00 gacha)"
+    "text": "Stipendiya arizasi, 1-bosqich (2026/27, o'tgan yil; 12:00 gacha)",
+    "ctry": "italiya"
   },
   {
     "date": "30.07 – 11.08.2026",
     "tag": "DiSCo",
-    "text": "Arizadagi xatolarni tuzatish (2026/27, o'tgan yil)"
+    "text": "Arizadagi xatolarni tuzatish (2026/27, o'tgan yil)",
+    "ctry": "italiya"
   },
   {
     "date": "30.11.2026 gacha",
     "tag": "Elchixona",
-    "text": "2026/27: talaba vizasi uchun oxirgi kun"
-  },
-  {
-    "date": "30.11.2026",
-    "text": "Macerata: 1-oqim tugaydi (2027/28)",
-    "tag": "Macerata"
+    "text": "2026/27: talaba vizasi uchun oxirgi kun",
+    "ctry": "italiya"
   },
   {
     "date": "01.12.2026",
     "text": "Politecnico di Milano: magistratura early bird (stipendiya uchun ham)",
-    "tag": "PoliMi"
+    "tag": "PoliMi",
+    "ctry": "italiya"
   },
   {
     "date": "10.12.2026 gacha",
     "tag": "DiSCo",
-    "text": "2026/27: CAF'da ISEEUP, permesso hujjatlari va enrollment"
+    "text": "2026/27: CAF'da ISEEUP, permesso hujjatlari va enrollment",
+    "ctry": "italiya"
   },
   {
     "date": "22.12.2026",
     "text": "Milano-Bicocca: erkin qabul dasturlari, 1-chaqiriq tugaydi",
-    "tag": "Bicocca"
-  },
-  {
-    "date": "08.01.2027",
-    "text": "Macerata: 2-oqim tugaydi",
-    "tag": "Macerata"
+    "tag": "Bicocca",
+    "ctry": "italiya"
   },
   {
     "date": "12.01.2027",
     "tag": "Bolonya",
-    "text": "Magistratura 2027/28: 1-oqim tugaydi (faqat non-EU, soat 13:00)"
+    "text": "Magistratura 2027/28: 1-oqim tugaydi (faqat non-EU, soat 13:00)",
+    "ctry": "italiya"
   },
   {
     "date": "13.01.2027",
     "tag": "Siena",
-    "text": "Economics magistraturasi 2027/28: oldindan muddat"
-  },
-  {
-    "date": "15.01.2027",
-    "text": "Bergamo: magistratura oldindan baholash tugaydi",
-    "tag": "Bergamo"
-  },
-  {
-    "date": "19.01.2027",
-    "tag": "Bocconi",
-    "text": "Bocconi: xalqaro nomzodlar uchun onlayn testga yozilishning oxirgi kuni (2027/28)"
+    "text": "Economics magistraturasi 2027/28: oldindan muddat",
+    "ctry": "italiya"
   },
   {
     "date": "20.01.2027",
     "text": "Pavia: 2-chaqiriq tugaydi",
-    "tag": "Pavia"
+    "tag": "Pavia",
+    "ctry": "italiya"
   },
   {
     "date": "28.01.2027",
     "text": "Politecnico di Milano: magistratura umumiy chaqiriq tugaydi",
-    "tag": "PoliMi"
+    "tag": "PoliMi",
+    "ctry": "italiya"
   },
   {
     "date": "29.01.2027",
     "text": "Torino: magistratura 1-chaqiriq tugaydi",
-    "tag": "UniTo"
+    "tag": "UniTo",
+    "ctry": "italiya"
   },
   {
     "date": "01.02.2027",
     "text": "Pisa: ingliz tilidagi ko'p magistraturalar muddati",
-    "tag": "Pisa"
+    "tag": "Pisa",
+    "ctry": "italiya"
   },
   {
     "date": "10.02.2027",
     "tag": "DiSCo",
-    "text": "Enrollment uchun oxirgi chegara, undan keyin stipendiya yo'q"
-  },
-  {
-    "date": "10.02.2027",
-    "text": "LUISS: bakalavr (non-EU) arizasi tugaydi",
-    "tag": "LUISS"
+    "text": "Enrollment uchun oxirgi chegara, undan keyin stipendiya yo'q",
+    "ctry": "italiya"
   },
   {
     "date": "17.02.2027",
     "text": "L'Aquila: xalqaro talabalar chaqirig'i tugaydi (13:00)",
-    "tag": "L'Aquila"
-  },
-  {
-    "date": "17.02.2027",
-    "text": "Cattolica: Economics and Management (BSc) muddati",
-    "tag": "Cattolica"
+    "tag": "L'Aquila",
+    "ctry": "italiya"
   },
   {
     "date": "26.02.2027",
     "tag": "Ca' Foscari",
-    "text": "Foundation Year 2027/28: fevral oqimi tugaydi"
+    "text": "Foundation Year 2027/28: fevral oqimi tugaydi",
+    "ctry": "italiya"
   },
   {
     "date": "07.03.2027",
     "text": "Padova: chet elda yashovchi non-EU, asosiy chaqiriq tugaydi",
-    "tag": "Padova"
+    "tag": "Padova",
+    "ctry": "italiya"
   },
   {
     "date": "19.03.2027",
     "text": "Messina: vizaga muhtojlar, 1-chaqiriq tugaydi",
-    "tag": "Messina"
+    "tag": "Messina",
+    "ctry": "italiya"
   },
   {
     "date": "15.04.2027",
     "text": "Torino: bakalavr chaqirig'i tugaydi",
-    "tag": "UniTo"
-  },
-  {
-    "date": "22.04.2027",
-    "text": "IULM: ikki yillik magistraturalar muddati (2027/28)",
-    "tag": "IULM"
+    "tag": "UniTo",
+    "ctry": "italiya"
   },
   {
     "date": "31.10.2027",
     "text": "2027/28: talaba vizasiga ariza berishning oxirgi kuni (bakalavr va magistratura)",
-    "tag": "Viza"
+    "tag": "Viza",
+    "ctry": "italiya"
   },
   {
     "date": "Kelgach 8 kun ichida",
     "tag": "Poste",
-    "text": "Permesso di soggiorno arizasi"
+    "text": "Permesso di soggiorno arizasi",
+    "ctry": "italiya"
   },
   {
     "date": "01.12.2026 gacha",
     "tag": "PoliMi",
-    "text": "Magistratura qabul arizasi to'lovi: merit stipendiyasiga (Platinum 10 000 €, Gold 8 000 €) topshirish uchun shart"
+    "text": "Magistratura qabul arizasi to'lovi: merit stipendiyasiga (Platinum 10 000 €, Gold 8 000 €) topshirish uchun shart",
+    "ctry": "italiya"
   },
   {
     "date": "15.12.2026, 12:00 gacha",
     "tag": "PoliMi",
-    "text": "Merit stipendiyasi arizasi (2027/28, ingliz tilidagi magistratura), Online Services orqali"
+    "text": "Merit stipendiyasi arizasi (2027/28, ingliz tilidagi magistratura), Online Services orqali",
+    "ctry": "italiya"
   },
   {
     "date": "04.03.2027 gacha",
     "tag": "PoliMi",
-    "text": "Merit stipendiyasi uchun ingliz tili sertifikatini yuklash"
+    "text": "Merit stipendiyasi uchun ingliz tili sertifikatini yuklash",
+    "ctry": "italiya"
   },
   {
     "date": "29.01.2027, 23:55 gacha",
     "tag": "PoliTo",
-    "text": "Matematik muhandislik magistraturasi: chet el diplomlilar uchun 3 ta stipendiya (har biri 16 000 €), 2027/28"
+    "text": "Matematik muhandislik magistraturasi: chet el diplomlilar uchun 3 ta stipendiya (har biri 16 000 €), 2027/28",
+    "ctry": "italiya"
   },
   {
-    "date": "04.12.2026, 12:00 gacha",
-    "tag": "Valle d'Aosta",
-    "text": "VDA2 stipendiya bandosi (2026/27): ISEE 44 968 € gacha, onlayn"
+    "date": "15.01.2027",
+    "tag": "Germaniya",
+    "text": "Yozgi semestr 2027: ko'p universitetlarda bakalavr arizasi tugaydi",
+    "ctry": "germaniya"
+  },
+  {
+    "date": "15.07.2027",
+    "tag": "Germaniya",
+    "text": "Qishki semestr 2027/28: ko'p universitetlarda bakalavr arizasi tugaydi",
+    "ctry": "germaniya"
+  },
+  {
+    "date": "15.01.2027",
+    "tag": "Vengriya",
+    "text": "Stipendium Hungaricum 2027/28: ariza tugaydi (14:00, Markaziy Yevropa vaqti)",
+    "ctry": "vengriya"
+  },
+  {
+    "date": "15.07.2027",
+    "tag": "Vengriya",
+    "text": "Stipendium Hungaricum: natija shu sanagacha e'lon qilinadi",
+    "ctry": "vengriya"
+  },
+  {
+    "date": "01.08.2027",
+    "tag": "Vengriya",
+    "text": "Stipendium Hungaricum: kechiktirilgan hujjatlarni yuklash tugaydi",
+    "ctry": "vengriya"
+  },
+  {
+    "date": "31.08.2027",
+    "tag": "Vengriya",
+    "text": "Stipendium Hungaricum: viza arizasi uchun oxirgi kun",
+    "ctry": "vengriya"
+  },
+  {
+    "date": "13.01.2027",
+    "tag": "UCAS",
+    "text": "2027-yil kuzgi qabul: asosiy ariza muddati (18:00, Britaniya vaqti)",
+    "ctry": "buyuk-britaniya"
+  },
+  {
+    "date": "25.02.2027",
+    "tag": "UCAS",
+    "text": "UCAS Extra ochiladi: taklif olmaganlar uchun qo'shimcha tanlov",
+    "ctry": "buyuk-britaniya"
+  },
+  {
+    "date": "30.06.2027",
+    "tag": "UCAS",
+    "text": "Clearing'dan oldin ariza berishning oxirgi kuni (18:00, Britaniya vaqti)",
+    "ctry": "buyuk-britaniya"
+  },
+  {
+    "date": "23.09.2027",
+    "tag": "UCAS",
+    "text": "2027-yil qabuli uchun eng oxirgi ariza kuni (18:00, Britaniya vaqti)",
+    "ctry": "buyuk-britaniya"
   }
 ]

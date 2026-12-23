@@ -1,107 +1,299 @@
 [
-  {
-    "id": "italiya",
-    "name": "Italiya",
-    "code": "IT",
-    "status": "open",
-    "blurb": "To'liq qo'llanma: universitetlar, stipendiya, viza"
+ {
+  "id": "italiya",
+  "name": "Italiya",
+  "code": "IT",
+  "status": "open",
+  "blurb": "Davlat universitetlari va oila daromadiga qarab stipendiya",
+  "facts": {
+   "fee": {
+    "v": "156–2 990 €",
+    "n": "Yiliga, ko'p davlat universitetlarida oila daromadi yoki davlatingizga qarab. Stipendiya g'olibi to'lamaydi.",
+    "src": "#universitetlar"
+   },
+   "funds": {
+    "v": "10 179,85 €",
+    "n": "Bir yilga ko'rsatiladigan mablag' (2026/27 va 2027/28).",
+    "src": "https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf"
+   },
+   "tongue": {
+    "v": "Italyan yoki ingliz",
+    "n": "Ingliz tilida bakalavr va magistratura dasturlari bor, odatda B2 so'raladi.",
+    "src": "#dasturlar"
+   },
+   "after": {
+    "v": "Foundation yoki 1 yil universitet",
+    "n": "11 yillik attestat bilan bakalavrga kirish uchun odatda shu kerak.",
+    "src": "#foundation"
+   },
+   "work": {
+    "v": "Haftasiga 20 soat",
+    "n": "Yiliga 1 040 soatgacha.",
+    "src": "#italiya"
+   },
+   "stay": {
+    "v": "12 oygacha",
+    "n": "Ish qidirish ruxsatnomasi, shartlar bajarilsa.",
+    "src": "#italiya"
+   },
+   "grant": {
+    "v": "DSU: 8 248 € gacha",
+    "n": "Yiliga, oila daromadiga qarab (2026/27).",
+    "src": "#stipendiya"
+   },
+   "due": {
+    "v": "Universitetga qarab",
+    "n": "2027/28 uchun ko'pi yanvar–aprel oylarida.",
+    "src": "#kalendar"
+   }
   },
-  {
-    "id": "germaniya",
-    "name": "Germaniya",
-    "code": "DE",
-    "status": "open",
-    "blurb": "Kontraktsiz universitetlar, Studienkolleg, bloklangan hisob"
-  },
-  {
-    "id": "fr",
-    "name": "Fransiya",
-    "code": "FR",
-    "status": "soon",
-    "blurb": ""
-  },
-  {
-    "id": "es",
-    "name": "Ispaniya",
-    "code": "ES",
-    "status": "soon",
-    "blurb": ""
-  },
-  {
-    "id": "nl",
-    "name": "Niderlandiya",
-    "code": "NL",
-    "status": "soon",
-    "blurb": ""
-  },
-  {
-    "id": "at",
-    "name": "Avstriya",
-    "code": "AT",
-    "status": "soon",
-    "blurb": ""
-  },
-  {
-    "id": "vengriya",
-    "name": "Vengriya",
-    "code": "HU",
-    "status": "open",
-    "blurb": "Stipendium Hungaricum: kontrakt bepul, oylik stipendiya"
-  },
-  {
-    "id": "pl",
-    "name": "Polsha",
-    "code": "PL",
-    "status": "soon",
-    "blurb": ""
-  },
-  {
-    "id": "cz",
-    "name": "Chexiya",
-    "code": "CZ",
-    "status": "soon",
-    "blurb": ""
-  },
-  {
-    "id": "buyuk-britaniya",
-    "name": "Buyuk Britaniya",
-    "code": "GB",
-    "status": "open",
-    "blurb": "UCAS, Student visa va 192 oliygoh"
-  },
-  {
-    "id": "us",
-    "name": "AQSh",
-    "code": "US",
-    "status": "soon",
-    "blurb": ""
-  },
-  {
-    "id": "ca",
-    "name": "Kanada",
-    "code": "CA",
-    "status": "soon",
-    "blurb": ""
-  },
-  {
-    "id": "kr",
-    "name": "Janubiy Koreya",
-    "code": "KR",
-    "status": "soon",
-    "blurb": ""
-  },
-  {
-    "id": "jp",
-    "name": "Yaponiya",
-    "code": "JP",
-    "status": "soon",
-    "blurb": ""
-  },
-  {
-    "id": "tr",
-    "name": "Turkiya",
-    "code": "TR",
-    "status": "soon",
-    "blurb": ""
+  "cover": {
+   "img": "media/ctry-italiya",
+   "by": "Diliff",
+   "lic": "CC BY-SA 2.5",
+   "url": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg"
   }
+ },
+ {
+  "id": "germaniya",
+  "name": "Germaniya",
+  "code": "DE",
+  "status": "open",
+  "blurb": "Ko'p davlat universitetida kontrakt yo'q",
+  "facts": {
+   "fee": {
+    "v": "0 €",
+    "n": "Ko'p davlat universitetlarida, faqat semestr to'lovi 100–450 €. Baden-Vyurtembergda semestriga 1 500 €, Bavariyada universitetga qarab.",
+    "src": "#germaniya/universitetlar"
+   },
+   "funds": {
+    "v": "11 904 €",
+    "n": "Bir yilga bloklangan hisobda: oyiga 992 €.",
+    "src": "#germaniya/yol/de6"
+   },
+   "tongue": {
+    "v": "Ko'pincha nemis",
+    "n": "Bakalavr asosan nemis tilida (C1). Ingliz tilida ko'proq magistratura dasturlari bor.",
+    "src": "#germaniya/yol/de2"
+   },
+   "after": {
+    "v": "Studienkolleg yoki 1 yil universitet",
+    "n": "Tojikiston va Turkiya uchun qoida boshqacha.",
+    "src": "#germaniya/yol/de1"
+   },
+   "work": {
+    "v": "Yiliga 140 to'liq kun",
+    "n": "Yoki 280 yarim kun.",
+    "src": "#germaniya"
+   },
+   "stay": {
+    "v": "18 oygacha",
+    "n": "Diplomdan keyin ish qidirish ruxsatnomasi.",
+    "src": "#germaniya"
+   },
+   "grant": {
+    "v": "DAAD va boshqalar",
+    "n": "Deutschlandstipendium: oyiga 300 €.",
+    "src": "#germaniya/stipendiya"
+   },
+   "due": {
+    "v": "15.01 va 15.07.2027",
+    "n": "Ko'p universitetlarda: yozgi va qishki semestr uchun.",
+    "src": "#germaniya/universitetlar"
+   }
+  },
+  "cover": {
+   "img": "media/ctry-germaniya",
+   "by": "Rahul5119",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Schloss_Heidelberg_Sommer.jpg"
+  }
+ },
+ {
+  "id": "vengriya",
+  "name": "Vengriya",
+  "code": "HU",
+  "status": "open",
+  "blurb": "Hukumat stipendiyasi: kontrakt 0 € va oylik to'lov",
+  "facts": {
+   "fee": {
+    "v": "0 € yoki 2 400 € dan",
+    "n": "Stipendium Hungaricum bilan bepul. O'z hisobidan yiliga universitet va dasturga qarab, tibbiyot eng qimmati.",
+    "src": "#vengriya/universitetlar"
+   },
+   "funds": {
+    "v": "Aniq summa yo'q",
+    "n": "Elchixona 3 oylik bank ko'chirmasi va homiylik xatini so'raydi. Stipendiya g'olibi stipendiya tasdig'ini ko'rsatadi.",
+    "src": "#vengriya/yol/hu7"
+   },
+   "tongue": {
+    "v": "Ingliz",
+    "n": "Ro'yxatdagi 20 universitetning hammasida ingliz tilida dastur bor.",
+    "src": "#vengriya/universitetlar"
+   },
+   "after": {
+    "v": "Attestat bilan ariza berish mumkin",
+    "n": "Yakuniy qarorni universitet chiqaradi.",
+    "src": "#vengriya/yol/hu3"
+   },
+   "work": {
+    "v": "Haftasiga 30 soat",
+    "n": "Ta'tillarda yiliga 90 kungacha to'liq ish kuni.",
+    "src": "#vengriya"
+   },
+   "stay": {
+    "v": "9 oygacha",
+    "n": "Ish qidirish yoki biznes ochish ruxsatnomasi, uzaytirilmaydi.",
+    "src": "https://oif.gov.hu/allaskereses-vagy-vallalkozas-inditasa-2"
+   },
+   "grant": {
+    "v": "Stipendium Hungaricum",
+    "n": "Kontrakt 0, oyiga 43 700 Ft, yotoqxona yoki oyiga 40 000 Ft.",
+    "src": "#vengriya/stipendiya"
+   },
+   "due": {
+    "v": "15.01.2027",
+    "n": "Stipendium Hungaricum arizasi, 14:00 (Markaziy Yevropa vaqti).",
+    "src": "#vengriya/yol/hu4"
+   }
+  },
+  "cover": {
+   "img": "media/ctry-vengriya",
+   "by": "Pierre Blaché",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_2023-9.jpg"
+  }
+ },
+ {
+  "id": "buyuk-britaniya",
+  "name": "Buyuk Britaniya",
+  "code": "GB",
+  "status": "open",
+  "blurb": "Bakalavr odatda 3 yil, magistratura 1 yil",
+  "facts": {
+   "fee": {
+    "v": "£12 300 dan",
+    "n": "Yiliga. Russell Group universitetlarida taxminan £24 600 dan.",
+    "src": "#buyuk-britaniya/universitetlar"
+   },
+   "funds": {
+    "v": "£10 827",
+    "n": "9 oy yashash uchun (Londonda £14 130) va kontraktning to'lanmagan qismi.",
+    "src": "https://www.gov.uk/student-visa/money"
+   },
+   "tongue": {
+    "v": "Ingliz",
+    "n": "Bakalavr va undan yuqori uchun kamida B2.",
+    "src": "#buyuk-britaniya/yol/uk3"
+   },
+   "after": {
+    "v": "Foundation yoki 1–2 yil universitet",
+    "n": "Yetakchi universitetlar 11 yillik attestatni odatda 1-kursga qabul qilmaydi.",
+    "src": "#buyuk-britaniya/yol/uk1"
+   },
+   "work": {
+    "v": "Haftasiga 20 soat",
+    "n": "O'qish davrida, bakalavr va undan yuqori darajada.",
+    "src": "https://www.gov.uk/student-visa"
+   },
+   "stay": {
+    "v": "18 oy",
+    "n": "Graduate visa, 1.01.2027 dan topshirilganda. PhD uchun 3 yil.",
+    "src": "https://www.gov.uk/graduate-visa"
+   },
+   "grant": {
+    "v": "GREAT, Chevening",
+    "n": "Asosan magistratura uchun. Universitetlarning o'z chegirmalari ham bor.",
+    "src": "#buyuk-britaniya/stipendiya"
+   },
+   "due": {
+    "v": "13.01.2027",
+    "n": "UCAS arizasi, 18:00 (Britaniya vaqti).",
+    "src": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+   }
+  },
+  "cover": {
+   "img": "media/ctry-buyuk-britaniya",
+   "by": "Diliff",
+   "lic": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera,_Oxford_-_Oct_2006.jpg"
+  }
+ },
+ {
+  "id": "fr",
+  "name": "Fransiya",
+  "code": "FR",
+  "status": "soon",
+  "blurb": ""
+ },
+ {
+  "id": "es",
+  "name": "Ispaniya",
+  "code": "ES",
+  "status": "soon",
+  "blurb": ""
+ },
+ {
+  "id": "nl",
+  "name": "Niderlandiya",
+  "code": "NL",
+  "status": "soon",
+  "blurb": ""
+ },
+ {
+  "id": "at",
+  "name": "Avstriya",
+  "code": "AT",
+  "status": "soon",
+  "blurb": ""
+ },
+ {
+  "id": "pl",
+  "name": "Polsha",
+  "code": "PL",
+  "status": "soon",
+  "blurb": ""
+ },
+ {
+  "id": "cz",
+  "name": "Chexiya",
+  "code": "CZ",
+  "status": "soon",
+  "blurb": ""
+ },
+ {
+  "id": "us",
+  "name": "AQSh",
+  "code": "US",
+  "status": "soon",
+  "blurb": ""
+ },
+ {
+  "id": "ca",
+  "name": "Kanada",
+  "code": "CA",
+  "status": "soon",
+  "blurb": ""
+ },
+ {
+  "id": "kr",
+  "name": "Janubiy Koreya",
+  "code": "KR",
+  "status": "soon",
+  "blurb": ""
+ },
+ {
+  "id": "jp",
+  "name": "Yaponiya",
+  "code": "JP",
+  "status": "soon",
+  "blurb": ""
+ },
+ {
+  "id": "tr",
+  "name": "Turkiya",
+  "code": "TR",
+  "status": "soon",
+  "blurb": ""
+ }
 ]
