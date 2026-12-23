@@ -1381,9 +1381,138 @@
 "Oxirgi tekshiruv": "Соңғы тексеру",
 "Davlatdagi stipendiyalar": "Осы елдегі шәкіртақылар",
 "Saqlanganlardan qo'shing": "Сақталғандардан қосыңыз",
-"Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi.": "Университет карточкасындағы «Салыстыру» батырмасы да осында қосады."
+"Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi.": "Университет карточкасындағы «Салыстыру» батырмасы да осында қосады.",
+"Xarajatlar kalkulyatori": "Шығын калькуляторы",
+"Bir yilga qancha pul kerak": "Бір жылға қанша ақша керек",
+"Yillik xarajatni hisoblash": "Жылдық шығынды есептеу",
+"Kalkulyator": "Калькулятор",
+"Oila daromadini kiritmadingiz. Kalkulyatorda aniqroq hisoblab ko'ring.": "Отбасы табысын енгізбедіңіз. Калькуляторда дәлірек есептеп көріңіз.",
+"Bir yilda va boshlanishda qancha pul kerakligini hisoblang. Rasmiy raqamlar tayyor qo'yilgan, xohlaganingizni o'zgartiring.": "Басында және бір жылға қанша ақша керегін есептеңіз. Ресми сандар дайын тұр, қалағаныңызды өзгертіңіз.",
+"Har yili": "Жыл сайын",
+"Boshidan": "Қайта бастау",
+"Rasmiy raqamlarga qaytarish": "Ресми сандарға қайтару",
+"Rasmiy raqamlar qaytarildi": "Ресми сандар қайтарылды",
+"Hali tanlamadim": "Әлі таңдаған жоқпын",
+"Tanlasangiz, kontrakt va shahar narxi o'zi qo'yiladi.": "Таңдасаңыз, оқу ақысы мен қала бағасы өзі қойылады.",
+"Narx dasturga qarab farq qiladi.": "Бағасы бағдарламаға байланысты.",
+"O'zingiz yozgan summa: ijara, ovqat, transport va boshqa xarajatlar.": "Өзіңіз жазған сома: жалдау, тамақ, көлік және басқа шығындар.",
+"Faqat rasmiy xat bilan tasdiqlangan stipendiyani yozing.": "Тек ресми хатпен расталған стипендияны жазыңыз.",
+"Boshlanishda, bir marta": "Басында, бір рет",
+"Natija valyutasi": "Нәтиже валютасы",
+"Bugungi bank kursini yozing.": "Бүгінгі банк бағамын жазыңыз.",
+"Birinchi yil jami": "Бірінші жыл барлығы",
+"Yozilmagan": "Жазылмаған",
+"Arizalar": "Өтінімдер",
+"Hisobga olinmagan": "Есепке алынбаған",
+"Elchixona tartibi bo'yicha": "Елшілік тәртібі бойынша",
+"Boshqa xarajatlar": "Басқа шығындар",
+"Keyingi har bir yil": "Келесі әр жыл",
+"Kontraktni yozmaguningizcha jami to'liq emas.": "Оқу ақысын жазбайынша жиынтық толық емес.",
+"Viza uchun ko'rsatiladigan pul": "Визаға көрсетілетін ақша",
+"Aniq summa yo'q": "Нақты сома жоқ",
+"Narxi, talabi va muddati": "Бағасы, талабы және мерзімі",
+"Davlat stipendiyasiga mos kelasizmi?": "Мемлекеттік стипендияға сай келесіз бе?",
+"DSU stipendiyasi oila daromadi va mulkiga qarab beriladi (ISEE parificato). Taxminiy raqamlarni kiriting.": "DSU стипендиясы отбасы табысы мен мүлкіне қарай беріледі (ISEE parificato). Шамамен сандарды енгізіңіз.",
+"Xarajatlar kalkulyatori, profil tahlili, «Mening rejam» va hujjatlar ro'yxati": "Шығын калькуляторы, профиль талдауы, «Менің жоспарым» және құжаттар тізімі",
+"Kontraktning eng past narxi olindi, dasturingiz qimmatroq bo'lishi mumkin.": "Оқу ақысының ең төмені алынды, бағдарламаңыз қымбатырақ болуы мүмкін."
 },
 "p": [
+[
+"^Eng pasti: (.+)$",
+"Ең төмені: $1"
+],
+[
+"^Eng yuqorisi: (.+)$",
+"Ең жоғарысы: $1"
+],
+[
+"^Kontrakt, bir yilga \\((.)\\)$",
+"Оқу ақысы, бір жылға ($1)"
+],
+[
+"^Yashash, bir oyga \\((.)\\)$",
+"Тұру, бір айға ($1)"
+],
+[
+"^(.+), bir semestrga \\((.)\\)$",
+"$1, бір семестрге ($2)"
+],
+[
+"^Tasdiqlangan stipendiya, bir yilga \\((.)\\)$",
+"Расталған стипендия, бір жылға ($1)"
+],
+[
+"^Bitta ariza to'lovi \\((.)\\)$",
+"Бір өтінім алымы ($1)"
+],
+[
+"^Boshqa xarajatlar \\((.)\\)$",
+"Басқа шығындар ($1)"
+],
+[
+"^Oilaning bir yillik umumiy daromadi \\((.+)\\)$",
+"Отбасының бір жылдық жалпы табысы ($1)"
+],
+[
+"^Bankdagi jamg'arma va depozitlar \\((.+)\\)$",
+"Банктегі жинақ пен депозиттер ($1)"
+],
+[
+"^1 € necha (.+)\\?$",
+"1 € = неше $1?"
+],
+[
+"^masalan, ([\\d\\s–]+)$",
+"мысалы, $1"
+],
+[
+"^Odatda: (.+)\\. Aniq narx dastur sahifasida yoziladi\\.$",
+"Әдетте: $1. Нақты баға бағдарлама бетінде жазылады."
+],
+[
+"^Universitet narxi: (.+?)( / yil)?\\. O'z dasturingiz narxini rasmiy saytdan aniqlang\\. Yevroga Yevropa Markaziy banki kursida o'girildi \\((.+)\\)\\.$",
+"Университет бағасы: $1. Өз бағдарламаңыздың бағасын ресми сайттан нақтылаңыз. Еуроға Еуропалық орталық банк бағамымен айналдырылды ($3)."
+],
+[
+"^Universitet narxi: (.+) / yil\\. O'z dasturingiz narxini rasmiy saytdan aniqlang\\.$",
+"Университет бағасы: жылына $1. Өз бағдарламаңыздың бағасын ресми сайттан нақтылаңыз."
+],
+[
+"^Universitet narxi: (.+)\\. O'z dasturingiz narxini rasmiy saytdan aniqlang\\.$",
+"Университет бағасы: $1. Өз бағдарламаңыздың бағасын ресми сайттан нақтылаңыз."
+],
+[
+"^(.+): oyiga (.+)\\. Hisobga yuqorisi olindi\\.$",
+"$1: айына $2. Есепке жоғарысы алынды."
+],
+[
+"^Odatdagidan ancha katta\\. Raqamni tekshiring, hisobga (.+) olindi\\.$",
+"Әдеттегіден әлдеқайда көп. Санды тексеріңіз, есепке $1 алынды."
+],
+[
+"^Yevropa Markaziy banki kursi, (.+)\\. Bank kursingizni yozsangiz, aniqroq bo'ladi\\.$",
+"Еуропалық орталық банк бағамы, $1. Өз банкіңіздің бағамын жазсаңыз, дәлірек болады."
+],
+[
+"^Masalan: (.+)\\.$",
+"Мысалы: $1."
+],
+[
+"^Hisobga kirmagan: (.+)\\.$",
+"Есепке кірмегені: $1."
+],
+[
+"^(.+) × 12 oy$",
+"$1 × 12 ай"
+],
+[
+"^uni-assist, (\\d) ta$",
+"uni-assist, $1 таңдау"
+],
+[
+"^Raqamlar manbasi \\((.+) da tekshirildi\\)$",
+"Сандар дереккөзі ($1 тексерілді)"
+],
 [
 "^Britaniya narxi yevroga o'girilgan: 1 £ = (.+) € \\(Yevropa Markaziy banki, (.+)\\)\\.$",
 "Британия бағасы еуроға айналдырылған: 1 £ = $1 € (Еуропа Орталық банкі, $2)."

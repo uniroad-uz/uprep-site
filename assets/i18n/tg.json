@@ -1381,9 +1381,138 @@
 "Oxirgi tekshiruv": "Санҷиши охирин",
 "Davlatdagi stipendiyalar": "Стипендияҳо дар ин кишвар",
 "Saqlanganlardan qo'shing": "Аз нигоҳдошташудаҳо илова кунед",
-"Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi.": "Тугмаи «Муқоиса» дар корти донишгоҳ низ ба ин ҷо илова мекунад."
+"Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi.": "Тугмаи «Муқоиса» дар корти донишгоҳ низ ба ин ҷо илова мекунад.",
+"Xarajatlar kalkulyatori": "Ҳисобкунаки хароҷот",
+"Bir yilga qancha pul kerak": "Барои як сол чӣ қадар пул лозим",
+"Yillik xarajatni hisoblash": "Ҳисоби хароҷоти солона",
+"Kalkulyator": "Ҳисобкунак",
+"Oila daromadini kiritmadingiz. Kalkulyatorda aniqroq hisoblab ko'ring.": "Даромади оиларо ворид накардед. Дар ҳисобкунак дақиқтар ҳисоб кунед.",
+"Bir yilda va boshlanishda qancha pul kerakligini hisoblang. Rasmiy raqamlar tayyor qo'yilgan, xohlaganingizni o'zgartiring.": "Ҳисоб кунед, ки дар оғоз ва барои як сол чӣ қадар пул лозим аст. Рақамҳои расмӣ гузошта шудаанд, ҳар кадомро иваз кунед.",
+"Har yili": "Ҳар сол",
+"Boshidan": "Аз нав",
+"Rasmiy raqamlarga qaytarish": "Баргардондан ба рақамҳои расмӣ",
+"Rasmiy raqamlar qaytarildi": "Рақамҳои расмӣ баргардонда шуданд",
+"Hali tanlamadim": "Ҳоло интихоб накардаам",
+"Tanlasangiz, kontrakt va shahar narxi o'zi qo'yiladi.": "Агар интихоб кунед, пули таҳсил ва нархи шаҳр худаш гузошта мешавад.",
+"Narx dasturga qarab farq qiladi.": "Нарх вобаста ба барнома фарқ мекунад.",
+"O'zingiz yozgan summa: ijara, ovqat, transport va boshqa xarajatlar.": "Маблағи навиштаи худатон: иҷора, хӯрок, нақлиёт ва дигар хароҷот.",
+"Faqat rasmiy xat bilan tasdiqlangan stipendiyani yozing.": "Танҳо стипендияеро нависед, ки бо мактуби расмӣ тасдиқ шудааст.",
+"Boshlanishda, bir marta": "Дар оғоз, як бор",
+"Natija valyutasi": "Асъори натиҷа",
+"Bugungi bank kursini yozing.": "Қурби имрӯзаи бонкро нависед.",
+"Birinchi yil jami": "Соли аввал ҳамагӣ",
+"Yozilmagan": "Навишта нашудааст",
+"Arizalar": "Аризаҳо",
+"Hisobga olinmagan": "Ба ҳисоб гирифта нашуд",
+"Elchixona tartibi bo'yicha": "Аз рӯи тартиби сафорат",
+"Boshqa xarajatlar": "Дигар хароҷот",
+"Keyingi har bir yil": "Ҳар соли баъдӣ",
+"Kontraktni yozmaguningizcha jami to'liq emas.": "То пули таҳсилро нанависед, ҳамагӣ пурра нест.",
+"Viza uchun ko'rsatiladigan pul": "Пуле, ки барои раводид нишон дода мешавад",
+"Aniq summa yo'q": "Маблағи дақиқ нест",
+"Narxi, talabi va muddati": "Нарх, талабот ва муҳлат",
+"Davlat stipendiyasiga mos kelasizmi?": "Оё ба стипендияи давлатӣ мувофиқед?",
+"DSU stipendiyasi oila daromadi va mulkiga qarab beriladi (ISEE parificato). Taxminiy raqamlarni kiriting.": "Стипендияи DSU вобаста ба даромад ва амволи оила дода мешавад (ISEE parificato). Рақамҳои тахминиро ворид кунед.",
+"Xarajatlar kalkulyatori, profil tahlili, «Mening rejam» va hujjatlar ro'yxati": "Ҳисобкунаки хароҷот, таҳлили профил, «Нақшаи ман» ва рӯйхати ҳуҷҷатҳо",
+"Kontraktning eng past narxi olindi, dasturingiz qimmatroq bo'lishi mumkin.": "Пули таҳсили пасттарин гирифта шуд, барномаи шумо метавонад гаронтар бошад."
 },
 "p": [
+[
+"^Eng pasti: (.+)$",
+"Пасттаринаш: $1"
+],
+[
+"^Eng yuqorisi: (.+)$",
+"Баландтаринаш: $1"
+],
+[
+"^Kontrakt, bir yilga \\((.)\\)$",
+"Пули таҳсил барои як сол ($1)"
+],
+[
+"^Yashash, bir oyga \\((.)\\)$",
+"Зиндагӣ барои як моҳ ($1)"
+],
+[
+"^(.+), bir semestrga \\((.)\\)$",
+"$1 барои як семестр ($2)"
+],
+[
+"^Tasdiqlangan stipendiya, bir yilga \\((.)\\)$",
+"Стипендияи тасдиқшуда барои як сол ($1)"
+],
+[
+"^Bitta ariza to'lovi \\((.)\\)$",
+"Пардохти як ариза ($1)"
+],
+[
+"^Boshqa xarajatlar \\((.)\\)$",
+"Дигар хароҷот ($1)"
+],
+[
+"^Oilaning bir yillik umumiy daromadi \\((.+)\\)$",
+"Даромади умумии яксолаи оила ($1)"
+],
+[
+"^Bankdagi jamg'arma va depozitlar \\((.+)\\)$",
+"Пасандоз ва амонатҳо дар бонк ($1)"
+],
+[
+"^1 € necha (.+)\\?$",
+"1 € = чанд $1?"
+],
+[
+"^masalan, ([\\d\\s–]+)$",
+"масалан, $1"
+],
+[
+"^Odatda: (.+)\\. Aniq narx dastur sahifasida yoziladi\\.$",
+"Одатан: $1. Нархи дақиқ дар саҳифаи барнома навишта мешавад."
+],
+[
+"^Universitet narxi: (.+?)( / yil)?\\. O'z dasturingiz narxini rasmiy saytdan aniqlang\\. Yevroga Yevropa Markaziy banki kursida o'girildi \\((.+)\\)\\.$",
+"Нархи донишгоҳ: $1. Нархи барномаи худро дар сомонаи расмӣ аниқ кунед. Ба евро бо қурби Бонки марказии Аврупо гардонда шуд ($3)."
+],
+[
+"^Universitet narxi: (.+) / yil\\. O'z dasturingiz narxini rasmiy saytdan aniqlang\\.$",
+"Нархи донишгоҳ: солона $1. Нархи барномаи худро дар сомонаи расмӣ аниқ кунед."
+],
+[
+"^Universitet narxi: (.+)\\. O'z dasturingiz narxini rasmiy saytdan aniqlang\\.$",
+"Нархи донишгоҳ: $1. Нархи барномаи худро дар сомонаи расмӣ аниқ кунед."
+],
+[
+"^(.+): oyiga (.+)\\. Hisobga yuqorisi olindi\\.$",
+"$1: моҳе $2. Барои ҳисоб баландаш гирифта шуд."
+],
+[
+"^Odatdagidan ancha katta\\. Raqamni tekshiring, hisobga (.+) olindi\\.$",
+"Аз маъмулӣ хеле зиёд. Рақамро санҷед, ба ҳисоб $1 гирифта шуд."
+],
+[
+"^Yevropa Markaziy banki kursi, (.+)\\. Bank kursingizni yozsangiz, aniqroq bo'ladi\\.$",
+"Қурби Бонки марказии Аврупо, $1. Агар қурби бонки худро нависед, дақиқтар мешавад."
+],
+[
+"^Masalan: (.+)\\.$",
+"Масалан: $1."
+],
+[
+"^Hisobga kirmagan: (.+)\\.$",
+"Ба ҳисоб дохил нашудааст: $1."
+],
+[
+"^(.+) × 12 oy$",
+"$1 × 12 моҳ"
+],
+[
+"^uni-assist, (\\d) ta$",
+"uni-assist, $1 интихоб"
+],
+[
+"^Raqamlar manbasi \\((.+) da tekshirildi\\)$",
+"Манбаи рақамҳо ($1 санҷида шуд)"
+],
 [
 "^Britaniya narxi yevroga o'girilgan: 1 £ = (.+) € \\(Yevropa Markaziy banki, (.+)\\)\\.$",
 "Нархи Британия ба евро гардонида шудааст: 1 £ = $1 € (Бонки марказии Аврупо, $2)."

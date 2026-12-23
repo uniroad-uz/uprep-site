@@ -1374,9 +1374,138 @@
 "Oxirgi tekshiruv": "Last checked",
 "Davlatdagi stipendiyalar": "Scholarships in this country",
 "Saqlanganlardan qo'shing": "Add from your saved list",
-"Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi.": "The “Compare” button on a university card also adds it here."
+"Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi.": "The “Compare” button on a university card also adds it here.",
+"Xarajatlar kalkulyatori": "Cost calculator",
+"Bir yilga qancha pul kerak": "How much money one year takes",
+"Yillik xarajatni hisoblash": "Calculate yearly costs",
+"Kalkulyator": "Calculator",
+"Oila daromadini kiritmadingiz. Kalkulyatorda aniqroq hisoblab ko'ring.": "You have not entered your family income. Get a closer estimate in the calculator.",
+"Bir yilda va boshlanishda qancha pul kerakligini hisoblang. Rasmiy raqamlar tayyor qo'yilgan, xohlaganingizni o'zgartiring.": "Work out how much money you need at the start and for a year. The official figures are filled in; change any of them.",
+"Har yili": "Every year",
+"Boshidan": "Reset",
+"Rasmiy raqamlarga qaytarish": "Back to the official figures",
+"Rasmiy raqamlar qaytarildi": "The official figures are back",
+"Hali tanlamadim": "Not chosen yet",
+"Tanlasangiz, kontrakt va shahar narxi o'zi qo'yiladi.": "Choose one and its tuition and city prices are filled in.",
+"Narx dasturga qarab farq qiladi.": "The price depends on the programme.",
+"O'zingiz yozgan summa: ijara, ovqat, transport va boshqa xarajatlar.": "Your own figure: rent, food, transport and other expenses.",
+"Faqat rasmiy xat bilan tasdiqlangan stipendiyani yozing.": "Enter only a scholarship confirmed by an official letter.",
+"Boshlanishda, bir marta": "At the start, once",
+"Natija valyutasi": "Show the result in",
+"Bugungi bank kursini yozing.": "Enter today's bank rate.",
+"Birinchi yil jami": "First year in total",
+"Yozilmagan": "Not entered",
+"Arizalar": "Applications",
+"Hisobga olinmagan": "Not counted",
+"Elchixona tartibi bo'yicha": "As the embassy requires",
+"Boshqa xarajatlar": "Other costs",
+"Keyingi har bir yil": "Each following year",
+"Kontraktni yozmaguningizcha jami to'liq emas.": "The total is incomplete until you enter the tuition.",
+"Viza uchun ko'rsatiladigan pul": "Money to show for the visa",
+"Aniq summa yo'q": "No fixed amount",
+"Narxi, talabi va muddati": "Fees, requirements and deadlines",
+"Davlat stipendiyasiga mos kelasizmi?": "Do you qualify for the state scholarship?",
+"DSU stipendiyasi oila daromadi va mulkiga qarab beriladi (ISEE parificato). Taxminiy raqamlarni kiriting.": "The DSU scholarship depends on your family's income and property (ISEE parificato). Enter approximate figures.",
+"Xarajatlar kalkulyatori, profil tahlili, «Mening rejam» va hujjatlar ro'yxati": "Cost calculator, profile analysis, «My plan» and the document list",
+"Kontraktning eng past narxi olindi, dasturingiz qimmatroq bo'lishi mumkin.": "We counted the lowest tuition; your programme may cost more."
 },
 "p": [
+[
+"^Eng pasti: (.+)$",
+"Lowest: $1"
+],
+[
+"^Eng yuqorisi: (.+)$",
+"Highest: $1"
+],
+[
+"^Kontrakt, bir yilga \\((.)\\)$",
+"Tuition per year ($1)"
+],
+[
+"^Yashash, bir oyga \\((.)\\)$",
+"Living per month ($1)"
+],
+[
+"^(.+), bir semestrga \\((.)\\)$",
+"$1 per semester ($2)"
+],
+[
+"^Tasdiqlangan stipendiya, bir yilga \\((.)\\)$",
+"Confirmed scholarship per year ($1)"
+],
+[
+"^Bitta ariza to'lovi \\((.)\\)$",
+"One application fee ($1)"
+],
+[
+"^Boshqa xarajatlar \\((.)\\)$",
+"Other costs ($1)"
+],
+[
+"^Oilaning bir yillik umumiy daromadi \\((.+)\\)$",
+"Total annual family income ($1)"
+],
+[
+"^Bankdagi jamg'arma va depozitlar \\((.+)\\)$",
+"Bank savings and deposits ($1)"
+],
+[
+"^1 € necha (.+)\\?$",
+"1 € = how many $1?"
+],
+[
+"^masalan, ([\\d\\s–]+)$",
+"for example, $1"
+],
+[
+"^Odatda: (.+)\\. Aniq narx dastur sahifasida yoziladi\\.$",
+"Usually: $1. The exact price is on the programme's page."
+],
+[
+"^Universitet narxi: (.+?)( / yil)?\\. O'z dasturingiz narxini rasmiy saytdan aniqlang\\. Yevroga Yevropa Markaziy banki kursida o'girildi \\((.+)\\)\\.$",
+"The university's fee: $1. Check your own programme's price on the official site. Converted to euros at the European Central Bank rate ($3)."
+],
+[
+"^Universitet narxi: (.+) / yil\\. O'z dasturingiz narxini rasmiy saytdan aniqlang\\.$",
+"The university's fee: $1 a year. Check your own programme's price on the official site."
+],
+[
+"^Universitet narxi: (.+)\\. O'z dasturingiz narxini rasmiy saytdan aniqlang\\.$",
+"The university's fee: $1. Check your own programme's price on the official site."
+],
+[
+"^(.+): oyiga (.+)\\. Hisobga yuqorisi olindi\\.$",
+"$1: $2 a month. We count the upper end."
+],
+[
+"^Odatdagidan ancha katta\\. Raqamni tekshiring, hisobga (.+) olindi\\.$",
+"Much higher than usual. Check the number; we counted $1."
+],
+[
+"^Yevropa Markaziy banki kursi, (.+)\\. Bank kursingizni yozsangiz, aniqroq bo'ladi\\.$",
+"European Central Bank rate, $1. Your own bank's rate is more precise."
+],
+[
+"^Masalan: (.+)\\.$",
+"For example: $1."
+],
+[
+"^Hisobga kirmagan: (.+)\\.$",
+"Not counted: $1."
+],
+[
+"^(.+) × 12 oy$",
+"$1 × 12 months"
+],
+[
+"^uni-assist, (\\d) ta$",
+"uni-assist, $1 choices"
+],
+[
+"^Raqamlar manbasi \\((.+) da tekshirildi\\)$",
+"Sources of the figures (checked $1)"
+],
 [
 "^Britaniya narxi yevroga o'girilgan: 1 £ = (.+) € \\(Yevropa Markaziy banki, (.+)\\)\\.$",
 "The UK price is converted to euros: £1 = €$1 (European Central Bank, $2)."

@@ -12,6 +12,8 @@
   "titleB": "universitetni toping",
   "rates": {
     "GBP": 1.196,
+    "USD": 1.069,
+    "TRY": 55.0132,
     "day": "22.12.2026",
     "src": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
@@ -27,7 +29,7 @@
   "includes": [
     "8 bosqichli to'liq yo'riqnoma: arizadan full enrollment'gacha",
     "«Mening yo'lim» paneli, ariza kuzatuvchi va muddat eslatmalari",
-    "Hujjatlar checklist'i, profil tahlili va pul kalkulyatori",
+    "Hujjatlar checklist'i, profil tahlili va xarajatlar kalkulyatori",
     "5 davlatdagi 159 ta asosiy universitet va stipendiyalar bo'yicha ma'lumot"
   ],
   "footer": "Umumiy ma'lumot, kafolat emas. Talablar va sanalar har yili, universitet va viloyatga qarab o'zgaradi. Topshirishdan oldin rasmiy manbani tekshiring.",
@@ -64,7 +66,7 @@
       "items": [
         "8 bosqichli to'liq yo'riqnoma: arizadan full enrollment'gacha",
         "«Mening yo'lim» paneli, ariza kuzatuvchi va muddat eslatmalari",
-        "Hujjatlar checklist'i, profil tahlili va pul kalkulyatori",
+        "Hujjatlar checklist'i, profil tahlili va xarajatlar kalkulyatori",
         "5 davlatdagi 159 ta asosiy universitet va stipendiyalar bo'yicha ma'lumot"
       ],
       "cta": "Hozir foydalanish"

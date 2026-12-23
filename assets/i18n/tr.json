@@ -1380,9 +1380,138 @@
 "Oxirgi tekshiruv": "Son kontrol",
 "Davlatdagi stipendiyalar": "Bu ülkedeki burslar",
 "Saqlanganlardan qo'shing": "Kaydettiklerinizden ekleyin",
-"Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi.": "Üniversite kartındaki “Karşılaştır” düğmesi de buraya ekler."
+"Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi.": "Üniversite kartındaki “Karşılaştır” düğmesi de buraya ekler.",
+"Xarajatlar kalkulyatori": "Masraf hesaplayıcı",
+"Bir yilga qancha pul kerak": "Bir yıla ne kadar para gerekir",
+"Yillik xarajatni hisoblash": "Yıllık masrafı hesapla",
+"Kalkulyator": "Hesaplayıcı",
+"Oila daromadini kiritmadingiz. Kalkulyatorda aniqroq hisoblab ko'ring.": "Aile gelirini girmediniz. Hesaplayıcıda daha kesin hesaplayın.",
+"Bir yilda va boshlanishda qancha pul kerakligini hisoblang. Rasmiy raqamlar tayyor qo'yilgan, xohlaganingizni o'zgartiring.": "Başlangıçta ve bir yılda ne kadar para gerektiğini hesaplayın. Resmî rakamlar hazır, istediğinizi değiştirin.",
+"Har yili": "Her yıl",
+"Boshidan": "Sıfırla",
+"Rasmiy raqamlarga qaytarish": "Resmî rakamlara dön",
+"Rasmiy raqamlar qaytarildi": "Resmî rakamlara dönüldü",
+"Hali tanlamadim": "Henüz seçmedim",
+"Tanlasangiz, kontrakt va shahar narxi o'zi qo'yiladi.": "Seçerseniz öğrenim ücreti ve şehir fiyatı kendiliğinden gelir.",
+"Narx dasturga qarab farq qiladi.": "Ücret programa göre değişir.",
+"O'zingiz yozgan summa: ijara, ovqat, transport va boshqa xarajatlar.": "Sizin yazdığınız tutar: kira, yemek, ulaşım ve diğer masraflar.",
+"Faqat rasmiy xat bilan tasdiqlangan stipendiyani yozing.": "Yalnızca resmî yazıyla onaylanmış bursu yazın.",
+"Boshlanishda, bir marta": "Başlangıçta, bir kez",
+"Natija valyutasi": "Sonucun para birimi",
+"Bugungi bank kursini yozing.": "Bugünkü banka kurunu yazın.",
+"Birinchi yil jami": "İlk yıl toplamı",
+"Yozilmagan": "Yazılmadı",
+"Arizalar": "Başvurular",
+"Hisobga olinmagan": "Hesaba katılmadı",
+"Elchixona tartibi bo'yicha": "Büyükelçilik usulüne göre",
+"Boshqa xarajatlar": "Diğer masraflar",
+"Keyingi har bir yil": "Sonraki her yıl",
+"Kontraktni yozmaguningizcha jami to'liq emas.": "Öğrenim ücretini yazmadıkça toplam eksiktir.",
+"Viza uchun ko'rsatiladigan pul": "Vize için gösterilecek para",
+"Aniq summa yo'q": "Kesin tutar yok",
+"Narxi, talabi va muddati": "Ücret, şart ve tarihler",
+"Davlat stipendiyasiga mos kelasizmi?": "Devlet bursuna uygun musunuz?",
+"DSU stipendiyasi oila daromadi va mulkiga qarab beriladi (ISEE parificato). Taxminiy raqamlarni kiriting.": "DSU bursu ailenin gelirine ve malvarlığına göre verilir (ISEE parificato). Yaklaşık rakamları girin.",
+"Xarajatlar kalkulyatori, profil tahlili, «Mening rejam» va hujjatlar ro'yxati": "Masraf hesaplayıcı, profil analizi, «Planım» ve belge listesi",
+"Kontraktning eng past narxi olindi, dasturingiz qimmatroq bo'lishi mumkin.": "En düşük öğrenim ücreti alındı, programınız daha pahalı olabilir."
 },
 "p": [
+[
+"^Eng pasti: (.+)$",
+"En düşüğü: $1"
+],
+[
+"^Eng yuqorisi: (.+)$",
+"En yükseği: $1"
+],
+[
+"^Kontrakt, bir yilga \\((.)\\)$",
+"Öğrenim ücreti, yıllık ($1)"
+],
+[
+"^Yashash, bir oyga \\((.)\\)$",
+"Yaşam, aylık ($1)"
+],
+[
+"^(.+), bir semestrga \\((.)\\)$",
+"$1, dönemlik ($2)"
+],
+[
+"^Tasdiqlangan stipendiya, bir yilga \\((.)\\)$",
+"Onaylanmış burs, yıllık ($1)"
+],
+[
+"^Bitta ariza to'lovi \\((.)\\)$",
+"Bir başvuru ücreti ($1)"
+],
+[
+"^Boshqa xarajatlar \\((.)\\)$",
+"Diğer masraflar ($1)"
+],
+[
+"^Oilaning bir yillik umumiy daromadi \\((.+)\\)$",
+"Ailenin yıllık toplam geliri ($1)"
+],
+[
+"^Bankdagi jamg'arma va depozitlar \\((.+)\\)$",
+"Bankadaki birikim ve mevduatlar ($1)"
+],
+[
+"^1 € necha (.+)\\?$",
+"1 € = kaç $1?"
+],
+[
+"^masalan, ([\\d\\s–]+)$",
+"örneğin $1"
+],
+[
+"^Odatda: (.+)\\. Aniq narx dastur sahifasida yoziladi\\.$",
+"Genellikle: $1. Kesin ücret program sayfasında yazar."
+],
+[
+"^Universitet narxi: (.+?)( / yil)?\\. O'z dasturingiz narxini rasmiy saytdan aniqlang\\. Yevroga Yevropa Markaziy banki kursida o'girildi \\((.+)\\)\\.$",
+"Üniversitenin ücreti: $1. Kendi programınızın ücretini resmî siteden doğrulayın. Avrupa Merkez Bankası kuruyla euroya çevrildi ($3)."
+],
+[
+"^Universitet narxi: (.+) / yil\\. O'z dasturingiz narxini rasmiy saytdan aniqlang\\.$",
+"Üniversitenin ücreti: yılda $1. Kendi programınızın ücretini resmî siteden doğrulayın."
+],
+[
+"^Universitet narxi: (.+)\\. O'z dasturingiz narxini rasmiy saytdan aniqlang\\.$",
+"Üniversitenin ücreti: $1. Kendi programınızın ücretini resmî siteden doğrulayın."
+],
+[
+"^(.+): oyiga (.+)\\. Hisobga yuqorisi olindi\\.$",
+"$1: ayda $2. Hesaba üst sınır alındı."
+],
+[
+"^Odatdagidan ancha katta\\. Raqamni tekshiring, hisobga (.+) olindi\\.$",
+"Normalden çok yüksek. Rakamı kontrol edin, hesaba $1 alındı."
+],
+[
+"^Yevropa Markaziy banki kursi, (.+)\\. Bank kursingizni yozsangiz, aniqroq bo'ladi\\.$",
+"Avrupa Merkez Bankası kuru, $1. Kendi bankanızın kurunu yazarsanız daha kesin olur."
+],
+[
+"^Masalan: (.+)\\.$",
+"Örneğin: $1."
+],
+[
+"^Hisobga kirmagan: (.+)\\.$",
+"Hesaba dahil değil: $1."
+],
+[
+"^(.+) × 12 oy$",
+"$1 × 12 ay"
+],
+[
+"^uni-assist, (\\d) ta$",
+"uni-assist, $1 tercih"
+],
+[
+"^Raqamlar manbasi \\((.+) da tekshirildi\\)$",
+"Rakamların kaynağı ($1 tarihinde kontrol edildi)"
+],
 [
 "^Britaniya narxi yevroga o'girilgan: 1 £ = (.+) € \\(Yevropa Markaziy banki, (.+)\\)\\.$",
 "Britanya ücreti avroya çevrildi: 1 £ = $1 € (Avrupa Merkez Bankası, $2)."

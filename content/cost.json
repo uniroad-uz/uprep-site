@@ -1,0 +1,285 @@
+{
+  "italiya": {
+    "checked": "23.12.2026",
+    "live": [
+      {
+        "v": 848.32,
+        "t": "Viza me'yori",
+        "n": "Viza uchun so'raladigan yillik 10 179,85 € ning 12 ga bo'lingani. Universitet tanlasangiz, shahar narxini ko'rsatamiz (hozir 8 ta shahar uchun bor)."
+      }
+    ],
+    "year": [
+      {
+        "k": "ssn",
+        "v": 700,
+        "t": "Davlat tibbiy tizimi (SSN)",
+        "opt": true,
+        "n": "Ixtiyoriy, kalendar yili uchun. Yozilmasangiz, o'z sug'urtangiz bo'lishi kerak."
+      }
+    ],
+    "once": [
+      {
+        "k": "visa",
+        "v": 50,
+        "t": "O'qish vizasi (D toifa)"
+      },
+      {
+        "k": "perm",
+        "v": 116.46,
+        "t": "Yashash ruxsatnomasi (permesso)",
+        "n": "1 yilgacha bo'lgan ruxsatnoma: yig'im 40 €, karta 30,46 €, pochta 30 €, marka 16 €."
+      }
+    ],
+    "apply": {
+      "each": 30,
+      "edit": true,
+      "n": "Davlat universitetlarida odatda 20–70 €."
+    },
+    "funds": [
+      {
+        "v": 10179.85,
+        "n": "Bir yil uchun, sizning yoki homiyingiz hisobida (2026/27 va 2027/28). Bu pul sarflanmaydi, faqat ko'rsatiladi."
+      }
+    ],
+    "out": "tarjima va apostil, viza markazi xizmati, chipta, uy garovi (depozit)",
+    "sources": [
+      {
+        "label": "Italiya konsulligi (Parij): o'qish vizasi yig'imi 50 €, mablag' 10 179,85 €",
+        "url": "https://consparigi.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visto-di-studio-study-visa-visa-etudiant/"
+      },
+      {
+        "label": "Italiya pochtasi: permesso xarajatlari",
+        "url": "https://www.poste.it/guida-rilascio-e-rinnovo-permesso-di-soggiorno"
+      },
+      {
+        "label": "Italiya politsiyasi: permesso yig'imi",
+        "url": "https://www.poliziadistato.it/articolo/225"
+      }
+    ],
+    "ph": 1000
+  },
+  "germaniya": {
+    "checked": "23.12.2026",
+    "live": [
+      {
+        "v": 992,
+        "t": "Viza me'yori",
+        "n": "Rasmiy oylik ehtiyoj (2027-yil uchun ham shu). Ichida uy-joy 380 € va sug'urta 137 € bor. Myunxen kabi qimmat shaharda ko'proq kerak bo'ladi."
+      }
+    ],
+    "year": [
+      {
+        "k": "sem",
+        "v": 450,
+        "x": 2,
+        "edit": true,
+        "t": "Semestr to'lovi",
+        "n": "Odatda 100–450 €. Aniq raqam bo'lmasa, eng yuqorisi olinadi."
+      }
+    ],
+    "once": [
+      {
+        "k": "visa",
+        "v": 75,
+        "t": "Milliy viza"
+      }
+    ],
+    "apply": {
+      "first": 75,
+      "next": 30,
+      "t": "uni-assist",
+      "n": "uni-assist: birinchi tanlov 75 €, keyingilari 30 € dan. O'z portali bor universitetlar buni so'ramaydi."
+    },
+    "funds": [
+      {
+        "v": 11904,
+        "n": "Bloklangan hisobga qo'yiladi (Sperrkonto). Bu o'z pulingiz: har oy 992 € dan qaytib olasiz."
+      }
+    ],
+    "out": "tarjima va notarial tasdiq, chipta, uy garovi (Kaution)",
+    "sources": [
+      {
+        "label": "Germaniya Ichki ishlar vazirligi: 2027 yil uchun eng kam summa",
+        "url": "https://bundesanzeiger.de/pub/publication/rcu95YOitFNtByLRPOj/content/rcu95YOitFNtByLRPOj/BAnz%20AT%2031.08.2026%20B1.pdf?inline="
+      },
+      {
+        "label": "Yashash qoidalari (AufenthV) 46-modda: viza to'lovi",
+        "url": "https://www.buzer.de/46_AufenthV.htm"
+      },
+      {
+        "label": "uni-assist: to'lovlar",
+        "url": "https://www.uni-assist.de/en/"
+      }
+    ],
+    "ph": 3000
+  },
+  "vengriya": {
+    "checked": "23.12.2026",
+    "def": 1,
+    "live": [
+      {
+        "v": 500,
+        "t": "Eng kami",
+        "n": "Yevropa Komissiyasi: yashash, ovqat va boshqa xarajatlar uchun oyiga taxminan 500–600 €."
+      },
+      {
+        "v": 600,
+        "t": "Yuqorisi",
+        "n": "Yevropa Komissiyasi: yashash, ovqat va boshqa xarajatlar uchun oyiga taxminan 500–600 €."
+      }
+    ],
+    "year": [],
+    "once": [
+      {
+        "k": "visa",
+        "v": 110,
+        "t": "Viza va yashash ruxsatnomasi",
+        "n": "Stipendium Hungaricum g'oliblari uchun bepul."
+      }
+    ],
+    "apply": {
+      "each": 150,
+      "edit": true,
+      "n": "Universitetlarda odatda 50–200 €, ko'pincha 100–150 €."
+    },
+    "funds": [
+      {
+        "n": "Vengriya aniq eng kam summani e'lon qilmagan. Bankdagi pul yo'l, uy-joy, yashash va davolanishga yetishini ko'rsatishi kerak: masalan, bank ko'chirmasi, homiylik xati yoki stipendiya tasdig'i."
+      }
+    ],
+    "out": "tibbiy sug'urta (kamida 30 000 € lik), viza markazi xizmati, tarjima, chipta, uy garovi",
+    "sources": [
+      {
+        "label": "Yevropa Komissiyasi: Vengriyada o'qish va yashash narxi",
+        "url": "https://education.ec.europa.eu/study-in-europe/country-profiles/hungary"
+      },
+      {
+        "label": "Immigratsiya idorasi (OIF): davlat boji",
+        "url": "https://oif.gov.hu/eljarasi-dijak"
+      },
+      {
+        "label": "Immigratsiya idorasi (OIF): o'qish maqsadidagi yashash ruxsatnomasi",
+        "url": "https://oif.gov.hu/tanulmanyi-cel"
+      }
+    ],
+    "ph": 4000
+  },
+  "buyuk-britaniya": {
+    "checked": "23.12.2026",
+    "cur": "GBP",
+    "live": [
+      {
+        "v": 1203,
+        "t": "London tashqarisi",
+        "n": "Viza me'yori. Hukumat uni ko'pi bilan 9 oy uchun so'raydi, bu yerda 12 oy hisoblandi."
+      },
+      {
+        "v": 1570,
+        "t": "London",
+        "n": "Viza me'yori. Hukumat uni ko'pi bilan 9 oy uchun so'raydi, bu yerda 12 oy hisoblandi."
+      }
+    ],
+    "year": [
+      {
+        "k": "ihs",
+        "v": 776,
+        "t": "Tibbiy yig'im (IHS)",
+        "n": "Butun viza muddati uchun oldindan to'lanadi: 3 yillik kursda kamida £2 328 birdaniga."
+      }
+    ],
+    "once": [
+      {
+        "k": "visa",
+        "v": 558,
+        "t": "Student visa"
+      },
+      {
+        "k": "ucas",
+        "v": 34.5,
+        "t": "UCAS arizasi",
+        "n": "Bitta arizada 5 tagacha kurs. Magistraturaga universitet saytida topshiriladi."
+      }
+    ],
+    "funds": [
+      {
+        "v": 10827,
+        "n": "9 oy uchun, London tashqarisida (Londonda £14 130). Bunga birinchi yil kontraktining hali to'lanmagan qismi qo'shiladi. Pul 28 kun ketma-ket hisobda turadi."
+      },
+      {
+        "v": 14130,
+        "n": "9 oy uchun, Londonda (London tashqarisida £10 827). Bunga birinchi yil kontraktining hali to'lanmagan qismi qo'shiladi. Pul 28 kun ketma-ket hisobda turadi."
+      }
+    ],
+    "out": "sil (TB) testi, tarjima, chipta, uy garovi",
+    "sources": [
+      {
+        "label": "GOV.UK: Student visa narxi",
+        "url": "https://www.gov.uk/student-visa"
+      },
+      {
+        "label": "GOV.UK: qancha pul ko'rsatish kerak",
+        "url": "https://www.gov.uk/student-visa/money"
+      },
+      {
+        "label": "GOV.UK: tibbiy yig'im (IHS)",
+        "url": "https://www.gov.uk/healthcare-immigration-application"
+      },
+      {
+        "label": "UCAS: ariza to'lovi",
+        "url": "https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle"
+      }
+    ],
+    "ph": 20000
+  },
+  "niderlandiya": {
+    "checked": "23.12.2026",
+    "live": [
+      {
+        "v": 1167.64,
+        "t": "Viza me'yori",
+        "n": "IND me'yori, 2027-yil. Rasmiy Study in NL sayti amalda oyiga 1 000–1 500 € ketadi, deydi."
+      },
+      {
+        "v": 1500,
+        "t": "Yuqorisi",
+        "n": "Rasmiy Study in NL sayti: oyiga o'rtacha 1 000–1 500 €, shundan ijara 450–1 000 €."
+      }
+    ],
+    "year": [],
+    "once": [
+      {
+        "k": "visa",
+        "v": 254,
+        "t": "Viza va yashash ruxsati (MVV)",
+        "n": "254 € 2026-yilgi yig'im. 1.01.2027 dan 3,6% oshadi, yangi rasmiy raqam chiqqach yangilaymiz."
+      }
+    ],
+    "apply": {
+      "each": 100,
+      "edit": true,
+      "n": "Universitetlarda odatda 75–100 €."
+    },
+    "funds": [
+      {
+        "v": 14011.68,
+        "n": "12 oy uchun, 2027-yil. Kontrakt bunga kirmaydi, u alohida to'lanadi."
+      }
+    ],
+    "out": "tibbiy sug'urta (majburiy), tarjima, chipta, uy garovi",
+    "sources": [
+      {
+        "label": "IND: yig'imlar",
+        "url": "https://ind.nl/en/fees-costs-of-an-application"
+      },
+      {
+        "label": "IND: daromad me'yorlari",
+        "url": "https://ind.nl/en/income-requirements-study"
+      },
+      {
+        "label": "Study in NL: kundalik xarajatlar",
+        "url": "https://www.studyinnl.org/finances/daily-student-expenses-and-cost-of-living-in-the-netherlands"
+      }
+    ],
+    "ph": 15000
+  }
+}

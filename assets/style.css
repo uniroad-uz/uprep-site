@@ -688,7 +688,8 @@ main.enter{animation:main-in .16s ease-out}
 .calc-grid{display:grid;gap:14px}
 @media (min-width:720px){ .calc-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
 .calc-grid .cityselect{width:100%;height:50px;border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--line);background-color:var(--surface-2)}
-.fld-h{font-size:12.5px;font-weight:500;color:var(--muted)}
+.fld-h{font-size:13.5px;line-height:1.45;font-weight:500;color:var(--muted)}
+.fld-h:empty{display:none}
 .calc-out{display:grid;gap:12px;margin-top:16px}
 .res-card{padding:20px;border-radius:var(--r-lg);background:var(--surface);box-shadow:0 0 0 1px var(--line), var(--sh-2)}
 .res-card > small{display:block;font-size:14px;font-weight:700;color:var(--muted)}
@@ -1929,8 +1930,8 @@ main > .row{margin-top:28px}
 :root .agenda .left:not(.soon),:root[data-theme] .agenda .left:not(.soon){color:var(--muted)!important}
 .toc{position:static;flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none}
 .toc a{border-radius:var(--r-sm)}
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) :is(.chipf.on,.minimap button.here){background:var(--gold)!important} }
-:root[data-theme="dark"] :is(.chipf.on,.minimap button.here){background:var(--gold)!important}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) :is(.chipf.on:not(.tick),.minimap button.here){background:var(--gold)!important} }
+:root[data-theme="dark"] :is(.chipf.on:not(.tick),.minimap button.here){background:var(--gold)!important}
 /* longer menu words: no icons in the desktop menu */
 :root:is([lang="ru"],[lang="kk"],[lang="tg"]) .topnav a svg{display:none}
 @media (min-width:1024px) and (max-width:1179px){ :root:is([lang="ru"],[lang="kk"],[lang="tg"]) .topnav a{padding:0 7px;font-size:14.5px} }
@@ -2029,3 +2030,47 @@ main > .row{margin-top:28px}
 .sec > .btn.below{margin-top:14px}
 @media (min-width:860px){ .gcards.solo{grid-template-columns:minmax(0,1fr)} .gcard.pcard{padding-bottom:24px} }
 @media (max-width:480px){ .pcard .ic-btns .btn{flex:1 1 100%} }
+/* cost calculator: the same card for every country, the answer beside it */
+.cost{margin-top:16px}
+.cost .calc-form{margin-top:0;padding:22px}
+.cost .calc-form + .calc-form{margin-top:14px}
+.calc-h{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;margin-bottom:8px}
+.calc-h .card-h{margin:0}
+.cost .calc-grid{gap:18px 14px;align-items:start}
+.cost .calc-grid .cityselect{height:50px;min-width:0}
+.cost .fld{min-width:0;align-content:start}
+.cost .fld > label{overflow-wrap:anywhere}
+.cost .fld input{width:100%;min-width:0;box-sizing:border-box}
+.cost .calc-out{margin-top:0}
+@media (min-width:720px){ .cost .fld.wide{grid-column:1/-1} }
+.calc-pre{display:flex;flex-wrap:wrap;gap:8px}
+.calc-pre button{min-height:44px;padding:8px 14px;border:0;border-radius:14px;background:var(--surface-2);color:var(--ink-2);box-shadow:inset 0 0 0 1px var(--line-2);font:600 14px/1.3 var(--body);text-align:left;cursor:pointer}
+.calc-pre button.on{color:var(--ink);box-shadow:inset 0 0 0 2px var(--accent)}
+.calc-ck{display:flex;gap:12px;align-items:flex-start;margin-top:18px;padding:14px 0 2px;border-top:1px solid var(--line);cursor:pointer}
+.calc-ck input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--accent)}
+.calc-ck b{display:block;font-size:15px;line-height:1.4}
+.calc-ck small{display:block;margin-top:2px;font-size:13.5px;line-height:1.45;color:var(--muted)}
+.cost .res-card{padding:22px}
+.cost .res-card > b{overflow-wrap:anywhere}
+.cost .res-card > .cost-loc{margin:6px 0 0;font-size:16px;font-weight:600}
+.cost-out .res-list{margin-top:18px;border-radius:0;box-shadow:none}
+.cost-out .res-list li{flex-direction:row;padding:10px 0;font-size:15px;line-height:1.4}
+.cost-out .res-list li,.cost-out .res-list li + li{border-top:1px solid rgba(255,255,255,.16)}
+.cost-out .res-list li > span{min-width:0;overflow-wrap:anywhere}
+.cost-out .res-list small{display:block;font-size:13px;line-height:1.4;color:rgba(255,255,255,.72)}
+.cost-out .res-list b{flex:none;max-width:55%;text-align:right}
+.cost-out .minus b{color:var(--gold-2)}
+.cost .cost-out > .cost-next{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:14px 0 2px;border-top:1px solid rgba(255,255,255,.4);font-size:15px;color:#fff}
+.cost-next b{flex:none;font-size:18px}
+.uni-side > .btn{width:100%;margin-top:14px}
+@media (min-width:1024px){ .cost .split-side{top:calc(92px / var(--z,1))} }
+.cost > .fold{margin-top:22px}
+.cost-bar{position:sticky;top:calc(71px / var(--z,1));z-index:5;display:flex;align-items:center;gap:10px;width:100%;min-height:48px;margin:0 0 14px;padding:8px 16px;border:0;border-radius:14px;background:var(--navy);color:#fff;font:600 14.5px/1.3 var(--body);text-align:left;cursor:pointer}
+.cost-bar span{flex:1;min-width:0}
+.cost-bar b{font-size:18px;color:var(--gold-2)}
+.cost-bar svg{flex:none;width:18px;height:18px}
+.cost .calc-out{scroll-margin-top:calc(80px / var(--z,1))}
+@media (min-width:1024px){ .cost-bar{display:none} }
+@media (max-width:1023px){ .cost .split{grid-template-columns:minmax(0,1fr)} }
+.cost-bar b,.cost .res-card > b{min-width:0;overflow-wrap:anywhere}
+@media (max-width:380px){ .cost .res-card,.cost .calc-form{padding:20px 16px} .cost .res-card > b{font-size:26px} }
