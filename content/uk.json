@@ -44,6 +44,7 @@
      "25.02.2027: UCAS Extra ochiladi (taklif olmaganlar uchun qo'shimcha tanlov).",
      "30.06.2027, 18:00: Clearing'dan oldingi oxirgi sana; 2.07.2027 dan Clearing.",
      "23.09.2027, 18:00: 2027 kirish uchun oxirgi sana.",
+     "Konservatoriyalar uchun alohida tizim (UCAS Conservatoires): musiqa 01.10.2026, 18:00 (o'tib ketgan); ko'p raqs, drama va musiqali teatr kurslari 13.01.2027, 18:00.",
      "Ariza to'lovi £34.50, bitta arizada 5 tagacha kurs (tibbiyotda ko'pi bilan 4 ta). Ko'p universitetlar xalqaro talabalarni 13-yanvardan keyin ham qabul qiladi."
     ]
    }
@@ -2357,7 +2358,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.aaschool.ac.uk"
+   "web": "https://www.aaschool.ac.uk",
+   "fee": "2027–28: arxitektura bakalavri yiliga £32 445 va £10 815 depozit; narx barcha millatlar uchun bir xil.",
+   "deadline": "1-bosqich 20.11.2026 da tugagan; 2-bosqich 22.01.2027 gacha. Moliyaviy yordam faqat 1-bosqichda so'ralgan.",
+   "apply": "To'g'ridan-to'g'ri universitet saytida (UCAS orqali emas).",
+   "src": "https://www.aaschool.ac.uk/school/apply/intermediate-programme-admissions",
+   "checked": "23.12.2026"
   },
   {
    "id": "central-school-of-ballet",
@@ -2365,7 +2371,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.centralschoolofballet.co.uk"
+   "web": "https://www.centralschoolofballet.co.uk",
+   "fee": "2027-28: Foundation Degree va BA yiliga £24 323.",
+   "deadline": "Har bir tinglov uchun alohida muddat: masalan, London (31.01.2027 va 01.02.2027) uchun 15.01.2027 gacha. Video orqali ham topshirsa bo'ladi.",
+   "apply": "To'g'ridan-to'g'ri universitet saytida (UCAS orqali emas).",
+   "src": "https://www.centralschoolofballet.co.uk/applying-to-central/in-person-auditions/",
+   "checked": "23.12.2026"
   },
   {
    "id": "court-theatre-training-company",
@@ -2373,7 +2384,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://courttheatre.org.uk"
+   "web": "https://courttheatre.org.uk",
+   "fee": "Diqqat: UCAS'dagi kurs sahifasida 2027 uchun xalqaro talabalar qabul qilinmasligi yozilgan, avval maktabdan so'rang. Maktab saytidagi eski sahifada narx yiliga £18 000.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.ucas.com/explore/courses/e2a20af8-5e2f-eaf8-889c-96bacf61ee2c/course",
+   "checked": "23.12.2026"
   },
   {
    "id": "the-courtauld-institute-of-art",
@@ -2381,7 +2397,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://courtauld.ac.uk"
+   "web": "https://courtauld.ac.uk",
+   "fee": "2027/28: BA History of Art yiliga £32 000.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://courtauld.ac.uk/explore-our-courses/tuition-fees/",
+   "checked": "23.12.2026"
   },
   {
    "id": "futureworks",
@@ -2389,7 +2410,12 @@
    "city": "Salford",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://futureworks.ac.uk"
+   "web": "https://futureworks.ac.uk",
+   "fee": "2027/28 narxi hali e'lon qilinmagan (23.12.2026). 2026/27 da xalqaro talabalar uchun yiliga £17 000, o'quv yili boshlanishidan oldin to'liq to'lanadi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://futureworks.ac.uk/fees-and-funding/",
+   "checked": "23.12.2026"
   },
   {
    "id": "the-glasgow-school-of-art",
@@ -2397,7 +2423,12 @@
    "city": "Glasgow",
    "land": "Shotlandiya",
    "category": "San'at oliygohi",
-   "web": "https://www.gsa.ac.uk"
+   "web": "https://www.gsa.ac.uk",
+   "fee": "2027/28: bakalavr yiliga £26 000, o'qish davomida o'zgarmaydi; International Foundation £24 800.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.gsa.ac.uk/study-at-the-gsa/fees-finance",
+   "checked": "23.12.2026"
   },
   {
    "id": "guildhall-school-of-music-and-drama",
@@ -2405,7 +2436,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.gsmd.ac.uk"
+   "web": "https://www.gsmd.ac.uk",
+   "fee": "2027/28: musiqa (BMus), aktyorlik, sahna dizayni va sahna texnikasi bakalavrlari yiliga £32 740.",
+   "deadline": "Musiqa muddati 01.10.2026 edi (o'tib ketgan); aktyorlik (BA Acting) 13.01.2027, 16:30 gacha, kech ariza qabul qilinmaydi.",
+   "apply": "To'g'ridan-to'g'ri universitet saytida (UCAS orqali emas).",
+   "src": "https://www.gsmd.ac.uk/study-with-guildhall/fee-schedule-202728",
+   "checked": "23.12.2026"
   },
   {
    "id": "icmp",
@@ -2413,7 +2449,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.icmp.ac.uk"
+   "web": "https://www.icmp.ac.uk",
+   "fee": "2027/28: bakalavr (BA, BMus, Cert HE) yiliga £16 750.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.icmp.ac.uk/study-at-icmp/course-fees/course-fees-eu-eea-and-international-students",
+   "checked": "23.12.2026"
   },
   {
    "id": "leeds-conservatoire",
@@ -2421,7 +2462,12 @@
    "city": "Leeds",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.leedsconservatoire.ac.uk"
+   "web": "https://www.leedsconservatoire.ac.uk",
+   "fee": "2027 kirish: BA Music yiliga £21 700, BA Drama £22 150, foundation yili £16 850.",
+   "deadline": "Klassik va jaz musiqasi UCAS Conservatoires orqali (asosiy muddat 01.10.2026, o'tib ketgan); boshqa kurslar oddiy UCAS orqali 13.01.2027 gacha.",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.leedsconservatoire.ac.uk/courses/international-applicants/fees-funding/tuition-fees-scholarships/",
+   "checked": "23.12.2026"
   },
   {
    "id": "the-liverpool-institute-for-performing-arts",
@@ -2429,7 +2475,12 @@
    "city": "Liverpool",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.lipa.ac.uk"
+   "web": "https://www.lipa.ac.uk",
+   "fee": "2027 kirish: masalan, Management £20 850, Music Production £21 650, Acting £23 450. Narx o'qish davomida o'zgarmaydi.",
+   "deadline": "Xalqaro talabalar uchun 31.05.2027 gacha.",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://lipa.ac.uk/courses/undergraduate-courses/ba-hons-acting-contemporary-performance/",
+   "checked": "23.12.2026"
   },
   {
    "id": "london-academy-of-music-and-dramatic-art",
@@ -2437,7 +2488,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.lamda.ac.uk"
+   "web": "https://www.lamda.ac.uk",
+   "fee": "2027/28 narxi hali e'lon qilinmagan (23.12.2026). 2026/27 da BA Professional Acting xalqaro talabalar uchun yiliga £26 631.",
+   "deadline": "UCAS orqali ariza beriladi. BA uchun aniq muddatni topa olmadik (23.12.2026), LAMDA saytidan tekshiring.",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.lamda.ac.uk/all-courses/acting-directing-courses/ba-hons-professional-acting",
+   "checked": "23.12.2026"
   },
   {
    "id": "london-contemporary-dance-school",
@@ -2445,7 +2501,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.theplace.org.uk"
+   "web": "https://www.theplace.org.uk",
+   "fee": "2027/28: BA Contemporary Dance Performance yiliga £24 000.",
+   "deadline": "Aniq muddat topilmadi (23.12.2026); tinglovlar 2026-yil dekabrdan 2027-yil martgacha, erta topshirish tavsiya etiladi.",
+   "apply": "To'g'ridan-to'g'ri universitet saytida (UCAS orqali emas).",
+   "src": "https://theplace.org.uk/study/fees-and-funding/",
+   "checked": "23.12.2026"
   },
   {
    "id": "national-centre-for-circus-arts",
@@ -2453,7 +2514,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.nationalcircus.org.uk"
+   "web": "https://www.nationalcircus.org.uk",
+   "fee": "Yangi xalqaro talabalar uchun hozirgi narx yiliga £18 500.",
+   "deadline": "Tinglovga borib topshirish uchun 30.03.2027 gacha; video tinglov uchun 13.08.2027 gacha.",
+   "apply": "To'g'ridan-to'g'ri universitet saytida (UCAS orqali emas).",
+   "src": "https://www.nationalcircus.org.uk/degrees/ba-hons-in-circus-arts/",
+   "checked": "23.12.2026"
   },
   {
    "id": "national-film-and-television-school",
@@ -2461,7 +2527,12 @@
    "city": "Beaconsfield",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://nfts.co.uk"
+   "web": "https://nfts.co.uk",
+   "fee": "Faqat magistratura (MA, MFA). Yanvar 2027: Production Design, Directing Fiction, Screenwriting va Cinematography yiliga £27 600.",
+   "deadline": "Biz tekshirgan 4 ta kursda 2027 qabuli yopilgan (23.12.2026); keyingi qabulni maktab saytidan kuzating.",
+   "apply": "To'g'ridan-to'g'ri universitet saytida (UCAS orqali emas).",
+   "src": "https://nfts.co.uk/production-design",
+   "checked": "23.12.2026"
   },
   {
    "id": "northern-school-of-contemporary-dance",
@@ -2469,7 +2540,12 @@
    "city": "Leeds",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.nscd.ac.uk"
+   "web": "https://www.nscd.ac.uk",
+   "fee": "Kurs sahifasida xalqaro talabalar uchun yiliga £20 160 (qaysi yil uchunligi yozilmagan).",
+   "deadline": "17.03.2027, 23:59 gacha.",
+   "apply": "To'g'ridan-to'g'ri universitet saytida (UCAS orqali emas).",
+   "src": "https://www.nscd.ac.uk/courses/ba-hons-contemporary-dance-performance/",
+   "checked": "23.12.2026"
   },
   {
    "id": "raindance-film-school",
@@ -2477,7 +2553,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.raindance.org"
+   "web": "https://www.raindance.org",
+   "fee": "Xalqaro talabalar uchun narxni topa olmadik (23.12.2026). Maktabda HND va 1 yillik top-up bakalavr bor; narxni maktabdan so'rang.",
+   "deadline": "Muddatni topa olmadik (23.12.2026); maktab saytidan tekshiring.",
+   "apply": "To'g'ridan-to'g'ri universitet saytida (UCAS orqali emas).",
+   "src": "https://raindance.org/higher-national-diploma",
+   "checked": "23.12.2026"
   },
   {
    "id": "rambert-school-of-ballet-and-contemporary-dance",
@@ -2485,7 +2566,12 @@
    "city": "Twickenham",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.rambertschool.org.uk"
+   "web": "https://www.rambertschool.org.uk",
+   "fee": "2027/28 narxini topa olmadik (23.12.2026). 2026-27 da xalqaro talabalar uchun yiliga £22 425.",
+   "deadline": "Rambert saytidagi shakl orqali (£50). Birinchi bosqich tinglovlari: Istanbul 23.01.2027, London 08.02.2027–12.02.2027.",
+   "apply": "To'g'ridan-to'g'ri universitet saytida (UCAS orqali emas).",
+   "src": "https://www.rambertschool.org.uk/undergraduate-international-students/",
+   "checked": "23.12.2026"
   },
   {
    "id": "rose-bruford-college",
@@ -2493,7 +2579,12 @@
    "city": "Sidcup",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.bruford.ac.uk"
+   "web": "https://www.bruford.ac.uk",
+   "fee": "Sentyabr 2027: BA Acting yiliga £24 150, International Acting Practices £22 800. Keyingi yillarda oshadi.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.bruford.ac.uk/study/undergraduate-courses/acting/",
+   "checked": "23.12.2026"
   },
   {
    "id": "royal-academy-of-dramatic-art",
@@ -2501,7 +2592,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.rada.ac.uk"
+   "web": "https://www.rada.ac.uk",
+   "fee": "BA Acting xalqaro talabalar uchun yiliga £29 033.",
+   "deadline": "13.01.2027, 23:59 gacha.",
+   "apply": "To'g'ridan-to'g'ri universitet saytida (UCAS orqali emas).",
+   "src": "https://www.rada.ac.uk/courses/ba-hons-acting/",
+   "checked": "23.12.2026"
   },
   {
    "id": "royal-academy-of-music",
@@ -2509,7 +2605,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.ram.ac.uk"
+   "web": "https://www.ram.ac.uk",
+   "fee": "2027/28: BMus yiliga £30 850. Narx har yili oshadi.",
+   "deadline": "Musiqa uchun asosiy muddat 01.10.2026 edi (o'tib ketgan). Kech arizani qabul qilishi mumkin: avval konservatoriyaga yozing.",
+   "apply": "UCAS Conservatoires (oddiy UCAS'dan alohida tizim), ariza to'lovi £34.50; tinglov (audition) uchun alohida to'lov bo'lishi mumkin.",
+   "src": "https://www.ram.ac.uk/apply/fees-and-funding",
+   "checked": "23.12.2026"
   },
   {
    "id": "royal-central-school-of-speech-and-drama",
@@ -2517,7 +2618,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.cssd.ac.uk"
+   "web": "https://www.cssd.ac.uk",
+   "fee": "2027 kirish: masalan, Costume Production yiliga £28 070, Acting: Musical Theatre £29 170.",
+   "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
+   "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
+   "src": "https://www.cssd.ac.uk/courses/ba-acting-musical-theatre",
+   "checked": "23.12.2026"
   },
   {
    "id": "royal-college-of-art",
@@ -2525,7 +2631,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.rca.ac.uk"
+   "web": "https://www.rca.ac.uk",
+   "fee": "Faqat magistratura va doktorantura. Sentyabr 2027: masalan, Painting MA £43 000, Print MA £40 750, Writing MA £33 400.",
+   "deadline": "1-bosqich 08.01.2027, 2-bosqich 23.03.2027, oxirgi muddat 02.06.2027 (hammasi 12:00 gacha).",
+   "apply": "To'g'ridan-to'g'ri universitet saytida (UCAS orqali emas).",
+   "src": "https://www.rca.ac.uk/study/apply-to-study/eligibility-and-key-dates/",
+   "checked": "23.12.2026"
   },
   {
    "id": "royal-college-of-music",
@@ -2533,7 +2644,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.rcm.ac.uk"
+   "web": "https://www.rcm.ac.uk",
+   "fee": "2027/28: BMus yiliga £32 600.",
+   "deadline": "Musiqa uchun asosiy muddat 01.10.2026 edi (o'tib ketgan). Kech arizani qabul qilishi mumkin: avval konservatoriyaga yozing.",
+   "apply": "UCAS Conservatoires (oddiy UCAS'dan alohida tizim), ariza to'lovi £34.50; tinglov (audition) uchun alohida to'lov bo'lishi mumkin.",
+   "src": "https://www.rcm.ac.uk/media/Tuition%20Fees%20and%20Other%20Charges%202027-28.pdf",
+   "checked": "23.12.2026"
   },
   {
    "id": "royal-conservatoire-of-scotland",
@@ -2541,7 +2657,12 @@
    "city": "Glasgow",
    "land": "Shotlandiya",
    "category": "San'at oliygohi",
-   "web": "https://www.rcs.ac.uk"
+   "web": "https://www.rcs.ac.uk",
+   "fee": "2027/28: ko'p bakalavr kurslari yiliga £30 829; raqs (Modern Ballet, Dance Artist) £28 947.",
+   "deadline": "BMus Performance uchun xalqaro muddat 01.12.2026 edi (o'tib ketgan); BA Acting uchun xalqaro muddat 30.01.2027.",
+   "apply": "UCAS Conservatoires (oddiy UCAS'dan alohida tizim), ariza to'lovi £34.50; tinglov (audition) uchun alohida to'lov bo'lishi mumkin.",
+   "src": "https://www.rcs.ac.uk/study/fees-funding/fees/",
+   "checked": "23.12.2026"
   },
   {
    "id": "royal-northern-college-of-music",
@@ -2549,7 +2670,12 @@
    "city": "Manchester",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.rncm.ac.uk"
+   "web": "https://www.rncm.ac.uk",
+   "fee": "2027-28: BMus yiliga £30 700.",
+   "deadline": "Asosiy muddat 01.10.2026 edi, lekin kech arizalar hali qabul qilinmoqda (23.12.2026): avval kollejga yozing.",
+   "apply": "UCAS Conservatoires (oddiy UCAS'dan alohida tizim), ariza to'lovi £34.50; tinglov (audition) uchun alohida to'lov bo'lishi mumkin.",
+   "src": "https://www.rncm.ac.uk/study-here/make-an-application/fees/tuition-fees/",
+   "checked": "23.12.2026"
   },
   {
    "id": "trinity-laban-conservatoire-of-music-and-dance",
@@ -2557,7 +2683,12 @@
    "city": "London",
    "land": "Angliya",
    "category": "San'at oliygohi",
-   "web": "https://www.trinitylaban.ac.uk"
+   "web": "https://www.trinitylaban.ac.uk",
+   "fee": "2027/28: BMus yiliga £28 100, Musical Theatre £27 910, Contemporary Dance £24 120. Birinchi yildan keyin oshishi mumkin.",
+   "deadline": "Musiqa muddati 01.10.2026 edi (o'tib ketgan); raqs 13.01.2027 gacha, kech arizalar ham ko'rib chiqiladi.",
+   "apply": "UCAS Conservatoires (oddiy UCAS'dan alohida tizim), ariza to'lovi £34.50; tinglov (audition) uchun alohida to'lov bo'lishi mumkin.",
+   "src": "https://www.trinitylaban.ac.uk/fees-your-finances/undergraduate-fees/",
+   "checked": "23.12.2026"
   },
   {
    "id": "birmingham-christian-college",
