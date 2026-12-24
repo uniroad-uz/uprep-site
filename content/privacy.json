@@ -2,7 +2,7 @@
   "title": "Maxfiylik siyosati",
   "updated": "24.12.2026",
   "controller": "Uniroad loyihasi egasi",
-  "lead": "Qisqasi: saytda ro'yxatdan o'tish, cookie, reklama va kuzatuv (analitika) kodi yo'q. Siz kiritgan ma'lumotlar faqat sizning qurilmangizda saqlanadi. Bizga faqat siz o'zingiz «Yuborish» tugmasini bosgan xabar keladi.",
+  "lead": "Qisqasi: hisob ochish majburiy emas. Hisobsiz kiritgan ma'lumotlaringiz faqat qurilmangizda saqlanadi. Hisob ochsangiz, profil va rejangiz himoyalangan serverda ham saqlanadi: uni istalgan payt o'zingiz yuklab olasiz yoki o'chirasiz. Saytda cookie, reklama va kuzatuv (analitika) kodi yo'q. Bizga faqat siz o'zingiz «Yuborish» tugmasini bosgan xabar keladi.",
   "sections": [
     {
       "h": "1. Ma'lumotlar uchun kim javobgar",
@@ -10,14 +10,40 @@
     },
     {
       "h": "2. Qurilmangizda saqlanadigan ma'lumotlar",
-      "p": "Rejangiz, profil tahlili javoblari, saqlangan universitetlar, kalkulyator raqamlari, xat va xabar qoralamalari hamda sozlamalar brauzeringizning ichki xotirasida (localStorage) saqlanadi. Ular bizga yoki boshqa birovga yuborilmaydi.\n\nUlarni istalgan payt o'chirishingiz mumkin: Sozlamalar → «Barcha ma'lumotlarimni o'chirish»."
+      "p": "Rejangiz, profil tahlili javoblari, saqlangan universitetlar, kalkulyator raqamlari, xat va xabar qoralamalari hamda sozlamalar brauzeringizning ichki xotirasida (localStorage) saqlanadi. Hisob ochmagan bo'lsangiz, ular bizga yoki boshqa birovga yuborilmaydi.\n\nUlarni istalgan payt o'chirishingiz mumkin: Sozlamalar → «Barcha ma'lumotlarimni o'chirish». Bu tugma faqat shu qurilmani tozalaydi, hisobingizdagi nusxa qoladi."
     },
     {
-      "h": "3. Bizga yuboriladigan ma'lumotlar",
+      "h": "3. Hisob ochsangiz nima saqlanadi",
+      "p": "Hisob ochish ixtiyoriy va faqat sizning roziligingiz bilan bo'ladi. Hisobda quyidagilar saqlanadi:\n\nKirish ma'lumotlari: email manzilingiz va parolingizning shifrlangan izi (xesh), parolning o'zini hech kim ko'rmaydi. Google orqali kirsangiz, Google bergan email, ism va profil rasmi havolasi.\n\nProfil javoblaringiz: ism, fuqarolik, diplom berilgan davlat, daraja, yo'nalish, ingliz tili, o'rtacha baho, tanlagan davlat, qabul yili, yillik byudjet va stipendiya kerakligi. Hammasi ixtiyoriy.\n\nRejangiz: saqlangan va taqqoslangan universitetlar, ariza holati, belgilangan qadam va hujjatlar, «Menga mos universitet» testi va hujjatlar ro'yxati savollariga javoblar, o'zingiz qo'shgan sana, eslatma va hujjat nomlari.\n\nTexnik ma'lumot: hisob ochilgan va oxirgi kirish vaqti, rozilik vaqti, xavfsizlik jurnalidagi IP manzil va brauzer turi.\n\nHisobga yuborilmaydi: oila daromadi, kalkulyator raqamlari, profil tahlili javoblari va xat qoralamasi. Pasport, diplom va boshqa hujjat fayllari saytga umuman yuklanmaydi."
+    },
+    {
+      "h": "4. Hisob ma'lumoti nima uchun ishlatiladi",
+      "p": "Faqat shu maqsadlarda: profil va rejangizni boshqa qurilmangizda ochish, testlar va anketalarni oldindan to'ldirish, hisobingizni himoya qilish va o'zingiz so'raganda yordam berish.\n\nBiz ma'lumotlaringizni sotmaymiz, reklama uchun ishlatmaymiz va universitet yoki elchixonaga yubormaymiz. Siz haqingizda avtomatik qaror qabul qilinmaydi: test natijasi faqat tavsiya.\n\nAsos: sizning roziligingiz (GDPR 6(1)(a)) va siz ochgan hisobni yuritish (GDPR 6(1)(b)). Rozilikni istalgan payt hisobni o'chirish orqali qaytarib olasiz."
+    },
+    {
+      "h": "5. Hisob qayerda saqlanadi va qanday himoyalanadi",
+      "p": "Hisoblar Supabase xizmatida, Germaniyaning Frankfurt shahridagi serverda saqlanadi. Supabase ma'lumotni bizning topshirig'imiz bilan saqlaydi. U Amerika kompaniyasi bo'lgani uchun texnik yordam paytida ma'lumotga Yevropa Ittifoqidan tashqarida ham kirish bo'lishi mumkin.\n\nHimoya: aloqa shifrlangan (HTTPS), har bir foydalanuvchi bazada faqat o'z ma'lumotini o'qiy oladi. Sayt egasi bazaga faqat siz yordam so'raganingizda yoki nosozlikni tuzatishda kiradi.\n\nInternetda yuz foiz xavfsizlik yo'q. Agar ma'lumotlaringizga xavf tug'diradigan buzilish bo'lsa, sizni email orqali kechiktirmasdan, tegishli davlat organlarini esa qonundagi muddatda xabardor qilamiz.",
+      "links": [
+        {
+          "label": "Supabase maxfiylik siyosati",
+          "url": "https://supabase.com/privacy"
+        },
+        {
+          "label": "Google maxfiylik siyosati",
+          "url": "https://policies.google.com/privacy"
+        }
+      ]
+    },
+    {
+      "h": "6. Hisobni o'zingiz boshqarasiz",
+      "p": "Hammasi «Shaxsiy profil» sahifasida:\n\nKo'rish va tuzatish: javoblarni istalgan payt o'zgartirasiz yoki bo'shatasiz.\n\nNusxa olish: «Ma'lumotlarimni yuklab olish» hisobingizda saqlangan reja va profilni bitta faylda beradi.\n\nO'chirish: «Hisobni o'chirish» emailingiz, profil va rejangizni bazadan darhol o'chiradi. Xizmatning texnik jurnallari va zaxira nusxalarida ma'lumot qisqa muddat qolishi mumkin.\n\nHisobga kira olmasangiz, {telegram} ga yozing: hisob sizniki ekanini tekshirib, so'rovingizni bajaramiz."
+    },
+    {
+      "h": "7. Bizga yuboriladigan ma'lumotlar",
       "p": "Faqat siz o'zingiz yuborsangiz: «Fikr bildirish» formasi, konsultatsiya so'rovi yoki profil tahlili natijasi.\n\nTarkibi: siz yozgan matn; aloqa ma'lumoti (Telegram yoki telefon) faqat o'zingiz yozsangiz; texnik ma'lumot: sayt versiyasi, sana, qurilma turi va brauzer (masalan, «Android · Chrome»), til va ochiq sahifa.\n\nKonsultatsiya so'rovida faqat siz to'ldirgan maydonlar bo'ladi: ismingiz, yashash davlatingiz, ingliz tili darajasi, o'rtacha baho, o'qish darajasi, tanlagan davlat va yo'nalish, yillik byudjet, stipendiya kerakligi, qabul yili, mavzu, savol, qulay kun va vaqt. Belgilagan bo'lsangiz, rejangizdagi universitetlar ro'yxati ham qo'shiladi. Mavzu va aloqadan boshqa hamma maydon ixtiyoriy. Yuborishdan oldin matnni shu sahifaning o'zida ko'rasiz.\n\nMaqsad: savolingizga javob berish va saytdagi xatolarni tuzatish. Asos: siz so'ragan javob va yuborish orqali bergan roziligingiz (GDPR 6(1)(a) va 6(1)(b))."
     },
     {
-      "h": "4. Ma'lumot kimlar orqali o'tadi",
+      "h": "8. Ma'lumot kimlar orqali o'tadi",
       "p": "Xabaringiz Cloudflare Worker orqali sayt egasining Telegram chatiga yetkaziladi. Worker xabarni saqlamaydi, faqat uzatadi. Telegram xabarni o'z serverlarida saqlaydi.\n\nSayt GitHub Pages'da joylashgan: GitHub xavfsizlik maqsadida tashrif buyuruvchilarning IP manzilini qisqa muddat qayd etishi mumkin.\n\nBu kompaniyalar Yevropa Ittifoqidan tashqarida ham ishlaydi va o'z maxfiylik siyosatlariga amal qiladi (havolalar pastda).",
       "links": [
         {
@@ -35,16 +61,16 @@
       ]
     },
     {
-      "h": "5. Siz bosgandagina ishlaydigan tashqi xizmatlar",
+      "h": "9. Siz bosgandagina ishlaydigan tashqi xizmatlar",
       "p": "Kalendarga obuna (Google, Apple, Outlook), videolar (YouTube, Vimeo) va Telegram havolalari faqat siz bosganingizdan keyin o'sha xizmatga ulanadi. Shundan so'ng o'sha xizmatning o'z qoidalari amal qiladi.\n\nShriftlar va rasmlar saytning o'zidan yuklanadi."
     },
     {
-      "h": "6. Qancha vaqt saqlanadi",
-      "p": "Telegram'ga kelgan xabarlar savolingiz hal bo'lgach o'chiriladi, ko'pi bilan 12 oy saqlanadi. Qurilmangizdagi ma'lumotlarni faqat o'zingiz boshqarasiz."
+      "h": "10. Qancha vaqt saqlanadi",
+      "p": "Telegram'ga kelgan xabarlar savolingiz hal bo'lgach o'chiriladi, ko'pi bilan 12 oy saqlanadi. Hisobingizdagi ma'lumotlar siz hisobni o'chirguningizcha saqlanadi. Qurilmangizdagi ma'lumotlarni faqat o'zingiz boshqarasiz."
     },
     {
-      "h": "7. Huquqlaringiz",
-      "p": "Siz bizdan o'zingiz haqingizdagi ma'lumotni ko'rish, tuzatish yoki o'chirishni so'rashingiz va rozilikni qaytarib olishingiz mumkin. Buning uchun {telegram} ga yozing, 30 kun ichida javob beramiz.\n\nYevropa Ittifoqida bo'lsangiz, Italiyaning shaxsiy ma'lumotlarni himoya qilish organiga (Garante per la protezione dei dati personali) shikoyat qilish huquqingiz bor.",
+      "h": "11. Huquqlaringiz",
+      "p": "Siz bizdan o'zingiz haqingizdagi ma'lumotni ko'rish, tuzatish yoki o'chirishni so'rashingiz va rozilikni qaytarib olishingiz mumkin. Buning uchun {telegram} ga yozing, 30 kun ichida javob beramiz.\n\nYevropa Ittifoqida bo'lsangiz, Italiyaning shaxsiy ma'lumotlarni himoya qilish organiga (Garante per la protezione dei dati personali) shikoyat qilish huquqingiz bor.\n\nO'zbekiston, Qozog'iston, Tojikiston yoki Turkiyada yashasangiz, o'z davlatingizning shaxsga doir ma'lumotlar to'g'risidagi qonuni bergan huquqlardan ham foydalanasiz.",
       "links": [
         {
           "label": "Garante per la protezione dei dati personali",
@@ -53,12 +79,12 @@
       ]
     },
     {
-      "h": "8. Yoshlar",
-      "p": "14 yoshdan kichik bo'lsangiz, bizga xabar yuborishdan oldin ota-onangiz bilan maslahatlashing."
+      "h": "12. Yoshlar",
+      "p": "Hisob 14 yoshdan ochiladi. 14 yoshdan kichik bo'lsangiz, hisob ochmang va bizga xabar yuborishdan oldin ota-onangiz bilan maslahatlashing. Hisobsiz sayt hamma uchun ochiq.\n\nFarzandingiz ruxsatsiz hisob ochgan bo'lsa, {telegram} ga yozing, uni o'chiramiz."
     },
     {
-      "h": "9. O'zgarishlar",
-      "p": "Bu siyosat o'zgarsa, shu sahifada yangi sana bilan e'lon qilinadi."
+      "h": "13. O'zgarishlar",
+      "p": "Bu siyosat o'zgarsa, shu sahifada yangi sana bilan e'lon qilinadi. Hisobingizdagi ma'lumotlarni boshqa maqsadda ishlatmoqchi bo'lsak, avval sizdan yangi rozilik so'raymiz."
     }
   ]
 }

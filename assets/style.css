@@ -2264,3 +2264,11 @@ main > .row{margin-top:28px}
 .ab-num > div{justify-content:flex-end}
 @media (min-width:1180px){ :root:is([lang="ru"],[lang="kk"],[lang="tg"]) .appbar:has(.cchip) .topnav a{padding:0 7px} }
 @media (min-width:1024px){ .tabs{top:calc(77px / var(--z,1))} [data-zoom="110"] main.wrap:not(.narrow),[data-zoom="120"] main.wrap:not(.narrow){max-width:calc(1180px / var(--z));padding-left:calc(28px / var(--z));padding-right:calc(28px / var(--z))} }
+.appbar .me{position:relative}.appbar .me i{display:none;position:absolute;right:7px;top:7px;width:9px;height:9px;border-radius:50%;background:#1E9E5A;box-shadow:0 0 0 2px var(--surface)}.appbar .me.in i{display:block}
+@media (max-width:719px){ .appbar .gear{display:none} }
+.me-top{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:20px;padding:20px;border:1px solid var(--line);border-radius:var(--r-xl);background:var(--surface)}.me-av{display:grid;place-items:center;flex:none;width:64px;height:64px;border-radius:50%;background:var(--navy);color:#fff;font:900 26px/1 var(--display)}.me-av svg{width:28px;height:28px}
+.me-t{flex:1 1 220px;min-width:0}.me-t h2{margin:0;font:900 22px/1.25 var(--display);overflow-wrap:anywhere}.me-t p{margin:3px 0 0;font-size:16px;color:var(--muted);overflow-wrap:anywhere}.me-t .me-sync{color:var(--accent)}.me-t .me-sync.bad{color:var(--red)}.me-act{display:flex;flex-wrap:wrap;gap:10px}
+.me-gate{margin-top:16px;padding:22px}.me-gate h2{margin:0 0 8px;font:900 20px/1.3 var(--display)}.me-gate p{max-width:70ch;margin:0 0 10px}.me-gate .ic-btns{margin-top:14px}
+.me-grid{align-items:start}.me-grid .set-row b{overflow-wrap:anywhere}.me-bar{grid-template-columns:repeat(11,1fr);margin-top:-8px}.me-form .set-n{margin:0}@media (min-width:900px){ .me-form{grid-column:1/-1} .me-form .set-two{grid-template-columns:repeat(3,minmax(0,1fr))} }
+.me-pass,.me-del{display:grid;gap:12px;padding:4px 0 14px}.me-del{padding:16px;border-radius:var(--r-lg);background:var(--surface-2);box-shadow:inset 0 0 0 1.5px var(--red)}.me-del p{margin:0}
+.auth .form .cs-ck{font-size:15px;line-height:1.5}.auth .btn.gold{justify-content:center}.or-line{margin:14px 0 4px;text-align:center;font-size:15px;color:var(--muted)}.auth .gbtn{margin-top:18px}.auth .note{margin:16px 0 0}

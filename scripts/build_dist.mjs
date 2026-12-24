@@ -81,7 +81,7 @@ function writeJSON(f, v) { fs.mkdirSync(path.dirname(f), { recursive: true }); f
 if (which === "public") {
   copy(path.join(ROOT, "index.html"), path.join(OUT, "index.html"));
   for (const f of ["404.html", "THIRD_PARTY_LICENSES.txt", "sw.js"]) copy(path.join(ROOT, f), path.join(OUT, f));
-  copy(path.join(ROOT, "assets"), path.join(OUT, "assets"));
+  copy(path.join(ROOT, "assets"), path.join(OUT, "assets"), rel => rel.startsWith("assets/vendor")); // no accounts in the open site
   // media without the paid downloads (templates, guide PDFs)
   copy(path.join(ROOT, "media"), path.join(OUT, "media"), rel => rel.startsWith("media/shablonlar") || rel.startsWith("media/uniroad-noldan"));
   const content = path.join(ROOT, "content");
@@ -115,7 +115,7 @@ const idx = path.join(OUT, "index.html");
 let html = fs.readFileSync(idx, "utf8");
 if (which === "app") {
   // Telegram Mini App script (gives the signed Telegram account data that the code is bound to)
-  html = html.replace("script-src 'self' https://cdn.jsdelivr.net", "script-src 'self' https://cdn.jsdelivr.net https://telegram.org")
+  html = html.replace("script-src 'self'", "script-src 'self' https://telegram.org")
     .replace('<script src="assets/boot.js', '<script src="https://telegram.org/js/telegram-web-app.js"></script>\n<script src="assets/boot.js');
 }
 if (which === "public") {

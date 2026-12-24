@@ -164,7 +164,7 @@
   function parseVal(v){ try{ return JSON.parse(v); }catch(e){ return v; } }
   function stPut(path, val){ var p = path.split("."); if(p.length === 2){ if(!STATE[p[0]]) STATE[p[0]] = {}; if(val === "" || val == null) delete STATE[p[0]][p[1]]; else STATE[p[0]][p[1]] = val; } else STATE[path] = val; }
   function stGet(path){ var p = path.split("."); return p.length === 2 ? (STATE[p[0]] || {})[p[1]] : STATE[path]; }
-  function stSave(){ if(!stOK) return; try{ localStorage.setItem(SKEY, JSON.stringify(STATE)); }catch(e){} }
+  function stSave(){ if(!stOK) return; try{ localStorage.setItem(SKEY, JSON.stringify(STATE)); }catch(e){} syTouch(); }
   var LS = {
     getItem:function(k){ if(!SMAP[k]){ try{ return localStorage.getItem(k); }catch(e){ return null; } } var v = stGet(SMAP[k]); if(v == null || v === "") return null; return typeof v === "string" ? v : JSON.stringify(v); },
     setItem:function(k, v){ if(!SMAP[k]){ try{ localStorage.setItem(k, v); }catch(e){} return; } stPut(SMAP[k], parseVal(String(v))); stSave(); },
@@ -199,17 +199,92 @@
   function hasCourse(){ if(CFG.openAll) return true; return LIVE ? A.paid : PREVIEW; }
 
   function loadScript(src){ return new Promise(function(res, rej){ var s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
-  function initAuth(){
-    if(!LIVE) return Promise.resolve();
-    return loadScript("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js").then(function(){
-      A.sb = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey);
+  /* the library (assets/vendor, no other server) is fetched only for people who have an account or open the login page */
+  var AKEY = "uniroad-auth", YKEY = "uniroad-sync", PRIVACY_V = "2026-12-24", SBP = null;
+  function backFromLogin(){ return /[?&](code|error_description)=/.test(location.search); }
+  function hasSession(){ try{ return !!localStorage.getItem(AKEY) || backFromLogin(); }catch(e){ return false; } }
+  function needSb(){
+    if(!LIVE) return Promise.reject(new Error("off"));
+    if(!SBP) SBP = (window.supabase ? Promise.resolve() : loadScript("assets/vendor/supabase.js")).then(function(){
+      A.sb = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey, {auth:{flowType:"pkce", storageKey:AKEY, detectSessionInUrl:true}});
       A.sb.auth.onAuthStateChange(function(ev, session){
-        var was = A.user && A.user.id; A.user = session ? session.user : null;
-        if((A.user && A.user.id) !== was) refreshAccess().then(function(){ if(S.loaded) render(false); });
+        var was = A.user && A.user.id; A.user = session ? session.user : null; if(ev === "PASSWORD_RECOVERY") A.reset = true;
+        if(!A.ready || ((A.user && A.user.id) === was && ev !== "PASSWORD_RECOVERY")) return;
+        SY.on = false; SY.need = false; setTimeout(function(){ refreshAccess().then(syPull).then(function(){ if(S.loaded) render(false); }); }, 0);
       });
-      return A.sb.auth.getSession().then(function(r){ A.user = r.data.session ? r.data.session.user : null; return refreshAccess(); });
-    }).catch(function(){ LIVE = false; }).then(function(){ A.ready = true; });
+      return A.sb.auth.getSession().then(function(x){ A.user = x.data.session ? x.data.session.user : null; });
+    }).catch(function(e){ SBP = null; throw e; });
+    return SBP;
   }
+  function initAuth(){
+    if(!LIVE || !hasSession()){ A.ready = true; return Promise.resolve(); }
+    if(backFromLogin()){ var m = /[?&]error_description=([^&]*)/.exec(location.search); if(m) A.fail = decodeURIComponent(m[1].replace(/\+/g, " ")); }
+    var slow = new Promise(function(res){ setTimeout(res, 5000); });
+    return Promise.race([needSb().then(refreshAccess).catch(function(){}), slow]).then(function(){
+      A.ready = true;
+      if(backFromLogin()) history.replaceState(null, "", location.pathname + (A.user ? "#hisob" : "#kirish"));
+      if(A.user) setTimeout(function(){ syPull().then(function(){ if(S.loaded && route().view === "account") render(false); }); }, 0);
+    });
+  }
+  /* ---------------- the plan in the account ----------------
+     Only the fields below leave the device, and only after the visitor accepted the policy. Family income, calculator figures,
+     the income test and letter drafts never do. "at" is the server's time of the copy this device knows: when it differs, another
+     device has written since, and the two copies are merged. */
+  var SYF = ["country", "plan", "person", "quiz", "favorites", "tracker", "guideProgress", "docsAnswers", "docsChecklist", "compare", "notes", "ownDocs"];
+  var SY = {on:false, need:false, busy:false, err:false, t:0, last:""};
+  function syMeta(){ try{ return JSON.parse(localStorage.getItem(YKEY) || "null") || {}; }catch(e){ return {}; } }
+  function sySet(o){ try{ if(o) localStorage.setItem(YKEY, JSON.stringify(o)); else localStorage.removeItem(YKEY); }catch(e){} }
+  function sorted(v){ if(Array.isArray(v)) return v.map(sorted); if(v && typeof v === "object"){ var o = {}; Object.keys(v).sort().forEach(function(k){ if(v[k] != null && v[k] !== "") o[k] = sorted(v[k]); }); return o; } return v; }
+  function syPack(){ var o = {}; SYF.forEach(function(k){ if(STATE[k] != null) o[k] = STATE[k]; }); return sorted(o); }
+  function same(a, b){ return JSON.stringify(sorted(a)) === JSON.stringify(sorted(b)); }
+  function syTouch(){ var m = syMeta(); if(!m.uid) return; if(!m.dirty){ m.dirty = true; sySet(m); } if(SY.on){ clearTimeout(SY.t); SY.t = setTimeout(syPush, 1500); } }
+  function syShow(){ var n = document.querySelector(".me-sync"); if(n) syState(n); }
+  function syState(n){ var m = syMeta(); n.textContent = SY.err ? "Hisobga saqlanmadi. Internet qaytgach o'zi qayta urinadi." : m.dirty || SY.busy ? "Hisobga saqlanmoqda…" : "Hammasi hisobingizda saqlangan"; n.classList.toggle("bad", SY.err); }
+  function syMerge(r, l){
+    var o = {}; function fill(a, b){ var x = Object.assign({}, a || {}); Object.keys(b || {}).forEach(function(k){ if(b[k] != null && b[k] !== "") x[k] = b[k]; }); return x; }
+    function byId(a, b){ var have = {}; return arr(a).concat(arr(b)).filter(function(x){ var k = x && x.id; if(!k || have[k]) return false; have[k] = 1; return true; }); }
+    SYF.forEach(function(k){ var a = r[k], b = l[k];
+      if(k === "favorites") o[k] = arr(a).concat(arr(b)).filter(function(x, i, L){ return L.indexOf(x) === i; });
+      else if(k === "notes" || k === "ownDocs") o[k] = byId(a, b);
+      else if(k === "tracker"){ o[k] = Object.assign({}, a || {}); Object.keys(b || {}).forEach(function(u){ o[k][u] = fill(o[k][u], b[u]); }); }
+      else if(k === "country" || k === "compare" || k === "quiz") o[k] = b && (typeof b !== "object" || (k === "quiz" ? Object.keys(b.a || {}).length : b.length)) ? b : a;
+      else o[k] = (a && typeof a === "object") || (b && typeof b === "object") ? fill(a, b) : b || a;
+    });
+    return sorted(o);
+  }
+  /* puts a copy into this device; the page is drawn again from scratch, because every tool has read its part of the old copy */
+  function syApply(d){ var F0 = {favorites:[], tracker:{}, guideProgress:{}, compare:[], notes:[], ownDocs:[], country:""}; SYF.forEach(function(k){ STATE[k] = d[k] != null ? d[k] : F0[k] != null ? F0[k] : null; }); try{ localStorage.setItem(SKEY, JSON.stringify(STATE)); }catch(e){} }
+  function syPull(){
+    if(!A.sb || !A.user) return Promise.resolve();
+    var uid = A.user.id, was = syMeta();
+    return A.sb.from("user_data").select("data,updated_at").eq("id", uid).maybeSingle().then(function(x){
+      if(x.error) throw x.error; if(!A.user || A.user.id !== uid) return;
+      if(!x.data){ if(was.uid && was.uid !== uid){ syApply({}); sySet(null); } SY.need = true; var ok = false; try{ ok = sessionStorage.getItem("uniroad-agree") === "1"; }catch(e){} return ok ? syAgree() : null; }
+      var far = x.data.data || {}, mine = syPack(), mineToo = was.uid !== uid || was.dirty, take = was.uid && was.uid !== uid ? sorted(far) : was.uid === uid && was.at === x.data.updated_at ? mine : mineToo ? syMerge(far, mine) : sorted(far);
+      SY.need = false; SY.err = false; SY.on = true; SY.last = JSON.stringify(sorted(far)); sySet({uid:uid, at:x.data.updated_at, dirty:!same(take, far)});
+      if(!same(take, mine)){ syApply(take); location.reload(); return new Promise(function(){}); }
+      if(!same(take, far)) return syPush();
+    }).catch(function(){ SY.err = true; syShow(); });
+  }
+  function syPush(again){
+    if(!SY.on || SY.busy || !A.user) return Promise.resolve();
+    var m = syMeta(), d = syPack(), t = JSON.stringify(d); if(t === SY.last){ m.dirty = false; sySet(m); syShow(); return Promise.resolve(); }
+    SY.busy = true; syShow();
+    return A.sb.from("user_data").update({data:d}).eq("id", m.uid).eq("updated_at", m.at).select("updated_at").maybeSingle().then(function(x){
+      SY.busy = false; if(x.error) throw x.error;
+      if(!x.data) return again === true ? null : syPull(); /* another device was first */
+      SY.err = false; SY.last = t; sySet({uid:m.uid, at:x.data.updated_at, dirty:JSON.stringify(syPack()) !== t}); if(syMeta().dirty) syTouch(); syShow();
+    }).catch(function(){ SY.busy = false; SY.err = true; syShow(); clearTimeout(SY.t); SY.t = setTimeout(syPush, 30000); });
+  }
+  function syAgree(){
+    var uid = A.user.id, d = syPack();
+    return A.sb.from("user_data").insert({id:uid, data:d, consent_v:PRIVACY_V}).select("updated_at").single().then(function(x){
+      if(x.error) throw x.error; try{ sessionStorage.removeItem("uniroad-agree"); }catch(e){}
+      SY.need = false; SY.err = false; SY.on = true; SY.last = JSON.stringify(d); sySet({uid:uid, at:x.data.updated_at, dirty:false});
+    });
+  }
+  window.addEventListener("online", function(){ if(A.user && syMeta().dirty) SY.on ? syPush() : syPull(); });
+  document.addEventListener("visibilitychange", function(){ if(document.visibilityState === "hidden" && SY.on && syMeta().dirty) syPush(); });
   function refreshAccess(){
     if(!A.sb || !A.user){ A.paid = false; return Promise.resolve(); }
     return A.sb.from("profiles").select("paid").eq("id", A.user.id).maybeSingle().then(function(r){
@@ -397,7 +472,7 @@
   function progTotal(){ return S.unis.reduce(function(s, u){ return s + arr(u.programmes).filter(function(p){ return !p.online; }).length; }, 0); }
 
   /* ---------------- routing ---------------- */
-  var ALIAS = { "pul-kalkulyatori":"kalkulyator", "hujjatlar":"hujjatlarim", "taqvim":"kalendar", "muddatlar":"kalendar", "dsu":"stipendiya", "universitet":"universitetlar", "unis":"universitetlar", "settings":"sozlamalar", "profil-tahlili":"profil", "motivatsion-xat":"xat", "tarif":"tariflar", "narxlar":"tariflar", "haqimizda":"biz-haqimizda", "fikr-bildirish":"xabar", "muammo":"xabar", "feedback":"xabar", "eslatmalar":"bildirishnomalar", "notifications":"bildirishnomalar", "obuna":"bildirishnomalar", "privacy":"maxfiylik", "maxfiylik-siyosati":"maxfiylik", "home":"", "bosh-sahifa":"", "barcha-davlatlar":"" };
+  var ALIAS = { "pul-kalkulyatori":"kalkulyator", "hujjatlar":"hujjatlarim", "taqvim":"kalendar", "muddatlar":"kalendar", "dsu":"stipendiya", "universitet":"universitetlar", "unis":"universitetlar", "settings":"sozlamalar", "profil-tahlili":"profil", "motivatsion-xat":"xat", "tarif":"tariflar", "narxlar":"tariflar", "haqimizda":"biz-haqimizda", "fikr-bildirish":"xabar", "muammo":"xabar", "feedback":"xabar", "eslatmalar":"bildirishnomalar", "notifications":"bildirishnomalar", "obuna":"bildirishnomalar", "privacy":"maxfiylik", "maxfiylik-siyosati":"maxfiylik", "home":"", "bosh-sahifa":"", "profilim":"hisob", "shaxsiy-profil":"hisob", "login":"kirish", "barcha-davlatlar":"" };
   function slug(x){ return norm(x).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
   function hashQuery(){ var h = location.hash || "", i = h.indexOf("?"), o = {}; if(i < 0) return o; h.slice(i + 1).split("&").forEach(function(kv){ if(!kv) return; var p = kv.split("="); try{ o[decodeURIComponent(p[0])] = decodeURIComponent((p[1] || "").replace(/\+/g, " ")); }catch(e){} }); return o; }
   function route(){
@@ -565,7 +640,7 @@
     var sh = shell(r);
     var cc = countryOf(r); if(cc) setCountry(cc);
     if(sh.c !== curC()){ sh.c = curC(); paintShell(); }
-    var wide = ["home", "italy", "country", "cuni", "uni", "ccmp", "course", "stage", "guide", "dsu", "plans", "unis", "plan", "cal", "cmp", "calc", "docs", "notif", "xat", "settings", "usearch", "steppick", "grantpick", "quiz", "progs", "consult", "about"].indexOf(r.view) >= 0;
+    var wide = ["home", "italy", "country", "cuni", "uni", "ccmp", "course", "stage", "guide", "dsu", "plans", "unis", "plan", "cal", "cmp", "calc", "docs", "notif", "xat", "settings", "account", "usearch", "steppick", "grantpick", "quiz", "progs", "consult", "about"].indexOf(r.view) >= 0;
     sh.hz.textContent = ""; HZ = sh.hz;
     var main = el("main", "wrap" + (wide ? "" : " narrow")); main.id = "app-main";
     CRUMBS = crumbsFor(r);
@@ -680,6 +755,7 @@
     if(["unis", "usearch", "uni", "cuni", "progs", "cmp", "quiz", "cities", "city"].indexOf(v) >= 0) return "unis";
     if(v === "dsu" || v === "grantpick") return "dsu";
     if(v === "settings") return "settings";
+    if(v === "account" || v === "login") return "account";
     if(["plan", "docs", "tpl", "xat", "profile", "cal", "calc", "notif"].indexOf(v) >= 0) return "plan";
     return "other";
   }
@@ -693,15 +769,11 @@
     var lb = el("button", "barbtn lang"); lb.type = "button"; lb.setAttribute("aria-haspopup", "dialog"); lb.setAttribute("aria-label", "Til: " + LANGN[LANG]); lb.setAttribute("data-notr", ""); lb.appendChild(el("span", null, LANG.toUpperCase())); lb.appendChild(ic("down")); lb.onclick = langDialog; r.appendChild(lb);
     if(MODE !== "public"){ var bl = el("a", "barbtn bell"), bb = el("span", "bdg"); bl.href = "#bildirishnomalar"; bl.title = "Eslatmalar"; bl.setAttribute("aria-label", "Eslatmalar"); bb.hidden = true; bl.appendChild(ic("bell")); bl.appendChild(bb); r.appendChild(bl); }
     var gs = el("a", "barbtn gear"); gs.href = "#sozlamalar"; gs.setAttribute("data-sec", "settings"); gs.setAttribute("aria-label", "Sozlamalar"); gs.title = "Sozlamalar"; gs.appendChild(ic("gear")); r.appendChild(gs);
+    if(MODE !== "public"){ var acc = el("a", "barbtn me"); acc.href = "#hisob"; acc.setAttribute("data-sec", "account"); acc.setAttribute("aria-label", "Shaxsiy profil"); acc.title = "Shaxsiy profil"; acc.appendChild(ic("user")); acc.appendChild(el("i")); r.appendChild(acc); }
     var tg = el("a", "barbtn tg"); tg.href = "#konsultatsiya"; tg.setAttribute("aria-label", "Konsultatsiyaga yozilish"); tg.title = "Konsultatsiyaga yozilish"; tg.appendChild(ic("chat")); tg.appendChild(el("span", null, "Konsultatsiya")); r.appendChild(tg);
-    var acc = el("button", "iconbtn acc"); acc.type = "button"; acc.hidden = !LIVE; acc.appendChild(ic("user")); acc.appendChild(el("span")); acc.onclick = function(){ go(A.user ? "hisob" : "kirish"); }; r.appendChild(acc);
     w.appendChild(r); bar.appendChild(w); return bar;
   }
-  function accLabel(){
-    var a = document.querySelector(".appbar .acc"); if(!a) return;
-    a.hidden = !LIVE; a.classList.toggle("me", !!A.user); a.classList.toggle("tg", !A.user);
-    a.lastChild.textContent = A.user ? "Hisob" : "Kirish";
-  }
+  function accLabel(){ var a = document.querySelector(".appbar .me"); if(a) a.classList.toggle("in", !!A.user); }
   /* the way back: country > section > this page (the header already leads home) */
   function crumbsFor(r){
     var v = r.view, c = CM[countryOf(r)], C = c ? [[c.name, c.home]] : [], P = {
@@ -2058,7 +2130,8 @@
   function saveME(){ try{ LS.setItem("uniroad-me", JSON.stringify(ME)); }catch(e){} }
   /* who the visitor is (Settings): citizenship and the country of the school certificate decide which checked rule
      (content/*.json rules[], partners[]) and which visa line come first; level and field pre-fill the search and quizzes */
-  var ME_P = {name:"", citizen:"", diploma:"", field:""};
+  function noPerson(){ return {name:"", citizen:"", diploma:"", field:"", eng:"", gr:"", pay:"", grant:"", year:"", goal:""}; }
+  var ME_P = noPerson();
   try{ var p0 = JSON.parse(LS.getItem("uniroad-person") || "null"); if(p0) for(var kp in ME_P) ME_P[kp] = str(p0[kp]); }catch(e){}
   var ORIGINS = {UZ:"O'zbekiston", KZ:"Qozog'iston", TJ:"Tojikiston", TR:"Turkiya", XX:"Boshqa davlat"};
   function savePerson(){ try{ LS.setItem("uniroad-person", JSON.stringify(ME_P)); }catch(e){} }
@@ -2086,7 +2159,7 @@
     var w = el("p", "me-line"), o = originSet("citizen"), L = [ME && ME.lvl ? lvlName(ME.lvl) : "", FIELDS[ME_P.field] ? FIELDS[ME_P.field].t : "", o ? ORIGINS[o] : ""].filter(Boolean);
     if(ME_P.name){ var n = el("b", null, ME_P.name); n.setAttribute("data-notr", ""); w.appendChild(n); }
     L.forEach(function(x){ w.appendChild(el("span", null, x)); });
-    var a = el("a", null, L.length || ME_P.name ? "O'zgartirish" : "Profilni to'ldirish"); a.href = "#sozlamalar"; w.appendChild(a); return w;
+    var a = el("a", null, L.length || ME_P.name ? "O'zgartirish" : "Profilni to'ldirish"); a.href = "#hisob"; w.appendChild(a); return w;
   }
   function remindDays(){ var v = str(STATE.prefs.remind).split(/[^0-9]+/).map(Number).filter(function(n){ return n > 0; }); return v.length ? v : [7, 1]; }
   /* documents of one country: ready, all and the first one still missing */
@@ -2101,7 +2174,7 @@
   function lvlName(v){ return v === "fy" ? "Foundation" : v === "ma" ? "Magistratura" : "Bakalavr"; }
   function planView(main){
     var c = curC(), favs = FAV.map(uniById).filter(Boolean), H = hero({cls:"compact"}), kept = PLORD, again = function(){ PLORD = favs.map(function(u){ return u.id; }); render(false); }; PLORD = null; H.appendChild(heroTitle("Mening rejam"));
-    H.appendChild(el("p", "lead", "Saqlangan universitetlar, qadamlar va muddatlar. Hammasi shu qurilmada saqlanadi."));
+    H.appendChild(el("p", "lead", SY.on ? "Saqlangan universitetlar, qadamlar va muddatlar. Hammasi hisobingizda ham saqlanadi." : "Saqlangan universitetlar, qadamlar va muddatlar. Hammasi shu qurilmada saqlanadi."));
     H.appendChild(personLine());
 
     var two = el("div", "gcards"), A = el("section", "gcard pcard"), ha = el("div", "sb-h"), ta = el("h2"), ba = el("div", "ic-btns");
@@ -2289,7 +2362,7 @@
     if(!pub) select(c1, "Yo'nalish", [["", "Tanlanmagan"]].concat(Object.keys(FIELDS).map(function(k){ return [k, FIELDS[k].t]; })), FIELDS[ME_P.field] ? ME_P.field : "", function(v){ ME_P.field = v; savePerson(); syncPerson(); });
     c1.appendChild(el("p", "set-n", pub ? "Daraja «Menga mos davlat» savollariga o'zi qo'yiladi." : "Daraja va yo'nalish Italiyadagi dastur qidiruvi, testlar va hujjatlar ro'yxatiga o'zi qo'yiladi."));
     var act = el("div", "set-act"); act.appendChild(btn("line", "next", "Menga mosini topish", "#mos-davlat"));
-    var clr = el("button", "textbtn", "Profilni tozalash"); clr.type = "button"; clr.onclick = function(){ ME_P = {name:"", citizen:"", diploma:"", field:""}; LS.removeItem("uniroad-person"); if(ME){ ME.lvl = ""; saveME(); } applyPerson(); render(false); toast("Profil tozalandi. Saqlangan universitetlar joyida."); }; act.appendChild(clr); c1.appendChild(act);
+    var clr = el("button", "textbtn", "Profilni tozalash"); clr.type = "button"; clr.onclick = function(){ ME_P = noPerson(); LS.removeItem("uniroad-person"); if(ME){ ME.lvl = ""; saveME(); } applyPerson(); render(false); toast("Profil tozalandi. Saqlangan universitetlar joyida."); }; act.appendChild(clr); c1.appendChild(act);
 
     /* 2. Display. Language names are written in their own language (data-notr) */
     var c2 = card("Ekran"), LANGS = ["uz", "ru", "en", "kk", "tg", "tr"].filter(function(l){ return l === LANG || l === "uz" || arr(S.site.langs).indexOf(l) >= 0; });
@@ -2324,7 +2397,7 @@
     var fi = el("input"); fi.type = "file"; fi.accept = ".json,application/json"; fi.hidden = true; main.appendChild(fi);
     fi.onchange = function(){ var f = fi.files && fi.files[0]; if(!f) return; var r = new FileReader(); r.onload = function(){ try{ var o = JSON.parse(r.result); if(!o || (o.app !== "uniroad" && o.app !== OLDP) || typeof o.data !== "object") throw 0; var n = 0; Object.keys(o.data).forEach(function(k){ var nk = k.indexOf(OLDP + "-") === 0 ? "uniroad-" + k.slice(OLDP.length + 1) : k; if(/^uniroad-/.test(nk) && typeof o.data[k] === "string"){ LS.setItem(nk, o.data[k]); n++; } }); toast(n + " ta yozuv tiklandi. Sahifa yangilanmoqda…"); setTimeout(function(){ location.reload(); }, 1200); }catch(e){ toast("Bu fayl Uniroad zaxirasi emas."); } }; r.readAsText(f); };
     row(c4, "upload", "Zaxiradan tiklash", {onclick:function(){ fi.click(); }});
-    row(c4, "trash", "Barcha ma'lumotlarimni o'chirish", {danger:true, onclick:function(){ if(!confirm(T("Rejangiz, ariza holatlari, belgilangan hujjatlar va test javoblari shu qurilmadan o'chiriladi. Davom etasizmi?"))) return; LS.keys().forEach(function(k){ LS.removeItem(k); }); try{ Object.keys(localStorage).forEach(function(k){ if(k.indexOf("uniroad") === 0 || k.indexOf(OLDP) === 0) localStorage.removeItem(k); }); }catch(e){} toast("Ma'lumotlar o'chirildi."); setTimeout(function(){ location.hash = ""; location.reload(); }, 900); }});
+    row(c4, "trash", "Barcha ma'lumotlarimni o'chirish", {danger:true, onclick:function(){ if(!confirm(T("Rejangiz, ariza holatlari, belgilangan hujjatlar va test javoblari shu qurilmadan o'chiriladi. Davom etasizmi?"))) return; SY.on = false; sySet(null); LS.keys().forEach(function(k){ LS.removeItem(k); }); try{ Object.keys(localStorage).forEach(function(k){ if(k.indexOf("uniroad") === 0 || k.indexOf(OLDP) === 0) localStorage.removeItem(k); }); }catch(e){} toast("Ma'lumotlar o'chirildi."); setTimeout(function(){ location.hash = ""; location.reload(); }, 900); }});
 
     /* 5. Help and privacy */
     var c5 = card("Yordam"); c5.classList.add("wide"); var hl = el("div", "set-rows"); c5.appendChild(hl);
@@ -2334,7 +2407,7 @@
     row(hl, "chat", "Fikr yoki taklif bildirish", {href:"#xabar?tur=taklif"});
     row(hl, "share", "Do'stlarga ulashish", {onclick:function(){ var u = location.origin + location.pathname, t = "Uniroad: chet elda o'qish, o'zbek tilida"; if(navigator.share) navigator.share({title:t, url:u}).catch(function(){}); else window.open("https://t.me/share/url?url=" + encodeURIComponent(u) + "&text=" + encodeURIComponent(t), "_blank", "noopener"); }});
     if(plansOn() && !pub) row(hl, "wallet", "To'lov", {sub: plans().map(function(p){ return p.name; }).join(" · "), href: "#tariflar"});
-    if(LIVE) row(hl, "user", "Hisob", {href:A.user ? "#hisob" : "#kirish", sub:A.user ? "Kirgansiz" : "Kirish"});
+    if(!pub) row(hl, "user", "Shaxsiy profil", {href:"#hisob"});
     row(hl, "users", "Biz haqimizda", {href:"#biz-haqimizda"});
     row(hl, "shield", "Maxfiylik siyosati", {sub:"Reklama va kuzatuv kodi yo'q", href:"#maxfiylik"});
     main.appendChild(el("p", "st-ver", "Uniroad · ma'lumotlar " + (S.site.updated || "") + " holatiga"));
@@ -2683,6 +2756,7 @@
     function fill(t){ return str(t).replace(/\{telegram\}/g, tgName()).replace(/\{controller\}/g, str(P.controller) || "Uniroad loyihasi egasi"); }
     pageHead(main, P.title || "Maxfiylik siyosati", fill(P.lead));
     if(P.updated) main.appendChild(el("p", "muted-note", "Oxirgi yangilanish: " + P.updated));
+    if(!LIVE) main.appendChild(callout({style:"info", text:"Hisob ochish hali yoqilmagan. Hisobga oid bo'limlar u ishga tushgan kundan amal qiladi."}));
     var art = el("article", "card policy");
     arr(P.sections).forEach(function(x){
       art.appendChild(el("h2", null, str(x.h)));
@@ -2830,7 +2904,7 @@
   }
   function consultView(main){
     var Q = hashQuery(), FB = window.UniroadFeedback, relay = relayOn(), u0 = Q.uni ? uniById(Q.uni) : null, sent = false, a0 = QZ.a || {}, Y = TODAY.getFullYear();
-    if(!CSF) CSF = {quick:false, step:0, top:"", live:originSet("citizen"), lvl:ME && CLV[ME.lvl] ? ME.lvl : CLV[a0.lvl] ? a0.lvl : "", eng:CENG[a0.eng] ? a0.eng : "", gr:CGR[a0.gr] ? a0.gr : "", c:curC(), field:FIELDS[ME_P.field] ? ME_P.field : FIELDS[a0.field] ? a0.field : "", pay:CPAY[a0.pay] ? a0.pay : "", grant:"", year:"", days:[], time:[], q:"", name:ME_P.name, via:"tg", ct:"", favs:true};
+    if(!CSF) CSF = {quick:false, step:0, top:"", live:originSet("citizen"), lvl:ME && CLV[ME.lvl] ? ME.lvl : CLV[a0.lvl] ? a0.lvl : "", eng:CENG[ME_P.eng] ? ME_P.eng : CENG[a0.eng] ? a0.eng : "", gr:CGR[ME_P.gr] ? ME_P.gr : CGR[a0.gr] ? a0.gr : "", c:CM[ME_P.goal] ? ME_P.goal : curC(), field:FIELDS[ME_P.field] ? ME_P.field : FIELDS[a0.field] ? a0.field : "", pay:CPAY[ME_P.pay] ? ME_P.pay : CPAY[a0.pay] ? a0.pay : "", grant:CGNT[ME_P.grant] ? ME_P.grant : "", year:+ME_P.year > Y ? ME_P.year : "", days:[], time:[], q:"", name:ME_P.name, via:"tg", ct:"", favs:true};
     var F = CSF; if(CTOP[Q.mavzu]) F.top = Q.mavzu; if(CM[Q.davlat]) F.c = Q.davlat; if(u0){ F.c = u0.c; if(!F.top) F.top = "uni"; } if(Q.tur === "savol") F.quick = true;
     pageHead(main, "Konsultatsiyaga yozilish", "Savolingizni va qulay vaqtingizni yozing. Aniq vaqtni Uniroad siz bilan Telegram'da yoki telefonda kelishadi.");
     var lay = el("div", "cs-lay"), form = el("form", "card cs-form"); form.noValidate = true; lay.appendChild(form); lay.appendChild(consultSide()); main.appendChild(lay);
@@ -4161,79 +4235,114 @@
   /* ================= ACCOUNT ================= */
   function loginView(main, r){
     if(A.user){ go("hisob"); return; }
-    var up = r.mode === "up";
-    var card = el("section", "auth");
+    var up = r.mode === "up", card = el("section", "auth"); main.appendChild(card);
     card.appendChild(el("h1", null, up ? "Ro'yxatdan o'tish" : "Kirish"));
-    card.appendChild(el("p", "intro", up ? "Hisob oching: kurs, bosqichlar va belgilaringiz shu hisobda saqlanadi." : "Email va parolingiz bilan kiring."));
-    var seg = el("div", "seg");
-    var b1 = el("button", up ? "" : "on", "Kirish"); b1.type = "button"; b1.onclick = function(){ go("kirish"); };
-    var b2 = el("button", up ? "on" : "", "Ro'yxatdan o'tish"); b2.type = "button"; b2.onclick = function(){ go("royxat"); };
-    seg.appendChild(b1); seg.appendChild(b2); card.appendChild(seg);
-
-    var f = el("form", "form"); f.noValidate = true;
-    function field(label, type, name, auto){ var l = el("label", "fld"); l.appendChild(el("span", null, label)); var i = el("input"); i.type = type; i.name = name; i.autocomplete = auto; i.required = true; if(type === "password") i.minLength = 8; l.appendChild(i); f.appendChild(l); return i; }
-    var em = field("Email", "email", "email", "email");
-    var pw = field("Parol" + (up ? " (kamida 8 belgi)" : ""), "password", "password", up ? "new-password" : "current-password");
-    var msg = el("p", "formmsg"); msg.setAttribute("role", "alert");
-    var sub = el("button", "go wide", null); sub.type = "submit"; var sp = el("span"); sp.appendChild(el("span", "t", up ? "Hisob ochish" : "Kirish")); sub.appendChild(sp); sub.appendChild(ic("next"));
-    f.appendChild(msg); f.appendChild(sub);
-    f.onsubmit = function(e){
-      e.preventDefault(); msg.textContent = ""; msg.className = "formmsg";
-      var email = str(em.value), pass = pw.value;
-      if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ msg.textContent = "Email manzilini to'g'ri yozing."; em.focus(); return; }
-      if(pass.length < (up ? 8 : 1)){ msg.textContent = up ? "Parol kamida 8 belgidan iborat bo'lsin." : "Parolni yozing."; pw.focus(); return; }
-      if(!LIVE || !A.sb){ msg.textContent = "Ro'yxatdan o'tish tez orada ochiladi. Hozircha " + tgName() + " ga yozing."; return; }
-      sub.disabled = true;
-      var p = up ? A.sb.auth.signUp({email:email, password:pass, options:{emailRedirectTo: location.origin + location.pathname + "#hisob"}}) : A.sb.auth.signInWithPassword({email:email, password:pass});
-      p.then(function(res){
-        sub.disabled = false;
-        if(res.error){ msg.textContent = authError(res.error.message); return; }
-        if(up && !res.data.session){ msg.className = "formmsg ok"; msg.textContent = "Emailingizga tasdiqlash xati yubordik. Xatdagi havolani bosing, keyin shu yerdan kiring."; return; }
-        A.user = res.data.user; refreshAccess().then(afterLogin);
-      });
-    };
-    card.appendChild(f);
-    if(LIVE && CFG.googleLogin){
-      var g = el("button", "gbtn"); g.type = "button"; g.appendChild(el("span", "g", "G")); g.appendChild(el("span", null, "Google orqali davom etish"));
-      g.onclick = function(){ A.sb.auth.signInWithOAuth({provider:"google", options:{redirectTo: location.origin + location.pathname + "#hisob"}}); };
-      card.appendChild(g);
+    card.appendChild(el("p", "intro", up ? "Hisob ochsangiz, profil va rejangiz telefoningizda ham, kompyuteringizda ham bir xil ochiladi. Bepul." : "Profil va rejangizni shu qurilmada ochish uchun kiring."));
+    if(!LIVE){
+      card.appendChild(el("p", "soon-note", "Hisob ochish tez orada ishga tushadi. Profilingizni hozir ham to'ldirishingiz mumkin: u shu qurilmada saqlanadi."));
+      card.appendChild(btn("gold", "next", "Profilimni ochish", "#hisob")); footer(main); return;
     }
-    if(!LIVE) card.appendChild(el("p", "soon-note", "Hisoblar tez orada ishga tushadi. Bepul ma'lumotlar hozir ham ochiq."));
-    main.appendChild(card); footer(main);
+    needSb().catch(function(){}); /* starts loading while the visitor types */
+    var seg = el("div", "seg"); [["kirish", "Kirish"], ["royxat", "Ro'yxatdan o'tish"]].forEach(function(x, i){ var b = el("button", !!i === up ? "on" : "", x[1]); b.type = "button"; b.setAttribute("aria-pressed", !!i === up ? "true" : "false"); b.onclick = function(){ go(x[0]); }; seg.appendChild(b); }); card.appendChild(seg);
+    var f = el("form", "form"), msg = el("p", "formmsg"); f.noValidate = true; msg.setAttribute("role", "alert");
+    function say(t, ok){ msg.className = "formmsg" + (ok ? " ok" : ""); msg.textContent = t || ""; }
+    function field(label, type, name, auto){ var l = el("label", "fld"), i = el("input"); l.appendChild(el("span", null, label)); i.type = type; i.name = name; i.autocomplete = auto; i.maxLength = 100; l.appendChild(i); f.appendChild(l); return i; }
+    var agree = null; if(up){ var al = el("label", "cs-ck"), at = el("span", null, "Yoshim 14 da yoki undan katta. Maxfiylik siyosatini o'qidim va profilim hisobimda saqlanishiga roziman."); agree = el("input"); agree.type = "checkbox"; agree.name = "agree"; al.appendChild(agree); al.appendChild(at); }
+    function agreed(){ if(!up) return true; if(!agree.checked){ say("Davom etish uchun rozilik belgisini qo'ying."); agree.focus(); return false; } try{ sessionStorage.setItem("uniroad-agree", "1"); }catch(e){} return true; }
+    var back = location.origin + location.pathname;
+    if(CFG.googleLogin){
+      var g = el("button", "gbtn"); g.type = "button"; g.appendChild(el("span", "g", "G")); g.appendChild(el("span", null, "Google orqali davom etish")); g.onclick = function(){ if(!agreed()) return; needSb().then(function(){ return A.sb.auth.signInWithOAuth({provider:"google", options:{redirectTo:back}}); }).then(function(x){ if(x && x.error) throw x.error; }).catch(function(e){ say(authError(e && e.message)); }); }; card.appendChild(g); card.appendChild(el("p", "or-line", "yoki email bilan"));
+    }
+    var em = field("Email", "email", "email", "email"), pw = field(up ? "Parol (kamida 8 belgi)" : "Parol", "password", "password", up ? "new-password" : "current-password");
+    if(up){ f.appendChild(al); var pl = el("a", "res-link", null); pl.href = "#maxfiylik"; pl.appendChild(el("span", null, "Maxfiylik siyosati")); pl.appendChild(ic("next")); f.appendChild(pl); }
+    var sub = el("button", "btn gold", up ? "Hisob ochish" : "Kirish"); sub.type = "submit"; f.appendChild(msg); f.appendChild(sub); card.appendChild(f);
+    if(A.fail){ say(authError(A.fail)); A.fail = ""; }
+    if(!up){
+      if(CFG.mail){ var fg = el("button", "textbtn", "Parolni unutdingizmi?"); fg.type = "button"; fg.onclick = function(){ var v = str(em.value); if(!isMail(v)){ say("Avval email manzilingizni yozing."); em.focus(); return; } needSb().then(function(){ return A.sb.auth.resetPasswordForEmail(v, {redirectTo:back}); }).then(function(x){ if(x.error) throw x.error; say("Shu email bilan hisob bo'lsa, parolni yangilash havolasi yuborildi.", true); }).catch(function(e){ say(authError(e && e.message)); }); }; card.appendChild(fg); }
+      else { var np = el("p", "note", "Parolni unutsangiz, Telegram orqali yozing: "); var nl = el("a", null, tgName()); nl.href = tgUrl(); nl.target = "_blank"; nl.rel = "noopener"; np.appendChild(nl); card.appendChild(np); }
+    }
+    f.onsubmit = function(e){
+      e.preventDefault(); say(""); var email = str(em.value), pass = pw.value;
+      if(!isMail(email)){ say("Email manzilini to'g'ri yozing."); em.focus(); return; }
+      if(pass.length < (up ? 8 : 1)){ say(up ? "Parol kamida 8 belgidan iborat bo'lsin." : "Parolni yozing."); pw.focus(); return; }
+      if(!agreed()) return; sub.disabled = true; sub.classList.add("busy");
+      needSb().then(function(){ return up ? A.sb.auth.signUp({email:email, password:pass, options:{emailRedirectTo:back}}) : A.sb.auth.signInWithPassword({email:email, password:pass}); }).then(function(x){
+        if(x.error) throw x.error; pw.value = "";
+        if(up && !x.data.session){ sub.disabled = false; sub.classList.remove("busy"); say("Emailingizga tasdiqlash xati yubordik. Xatdagi havolani bosing, keyin shu yerdan kiring.", true); return; }
+        A.user = x.data.user; return refreshAccess().then(syPull).then(afterLogin);
+      }).catch(function(err){ sub.disabled = false; sub.classList.remove("busy"); say(authError(err && err.message)); });
+    };
+    footer(main);
   }
+  function isMail(v){ return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v); }
   function authError(m){
     m = str(m).toLowerCase();
     if(m.indexOf("invalid login") >= 0) return "Email yoki parol noto'g'ri.";
     if(m.indexOf("already registered") >= 0) return "Bu email bilan hisob bor. Kirish bo'limidan kiring.";
     if(m.indexOf("not confirmed") >= 0) return "Avval emailingizdagi tasdiqlash havolasini bosing.";
     if(m.indexOf("rate limit") >= 0) return "Juda ko'p urinish. Bir necha daqiqadan keyin qayta urinib ko'ring.";
-    return "Xatolik: " + m;
+    if(m.indexOf("password") >= 0) return "Bu parol juda oddiy. Uzunroq va murakkabroq parol tanlang.";
+    return "Kirib bo'lmadi. Internetni tekshirib, qayta urinib ko'ring.";
   }
   function afterLogin(){
     var next = ""; try{ next = sessionStorage.getItem("uniroad-after-login") || ""; sessionStorage.removeItem("uniroad-after-login"); }catch(e){}
     if(next === "pay" && !A.paid){ startPurchase(); return; }
     go(A.paid ? "kurs" : "hisob");
   }
+  /* the profile page works for everybody: without an account the answers stay on this device, with one they follow the person */
   function accountView(main, r){
-    if(!A.user){
-      if(PREVIEW){ pageHead(main, "Hisob", "Ko'rib chiqish rejimi: hisoblar hali ishga tushmagan."); var off = el("button", "markdone", "Ko'rib chiqish rejimini o'chirish"); off.type = "button"; off.onclick = function(){ try{ LS.removeItem("uniroad-preview"); }catch(e){} PREVIEW = false; go(""); }; main.appendChild(off); footer(main); return; }
-      go("kirish"); return;
+    var u = A.user, favs = FAV.map(uniById).filter(Boolean), grid = el("div", "set-grid me-grid"), GOAL = COPEN.map(function(c){ return [c, CM[c].name]; }), Y = TODAY.getFullYear();
+    pageHead(main, "Shaxsiy profil", "Bir marta to'ldiring: testlar, hujjatlar ro'yxati va konsultatsiya anketasi shu javoblar bilan ochiladi.");
+    function card(t, cls){ var c = el("section", "set-card" + (cls ? " " + cls : "")); if(t) c.appendChild(el("h2", null, t)); grid.appendChild(c); return c; }
+    function act(c, icon, label, sub, fn, danger){ var b = el(typeof fn === "string" ? "a" : "button", "set-row" + (danger ? " danger" : "")); if(typeof fn === "string") b.href = fn; else { b.type = "button"; b.onclick = fn; } b.appendChild(ic(icon)); var t = el("span", "txt"); t.appendChild(el("b", null, label)); if(sub) t.appendChild(el("small", null, sub)); b.appendChild(t); b.appendChild(ic("next", "chev")); c.appendChild(b); return b; }
+    /* who is signed in */
+    var top = el("section", "me-top"), av = el("span", "me-av"), tt = el("div", "me-t"), nm0 = el("h2"); top.appendChild(av); top.appendChild(tt); tt.appendChild(nm0); main.appendChild(top);
+    function face(){ var n = ME_P.name || (u && u.email) || ""; av.textContent = ""; if(n) av.appendChild(document.createTextNode(n.charAt(0).toUpperCase())); else av.appendChild(ic("user")); nm0.textContent = ME_P.name || "Mening profilim"; nm0.toggleAttribute("data-notr", !!ME_P.name); }
+    face();
+    if(u){ var em = el("p", null, u.email || ""); em.setAttribute("data-notr", ""); tt.appendChild(em); if(SY.on || SY.err){ var ss = el("p", "me-sync"); ss.setAttribute("role", "status"); syState(ss); tt.appendChild(ss); } }
+    else tt.appendChild(el("p", null, "Ma'lumotlaringiz faqat shu qurilmada saqlanadi"));
+    if(!u && LIVE){ var ax = el("div", "me-act"); ax.appendChild(btn("gold", null, "Hisob ochish", "#royxat")); ax.appendChild(btn("line", null, "Kirish", "#kirish")); top.appendChild(ax); }
+    if(u && SY.need){
+      var gate = el("section", "card me-gate"); gate.appendChild(el("h2", null, "Profilni hisobda saqlaymizmi?")); gate.appendChild(el("p", null, "Rozi bo'lsangiz, profil javoblari, saqlangan universitetlar, ariza holati, belgilangan hujjatlar va o'z sanalaringiz hisobingizda saqlanadi. Oila daromadi, kalkulyator raqamlari va xat qoralamasi yuborilmaydi."));
+      var gl = el("a", "res-link"); gl.href = "#maxfiylik"; gl.appendChild(el("span", null, "Maxfiylik siyosati")); gl.appendChild(ic("next")); gate.appendChild(gl);
+      var gb = el("div", "ic-btns"), yes = el("button", "btn gold", "Yoshim 14+, roziman"), no = el("button", "btn line", "Hozircha faqat shu qurilmada"); yes.type = no.type = "button"; gb.appendChild(yes); gb.appendChild(no); gate.appendChild(gb); main.appendChild(gate);
+      yes.onclick = function(){ yes.disabled = true; syAgree().then(function(){ toast("Profilingiz hisobingizga saqlandi."); render(false); }).catch(function(){ yes.disabled = false; toast("Saqlanmadi. Internetni tekshirib, qayta urinib ko'ring."); }); }; no.onclick = function(){ gate.remove(); };
     }
-    pageHead(main, "Hisob", A.user.email || "");
-    var st = el("section", "card status" + (A.paid ? " ok" : ""));
-    var si = el("span", "lk-ic"); si.appendChild(ic(A.paid ? "check" : "lock")); st.appendChild(si);
-    var tt = el("div"); tt.appendChild(el("b", null, A.paid ? "Kurs ochiq" : "Kurs hali ochilmagan")); tt.appendChild(el("small", null, A.paid ? "Umrbod kirish. Bosqichlardagi belgilaringiz shu qurilmada saqlanadi." : "To'lovdan keyin hamma bosqichlar ochiladi.")); st.appendChild(tt);
-    main.appendChild(st);
-    if(r.paidReturn && !A.paid){
-      main.appendChild(callout({style:"info", text:"To'lov qabul qilinmoqda. Bir necha soniyadan keyin sahifa yangilanadi."}));
-      setTimeout(function(){ refreshAccess().then(function(){ if(route().view === "account") render(false); }); }, 4000);
+    if(u && A.reset){ var rc = el("section", "card me-gate"); rc.appendChild(el("h2", null, "Yangi parol qo'ying")); rc.appendChild(passForm()); main.appendChild(rc); }
+    main.appendChild(grid);
+    /* answers */
+    var c1 = card("Ma'lumotlarim", "me-form"), bar = el("p", "set-n"), pb = el("div", "cs-bar me-bar"), two = el("div", "set-two"), keys = ["name", "citizen", "diploma", "lvl", "field", "eng", "gr", "goal", "year", "pay", "grant"]; c1.appendChild(bar); c1.appendChild(pb); keys.forEach(function(){ pb.appendChild(el("i")); }); pb.setAttribute("aria-hidden", "true"); c1.appendChild(two);
+    function meter(){ var n = keys.filter(function(k){ return k === "lvl" ? ME && ME.lvl : ME_P[k]; }).length; bar.textContent = n === keys.length ? "Profil to'liq to'ldirilgan" : n + "/" + keys.length + " ta javob to'ldirilgan"; Array.prototype.forEach.call(pb.children, function(x, i){ x.classList.toggle("on", i < n); }); }
+    function put(k, v){ if(k === "lvl"){ ME = ME || {lvl:"", year:""}; ME.lvl = v; saveME(); syncPerson(); } else { ME_P[k] = v; savePerson(); if(k === "field") syncPerson(); } CSF = null; meter(); }
+    function wrap(label, n){ var l = el("label", "set-f"); l.appendChild(el("span", null, label)); l.appendChild(n); two.appendChild(l); return n; }
+    var nm = el("input"); nm.type = "text"; nm.name = "me-name"; nm.maxLength = 40; nm.autocomplete = "given-name"; nm.value = ME_P.name; nm.oninput = function(){ put("name", nm.value.trim()); face(); }; wrap("Ism", nm);
+    function list(o){ return Object.keys(o).map(function(k){ return [k, o[k].t || o[k]]; }); }
+    [["citizen", "Fuqarolik", list(ORIGINS)], ["diploma", "Attestat yoki diplom berilgan davlat", list(ORIGINS)], ["lvl", "Qaysi darajaga topshirasiz?", list(CLV)], ["field", "Yo'nalish", list(FIELDS)], ["eng", "Ingliz tili", list(CENG)], ["gr", "O'rtacha bahoingiz", list(CGR)], ["goal", "Qaysi davlatda o'qimoqchisiz?", GOAL], ["year", "Qaysi yilgi qabul?", [Y, Y + 1, Y + 2].map(function(y){ return [String(y), String(y)]; })], ["pay", "Kontraktga yillik byudjet", list(CPAY)], ["grant", "Stipendiya kerakmi?", list(CGNT)]].forEach(function(x){
+      var sl = el("select", "cityselect"), v = x[0] === "lvl" ? (ME && ME.lvl) || "" : ME_P[x[0]]; sl.name = "me-" + x[0]; [["", "Tanlanmagan"]].concat(x[2]).forEach(function(o){ var op = el("option", null, o[1]); op.value = o[0]; op.selected = o[0] === v; sl.appendChild(op); }); sl.onchange = function(){ put(x[0], sl.value); }; wrap(x[1], sl);
+    });
+    meter();
+    /* plan at a glance */
+    var c2 = card("Rejam"), fd = favDeadlines()[0]; act(c2, "heart", favs.length ? favs.length + " ta universitet saqlangan" : "Hali universitet saqlanmagan", favs.length ? favs.slice(0, 3).map(uName).join(", ") : "Yoqqanini kartadagi «Saqlash» bilan belgilang", favs.length ? "#rejam" : "#qidiruv");
+    if(fd) act(c2, "cal", uName(fd.u) + ": " + fd.x.date, leftLabel(daysLeft(fd.d)), "#kalendar");
+    var dm = docsMeter(); if(dm.all) act(c2, "checklist", dm.done + "/" + dm.all + " ta hujjat tayyor", CM[curC()] ? CM[curC()].name : "", "#" + dm.href);
+    act(c2, "star", "Menga mos universitet", "Bir necha savol", "#mos-universitet"); act(c2, "chat", "Konsultatsiyaga yozilish", "", "#konsultatsiya");
+    if(!CFG.openAll && u) act(c2, A.paid ? "check" : "lock", A.paid ? "Kurs ochiq" : "Kurs hali ochilmagan", "", "#kurs");
+    /* control over the data */
+    var c3 = card(u ? "Hisob va xavfsizlik" : "Ma'lumotlarim nazorati");
+    if(u){
+      var isPw = arr(u.identities).some(function(x){ return x && x.provider === "email"; }) || !arr(u.identities).length;
+      if(isPw){ var pr = act(c3, "lock", "Parolni almashtirish", "", function(){ var o = pr.nextSibling; if(o && o.classList && o.classList.contains("me-pass")) o.remove(); else pr.insertAdjacentElement("afterend", passForm()); }); }
+      act(c3, "download", "Ma'lumotlarimni yuklab olish", "Hisobingizdagi hamma narsa bitta faylda", function(){ A.sb.from("user_data").select("data,consent_v,consent_at,updated_at").eq("id", u.id).maybeSingle().then(function(x){ if(x.error) throw x.error; var a = el("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify({email:u.email, created_at:u.created_at, saved:x.data}, null, 1)], {type:"application/json"})); a.download = "uniroad-hisobim.json"; document.body.appendChild(a); a.click(); setTimeout(function(){ a.remove(); }, 500); }).catch(function(){ toast("Yuklab bo'lmadi. Internetni tekshirib, qayta urinib ko'ring."); }); });
+      act(c3, "out", "Chiqish", "Rejangiz shu qurilmada ham qoladi", function(){ out(false); }); act(c3, "out", "Chiqish va shu qurilmani tozalash", "Birovning yoki umumiy kompyuterda shuni tanlang", function(){ out(true); });
+      var dl = act(c3, "trash", "Hisobni o'chirish", "Hisobingiz va undagi ma'lumotlar butunlay o'chiriladi", function(){ if(c3.querySelector(".me-del")) return; var w = el("div", "me-del"), yb = el("button", "btn gold", "Ha, butunlay o'chirilsin"), nb = el("button", "btn line", "Bekor qilish"); yb.type = nb.type = "button"; w.appendChild(el("p", null, "Buni qaytarib bo'lmaydi. Rejangiz shu qurilmada qoladi.")); w.appendChild(yb); w.appendChild(nb); dl.insertAdjacentElement("afterend", w); nb.onclick = function(){ w.remove(); }; yb.focus();
+        yb.onclick = function(){ yb.disabled = true; clearTimeout(SY.t); A.sb.rpc("delete_my_account").then(function(x){ if(x.error) throw x.error; SY.on = false; sySet(null); return A.sb.auth.signOut({scope:"local"}); }).then(function(){ A.user = null; toast("Hisobingiz o'chirildi."); render(true); }).catch(function(){ yb.disabled = false; toast("O'chirilmadi. Internetni tekshirib, qayta urinib ko'ring."); }); }; }, true);
     }
-    if(A.paid) main.appendChild(rowBtn("route", "Kursni ochish", "Bosqichma-bosqich yo'riqnoma", "g", "#kurs"));
-    else main.appendChild(priceCard(false));
-    main.appendChild(rowBtn("chat", tgName() + " ga yozish", "Savol va yordam", null, tgUrl()));
-    var out = el("button", "prevlink"); out.type = "button"; out.appendChild(ic("out")); out.appendChild(el("span", null, "Hisobdan chiqish"));
-    out.onclick = function(){ A.sb.auth.signOut().then(function(){ A.user = null; A.paid = false; go(""); }); };
-    main.appendChild(out);
+    else if(!LIVE) c3.appendChild(el("p", "set-n", "Hisob ochib, profilni boshqa qurilmada ham ko'rish tez orada qo'shiladi."));
+    act(c3, "gear", "Sozlamalar", "Til, matn o'lchami, eslatmalar, zaxira nusxa", "#sozlamalar"); act(c3, "shield", "Maxfiylik siyosati", "Nima saqlanadi va uni qanday o'chirasiz", "#maxfiylik");
+    function out(wipe){ var go2 = function(){ clearTimeout(SY.t); SY.on = false; A.sb.auth.signOut({scope:"local"}).catch(function(){}).then(function(){ A.user = null; A.paid = false; if(wipe){ sySet(null); LS.keys().forEach(function(k){ LS.removeItem(k); }); try{ localStorage.removeItem(SKEY); localStorage.removeItem(AKEY); }catch(e){} location.hash = ""; location.reload(); return; } render(true); }); }; if(syMeta().dirty) syPush().then(function(){ if(wipe && syMeta().dirty && !confirm(T("Oxirgi o'zgarishlar hisobga saqlanmadi. Baribir tozalaymizmi?"))) return; go2(); }); else go2(); }
+    function passForm(){ var f = el("form", "me-pass"), l = el("label", "set-f"), i = el("input"), b = el("button", "btn gold", "Saqlash"), ms = el("p", "formmsg"); l.appendChild(el("span", null, "Yangi parol (kamida 8 belgi)")); i.type = "password"; i.autocomplete = "new-password"; i.maxLength = 100; l.appendChild(i); b.type = "submit"; ms.setAttribute("role", "alert"); f.noValidate = true; f.appendChild(l); f.appendChild(b); f.appendChild(ms);
+      f.onsubmit = function(e){ e.preventDefault(); if(i.value.length < 8){ ms.textContent = "Parol kamida 8 belgidan iborat bo'lsin."; i.focus(); return; } b.disabled = true; A.sb.auth.updateUser({password:i.value}).then(function(x){ if(x.error) throw x.error; A.reset = false; toast("Parol almashtirildi."); render(false); }).catch(function(x){ b.disabled = false; ms.textContent = authError(x && x.message); }); }; return f; }
+    if(r.paidReturn && u && !A.paid) setTimeout(function(){ refreshAccess().then(function(){ if(route().view === "account") render(false); }); }, 4000);
     footer(main);
   }
 

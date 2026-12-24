@@ -11,10 +11,13 @@ app.pagescms.org → uprep-site. Bo'limlar: Bosh sahifa, Biz haqimizda, Noldan: 
 `python3 scripts/build_qollanma.py` beshala davlat bo'yicha bitta PDF yasaydi: `dist/qollanma/uniroad-toliq-qollanma.pdf`. Matn `content/` dagi ma'lumotdan olinadi, shuning uchun narx yoki sana o'zgargach qayta ishga tushirish kifoya. Fayl saytga qo'yilmagan.
 
 ## Hisob va to'lovni yoqish (bir marta)
-1. **Supabase** (supabase.com, GitHub bilan kiring) → New project.
-   - SQL Editor → `supabase/schema.sql` ni ishga tushiring.
+1. **Supabase** (supabase.com, GitHub bilan kiring) → New project, **Region: Central EU (Frankfurt)** (maxfiylik siyosatida shunday yozilgan).
+   - SQL Editor → `supabase/schema.sql` ni ishga tushiring (qayta ishga tushirsa ham zarar qilmaydi).
    - Authentication → URL Configuration → Site URL: sayt manzili.
-   - Project Settings → API → `Project URL` va `anon public` kalitni `assets/config.js` ga yozing.
+   - Project Settings → API → `Project URL` va `anon public` kalitni `assets/config.js` ga yozing. `service_role` kalitni saytga hech qachon yozmang.
+   - Authentication → Sign In / Providers → Email → "Confirm email": pochta xizmati (SMTP) ulanmaguncha o'chiq tursin, chunki Supabase'ning o'z pochtasi talabalarga xat yubormaydi. SMTP ulangach, uni yoqing va `config.js` da `mail: true` qiling: shunda «Parolni unutdingizmi?» ham ishlaydi.
+   - Bepul tarifda loyiha bir hafta ishlatilmasa to'xtab qoladi (ma'lumot saqlanadi, paneldan qayta yoqiladi).
+   - Hisobda nima saqlanishi: `assets/app.js` dagi `SYF` ro'yxati. O'zgartirsangiz, `content/privacy.json` ni ham yangilang va `PRIVACY_V` ni almashtiring.
 2. **Stripe** (stripe.com, Italiya) → Managed Payments'ni yoqing.
    - Mahsulot: "Uniroad: Italiya kursi", 399 € (valyuta: EUR), bir martalik, tax code `txcd_20060358` (Online courses – written material).
    - Payment Link yarating; "After payment" → redirect: `<sayt>/#hisob?paid=1`. Havolani `assets/config.js` dagi `paymentLink` ga yozing.
