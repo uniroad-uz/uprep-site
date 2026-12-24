@@ -1485,7 +1485,9 @@
 "Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Пять стран рядом по одним и тем же вопросам. Каждая цифра взята из официального источника.",
 "Magistraturaga universitetning o'z saytida topshirasiz, UCAS orqali emas.": "В магистратуру подают на сайте самого университета, а не через UCAS.",
 "5 davlatdagi 145 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "145 основных университета в 5 странах: условия приёма, сроки, направления и цены",
-"Nemis tilidagi dasturlar": "Программы на немецком"
+"Nemis tilidagi dasturlar": "Программы на немецком",
+"Qanday topshiriladi": "Как подать",
+"Uy, sug'urta, ish va kundalik to'lovlar": "Жильё, страховка, работа и повседневные платежи"
 },
 "p": [
 [
@@ -2311,6 +2313,10 @@
 [
 "^Ariza: (.+)$",
 "Подача: $1"
+],
+[
+"^Tekshirilgan sana: (.+)$",
+"Дата проверки: $1"
 ]
 ]
 }

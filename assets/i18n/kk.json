@@ -1489,7 +1489,9 @@
 "Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Бірдей сұрақтар бойынша бес ел қатар. Әр сан ресми дереккөзден алынған.",
 "Magistraturaga universitetning o'z saytida topshirasiz, UCAS orqali emas.": "Магистратураға UCAS арқылы емес, университеттің өз сайтында тапсырасыз.",
 "5 davlatdagi 145 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "5 елдегі 145 негізгі университет: қабылдау шарттары, мерзімдер, бағыттар және бағалар",
-"Nemis tilidagi dasturlar": "Неміс тіліндегі бағдарламалар"
+"Nemis tilidagi dasturlar": "Неміс тіліндегі бағдарламалар",
+"Qanday topshiriladi": "Қалай тапсырылады",
+"Uy, sug'urta, ish va kundalik to'lovlar": "Баспана, сақтандыру, жұмыс және күнделікті төлемдер"
 },
 "p": [
 [
@@ -2315,6 +2317,10 @@
 [
 "^Ariza: (.+)$",
 "Өтінім: $1"
+],
+[
+"^Tekshirilgan sana: (.+)$",
+"Тексерілген күні: $1"
 ]
 ]
 }

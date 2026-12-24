@@ -211,6 +211,16 @@
      "type": "text",
      "title": "Magistratura uchun",
      "body": "Magistratura arizasi UCAS'da emas, universitetning o'z saytida beriladi. Bir nechta universitetga topshirish mumkin; ariza to'lovi bor-yo'qligini universitet belgilaydi: ko'pida bepul. Muddat ochiq yozilgan universitetlarda viza kerak bo'lganlar uchun oxirgi kun ko'pincha iyul va avgust 2027 ga to'g'ri keladi, joy to'lsa qabul oldinroq yopiladi. Taklif olgach, odatda £1 000–£4 500 depozit to'lanadi. Aniq sana, narx va diplom talabi har bir universitet sahifasining «Magistratura» qismida."
+    },
+    {
+     "type": "list",
+     "title": "Ko'p uchraydigan xatolar",
+     "style": "bullets",
+     "items": [
+      "Shaxsiy bayonda umumiy gaplar yozish: aynan shu yo'nalishni nega tanlaganingizni misol bilan ko'rsating.",
+      "Tavsiyanomani kech so'rash: usiz UCAS arizasi yuborilmaydi.",
+      "5 ta tanlovning hammasini juda yuqori talabli universitetlarga berish."
+     ]
     }
    ]
   },
@@ -266,6 +276,16 @@
      "type": "callout",
      "style": "info",
      "text": "TB testi Buyuk Britaniyaga 6 oydan ortiq muddatga borayotgan va ro'yxatdagi davlatda kamida 6 oy yashagan kishilarga kerak. Sertifikat 6 oy amal qiladi; testni pasport bilan, Home Office tasdiqlagan klinikada topshirasiz."
+    },
+    {
+     "type": "list",
+     "title": "Ko'p uchraydigan xatolar",
+     "style": "bullets",
+     "items": [
+      "Pulni 28 kun ushlab turmaslik: bir kunga ham kerakli summadan kamaysa, ariza rad etilishi mumkin.",
+      "Bank ko'chirmasini erta olish: 28 kunlik davr arizadan oldingi 31 kun ichida tugashi kerak.",
+      "TB testini tasdiqlanmagan klinikada topshirish."
+     ]
     }
    ]
   },
@@ -300,6 +320,16 @@
      "type": "callout",
      "style": "warn",
      "text": "Oila a'zolarini (turmush o'rtoq, farzand) faqat PhD yoki tadqiqot magistraturasida yoki hukumat homiyligida 6 oydan uzun kursda o'qiyotganlar olib kela oladi."
+    },
+    {
+     "type": "list",
+     "title": "Ko'p uchraydigan xatolar",
+     "style": "bullets",
+     "items": [
+      "CASdagi ism, pasport raqami yoki kurs nomidagi xatoni tekshirmaslik: farq bo'lsa, universitetdan tuzatishni so'rang.",
+      "Vizani kutmasdan qaytarib bo'lmaydigan chipta olish.",
+      "Vositachiga ishonib, arizadagi ma'lumotni o'zingiz o'qimaslik: javobgar sizsiz."
+     ]
     }
    ]
   },
@@ -312,6 +342,40 @@
    "blocks": [
     {
      "type": "list",
+     "title": "Kelgandan keyin: shu tartibda",
+     "style": "steps",
+     "items": [
+      "Uchishdan oldin UKVI hisobini oching va pasportingizni eVisa'ga bog'lang: bu bepul.",
+      "Universitetga ro'yxatdan o'tishda pasport va share code ko'rsatasiz. Kodni gov.uk saytidan olasiz, u 90 kun amal qiladi.",
+      "Universitet hujjatlarni joyida tekshiradi: belgilangan kunga kechikmang, kech qolsangiz homiylik (CAS) bekor bo'lishi mumkin.",
+      "Bank hisobi oching: pasport, eVisa va universitetning bank uchun xati (introduction letter) kerak bo'ladi.",
+      "Oilaviy shifokorga (GP) yoziling: bepul, Angliyada onlayn. Tibbiy yig'imni viza bilan to'lagansiz, shuning uchun NHS xizmati ochiq.",
+      "Council Tax'dan ozod bo'lish uchun universitetdan talaba ma'lumotnomasini olib, mahalliy kengashga (council) yuboring.",
+      "Ishlamoqchi bo'lsangiz, National Insurance raqamiga onlayn ariza bering. U 4 haftagacha keladi, ishni undan oldin ham boshlash mumkin."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Birinchi hafta: checklist",
+     "style": "checklist",
+     "items": [
+      "Turar joy (kelishdan oldin)",
+      "Britaniya SIM-kartasi",
+      "UKVI hisobi va share code",
+      "Universitetda ro'yxatdan o'tish",
+      "Bank hisobi",
+      "GP shifokoriga yozilish",
+      "Council Tax uchun talaba ma'lumotnomasi"
+     ],
+     "todo": true
+    },
+    {
+     "type": "callout",
+     "style": "warn",
+     "text": "Student visa bilan yakka tartibdagi tadbirkor (self-employed) bo'lib ishlash mumkin emas: kuryerlik ilovalari va frilans ham ko'pincha shunga kiradi."
+    },
+    {
+     "type": "list",
      "title": "Bilib qo'ying",
      "style": "bullets",
      "items": [
@@ -320,6 +384,12 @@
       "Tibbiy yig'imni to'laganingiz uchun NHS (davlat tibbiyoti) xizmatidan foydalanasiz; retsept dorilar va stomatologiya kabi ayrim xizmatlar pullik.",
       "O'qishni tugatgach, Graduate visa: 18 oy (1.01.2027 dan topshirilganda), PhD uchun 3 yil."
      ]
+    },
+    {
+     "type": "button",
+     "label": "Buyuk Britaniyada yashash",
+     "note": "Uy, sug'urta, ish va kundalik to'lovlar",
+     "url": "#buyuk-britaniya/yashash"
     }
    ]
   }
@@ -369,13 +439,166 @@
    ]
   }
  ],
+ "living": {
+  "title": "Buyuk Britaniyada yashash",
+  "updated": "24.12.2026",
+  "lead": "Turar joy, firibgarlardan saqlanish, NHS, ish va kundalik to'lovlar: talabalar eng ko'p qiynaladigan narsalar, sodda tilda.",
+  "sections": [
+   {
+    "id": "uy",
+    "icon": "home2",
+    "title": "Kvartira topish",
+    "intro": "Birinchi yil uchun eng oson va xavfsiz yo'l: universitet yotoqxonasi (halls).",
+    "items": [
+     "Taklifni qabul qilishingiz bilan universitet yotoqxonasiga ariza bering: ko'p universitetda birinchi kurs uchun muddat bor.",
+     "Xususiy yotoqxona va umumiy uy ham bor. Narxga kommunal va internet kiradimi, solishtiring.",
+     "Angliyada uy egasi ijaraga huquqingizni tekshiradi (Right to Rent): unga share code yoki hujjat ko'rsatasiz.",
+     "London ancha qimmat: rasmiy hisobda ham oyiga £1 570, boshqa shaharlarda £1 203."
+    ]
+   },
+   {
+    "id": "firib",
+    "icon": "shield",
+    "title": "Firibgarlardan saqlanish",
+    "intro": "Britaniya politsiyasi talabalarni ijara firibgarligidan alohida ogohlantiradi.",
+    "items": [
+     "Uyni ko'rmasdan va shartnoma imzolamasdan pul o'tkazmang.",
+     "«Men chet eldaman, kalitni pochta orqali yuboraman» degan egaga ishonmang: bu klassik firibgarlik.",
+     "Narx atrofdagidan ancha arzon bo'lsa, bu xavf belgisi.",
+     "Shaxsan bora olmasangiz, video-qo'ng'iroq orqali uyni jonli ko'rsatishni so'rang.",
+     "Home Office yoki politsiya nomidan qo'ng'iroq qilib pul so'rashsa, bu firibgarlik: go'shakni qo'ying va universitetga ayting."
+    ]
+   },
+   {
+    "id": "shartnoma",
+    "icon": "doc",
+    "title": "Ijara shartnomasi",
+    "intro": "Depozitingizni qonun himoya qiladi.",
+    "items": [
+     "Angliya va Uelsda uy egasi depozitni 30 kun ichida himoya tizimiga (DPS, MyDeposits yoki TDS) qo'yishi shart.",
+     "Ikkala tomon summaga kelishgach, depozit 10 kun ichida qaytariladi.",
+     "Ko'chib kirganda xona holatini suratga oling: chiqib ketganda bahsda dalil bo'ladi.",
+     "Uy egasi kirishdan kamida 24 soat oldin ogohlantirishi kerak (shoshilinch holatdan tashqari).",
+     "Shartnomani imzolashdan oldin tarjima qilib, tushunib oling."
+    ]
+   },
+   {
+    "id": "sogliq",
+    "icon": "heart",
+    "title": "Sog'liq",
+    "intro": "Viza bilan to'langan tibbiy yig'im (IHS) NHS xizmatini ochadi.",
+    "items": [
+     "GP shifokoriga yozilish Angliyada bepul va ko'pincha 5 ish kunida tugaydi.",
+     "Shoshilinch bo'lmagan savol uchun: 111. Hayotga xavf bo'lsa: 999.",
+     "Angliyada retsept dorilari, stomatolog va ko'zoynak pullik."
+    ]
+   },
+   {
+    "id": "ish",
+    "icon": "briefcase",
+    "title": "Ishlash",
+    "intro": "Ruxsat etilgan soat vizangizda yozilgan.",
+    "items": [
+     "Bakalavr va undan yuqori darajada: o'quv davrida haftasiga 20 soatgacha.",
+     "Yakka tartibdagi tadbirkor (self-employed) bo'lib yoki professional sportchi sifatida ishlash mumkin emas.",
+     "Soatni oshirish viza qoidasini buzish hisoblanadi: ish beruvchi rozi bo'lsa ham qilmang."
+    ]
+   },
+   {
+    "id": "transport",
+    "icon": "route",
+    "title": "Transport va kundalik to'lovlar",
+    "intro": "Bu to'lovlar byudjetga kirishi kerak.",
+    "items": [
+     "16–25 Railcard: yiliga £35 yoki 3 yilga £80, ko'p poyezd chiptalariga chegirma beradi.",
+     "Council Tax: hamma yashovchilar kunduzgi talaba bo'lsa, to'lanmaydi. Uyda talaba bo'lmagan odam yashasa, hisob keladi.",
+     "TV Licence yiliga £180: jonli TV yoki BBC iPlayer ko'rsangiz kerak, yotoqxona xonasida ham."
+    ]
+   },
+   {
+    "id": "qiyin",
+    "icon": "stop",
+    "title": "Qiyinchiliklar: halol gapiramiz",
+    "intro": "Birinchi yil oson emas. Oldindan bilsangiz, tayyor bo'lasiz.",
+    "items": [
+     "Bank hisobi birinchi haftada ochilmasligi mumkin: 1–2 oylik xarajat uchun boshqa to'lov kartangiz bo'lsin.",
+     "Darsga qatnashishni universitet kuzatadi. Uzoq qoldirsangiz, homiylik to'xtaydi va viza bekor bo'lishi mumkin.",
+     "Ish kontraktni yopmaydi: 20 soatlik ish faqat yashash xarajatining bir qismiga yetadi.",
+     "Yolg'izlik va sog'inch tabiiy. Talabalar uyushmalari va universitet tadbirlari yordam beradi."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "label": "GOV.UK: Student visa",
+    "url": "https://www.gov.uk/student-visa"
+   },
+   {
+    "label": "GOV.UK: depozitni himoya qilish",
+    "url": "https://www.gov.uk/tenancy-deposit-protection"
+   },
+   {
+    "label": "GOV.UK: Right to Rent",
+    "url": "https://www.gov.uk/prove-right-to-rent"
+   },
+   {
+    "label": "NHS: GP shifokoriga yozilish",
+    "url": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/"
+   },
+   {
+    "label": "UKCISA: bank hisobi ochish",
+    "url": "https://www.ukcisa.org.uk/student-advice/finances/opening-a-bank-account/"
+   },
+   {
+    "label": "GOV.UK: Council Tax va talabalar",
+    "url": "https://www.gov.uk/council-tax/discounts-for-full-time-students"
+   },
+   {
+    "label": "GOV.UK: National Insurance raqami",
+    "url": "https://www.gov.uk/apply-national-insurance-number"
+   },
+   {
+    "label": "Action Fraud: talabalar va ijara firibgarligi",
+    "url": "https://www.actionfraud.police.uk/news/students-urged-to-watch-out-for-rental-scams"
+   },
+   {
+    "label": "GOV.UK: TV Licence",
+    "url": "https://www.gov.uk/tv-licence"
+   },
+   {
+    "label": "16–25 Railcard",
+    "url": "https://www.16-25railcard.co.uk/"
+   }
+  ]
+ },
  "scholarships": [
   {
    "name": "Gates Cambridge",
    "amount": "To'liq: kontrakt, yashash uchun 12 oyga £23 152 (2026/27), aviachipta, viza va tibbiy yig'im",
    "who": "Cambridge'da 1 yillik kunduzgi magistratura yoki PhD o'qimoqchi bo'lgan, Britaniyadan boshqa har qanday davlat fuqarosi. MBA, MFin, MASt va PGCE kirmaydi. Alohida sayt yo'q: Cambridge arizasining o'zida so'raysiz.",
    "when": "Kursga qarab 8.12.2026 (o'tgan) yoki 6.01.2027, 23:59 (Britaniya vaqti)",
-   "url": "https://www.gatescambridge.org/apply/eligibility/"
+   "url": "https://www.gatescambridge.org/apply/eligibility/",
+   "how": {
+    "steps": [
+     "Cambridge'ning Graduate Application Portal'ida kurs va kollejga ariza to'ldiring.",
+     "Shu arizaning moliyalashtirish qismida Gates Cambridge bo'limini to'ldiring: 4 ta savolga qisqa javob yoziladi.",
+     "2 ta ilmiy tavsiyadan tashqari alohida Gates tavsiyanomasini so'rang.",
+     "PhD bo'lsa, tadqiqot taklifini yuklang.",
+     "Kurs sahifasidagi «Funding Deadline» gacha hammasini, tavsiyalar bilan, yuboring."
+    ],
+    "tips": [
+     "Savollar: akademik yutuq, nega aynan shu kurs, boshqalar hayotini yaxshilash, liderlik.",
+     "Universitet bo'limi avval sizni nomzod qilib ko'rsatadi, keyin suhbat bo'ladi.",
+     "Gates tavsiyanomasi uchinchi ilmiy tavsiya emas: u sizning insoniy fazilatlaringiz haqida bo'lishi kerak."
+    ],
+    "links": [
+     {
+      "label": "Gates Cambridge: qanday topshiriladi",
+      "url": "https://www.gatescambridge.org/apply/how-to-apply/"
+     }
+    ],
+    "checked": "24.12.2026"
+   }
   },
   {
    "name": "Clarendon Fund (Oxford)",
@@ -389,14 +612,46 @@
    "amount": "To'liq: kontrakt va yashash puli, liderlik dasturi",
    "who": "O'zbekiston, Qozog'iston, Tojikiston va Turkiya ro'yxatda bor. Faqat Oxford'ning ro'yxatdagi magistratura kurslari uchun; o'qishdan keyin vatanga qaytish niyati kerak. Oxford arizasida shu stipendiyani belgilaysiz.",
    "when": "Kursingizning dekabr yoki yanvar muddatigacha",
-   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme"
+   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
+   "how": {
+    "steps": [
+     "Ro'yxatdagi magistratura kurslaridan birini tanlang.",
+     "Oxford arizasida shu stipendiyani belgilang va so'ralgan qo'shimcha javoblarni yozing.",
+     "Kursning dekabr yoki yanvar muddatigacha hamma hujjat va tavsiyalarni yuboring."
+    ],
+    "tips": [
+     "Muddatdan keyin yuborilgan ariza stipendiyaga ko'rib chiqilmaydi, kursga joy bo'lsa ham."
+    ],
+    "checked": "24.12.2026"
+   }
   },
   {
    "name": "Chevening (Buyuk Britaniya hukumati)",
    "amount": "Magistratura uchun hukumat stipendiyasi",
    "who": "Bakalavrdan keyin kamida 2 yil (2 800 soat) ish tajribasi; o'qishdan keyin vataningizga kamida 2 yilga qaytish; 3 ta kursga topshirib, muddatgacha kamida bittasidan shartsiz taklif olish. O'zbekiston, Qozog'iston, Tojikiston va Turkiya ro'yxatda bor.",
    "when": "2027/28 uchun qabul yopilgan; keyingi qabul chevening.org saytida e'lon qilinadi",
-   "url": "https://www.chevening.org/apply/eligibility/"
+   "url": "https://www.chevening.org/apply/eligibility/",
+   "how": {
+    "steps": [
+     "Ariza oynasi ochilganda chevening.org'da onlayn topshiring.",
+     "4 ta inshoni yozing: liderlik, aloqalar o'rnatish, kurs tanlovi, kelajak rejasi. Hammasi teng baholanadi.",
+     "3 ta magistratura kursini tanlang va ularga universitet saytida alohida ariza bering.",
+     "Tavsiya beradigan 2 kishini ko'rsating.",
+     "Suhbatga chaqirilsangiz, tavsiyanomalar undan kamida 7 ish kuni oldin yuklangan bo'lsin.",
+     "Belgilangan muddatgacha kamida bitta kursdan shartsiz taklif oling."
+    ],
+    "tips": [
+     "2027/28 davri: suhbatlar 2027 yil mart–aprelda, shartsiz taklif muddati 8.07.2027, 17:00. Yangi ariza hozir qabul qilinmaydi.",
+     "Umumiy gap yozmang: har inshoda bitta aniq voqea, sizning harakatingiz va natijasi bo'lsin."
+    ],
+    "links": [
+     {
+      "label": "Chevening",
+      "url": "https://www.chevening.org/"
+     }
+    ],
+    "checked": "24.12.2026"
+   }
   },
   {
    "name": "Exeter Excellence",
@@ -417,14 +672,42 @@
    "amount": "Kontrakt uchun kamida £10 000",
    "who": "1 yillik magistratura; 2027 yilda 19 davlat fuqarolari uchun, ular orasida Turkiya bor (O'zbekiston, Qozog'iston va Tojikiston yo'q). Qatnashuvchi universitet orqali beriladi.",
    "when": "2027-yil kuzida boshlanadigan o'qish uchun; muddat har bir universitet sahifasida",
-   "url": "https://opportunities-insight.britishcouncil.org/short-articles/opportunities/bids-great-scholarships-2027-now-open"
+   "url": "https://opportunities-insight.britishcouncil.org/short-articles/opportunities/bids-great-scholarships-2027-now-open",
+   "how": {
+    "steps": [
+     "Qatnashuvchi universitetlar ro'yxatidan fuqaroligingiz bor universitetni toping.",
+     "Avval shu universitet magistraturasiga ariza berib, taklif oling.",
+     "Universitetning o'z sahifasidagi stipendiya formasini to'ldiring."
+    ],
+    "tips": [
+     "Turkiya fuqarolari uchun 2027/28 misollari: Kent (muddat 23.04.2027) va Cranfield (17.05.2027)."
+    ],
+    "links": [
+     {
+      "label": "British Council: GREAT Scholarships",
+      "url": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships"
+     }
+    ],
+    "checked": "24.12.2026"
+   }
   },
   {
    "name": "Universitetlarning o'z stipendiyalari",
    "amount": "Universitetga qarab",
    "who": "2027 kirish uchun, masalan: Strathclyde (bakalavrga yiliga £5 000), Leicester (yiliga £3 000 yoki £5 000), Swansea (1-yil £4 000), Sheffield (bakalavrga yiliga £2 500), Coventry (yiliga £2 000), Cardiff (£3 500, Turkiyaga £5 000), Queen Mary (magistraturaga £5 000 yoki £6 000). Universitetning o'z stipendiyasi uning sahifasida yozilgan.",
    "when": "Har bir universitet sahifasida",
-   "url": "https://www.strath.ac.uk/studywithus/scholarships/"
+   "url": "https://www.strath.ac.uk/studywithus/scholarships/",
+   "how": {
+    "steps": [
+     "Universitet sahifasida «International scholarships» bo'limini oching va davlatingizni tekshiring.",
+     "Avtomatik beriladimi yoki alohida ariza kerakmi, aniqlang.",
+     "Alohida ariza bo'lsa, odatda avval kursga taklif olgan bo'lishingiz kerak."
+    ],
+    "tips": [
+     "Ba'zi chegirmalar bir-biriga qo'shilmaydi: shartini o'qing."
+    ],
+    "checked": "24.12.2026"
+   }
   },
   {
    "name": "Vatandagi davlat stipendiyalari",

@@ -65,6 +65,7 @@ function countryTrim(d, base) {
   if (!d || typeof d !== "object") return d;
   const src = base || d;
   const out = { ...d };
+  delete out.living; // like Italy's living guide: part of the course
   if (Array.isArray(d.steps)) out.steps = d.steps.map(s => {
     const free = (src.steps || []).find(x => x.id === s.id)?.free;
     if (free) return s;

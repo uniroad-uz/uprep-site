@@ -1,7 +1,7 @@
 {
   "title": "Vengriyada o'qish",
   "lead": "Vengriya hukumatining Stipendium Hungaricum dasturi kontraktni to'liq yopadi, oylik stipendiya, yotoqxona yoki ijara puli va tibbiy sug'urta beradi. O'zbekiston, Qozog'iston, Tojikiston va Turkiya fuqarolari ariza bera oladi. 2027/28 o'quv yili uchun ariza 15-yanvar 2027 gacha.",
-  "updated": "23.12.2026",
+  "updated": "24.12.2026",
   "inOne": "Stipendium Hungaricum'ga 15-yanvar 2027 gacha onlayn ariza berasiz va o'z davlatingiz vazirligidan tavsiya (nominatsiya) olasiz; bahorda universitet imtihoni yoki suhbati bo'ladi, natija 15-iyulgacha, o'qish sentyabrda.",
   "stats": [
     {
@@ -182,6 +182,16 @@
           "type": "callout",
           "style": "info",
           "text": "IELTS majburiy emas: universitet qabul qiladigan, nazorat ostida o'tkazilgan istalgan til imtihoni bo'ladi. Oldingi o'qishingiz shu tilda bo'lgan bo'lsa, buni tasdiqlovchi hujjat ham yuklanishi mumkin. Tibbiy ma'lumotnoma faqat g'oliblarga kerak: 1-noyabr 2026 dan keyin berilgan bo'lishi va Vengriyaga olib kelinishi kerak."
+        },
+        {
+          "type": "list",
+          "title": "Ko'p uchraydigan xatolar",
+          "style": "bullets",
+          "items": [
+            "Motivatsion xatni qisqa yozish: rasmiy talab kamida 1 sahifa.",
+            "Hujjat tarjimasini unutish: fayl bor, lekin tarjimasi yo'q bo'lsa, ariza to'liq hisoblanmaydi.",
+            "4 MB dan katta fayl tayyorlash: tizim qabul qilmaydi."
+          ]
         }
       ]
     },
@@ -206,6 +216,16 @@
           "type": "callout",
           "style": "warn",
           "text": "Muddatdan keyin hech qanday ariza qabul qilinmaydi. Har bir fayl 4 MB dan oshmasligi kerak: skanerlashda buni hisobga oling."
+        },
+        {
+          "type": "list",
+          "title": "Ko'p uchraydigan xatolar",
+          "style": "bullets",
+          "items": [
+            "Arizani saqlab, «Submit» tugmasini bosmaslik: yuborilmagan ariza ko'rib chiqilmaydi.",
+            "Faqat onlayn topshirib, davlatingizdagi yuboruvchi tashkilotni unutish: nominatsiyasiz stipendiya berilmaydi.",
+            "Oxirgi kuni, 14:00 ga yaqin topshirish: tizim sekinlashishi mumkin."
+          ]
         }
       ]
     },
@@ -306,16 +326,74 @@
             "Vengriyada 30 kun ichida chet elliklar politsiyasining mahalliy bo'limida yashash ruxsatnomasi kartasini olasiz.",
             "Qozog'iston, Tojikiston va Turkiyadan: Vengriyaning sizning davlatingizdagi elchixonasi yoki konsulligi sahifasidagi tartib bo'yicha topshirasiz."
           ]
+        },
+        {
+          "type": "list",
+          "title": "Ko'p uchraydigan xatolar",
+          "style": "bullets",
+          "items": [
+            "Airbnb yoki mehmonxonani doimiy manzil deb ko'rsatish: uzoq muddatli turar joy uchun qabul qilinmaydi.",
+            "Sug'urta summasini tekshirmaslik: kamida 30 000 € kerak.",
+            "Vengriyaga kelgach 30 kunlik muddatni o'tkazib yuborish."
+          ]
         }
       ]
     },
     {
       "id": "hu8",
-      "title": "Vengriyada o'qish",
+      "title": "Vengriyaga kelgach",
       "sub": "Birinchi kunlar va qoidalar",
       "when": "Sentyabr 2027",
       "free": false,
       "blocks": [
+        {
+          "type": "list",
+          "title": "Kelgandan keyin: shu tartibda",
+          "style": "steps",
+          "items": [
+            "Universitet koordinatoriga kelganingizni ayting. Stipendium Hungaricum talabalari kelish sanasini 15–30 kun oldin xabar qiladi.",
+            "Turar joyni ro'yxatdan o'tkazing: kirganingizdan keyin 3 kun ichida, Enter Hungary tizimi orqali. Bu bepul, formaga uy egasi yoki yotoqxona imzo qo'yadi.",
+            "Universitetga yoziling va Neptun tizimida faol talaba maqomini oling.",
+            "Yashash ruxsatnomasi kartasini 30 kun ichida oling: universitetingiz yoki chet elliklar politsiyasi (OIF) qayerdan olishni aytadi.",
+            "Soliq raqamini (adóazonosító jel) NAV idorasida oling: raqam darhol beriladi, karta keyin keladi.",
+            "Forintda bank hisobi oching va hisob raqami bilan soliq raqamini Neptun'ga kiriting. Ularsiz stipendiya o'tkazilmaydi.",
+            "Stipendium Hungaricum bo'lsa: stipendiya shartnomasini imzolang va TAJ kartasiga (davlat tibbiyoti) ariza bering. Karta taxminan 3 oyda tayyor bo'ladi.",
+            "Talaba kartasini rasmiylashtiring: transport va muzeylarda chegirma beradi."
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Birinchi hafta: checklist",
+          "style": "checklist",
+          "items": [
+            "Turar joyni ro'yxatdan o'tkazish (3 kun ichida)",
+            "Vengriya SIM-kartasi",
+            "Koordinator bilan uchrashuv",
+            "Universitetga yozilish (Neptun)",
+            "Soliq raqami",
+            "Bank hisobi (forintda)",
+            "Transport chiptasi"
+          ],
+          "todo": true
+        },
+        {
+          "type": "list",
+          "title": "Universitetga yozilish uchun hujjatlar (ELTE misolida)",
+          "style": "checklist",
+          "items": [
+            "Pasport va yashash ruxsatnomasi",
+            "Turar joy haqidagi forma",
+            "Diplom yoki attestatning asl nusxasi, nusxasi va tarjimasi",
+            "Til sertifikati",
+            "Surat, 3,5×4,5 sm",
+            "Neptun'dan chiqarilgan yozilish varaqasi"
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "warn",
+          "text": "Manzil o'zgarsa, 3 kun ichida qayta ro'yxatdan o'ting. Ruxsatnomani uzaytirishga muddati tugashidan kamida 30 kun oldin ariza bering."
+        },
         {
           "type": "list",
           "title": "Bilib qo'ying",
@@ -326,6 +404,12 @@
             "Stipendiya va ijara puli xarajatlarning hammasini yopmaydi: oyiga qancha o'z pulingiz kerakligini shahar bo'yicha oldindan hisoblang.",
             "Stipendiyani saqlab qolish uchun o'qishda muvaffaqiyatli bo'lishingiz kerak: universitet qoidalarini birinchi haftada o'qing."
           ]
+        },
+        {
+          "type": "button",
+          "label": "Vengriyada yashash",
+          "note": "Uy, sug'urta, ish va kundalik to'lovlar",
+          "url": "#vengriya/yashash"
         }
       ]
     }
@@ -384,13 +468,162 @@
       ]
     }
   ],
+  "living": {
+    "title": "Vengriyada yashash",
+    "updated": "24.12.2026",
+    "lead": "Yotoqxona va ijara, firibgarlardan saqlanish, tibbiyot, ish va kundalik hayot: talabalar eng ko'p qiynaladigan narsalar, sodda tilda.",
+    "sections": [
+      {
+        "id": "uy",
+        "icon": "home2",
+        "title": "Kvartira topish",
+        "intro": "Stipendium Hungaricum talabasi yotoqxona yoki oyiga 40 000 Ft ijara puli oladi.",
+        "items": [
+          "Yotoqxona o'rni cheklangan. Universitet so'raganda darhol javob bering.",
+          "Ijara puli kvartira narxini to'liq yopmaydi, ayniqsa Budapeshtda. Farqni o'zingiz to'laysiz.",
+          "Ko'p uy egalari 10 yoki 12 oylik shartnomani afzal ko'radi.",
+          "Birinchi haftalar uchun hostel yoki xususiy yotoqxona bron qiling, uyni joyida ko'rib tanlang."
+        ]
+      },
+      {
+        "id": "firib",
+        "icon": "shield",
+        "title": "Firibgarlardan saqlanish",
+        "intro": "Uyni o'zingiz ko'rmaguningizcha hech narsa to'lamang.",
+        "items": [
+          "Uyni ko'rmasdan va shartnoma imzolamasdan pul o'tkazmang.",
+          "«Men chet eldaman, kalitni pochta orqali yuboraman» degan egaga ishonmang: bu klassik firibgarlik.",
+          "Narx atrofdagidan ancha arzon bo'lsa, bu xavf belgisi.",
+          "Shaxsan bora olmasangiz, video-qo'ng'iroq orqali uyni jonli ko'rsatishni so'rang.",
+          "Shartnomani puldan keyin imzolaymiz deydigan egadan voz keching."
+        ]
+      },
+      {
+        "id": "shartnoma",
+        "icon": "doc",
+        "title": "Ijara shartnomasi",
+        "intro": "Shartnomasiz manzilni ro'yxatdan o'tkazib bo'lmaydi, manzilsiz esa yashash ruxsatnomasi bilan muammo bo'ladi.",
+        "items": [
+          "Depozit odatda 1–2 oylik ijara, ko'chib kirishdan oldin to'lanadi va chiqib ketganda qaytariladi.",
+          "Shartnomada manzil, oylik to'lov, muddat va shartlar yozilsin.",
+          "Uyning bir nechta egasi bo'lsa, hammasi imzo qo'yishi kerak (Pécs universiteti maslahati).",
+          "Ega manzilni ro'yxatdan o'tkazish formasini imzolashga rozimi, oldindan so'rang.",
+          "Shartnomani imzolashdan oldin tarjima qilib, tushunib oling."
+        ]
+      },
+      {
+        "id": "sogliq",
+        "icon": "heart",
+        "title": "Sog'liq",
+        "intro": "Stipendium Hungaricum talabasi davlat tibbiyotidan TAJ kartasi bilan foydalanadi.",
+        "items": [
+          "TAJ karta kelguncha va xorijiy tilda xizmat uchun stipendiya qo'shimcha xususiy sug'urta beradi.",
+          "Oilaviy shifokorga (háziorvos) yoziling: kasal bo'lsangiz, avval unga borasiz.",
+          "TAJ karta muddati yashash ruxsatnomasi bilan birga tugaydi: uni o'zingiz yangilaysiz.",
+          "O'z hisobingizdan o'qisangiz, universitetdan qaysi sug'urta kerakligini so'rang.",
+          "Shoshilinch holatda: 112 yoki 104."
+        ]
+      },
+      {
+        "id": "ish",
+        "icon": "briefcase",
+        "title": "Ishlash",
+        "intro": "Talaba ruxsatnomasi bilan ishlash mumkin.",
+        "items": [
+          "O'quv davrida haftasiga 30 soatgacha, ta'tilda yiliga 90 kungacha to'liq ish kuni.",
+          "Ishlash uchun soliq raqami kerak. Shartnomasiz ishlamang."
+        ]
+      },
+      {
+        "id": "transport",
+        "icon": "route",
+        "title": "Transport va kundalik to'lovlar",
+        "intro": "Talaba kartasi xarajatni ancha kamaytiradi.",
+        "items": [
+          "Budapesht oylik transport chiptasi: 8 950 Ft, talabaga 3 450 Ft (bkk.hu, 2026).",
+          "Chegirma uchun Vengriya talaba guvohnomasi yoningizda bo'lsin."
+        ]
+      },
+      {
+        "id": "qiyin",
+        "icon": "stop",
+        "title": "Qiyinchiliklar: halol gapiramiz",
+        "intro": "Birinchi yil oson emas. Oldindan bilsangiz, tayyor bo'lasiz.",
+        "items": [
+          "Birinchi stipendiya soliq raqami va bank hisobi kiritilgandan keyin keladi. Kamida 1–2 oyga o'z pulingiz bo'lsin.",
+          "Venger tili qiyin. Idora va shifokorda kerak bo'ladi: universitet kursini jiddiy o'qing.",
+          "Stipendiya baholarga bog'liq: birinchi semestrdan kredit talabini bilib oling.",
+          "Yolg'izlik va sog'inch tabiiy. Talabalar uyushmalari va universitet tadbirlari yordam beradi."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "OIF: turar joy haqida xabar berish",
+        "url": "https://oif.gov.hu/en/reporting-obligations"
+      },
+      {
+        "label": "Corvinus universiteti: Survival Guide (PDF, 2024)",
+        "url": "https://www.uni-corvinus.hu/downloads/9ac3.n5dd1e/corvinus-survival-guide-2024-sh-and-dsp-students.pdf"
+      },
+      {
+        "label": "Corvinus universiteti: uy bo'yicha qo'llanma (PDF, 2023)",
+        "url": "https://www.uni-corvinus.hu/contents/uploads/2023/07/housing%20guide%202023.f67.pdf"
+      },
+      {
+        "label": "ELTE: yangi talabalar uchun",
+        "url": "https://btk.elte.hu/en/welcome-to-our-new-students"
+      },
+      {
+        "label": "Pécs universiteti: yashash ruxsatnomasi uchun turar joy hujjatlari",
+        "url": "https://admissions.medschool.pte.hu/news/article/17945/residence-permit-accommodation-checklist"
+      },
+      {
+        "label": "BKK: Budapesht transporti narxlari",
+        "url": "https://bkk.hu/en/tickets-and-passes/prices/"
+      },
+      {
+        "label": "Stipendium Hungaricum",
+        "url": "https://stipendiumhungaricum.hu/"
+      }
+    ]
+  },
   "scholarships": [
     {
       "name": "Stipendium Hungaricum",
       "amount": "Kontrakt 0, oyiga 43 700 Ft, yotoqxona yoki oyiga 40 000 Ft, tibbiy sug'urta",
       "who": "Bakalavr, magistratura, uzluksiz magistratura, doktorantura; davlatingiz vazirligining nominatsiyasi bilan",
       "when": "2027/28 uchun: 15.01.2027, 14:00 CET gacha",
-      "url": "https://stipendiumhungaricum.hu/apply/"
+      "url": "https://stipendiumhungaricum.hu/apply/",
+      "how": {
+        "steps": [
+          "Study Finder'da davlatingiz uchun ochiq dasturlardan ko'pi bilan 2 tasini tanlang.",
+          "Onlayn tizimda ro'yxatdan o'ting va arizani ingliz tilida to'ldiring.",
+          "Hujjatlarni tarjimasi bilan yuklang, har bir fayl 4 MB dan kichik bo'lsin.",
+          "15.01.2027, 14:00 (CET) gacha «Submit» tugmasini bosing.",
+          "Davlatingizdagi yuboruvchi tashkilotga ham uning talabiga ko'ra topshiring: nominatsiyani u beradi.",
+          "Mart–may: universitet imtihoni yoki suhbati. Natija 15.07.2027 gacha."
+        ],
+        "docs": [
+          "Motivatsion xat, kamida 1 sahifa",
+          "Attestat yoki diplom va baholar varaqasi, tarjimasi bilan",
+          "Til sertifikati",
+          "Pasport nusxasi",
+          "PhD hujjatlari alohida chaqiruvda yozilgan"
+        ],
+        "tips": [
+          "Ariza bepul. Vositachi pul so'rasa, rad eting: rasmiy chaqiruv agentliksiz topshirishni maslahat beradi.",
+          "Ikkita dasturni ham to'ldiring: imkoniyat oshadi.",
+          "To'liq tartib «Qadamlar» bo'limida: 1–6-qadamlar."
+        ],
+        "links": [
+          {
+            "label": "Stipendium Hungaricum: chaqiruv va qo'llanma",
+            "url": "https://stipendiumhungaricum.hu/"
+          }
+        ],
+        "checked": "24.12.2026"
+      }
     },
     {
       "name": "Universitetning o'z chegirmalari",

@@ -1487,7 +1487,9 @@
 "Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Aynı sorularla beş ülke yan yana. Her rakam resmî kaynaktan alındı.",
 "Magistraturaga universitetning o'z saytida topshirasiz, UCAS orqali emas.": "Yüksek lisansa UCAS ile değil, üniversitenin kendi sitesinden başvurursunuz.",
 "5 davlatdagi 145 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "5 ülkedeki 145 başlıca üniversite: kabul şartları, tarihler, bölümler ve ücretler",
-"Nemis tilidagi dasturlar": "Almanca programlar"
+"Nemis tilidagi dasturlar": "Almanca programlar",
+"Qanday topshiriladi": "Nasıl başvurulur",
+"Uy, sug'urta, ish va kundalik to'lovlar": "Ev, sigorta, iş ve günlük ödemeler"
 },
 "p": [
 [
@@ -2313,6 +2315,10 @@
 [
 "^Ariza: (.+)$",
 "Başvuru: $1"
+],
+[
+"^Tekshirilgan sana: (.+)$",
+"Kontrol tarihi: $1"
 ]
 ]
 }

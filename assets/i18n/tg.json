@@ -1489,7 +1489,9 @@
 "Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Панҷ давлат паҳлӯи ҳам аз рӯи саволҳои якхела. Ҳар рақам аз манбаи расмӣ гирифта шудааст.",
 "Magistraturaga universitetning o'z saytida topshirasiz, UCAS orqali emas.": "Ба магистратура дар сайти худи донишгоҳ месупоред, на тавассути UCAS.",
 "5 davlatdagi 145 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "145 донишгоҳи асосӣ дар 5 давлат: шартҳои қабул, мӯҳлатҳо, самтҳо ва нархҳо",
-"Nemis tilidagi dasturlar": "Барномаҳо ба забони олмонӣ"
+"Nemis tilidagi dasturlar": "Барномаҳо ба забони олмонӣ",
+"Qanday topshiriladi": "Чӣ тавр ариза дода мешавад",
+"Uy, sug'urta, ish va kundalik to'lovlar": "Хона, суғурта, кор ва пардохтҳои рӯзмарра"
 },
 "p": [
 [
@@ -2315,6 +2317,10 @@
 [
 "^Ariza: (.+)$",
 "Ариза: $1"
+],
+[
+"^Tekshirilgan sana: (.+)$",
+"Санаи санҷиш: $1"
 ]
 ]
 }

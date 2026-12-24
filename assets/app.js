@@ -706,7 +706,7 @@
       foundation:[["Foundation"]], tests:[["Testlar"]], progs:[["Universitetlar", "universitetlar"], ["Dastur qidirish"]], quiz:[["Universitetlar", "universitetlar"], ["Menga mos universitet"]], noldan:[["Qadamlar", "qollanma"], ["Noldan: to'liq yo'riqnoma"]],
       calc:[["Rejam", "rejam"], ["Xarajatlar kalkulyatori"]], tpl:[["Rejam", "rejam"], ["Hujjatlarim", "hujjatlarim"], ["Hujjat shablonlari"]], xat:[["Rejam", "rejam"], ["Hujjatlarim", "hujjatlarim"], ["Motivatsion xat"]], lib:[["Italiya", "italiya"], ["Materiallar"]], item:[["Materiallar", "materiallar"], [str((S.library[r.i] || {}).title)]],
       profile:[["Rejam", "rejam"], ["Profil tahlili"]], docs:[["Rejam", "rejam"], ["Hujjatlarim"]], cal:[["Rejam", "rejam"], ["Kalendar"]], notif:[["Rejam", "rejam"], ["Eslatmalar"]], plans:[["Sozlamalar", "sozlamalar"], ["Tariflar"]], feedback:[["Sozlamalar", "sozlamalar"], ["Fikr bildirish"]],
-      country:r.tab ? [[{yol:"Qadamlar", universitetlar:"Universitetlar", stipendiya:"Stipendiya", studienkolleg:"Studienkolleg"}[r.tab] || ""]] : null
+      country:r.tab ? [[{yol:"Qadamlar", universitetlar:"Universitetlar", stipendiya:"Stipendiya", studienkolleg:"Studienkolleg", yashash:"Yashash"}[r.tab] || ""]] : null
     }[v];
     if(!P || (MODE === "public" && /^(cal|notif|settings|cmp|docs|profile)$/.test(v))) return null;
     P = C.concat(P); if(P.length < 2) return null;
@@ -1700,14 +1700,14 @@
     return function(){ chk.forEach(function(f){ if(f.inp.tagName === "INPUT") f.check(); }); draw(); };
   }
 
-  /* ================= LIVING IN ITALY ================= */
-  function livingView(main){
-    var L = S.living || {};
-    var H = hero({cls:"compact", narrow:true});
+  /* ================= LIVING IN A COUNTRY ================= */
+  function livingView(main, c){
+    var L = (c ? (S[CM[c].file] || {}).living : S.living) || {}, here = "#" + (c ? c + "/" : "") + "yashash";
+    var H = hero({cls:"compact"});
     H.appendChild(kicker("home2", "Amaliy maslahatlar"));
     H.appendChild(heroTitle(L.title || "Italiyada yashash"));
     if(L.lead) H.appendChild(el("p", "lead", L.lead));
-    var toc = el("nav", "toc"); arr(L.sections).forEach(function(x){ var a = el("a", null, x.title); a.href = "#yashash"; a.onclick = function(e){ e.preventDefault(); var t = document.getElementById("y-" + x.id); if(t) t.scrollIntoView({behavior: REDUCED ? "auto" : "smooth"}); }; toc.appendChild(a); }); main.appendChild(toc);
+    var toc = el("nav", "toc"); arr(L.sections).forEach(function(x){ var a = el("a", null, x.title); a.href = here; a.onclick = function(e){ e.preventDefault(); var t = document.getElementById("y-" + x.id); if(t) t.scrollIntoView({behavior: REDUCED ? "auto" : "smooth"}); }; toc.appendChild(a); }); main.appendChild(toc);
     arr(L.sections).forEach(function(x, i){
       var c = el("section", "live-card" + (x.id === "firib" || x.id === "qiyin" ? " warn" : "")); c.id = "y-" + x.id;
       var h = el("div", "ic-h"); var ii = el("span", "ic"); ii.appendChild(ic(x.icon || "info")); h.appendChild(ii); var t = el("div"); t.appendChild(el("small", null, (i + 1) + "-bo'lim")); t.appendChild(el("b", null, x.title)); h.appendChild(t); c.appendChild(h);
@@ -1717,6 +1717,7 @@
     });
     var srcs = el("div"); arr(L.sources).forEach(function(x){ var u = safeUrl(x.url); if(!u) return; var a = el("a", "src"); a.href = u; a.target = "_blank"; a.rel = "noopener"; a.appendChild(ic("link")); a.appendChild(el("span", null, x.label)); srcs.appendChild(a); });
     main.appendChild(sec(secHead("Manbalar", null, null, null, "Rasmiy"), srcs));
+    if(L.updated) main.appendChild(el("p", "upd", "Tekshirilgan sana: " + L.updated));
     footer(main);
   }
 
@@ -2782,7 +2783,7 @@
   }
   function stepDocs(s, titleRe){
     var out = []; if(!s) return out;
-    arr(s.blocks).forEach(function(b){ if(b.type === "list" && b.style === "checklist" && (!titleRe || titleRe.test(str(b.title)))) out = out.concat(listDocs(s.id, b)); });
+    arr(s.blocks).forEach(function(b){ if(b.type === "list" && b.style === "checklist" && !b.todo && (!titleRe || titleRe.test(str(b.title)))) out = out.concat(listDocs(s.id, b)); });
     return out;
   }
   /* the Italian list follows the four answers; elsewhere it is the lists inside the steps, plus what the student added */
@@ -2941,6 +2942,7 @@
     var tl = [];
     if(IT && !pub) tl = [["star", "Menga mos universitet", "Ball, til va byudjet bo'yicha", "mos-universitet"], ["search", "Dastur qidirish", "Ingliz tilidagi yo'nalishlar", "dasturlar"], ["wallet", "Xarajatlar kalkulyatori", "Bir yilga qancha pul kerak", "kalkulyator/italiya"], ["doc", "Hujjatlarim", "Sizga kerakli ro'yxat", "hujjatlarim/italiya"], ["cap", "Foundation", "11 yillik attestat bilan", "foundation"], ["checklist", "Testlar", "IELTS, CEnT-S, TOLC, SAT", "testlar"], ["text", "Motivatsion xat", "Savollarga javob bering, qoralama tayyor", "xat"], ["folder", "Hujjat shablonlari", "CV, homiylik xati", "shablonlar"], ["pin", "Shaharlar", "Yashash narxi va stipendiya idorasi", "shaharlar"], ["home2", "Italiyada yashash", "Uy, sog'liq, ish", "yashash"]];
     if(arr(D.kollegs).length) tl.push(["cap", "Studienkolleg", "Tayyorlov kurslari ro'yxati (" + arr(D.kollegs).length + ")", c + "/studienkolleg"]);
+    if(D.living && !pub) tl.push(["home2", D.living.title, "Uy, sug'urta, ish va kundalik to'lovlar", c + "/yashash"]);
     if(!IT && !pub) tl.push(["doc", "Hujjatlarim", "Sizga kerakli ro'yxat", "hujjatlarim/" + c], ["wallet", "Xarajatlar kalkulyatori", "Bir yilga qancha pul kerak", "kalkulyator/" + c], ["cal", "Kalendar", "Muddatlar va o'z sanalaringiz", "kalendar"], ["list", "Universitetlarni taqqoslash", "Uchtagacha yonma-yon", "taqqoslash"]);
     if(tl.length) main.appendChild(sec(secHead("Vositalar"), tiles(tl)));
     if(pub) main.appendChild(courseAd(true));
@@ -2962,12 +2964,13 @@
     var c = r.c, m = CM[c], D = S[m.file] || {};
     if(r.tab === "yol") return stepsView(main, c);
     if(r.tab === "universitetlar") return unisView(main, {c:c});
+    if(r.tab === "yashash" && D.living) return livingView(main, c);
     if(r.tab === "stipendiya" || (r.tab === "studienkolleg" && arr(D.kollegs).length)){
       var g = r.tab === "stipendiya", H = hero({cls:"compact"}); H.appendChild(heroTitle(g ? m.grantsT : "Studienkolleglar"));
       if(!g && D.kollegIntro) H.appendChild(el("p", "lead", D.kollegIntro));
       if(g) H.appendChild(el("p", "lead", "Har bir stipendiya: nima beradi, kimga va qachon. Havola rasmiy sahifaga olib boradi."));
       if(g){
-        main.appendChild(ctryGrants(D)); var gd = grantDues(c); if(gd) main.appendChild(gd);
+        main.appendChild(ctryGrants(D, c)); var gd = grantDues(c); if(gd) main.appendChild(gd);
         main.appendChild(sec(secHead("Vositalar"), boxes([["uni", "Universitetlar", cUnis(c).length + " ta universitet", m.unis], ["steps", "Qadamlar", m.stepsT, m.steps]].concat(MODE === "public" ? [] : [["cal", "Kalendar", "Muddatlar va o'z sanalaringiz", "kalendar"]]))));
         return;
       }
@@ -3061,12 +3064,22 @@
     if(D.kollegNote) box.appendChild(callout({style:"info", text:D.kollegNote}));
     srcList(box, "Manbalar", D.kollegSources);
   }
-  function ctryGrants(D){
+  /* how to apply for one scholarship: numbered steps, documents, warnings, official pages */
+  function grantHow(h){
+    var b = el("div", "g-how");
+    function part(title, L, cls){ if(!arr(L).length) return; if(title) b.appendChild(el("h3", null, title)); var ul = el(cls === "ol" ? "ol" : "ul", cls === "ol" ? "steps" : "ticks small"); arr(L).forEach(function(t){ var li = el("li"); if(cls !== "ol") li.appendChild(ic(cls)); li.appendChild(el("span", null, t)); ul.appendChild(li); }); b.appendChild(ul); }
+    part("", h.steps, "ol"); part("Hujjatlar", h.docs, "check"); part("Bilib qo'ying", h.tips, "info");
+    arr(h.links).forEach(function(x){ var u = safeUrl(x.url); if(u) b.appendChild(outLink(x.label, u)); });
+    if(h.checked) b.appendChild(el("p", "upd", "Tekshirilgan sana: " + h.checked));
+    return b;
+  }
+  function ctryGrants(D, c){
     var g = el("div", "gcards");
     arr(D.scholarships).forEach(function(s){
       var u = safeUrl(s.url), k = el("section", "gcard"), h = el("div", "g-h"), d = nextDate(s.when); h.appendChild(el("h2", null, s.name));
       if(d) h.appendChild(el("span", "g-left" + (daysLeft(d) <= 14 ? " soon" : ""), leftLabel(daysLeft(d)))); k.appendChild(h);
       var dl = el("dl"); [["Nima beradi", s.amount], ["Kimga", s.who], ["Qachon", s.when]].forEach(function(r, i){ if(!str(r[1])) return; var w = el("div", i ? null : "amt"); w.appendChild(el("dt", null, r[0])); w.appendChild(el("dd", null, r[1])); dl.appendChild(w); }); k.appendChild(dl);
+      if(s.how) k.appendChild(fold(c + ":how:" + (s.url || s.name), "Qanday topshiriladi", grantHow(s.how), false));
       if(u) k.appendChild(outLink("Rasmiy sahifa: " + host(u), u)); g.appendChild(k);
     });
     return g;

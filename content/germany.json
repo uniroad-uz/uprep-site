@@ -234,6 +234,16 @@
           "type": "callout",
           "style": "tip",
           "text": "Motivatsion xatda nima uchun aynan shu dastur va shu universitet ekanini 2–3 aniq misol bilan yozing. Hamma universitetga bir xil xat yubormang."
+        },
+        {
+          "type": "list",
+          "title": "Ko'p uchraydigan xatolar",
+          "style": "bullets",
+          "items": [
+            "Oddiy tarjima yuborish: tarjima yuqoridagi qoida bo'yicha tasdiqlangan bo'lishi kerak.",
+            "Hamma universitetga bir xil motivatsion xat yuborish.",
+            "Baholar varaqasini unutish: attestat yoki diplomning o'zi yetmaydi."
+          ]
         }
       ]
     },
@@ -270,6 +280,16 @@
           "type": "callout",
           "style": "warn",
           "text": "uni-assist odatda 4–6 hafta ichida natija beradi (rasmiy sayt, 14.12.2026 holati). Muddatning oxirgi kunini kutmang: kamida 6–8 hafta oldin topshiring."
+        },
+        {
+          "type": "list",
+          "title": "Ko'p uchraydigan xatolar",
+          "style": "bullets",
+          "items": [
+            "Oxirgi kunni kutish: uni-assist arizani odatda 4–6 hafta ko'rib chiqadi.",
+            "Faqat bitta dasturga topshirish: rad javobi kelsa, butun semestr yo'qoladi.",
+            "Universitet portaliga alohida ariza kerakligini o'qimaslik: ba'zi universitetlar uni-assist'dan tashqari o'z portalida ham ariza so'raydi."
+          ]
         }
       ]
     },
@@ -340,6 +360,16 @@
           "type": "callout",
           "style": "warn",
           "text": "Navbat va ko'rib chiqish bir necha hafta, ba'zan oylab davom etadi. Qabul xatini olishingiz bilan ariza bering. Ro'yxat elchixonaga qarab farq qiladi: topshirishdan oldin o'z elchixonangiz sahifasini tekshiring."
+        },
+        {
+          "type": "list",
+          "title": "Ko'p uchraydigan xatolar",
+          "style": "bullets",
+          "items": [
+            "Vizaga qabul xatidan keyin ham kech topshirish: navbat va ko'rib chiqish oylab cho'zilishi mumkin.",
+            "Bloklangan hisobga eski summa qo'yish: 2026 va 2027 yillarda bir yilga 11 904 € kerak.",
+            "Turist vizasi bilan kelib, joyida talaba ruxsatnomasiga o'tmoqchi bo'lish: o'qish uchun milliy D viza bilan keling."
+          ]
         }
       ]
     },
@@ -352,15 +382,34 @@
       "blocks": [
         {
           "type": "list",
-          "title": "Birinchi ishlar",
+          "title": "Kelgandan keyin: shu tartibda",
           "style": "steps",
           "items": [
-            "Manzilni ro'yxatdan o'tkazing (Anmeldung): ko'chib kelganingizdan keyin 2 hafta ichida, shahar hokimiyatida (Bürgeramt).",
-            "Bloklangan hisobni faollashtiring va oddiy bank hisobi oching.",
-            "Davlat sug'urtasiga yoziling va universitetga rasman yoziling (Immatrikulation).",
-            "Viza muddati tugashidan oldin chet elliklar idorasida (Ausländerbehörde) yashash ruxsatnomasini oling.",
-            "Soliq raqamingiz (Steuer-ID) pochta orqali keladi: uni saqlab qo'ying, ishlashda kerak bo'ladi."
+            "Tibbiy sug'urtani rasmiylashtiring: davlat sug'urta kassasini (masalan, TK yoki AOK) tanlang. Usiz universitetga yozilib bo'lmaydi.",
+            "Universitetga yoziling (Immatrikulation): qabul xati, pasport va viza, surat, sug'urta tasdig'i kerak.",
+            "Manzilni ro'yxatdan o'tkazing (Anmeldung): ko'chib kelganingizdan keyin 2 hafta ichida, shahar hokimiyatida (Bürgeramt). Navbatni oldindan oling.",
+            "Pochta qutisiga ismingizni yozib qo'ying: bank kartasi, soliq raqami va idoralardan xatlar qog'ozda keladi.",
+            "Oddiy bank hisobi oching va bloklangan hisobni faollashtiring: ijara va sug'urta puli shu hisobdan yechiladi.",
+            "Soliq raqami (Steuer-ID) pochta orqali o'zi keladi: ishlashda kerak bo'ladi, saqlab qo'ying.",
+            "Yashash ruxsatnomasiga (Aufenthaltserlaubnis) viza muddati tugashidan oldin ariza bering: chet elliklar idorasida (Ausländerbehörde), ko'p shaharlarda onlayn.",
+            "Radio to'lovi (Rundfunkbeitrag) haqida xat kelsa, tashlab yubormang: bitta kvartiraga oyiga 18,36 €."
           ]
+        },
+        {
+          "type": "list",
+          "title": "Birinchi hafta: checklist",
+          "style": "checklist",
+          "items": [
+            "Vaqtincha yoki doimiy turar joy (kelishdan oldin)",
+            "Nemis SIM-kartasi",
+            "Sug'urta kassasining tasdig'i",
+            "Universitetga yozilish (Immatrikulation)",
+            "Uy egasining tasdig'i (Wohnungsgeberbestätigung)",
+            "Anmeldung uchun navbat",
+            "Pochta qutisida ismingiz",
+            "Bank hisobi (IBAN)"
+          ],
+          "todo": true
         },
         {
           "type": "list",
@@ -372,9 +421,32 @@
           ]
         },
         {
+          "type": "list",
+          "title": "Yashash ruxsatnomasi uchun hujjatlar (Myunxen misolida)",
+          "style": "checklist",
+          "items": [
+            "Ariza shakli va pasport, viza bilan",
+            "Raqamli biometrik surat",
+            "Universitetga yozilganlik haqida ma'lumotnoma",
+            "Davlat sug'urtasi kartasi: sayohat sug'urtasi yetmaydi",
+            "Pul isboti: bloklangan hisobda 11 904 €, kafillik xati yoki stipendiya"
+          ]
+        },
+        {
           "type": "callout",
           "style": "info",
-          "text": "Har bir xonadon radio-televideniye to'lovini (Rundfunkbeitrag) to'laydi: oyiga taxminan 18 €. Talabalar uyida (WG) bu to'lov bitta, hamma bo'lishib to'laydi."
+          "text": "Myunxenda (24.12.2026 holati) ruxsatnoma 100 €, odatda 3 yilgacha beriladi. Ko'rib chiqish 10 oygacha cho'zilishi mumkin: ariza qabul qilingani haqidagi tasdiq shu davrda qonuniy turishingizni ta'minlaydi."
+        },
+        {
+          "type": "callout",
+          "style": "warn",
+          "text": "Davlat sug'urtasidan voz kechish faqat birinchi 3 oyda mumkin va bu qarorni o'qish davomida qaytarib bo'lmaydi. Shoshilmang: xususiy sug'urta keyin qimmatlashishi mumkin."
+        },
+        {
+          "type": "button",
+          "label": "Germaniyada yashash",
+          "note": "Uy, sug'urta, ish va kundalik to'lovlar",
+          "url": "#germaniya/yashash"
         }
       ]
     }
@@ -446,20 +518,192 @@
       ]
     }
   ],
+  "living": {
+    "title": "Germaniyada yashash",
+    "updated": "24.12.2026",
+    "lead": "Xona topish, firibgarlardan saqlanish, sug'urta, ish va kundalik to'lovlar: talabalar eng ko'p qiynaladigan narsalar, sodda tilda.",
+    "sections": [
+      {
+        "id": "uy",
+        "icon": "home2",
+        "title": "Kvartira topish",
+        "intro": "Katta shaharlarda bu eng qiyin ish. Qabul xatini kutmasdan qidirishni boshlang.",
+        "items": [
+          "Eng arzoni: talabalar yotoqxonasi (Studierendenwerk). Myunxenda ko'p xonalar oyiga 330–540 €, navbat 1–7 semestr (2026 yil dekabr ro'yxati).",
+          "Navbatga erta turing. Myunxenda qishki semestr uchun ariza 15-maydan, yozgi semestr uchun 15-noyabrdan ochiladi. Aachenda qabul xatisiz ham ariza berish mumkin.",
+          "WG: umumiy kvartirada alohida xona. Talabalar orasida eng ko'p tarqalgan yo'l.",
+          "Birinchi haftalar uchun vaqtincha joy bron qiling: hostel yoki yotoqxona. Lekin manzilni ro'yxatdan o'tkazish uchun uy egasining tasdig'i kerak bo'ladi.",
+          "Narxni solishtirganda Kaltmiete (faqat ijara) va Warmmiete (kommunal bilan) farqini tekshiring."
+        ]
+      },
+      {
+        "id": "firib",
+        "icon": "shield",
+        "title": "Firibgarlardan saqlanish",
+        "intro": "Heidelberg universiteti va TUM talabalarni shu belgilardan ogohlantiradi.",
+        "items": [
+          "Uyni ko'rmasdan va shartnoma imzolamasdan pul o'tkazmang.",
+          "«Men chet eldaman, kalitni pochta orqali yuboraman» degan egaga ishonmang: bu klassik firibgarlik.",
+          "Narx atrofdagidan ancha arzon bo'lsa, bu xavf belgisi.",
+          "Shaxsan bora olmasangiz, video-qo'ng'iroq orqali uyni jonli ko'rsatishni so'rang.",
+          "Pasport nusxasini notanish odamga yubormang."
+        ]
+      },
+      {
+        "id": "shartnoma",
+        "icon": "doc",
+        "title": "Ijara shartnomasi",
+        "intro": "Yozma shartnoma sizni himoya qiladi.",
+        "items": [
+          "Depozit (Kaution) odatda 1–2 oylik, ko'pi bilan 3 oylik ijara (Kaltmiete) bo'ladi.",
+          "Uy egasi Wohnungsgeberbestätigung berishini oldindan so'rang: ijara shartnomasining o'zi Anmeldung uchun yetmaydi.",
+          "Kommunal to'lov, elektr va internet narxga kiradimi, shartnomada yozilganini tekshiring.",
+          "Shartnomani imzolashdan oldin tarjima qilib, tushunib oling."
+        ]
+      },
+      {
+        "id": "sogliq",
+        "icon": "heart",
+        "title": "Sog'liq",
+        "intro": "Universitetga yozilish uchun davlat talaba sug'urtasi yoki undan ozod etilgani haqida hujjat kerak.",
+        "items": [
+          "Oilaviy shifokor (Hausarzt) tanlang: kasal bo'lsangiz, avval unga borasiz.",
+          "Kechasi va dam olish kunlari navbatchi shifokor: 116117 (bepul).",
+          "Hayotga xavf bo'lsa: 112.",
+          "Studienkolleg yoki til kursi talabalarini davlat kassalari olishga majbur emas: xususiy sug'urta kerak bo'lishi mumkin.",
+          "Shaxsiy javobgarlik sug'urtasi (Haftpflichtversicherung) majburiy emas, lekin universitetlar tavsiya qiladi: birovning buyumini buzsangiz, zararni qoplaydi."
+        ]
+      },
+      {
+        "id": "ish",
+        "icon": "briefcase",
+        "title": "Ishlash",
+        "intro": "Talaba ruxsatnomasi bilan qonuniy ishlash mumkin.",
+        "items": [
+          "Yiliga 140 to'liq yoki 280 yarim ish kuni, yoki o'qish davrida haftasiga 20 soatgacha.",
+          "Eng kam ish haqi soatiga 13,90 €, 2027 yil 1-yanvardan 14,60 €.",
+          "Universitet ichidagi talaba ishlari (HiWi) bu hisobga kirmaydi.",
+          "Studienkollegda o'qiyotgan bo'lsangiz, ruxsatnomangizdagi ish haqidagi yozuvni tekshiring."
+        ]
+      },
+      {
+        "id": "transport",
+        "icon": "route",
+        "title": "Transport va kundalik to'lovlar",
+        "intro": "Bu to'lovlar byudjetga kirishi kerak.",
+        "items": [
+          "Deutschlandticket: butun mamlakatdagi shahar va mintaqa transporti, oyiga 63 €, 2027 yil 1-yanvardan 66,80 €. Talabalar uchun arzonroq semestr chiptasini universitetdan so'rang.",
+          "Radio to'lovi (Rundfunkbeitrag): kvartiraga oyiga 18,36 €. WGda bitta odam to'laydi, qolganlar bo'lishadi. Yotoqxonada umumiy yo'lakka ochiladigan xona alohida kvartira hisoblanadi.",
+          "Semestr to'lovini (Semesterbeitrag) muddatida to'lang: kechiksangiz, universitet ro'yxatidan chiqarishi mumkin."
+        ]
+      },
+      {
+        "id": "qiyin",
+        "icon": "stop",
+        "title": "Qiyinchiliklar: halol gapiramiz",
+        "intro": "Birinchi yil oson emas. Oldindan bilsangiz, tayyor bo'lasiz.",
+        "items": [
+          "Idoralar sekin ishlaydi va javob ko'pincha qog'oz xat bilan keladi. Har bir hujjat nusxasini saqlang.",
+          "Dastur inglizcha bo'lsa ham, idora, shifokor va ish uchun nemis tili kerak.",
+          "Pul bloklangan hisobdan har oy bo'lib keladi. Depozit va birinchi ijara uchun alohida pul olib keling.",
+          "Yolg'izlik va sog'inch tabiiy. Talabalar uyushmalari va universitet tadbirlari yordam beradi."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Myunxen shahri: talabalar uchun yashash ruxsatnomasi",
+        "url": "https://stadt.muenchen.de/service/info/studenten/1089339/"
+      },
+      {
+        "label": "Rundfunkbeitrag: talabalar uchun ma'lumot",
+        "url": "https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/informationen/informationen-fuer-studierende"
+      },
+      {
+        "label": "Studierendenwerk München Oberbayern: yotoqxona va navbat",
+        "url": "https://www.studierendenwerk-muenchen-oberbayern.de/en/accommodation/"
+      },
+      {
+        "label": "TUM: turar joy qidirish (PDF, 11.09.2026)",
+        "url": "https://www.tum.de/fileadmin/w00bfo/www/Studium/Internationale_Studierende/260911_Searching_for_Accommodation.pdf"
+      },
+      {
+        "label": "Heidelberg universiteti: uy firibgarligi",
+        "url": "https://www.uni-heidelberg.de/en/beware-of-housing-scams"
+      },
+      {
+        "label": "Deutschlandticket (bahn.de)",
+        "url": "https://www.bahn.de/angebot/regio/deutschland-ticket"
+      },
+      {
+        "label": "Navbatchi shifokor xizmati",
+        "url": "https://www.116117.de/"
+      }
+    ]
+  },
   "scholarships": [
     {
       "name": "DAAD stipendiyalari",
       "amount": "Oylik stipendiya, sug'urta, yo'l puli (summa dasturga qarab)",
       "who": "Asosan bakalavrni tugatganlar: magistratura va doktorantura. Ba'zi dasturlar 2 yillik ish tajribasini so'raydi (masalan, EPOS).",
       "when": "Ko'pincha o'qishdan bir yil oldin, kuzda",
-      "url": "https://www.daad.de"
+      "url": "https://www.daad.de",
+      "how": {
+        "steps": [
+          "DAAD stipendiya bazasida davlatingiz, darajangiz va yo'nalishingizni tanlang. Shartlar davlatga qarab farq qiladi.",
+          "Tanlagan dasturingiz sahifasida talab va hujjatlar ro'yxatini o'qing.",
+          "DAAD portalida ro'yxatdan o'tib, onlayn arizani to'liq to'ldiring. To'liq bo'lmagan ariza ko'rib chiqilmaydi.",
+          "Universitetga ham alohida ariza bering: DAAD o'qishga qabul qilmaydi."
+        ],
+        "tips": [
+          "Magistratura uchun umumiy dastur (Study Scholarships): oyiga 992 €, kontraktni yopmaydi, oxirgi diplomdan odatda 6 yildan ko'p o'tmagan bo'lishi kerak.",
+          "2027/28 uchun rasmiy sahifadagi muddat 2.11.2026 edi, ya'ni o'tib ketdi. Keyingi ariza odatda 1-iyundan ochiladi.",
+          "17.12.2026 dagi kiberhujumdan keyin DAAD portali vaqtincha o'chirilgan (24.12.2026 holati). Hujjatlar ro'yxatini portal ochilgach tekshiring."
+        ],
+        "links": [
+          {
+            "label": "DAAD stipendiya bazasi",
+            "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/"
+          }
+        ],
+        "checked": "24.12.2026"
+      }
     },
     {
       "name": "Deutschlandstipendium",
       "amount": "Oyiga 300 €",
       "who": "Germaniyadagi universitetda o'qiyotgan har qanday millatdagi talaba; baholar va faollikka qarab beriladi.",
-      "when": "Universitetga yozilgandan keyin, odatda yozda yoki kuzda",
-      "url": "https://www.deutschlandstipendium.de"
+      "when": "Odatda yozda yoki kuzda; ba'zi universitetlarda yozilishdan oldin ham topshiriladi",
+      "url": "https://www.deutschlandstipendium.de",
+      "how": {
+        "steps": [
+          "Universitetingiz sahifasidan «Deutschlandstipendium» ariza oynasini toping: har bir universitet o'zi o'tkazadi.",
+          "Onlayn arizani to'ldiring. TUM va Heidelbergda universitetga yozilmasdan oldin ham topshirish mumkin.",
+          "Baholar, ijtimoiy faollik va ish tajribasi tasdiqlarini nemis yoki ingliz tilida PDF qilib yuklang.",
+          "Tanlansangiz, Germaniyada ro'yxatdan o'tgan manzil va nemis bank hisobini ko'rsatasiz."
+        ],
+        "docs": [
+          "Attestat yoki diplom va baholar varaqasi",
+          "Faollik tasdig'i: kim bergani, davri va oyiga necha soat",
+          "Ish shartnomasi (bo'lsa)"
+        ],
+        "tips": [
+          "TUMda baholar 60%, faollik 20%, alohida holatlar 15%, ish va mukofotlar 5% og'irlikda baholanadi.",
+          "Heidelbergda oxirgi oyna 1–31.08.2026 edi, keyingisi 1.08.2027 dan rejalashtirilgan. TUM keyingi arizani 2027 yil yozida ochadi.",
+          "Oyiga 30 € yoki undan ko'p boshqa a'lochilik stipendiyasi bilan birga olib bo'lmaydi."
+        ],
+        "links": [
+          {
+            "label": "TUM: ariza tartibi",
+            "url": "https://www.tum.de/en/studies/fees-and-financial-aid/scholarships/tum-scholarships/deutschlandstipendium/application"
+          },
+          {
+            "label": "Heidelberg universiteti: ariza tartibi",
+            "url": "https://www.uni-heidelberg.de/en/friends-supporters/germany-scholarship/how-can-i-apply"
+          }
+        ],
+        "checked": "24.12.2026"
+      }
     },
     {
       "name": "Universitetning o'z grantlari",
@@ -473,7 +717,25 @@
       "amount": "Oylik stipendiya va seminarlar",
       "who": "Konrad Adenauer, Friedrich Ebert, Heinrich Böll va boshqa fondlar; odatda Germaniyada o'qiyotgan yoki magistraturaga kirgan talabalar uchun.",
       "when": "Har fondning o'z muddati",
-      "url": "https://www.make-it-in-germany.com/en/study-vocational-training/studies-in-germany"
+      "url": "https://www.make-it-in-germany.com/en/study-vocational-training/studies-in-germany",
+      "how": {
+        "steps": [
+          "Qadriyatlari sizga yaqin fondni tanlang: ular siyosiy va ijtimoiy faollikka katta e'tibor beradi.",
+          "Fond saytida ro'yxatdan o'tib, onlayn arizani to'ldiring.",
+          "O'qituvchidan ilmiy tavsiya va faolligingiz haqida ikkinchi tavsiya oling."
+        ],
+        "tips": [
+          "Heinrich Böll fondi: muddat 1-mart va 1-sentyabr, portal taxminan 6 hafta oldin ochiladi.",
+          "Heinrich Böll chet elliklardan nemis tili B2 yoki DSH-1 darajasini so'raydi va chet elliklarga bakalavr uchun stipendiya bermaydi."
+        ],
+        "links": [
+          {
+            "label": "Heinrich Böll fondi: ariza tartibi",
+            "url": "https://www.boell.de/en/application"
+          }
+        ],
+        "checked": "24.12.2026"
+      }
     }
   ],
   "unis": [

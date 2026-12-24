@@ -284,6 +284,16 @@
      "type": "callout",
      "style": "info",
      "text": "11 yillik O'zbekiston attestati uchun alohida rasmiy qoida topmadik. Arizadan oldin maslahatchiga yozib, tasdiq oling."
+    },
+    {
+     "type": "list",
+     "title": "Ko'p uchraydigan xatolar",
+     "style": "bullets",
+     "items": [
+      "Apostilni unutish yoki tarjimadan keyin olish: avval apostil, keyin tarjima.",
+      "Denklikni oxirgi haftaga qoldirish: universitetga yozilishda so'raladi.",
+      "Pasportdagi va attestatdagi ism farqini tuzatmaslik."
+     ]
     }
    ]
   },
@@ -314,6 +324,16 @@
      "type": "callout",
      "style": "info",
      "text": "Qabul xatida YÖKSİS raqami bo'lishi kerak: viza va yashash ruxsati shu raqam bilan tekshiriladi."
+    },
+    {
+     "type": "list",
+     "title": "Ko'p uchraydigan xatolar",
+     "style": "bullets",
+     "items": [
+      "Faqat bitta universitetga topshirish: har biri alohida qabul qiladi, bir nechtasiga bering.",
+      "Tasdiqlangan joyga muddatida yozilmaslik yoki kontraktni to'lamaslik: joy zaxiradagi talabaga o'tadi.",
+      "O'tgan yilgi muddatga ishonish: 2027 sanalarini universitet sahifasidan tekshiring."
+     ]
     }
    ]
   },
@@ -386,6 +406,15 @@
      "type": "callout",
      "style": "warn",
      "text": "90 kunlik vizasiz kirish o'qish uchun emas. Hacettepe buni ochiq yozgan: vizasiz davlat fuqarosi ham talaba vizasi bilan kelishi shart."
+    },
+    {
+     "type": "list",
+     "title": "Ko'p uchraydigan xatolar",
+     "style": "bullets",
+     "items": [
+      "Vizasiz kirib, joyida talaba bo'lib qolmoqchi bo'lish: o'qish uchun talaba vizasi bilan keling.",
+      "Vizani universitetga yozilish kunidan keyin olish: arizani qabul xati kelishi bilan bering."
+     ]
     }
    ]
   },
@@ -398,14 +427,34 @@
    "blocks": [
     {
      "type": "list",
-     "title": "Tartib",
+     "title": "Kelgandan keyin: shu tartibda",
      "style": "steps",
      "items": [
       "Universitetga yozilib, talaba ma'lumotnomasini olasiz.",
+      "Turkiya SIM-kartasini oling. Chet eldan olib kelgan telefoningiz ro'yxatdan o'tkazilmasa, ko'pi bilan 120 kun ishlaydi.",
+      "Soliq raqamini oling: onlayn yoki pasport bilan soliq idorasida. Bank va sug'urta uchun kerak.",
+      "Tibbiy sug'urtani hal qiling: davlat sug'urtasi (GSS) yoki xususiy polis.",
       "e-ikamet.goc.gov.tr saytida talaba yashash ruxsatiga ariza berasiz, viza muddati tugashidan oldin.",
       "Hujjatlarni ko'pincha universitet orqali topshirasiz.",
+      "Kartada chet ellik raqami bo'ladi: uni universitet, bank va davlat yotoqxonasiga (KYK) berasiz.",
       "Karta tayyor bo'lgach, manzilingiz o'zgarsa 20 ish kuni ichida xabar berasiz."
      ]
+    },
+    {
+     "type": "list",
+     "title": "Birinchi hafta: checklist",
+     "style": "checklist",
+     "items": [
+      "Turar joy (kelishdan oldin)",
+      "Turkiya SIM-kartasi",
+      "Universitetga yozilish va talaba ma'lumotnomasi",
+      "Soliq raqami",
+      "Tibbiy sug'urta",
+      "Yashash ruxsatiga onlayn ariza",
+      "Talaba transport kartasi",
+      "Bank hisobi"
+     ],
+     "todo": true
     },
     {
      "type": "list",
@@ -427,6 +476,27 @@
      "type": "text",
      "title": "Tibbiy sug'urta (GSS)",
      "body": "Universitetga birinchi yozilgandan keyin 3 oy ichida ijtimoiy sug'urta idorasiga (SGK) ariza berasiz. 2026-yilda oyiga taxminan 1 321 TL. Yoki xususiy sug'urta olasiz."
+    },
+    {
+     "type": "callout",
+     "style": "warn",
+     "text": "Manzil hujjati uchun e-Devlet orqali yoki notarius tasdiqlagan ijara shartnomasi yoki yotoqxona xati kerak. Airbnb qabul qilinmaydi (METU ma'lumoti)."
+    },
+    {
+     "type": "list",
+     "title": "Ko'p uchraydigan xatolar",
+     "style": "bullets",
+     "items": [
+      "Yashash ruxsatiga viza tugagach ariza berish: muddat o'tsa, qonuniy turish huquqingizni yo'qotasiz.",
+      "Universitet manzilini uy manzili deb yozish: qabul qilinmaydi.",
+      "GSS'ni to'lamay tashlab qo'yish: qarz yig'iladi. Kerak bo'lmasa, SGK'ga ariza yozib bekor qiling."
+     ]
+    },
+    {
+     "type": "button",
+     "label": "Turkiyada yashash",
+     "note": "Uy, sug'urta, ish va kundalik to'lovlar",
+     "url": "#turkiya/yashash"
     }
    ]
   },
@@ -500,13 +570,169 @@
    ]
   }
  ],
+ "living": {
+  "title": "Turkiyada yashash",
+  "updated": "24.12.2026",
+  "lead": "Yotoqxona va ijara, firibgarlardan saqlanish, sug'urta, ish va telefon: talabalar eng ko'p qiynaladigan narsalar, sodda tilda.",
+  "sections": [
+   {
+    "id": "uy",
+    "icon": "home2",
+    "title": "Kvartira topish",
+    "intro": "Turkiya katta shaharlarida ijara tez qimmatlashadi. Qabul xati kelishi bilan qidiring.",
+    "items": [
+     "Universitet yotoqxonasi: eng qulay variant, lekin joy cheklangan. Arizani universitet sahifasidagi muddatda bering.",
+     "Davlat yotoqxonasi (KYK) uchun chet ellik raqami kerak. Shuning uchun birinchi haftalarga boshqa joy toping.",
+     "Xususiy yotoqxona: narxga ovqat va kommunal kiradimi, so'rang.",
+     "Ijarada oylik to'lovdan tashqari bino xizmati (aidat), depozit va ko'pincha makler haqi bo'ladi."
+    ]
+   },
+   {
+    "id": "firib",
+    "icon": "shield",
+    "title": "Firibgarlardan saqlanish",
+    "intro": "Uyni o'zingiz ko'rmaguningizcha hech narsa to'lamang.",
+    "items": [
+     "Uyni ko'rmasdan va shartnoma imzolamasdan pul o'tkazmang.",
+     "«Men chet eldaman, kalitni pochta orqali yuboraman» degan egaga ishonmang: bu klassik firibgarlik.",
+     "Narx atrofdagidan ancha arzon bo'lsa, bu xavf belgisi.",
+     "Shaxsan bora olmasangiz, video-qo'ng'iroq orqali uyni jonli ko'rsatishni so'rang.",
+     "Pasport nusxasini notanish odamga yubormang."
+    ]
+   },
+   {
+    "id": "shartnoma",
+    "icon": "doc",
+    "title": "Ijara shartnomasi",
+    "intro": "Shartnoma yashash ruxsati uchun ham kerak.",
+    "items": [
+     "Depozit qonun bo'yicha 3 oylik ijaradan oshmaydi (Majburiyatlar kodeksi, 342-modda).",
+     "Shartnomani e-Devlet orqali yoki notariusda tasdiqlang: yashash ruxsati uchun oddiy qog'oz yetmaydi.",
+     "Ijarani bank orqali to'lang va to'lov izohiga oy va manzilni yozing.",
+     "Shartnomani imzolashdan oldin tarjima qilib, tushunib oling."
+    ]
+   },
+   {
+    "id": "sogliq",
+    "icon": "heart",
+    "title": "Sog'liq",
+    "intro": "Sug'urtasiz yashash ruxsati berilmaydi.",
+    "items": [
+     "Davlat sug'urtasi (GSS): darslar boshlangan kundan 3 oy ichida SGK idorasiga ariza berasiz, 2026 yilda oyiga taxminan 1 300 TL.",
+     "GSS yoqilgandan keyin 30 kun o'tgach ishlaydi: shu oy uchun boshqa sug'urtangiz bo'lsin.",
+     "Xususiy polisda 25/12/2024 dagi 2024/34-sonli yo'riqnomaga mosligi haqida yozuv bo'lishi shart.",
+     "Universitetning tibbiy markazi birinchi murojaat joyi. Shoshilinch holatda: 112."
+    ]
+   },
+   {
+    "id": "ish",
+    "icon": "briefcase",
+    "title": "Ishlash",
+    "intro": "Yashash ruxsatining o'zi ishlash huquqini bermaydi.",
+    "items": [
+     "Ish ruxsatnomasiga siz emas, sizni oladigan kompaniya ariza beradi.",
+     "Bakalavr talabasi: 1-kursdan keyin, faqat yarim kunlik va kampusdan tashqarida.",
+     "Magistratura va PhD: 1-kursdan, to'liq yoki yarim kunlik.",
+     "Ruxsatsiz ishlash yashash ruxsati bekor bo'lishiga olib kelishi mumkin."
+    ]
+   },
+   {
+    "id": "transport",
+    "icon": "route",
+    "title": "Telefon, transport va aloqa",
+    "intro": "Kichik narsalar, lekin birinchi oyda ko'p vaqt oladi.",
+    "items": [
+     "Chet el telefoni 120 kundan keyin tarmoqdan uziladi. Ro'yxatdan o'tkazish pullik: joriy summani e-Devlet'da tekshiring.",
+     "Shahar transporti: talaba kartasi bilan chiptalar arzonroq, kartani shahar transport idorasidan olasiz.",
+     "Migratsiya masalasi bo'yicha yordam: 157 (YİMER), chet elliklar uchun telefon liniyasi."
+    ]
+   },
+   {
+    "id": "qiyin",
+    "icon": "stop",
+    "title": "Qiyinchiliklar: halol gapiramiz",
+    "intro": "Birinchi yil oson emas. Oldindan bilsangiz, tayyor bo'lasiz.",
+    "items": [
+     "Narxlar tez o'sadi: byudjetga zaxira qo'shing.",
+     "Idoralarda ishlar turkcha: birinchi haftalarda turkcha biladigan do'st yoki universitetning xalqaro ofisi bilan boring.",
+     "Inglizcha dasturda ham kundalik hayot turkcha. Birinchi semestrdan til kursiga yoziling.",
+     "Yolg'izlik va sog'inch tabiiy. Talabalar uyushmalari va universitet tadbirlari yordam beradi."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "label": "METU: yashash ruxsati",
+    "url": "https://iso.metu.edu.tr/en/residence-permit"
+   },
+   {
+    "label": "METU: tibbiy sug'urta",
+    "url": "https://iso.metu.edu.tr/en/health-care-services-and-insurance"
+   },
+   {
+    "label": "METU: ish ruxsatnomasi",
+    "url": "https://iso.metu.edu.tr/en/work-permits"
+   },
+   {
+    "label": "Migratsiya boshqarmasi: e-ikamet",
+    "url": "https://e-ikamet.goc.gov.tr/"
+   },
+   {
+    "label": "Migratsiya boshqarmasi: turar joy broshyurasi (PDF)",
+    "url": "https://www.goc.gov.tr/kurumlar/goc.gov.tr/Yayinlar/Brosurler/2023/Turkiye-Yasam-Brosurleri/04_TurkiyedeBarinma.pdf"
+   },
+   {
+    "label": "Turkiya Majburiyatlar kodeksi, 342-modda",
+    "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf"
+   },
+   {
+    "label": "KYK: chet ellik talabalar diqqatiga",
+    "url": "https://kygm.gsb.gov.tr/Duyuru/198373/yabanci-uyruklu-ogrencilerin-dikkatine.aspx"
+   }
+  ]
+ },
  "scholarships": [
   {
    "name": "Türkiye Bursları",
    "amount": "To'liq: kontrakt, yotoqxona, tibbiy sug'urta, aviachipta va oyiga 6 500 TL (bakalavr), 9 500 TL (magistratura), 13 000 TL (PhD)",
    "who": "Chet el fuqarolari. Baho: bakalavrga 70%, magistratura va PhD'ga 75%, tibbiyotga 90%. Yosh: 21, 30 va 35 gacha. Turkiya fuqarolariga berilmaydi.",
    "when": "Har yili 10-yanvardan 20-fevralgacha (2027: 10.01–20.02)",
-   "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms"
+   "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+   "how": {
+    "steps": [
+     "10.01–20.02.2027 oralig'ida TBBS tizimida (turkiyeburslari.gov.tr) hisob oching. Boshqa yo'l bilan ariza qabul qilinmaydi.",
+     "Shaxsiy ma'lumot, ta'lim va faoliyatingizni to'ldiring.",
+     "Dastur va universitetlarni afzallik tartibida tanlang: til talabini har birida tekshiring.",
+     "Hujjatlarni yuklang, xulosani tekshirib, arizani yuboring.",
+     "Saralangan nomzodlar suhbatga chaqiriladi. Natija email va tizim orqali keladi."
+    ],
+    "docs": [
+     "Pasport yoki ID karta",
+     "So'nggi 6 oyda olingan surat",
+     "Diplom, attestat yoki vaqtincha ma'lumotnoma",
+     "Tasdiqlangan baholar varaqasi",
+     "Milliy imtihon natijasi (bo'lsa)",
+     "SAT, GRE yoki GMAT va til sertifikati (dastur so'rasa)",
+     "PhD uchun: tadqiqot taklifi va yozma ish namunasi"
+    ],
+    "tips": [
+     "Ariza bepul va faqat shaxsan beriladi. Vositachiga pul bermang.",
+     "Skrinshot yoki tasdiqlanmagan baholar varaqasi qabul qilinmaydi.",
+     "Turk tili C1 bo'lmasa, 1 yillik til kursi majburiy: inglizcha dasturga ham.",
+     "Islom taraqqiyot banki (IsDB) bilan qo'shma dastur ham shu tizimda: «Joint Scholarship Programs» savoliga «Yes» deb javob berasiz."
+    ],
+    "links": [
+     {
+      "label": "Türkiye Bursları: 5 qadamda ariza",
+      "url": "https://www.turkiyeburslari.gov.tr/applysteps"
+     },
+     {
+      "label": "Qo'shma dasturlar",
+      "url": "https://www.turkiyeburslari.gov.tr/partneredprograms"
+     }
+    ],
+    "checked": "24.12.2026"
+   }
   },
   {
    "name": "Türkiye Bursları: Merit dasturi",
@@ -520,7 +746,24 @@
    "amount": "2025-yilda oyiga 3 500 TL (bakalavr), 5 000 TL (magistratura), ko'pi bilan 9 oy",
    "who": "Turkiyada o'z hisobidan kamida 1 yil o'qiganlar. O'rtacha baho: bakalavr 3,00/4, magistratura 3,50/4.",
    "when": "2025-yilda 23.10–18.11 edi. Keyingi sana e'lon qilinmagan",
-   "url": "https://turkiyeburslari.gov.tr/announcements/-119"
+   "url": "https://turkiyeburslari.gov.tr/announcements/-119",
+   "how": {
+    "steps": [
+     "Turkiyada kamida 1 o'quv yilini (2 semestr) tugating.",
+     "Ariza oynasi ochilganda TBBS tizimida topshiring.",
+     "e-Devlet'dan olingan, elektron imzoli talaba ma'lumotnomasi va baholar varaqasini yuklang."
+    ],
+    "tips": [
+     "2025-yil qoidasi: imzosiz yoki eski hujjat bilan ariza bekor bo'ladi."
+    ],
+    "links": [
+     {
+      "label": "Türkiye Bursları: Başarı Bursu e'loni (2025)",
+      "url": "https://turkiyeburslari.gov.tr/announcements/-119"
+     }
+    ],
+    "checked": "24.12.2026"
+   }
   },
   {
    "name": "METU: magistraturada chegirma",
