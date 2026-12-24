@@ -1880,9 +1880,24 @@
 "Bakalavr kurslari sahifasi": "Lisans kursları sayfası",
 "Magistratura kurslari sahifasi": "Yüksek lisans kursları sayfası",
 "Litsenziya: CC BY 4.0": "Lisans koşulu: CC BY 4.0",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Kaynaklar: İtalya için Universitaly 2026/27 veri tabanı, Birleşik Krallık lisans kursları için resmî Discover Uni veri tabanı (HESA/Jisc, CC BY 4.0, Ekim 2026), diğerleri için üniversitelerin kendi sayfaları. Bazı üniversitelerde liste eksik, programlar her yıl değişir: başvurmadan önce resmî sayfayı açın."
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Kaynaklar: İtalya için Universitaly 2026/27 veri tabanı, Birleşik Krallık lisans kursları için resmî Discover Uni veri tabanı (HESA/Jisc, CC BY 4.0, Ekim 2026), diğerleri için üniversitelerin kendi sayfaları. Bazı üniversitelerde liste eksik, programlar her yıl değişir: başvurmadan önce resmî sayfayı açın.",
+"Hamma kurslar": "Tüm bölümler",
+"Asosiy kurslar: narx va talab": "Başlıca bölümler: ücret ve koşullar",
+"Narxi, yiliga": "Yıllık ücret",
+"Kirish bahosi": "Kabul notu",
+"Ko'rsatilmagan": "Belirtilmemiş",
+"Narxi bor kurslar, arzonidan": "Ücreti belli, en ucuzdan",
+"2:2 + 2 yil ish tajribasi": "2:2 + 2 yıl iş deneyimi",
+"Narx: 2027/28 o'quv yili, chet ellik talaba uchun. Kurs nomini bossangiz, rasmiy sahifasi ochiladi.": "Ücret: 2027/28 öğretim yılı, uluslararası öğrenci için. Bölüm adına dokunun, resmî sayfası açılır.",
+"AAB, BBC: Britaniya maktab imtihonlarining (A-level) baholari, UCAS: shu baholardan yig'iladigan ball. Attestat bilan odatda avval foundation yili kerak.": "AAB, BBC: İngiliz okul sınavlarının (A-level) notları, UCAS: bu notlardan toplanan puan. Lise diplomasıyla genellikle önce foundation yılı gerekir.",
+"2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq. Second class: shu ikki darajadan biri.": "2:1 ve 2:2: İngiliz diplomasının not dereceleri, 2:1 daha yüksektir. Second class: bu iki dereceden biri.",
+"Narxi 2027/28 uchun tekshirilgan kurslar. Hozircha faqat Buyuk Britaniyaning asosiy kurslari: qolgan davlatlarda narx universitet sahifasida.": "2027/28 ücreti kontrol edilmiş bölümler. Şimdilik yalnız Birleşik Krallık'ın başlıca bölümleri: diğer ülkelerde ücret üniversite sayfasındadır."
 },
 "p": [
+[
+"^Oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Son gün: $1"
+],
 [
 "^Foundation yili bor \\((\\d+)\\)$",
 "Foundation yılı var ($1)"

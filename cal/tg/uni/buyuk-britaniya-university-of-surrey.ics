@@ -31,4 +31,27 @@ DESCRIPTION:Фардо: Surrey: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:49c9c1a6e7d945147d62@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Surrey: Магистратура
+DESCRIPTION:Магистратура (23.07.2027)\n\nТалабот ва ҳ
+ уҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-bri
+ taniya/universitetlar/university-of-surrey
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/university-of-surrey
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Surrey: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Surrey: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

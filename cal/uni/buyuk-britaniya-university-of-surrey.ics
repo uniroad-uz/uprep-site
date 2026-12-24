@@ -31,4 +31,27 @@ DESCRIPTION:Ertaga: Surrey: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:49c9c1a6e7d945147d62@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Surrey: Magistratura
+DESCRIPTION:Magistratura (23.07.2027)\n\nTalablar va hujjatlar: https://uni
+ road-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/university-of
+ -surrey
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /university-of-surrey
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Surrey: Magistratura
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Surrey: Magistratura
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

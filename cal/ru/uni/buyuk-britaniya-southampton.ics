@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:4469c24ae990f8520446@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Southampton: UCAS\, 18:00
@@ -28,6 +28,30 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Завтра: Southampton: UCAS\, 18:00
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:76e45a9342fd52fd1e85@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Southampton: Магистратура
+DESCRIPTION:Магистратура (18.08.2027)\n\nТребования 
+ и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#bu
+ yuk-britaniya/universitetlar/southampton
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/southampton
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Southampton: Магистра
+ тура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Southampton: Магистратура
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

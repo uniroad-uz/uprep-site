@@ -377,7 +377,20 @@
 "Urban and Regional Planning|MSc"
 ],
 "bs": "https://www.birmingham.ac.uk/study/undergraduate",
-"ms": "https://www.birmingham.ac.uk/study/postgraduate/subjects"
+"ms": "https://www.birmingham.ac.uk/study/postgraduate/subjects",
+"t": [
+"b|Computer Science|33300|A*AA|6.0|5.5|https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc",
+"b|Mechanical Engineering|33300|AAB|6.0|5.5|https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-beng",
+"b|Business Management|28680|AAB|6.5|6.0, writing/speaking 6.5|https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc",
+"b|Accounting and Finance|30180|AAA|6.5|6.0, writing/speaking 6.5|https://www.birmingham.ac.uk/study/undergraduate/subjects/accounting-and-finance-courses/accounting-and-finance-bsc",
+"b|Economics|28680|AAA|6.5|6.0, writing/speaking 6.5|https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/economics-bsc",
+"b|Law|26220|AAA|6.5|6.0|https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/law-llb",
+"m|Computer Science|36000|2:1|6.5|6.0|https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/computer-science-msc",
+"m|Data Science|36000|2:1|6.5|6.0|https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc",
+"m|Advanced Mechanical Engineering|34830|2:2|6.5|6.0|https://www.birmingham.ac.uk/study/postgraduate/subjects/mechanical-engineering-courses/advanced-mechanical-engineering-msc",
+"m|International Business|34830|2:1|6.5|6.0|https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc",
+"m|Accounting and Finance|37440|2:1|6.5|6.0|https://www.birmingham.ac.uk/study/postgraduate/subjects/accounting-and-finance-courses/accounting-and-finance-msc"
+]
 },
 "leeds": {
 "b": [
@@ -774,7 +787,19 @@
 "Water, Sanitation and Health Engineering|MSc"
 ],
 "bs": "https://courses.leeds.ac.uk/course-search/undergraduate-courses",
-"ms": "https://courses.leeds.ac.uk/course-search/masters-courses"
+"ms": "https://courses.leeds.ac.uk/course-search/masters-courses",
+"t": [
+"b|Computer Science|33700|AAA|6.0|5.5|https://courses.leeds.ac.uk/3260/computer-science-bsc",
+"b|Mechanical Engineering|33700|A*AA|6.0|5.5|https://courses.leeds.ac.uk/5200/mechanical-engineering-beng",
+"b|Business Management|29000|AAA|6.5|6.0|https://courses.leeds.ac.uk/i475/business-management-ba|30.06.2027",
+"b|Accounting and Finance|31300|AAA|6.5|6.0|https://courses.leeds.ac.uk/f834/accounting-and-finance-bsc|30.06.2027",
+"b|Economics|29000|AAA|6.5|6.0|https://courses.leeds.ac.uk/f836/economics-bsc|30.06.2027",
+"b|Law|27600|AAA|6.5|6.0|https://courses.leeds.ac.uk/3010/law-llb",
+"m|Computer Science|34600|2:1|6.5|6.0|https://courses.leeds.ac.uk/k299/computer-science-msc",
+"m|Data Science|34600|2:1|6.5|6.0|https://courses.leeds.ac.uk/k319/data-science-msc|30.07.2027",
+"m|Management|33700|2:1|6.5|6.0|https://courses.leeds.ac.uk/a078/management-msc",
+"m|Banking and Finance|36600|2:1|6.5|6.0|https://courses.leeds.ac.uk/k258/banking-and-finance-msc"
+]
 },
 "sheffield": {
 "b": [
@@ -980,7 +1005,20 @@
 "Vision and Strabismus|MMedSci"
 ],
 "bs": "https://sheffield.ac.uk/undergraduate/courses",
-"ms": "https://sheffield.ac.uk/postgraduate/taught/courses"
+"ms": "https://sheffield.ac.uk/postgraduate/taught/courses",
+"t": [
+"b|Computer Science||AAA|6.5|6.0|https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc",
+"b|Mechanical Engineering||A*AA|6.5|6.0|https://sheffield.ac.uk/undergraduate/courses/2027/mechanical-engineering-beng",
+"b|Business Management||AAB|6.5|6.0|https://sheffield.ac.uk/undergraduate/courses/2027/business-management-ba",
+"b|Accounting and Financial Management||AAB|6.5|6.0|https://sheffield.ac.uk/undergraduate/courses/2027/accounting-and-financial-management-ba",
+"b|Economics||AAB|6.5|6.0|https://sheffield.ac.uk/undergraduate/courses/2027/economics-bsc",
+"b|Law||AAA|7.0|6.5|https://sheffield.ac.uk/undergraduate/courses/2027/law-llb",
+"m|Computer Science||2:1|6.5|6.0|https://sheffield.ac.uk/postgraduate/taught/courses/2027/computer-science-msc",
+"m|Data Science||2:1|6.5|6.0|https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc",
+"m|Advanced Mechanical Engineering||2:1|6.5|6.0|https://sheffield.ac.uk/postgraduate/taught/courses/2027/advanced-mechanical-engineering-msc",
+"m|Management||2:1|6.5|6.0|https://sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc",
+"m|Finance||2:1|6.5|6.0|https://sheffield.ac.uk/postgraduate/taught/courses/2027/finance-msc"
+]
 },
 "nottingham": {
 "b": [
@@ -1206,7 +1244,19 @@
 "Technology and Intellectual Property Law|LLM",
 "Work and Organisational Psychology|MSc"
 ],
-"ms": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses.html"
+"ms": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses.html",
+"t": [
+"b|Computer Science|33500|AAA|6.5|6.0|https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Computer-Science-BSc-Hons.html",
+"b|Mechanical Engineering|33500|AAA|6.0|5.5|https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Mechanical-Engineering-BEng-Hons.html",
+"b|Business and Management|26200|AAA|6.5|6.0|https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Business-and-Management-BSc-Hons.html",
+"b|Finance, Accounting and Management|26200|AAA|6.5|6.0|https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Finance-Accounting-and-Management-BSc-Hons.html",
+"b|Economics|27600|A*AA|6.5|6.0|https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Economics-BSc-Hons.html",
+"b|Law|27600|AAA|6.5|6.5|https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Law-LLB-Hons.html",
+"m|Data Science|34800|2:1|6.5||https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-science-msc.html",
+"m|Mechanical Engineering|34000|2:1|6.0||https://www.nottingham.ac.uk/study/postgraduate-taught/courses/mechanical-engineering-msc.html",
+"m|Management|34800|2:1|6.5||https://www.nottingham.ac.uk/study/postgraduate-taught/courses/management-msc.html",
+"m|Banking and Finance|34800|2:1|6.5||https://www.nottingham.ac.uk/study/postgraduate-taught/courses/banking-and-finance-msc.html"
+]
 },
 "qmul": {
 "b": [
@@ -1491,7 +1541,20 @@
 "War Studies|MA"
 ],
 "bs": "https://www.qmul.ac.uk/undergraduate/coursefinder/",
-"ms": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/"
+"ms": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/",
+"t": [
+"b|Computer Science|34750|AAA|||https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science/index.html",
+"b|Mechanical Engineering|34750|AAB|||https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/mechanical-engineering/index.html",
+"b|Business Management|30950|AAA|||https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/business-management/index.html",
+"b|Accounting and Finance|30950|AAA|||https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/accounting-and-finance/index.html",
+"b|Economics|30950|AAA|||https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/economics/index.html",
+"b|Law|30950|A*AA|||https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/law/index.html",
+"m|Advanced Computer Science|36950|2:1|6.5|6.0|https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/advanced-computer-science-msc/index.html",
+"m|Data Science|36950|2:1|6.5|6.0|https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/data-science-msc/index.html",
+"m|Engineering Management|33150|2:2|6.5|6.0|https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/engineering-management-msc/index.html",
+"m|Management|36950|2:2|6.5|6.0|https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/management-msc/index.html",
+"m|Finance|37950|2:1|6.5|6.0|https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/finance-msc/index.html"
+]
 },
 "southampton": {
 "b": [
@@ -1828,7 +1891,20 @@
 "Wireless and Quantum Communications|MSc"
 ],
 "bs": "https://www.southampton.ac.uk/courses/undergraduate-degrees",
-"ms": "https://www.southampton.ac.uk/courses/postgraduate-taught"
+"ms": "https://www.southampton.ac.uk/courses/postgraduate-taught",
+"t": [
+"b|Computer Science|33000|AAB|6.5|6.0|https://www.southampton.ac.uk/courses/computer-science-degree-bsc",
+"b|Mechanical Engineering|33500|AAA|6.5|6.0|https://www.southampton.ac.uk/courses/mechanical-engineering-degree-beng",
+"b|Business Management|28300|AAB|6.5|6.0|https://www.southampton.ac.uk/courses/business-management-degree-bsc",
+"b|Accounting and Finance|28300|AAB|6.5|6.0|https://www.southampton.ac.uk/courses/accounting-finance-degree-bsc",
+"b|Economics|28300|AAB|6.5|6.0|https://www.southampton.ac.uk/courses/economics-degree-bsc",
+"b|Law|28400|AAB|6.5|6.5|https://www.southampton.ac.uk/courses/law-degree-llb",
+"m|Computer Science|36800|2:1|6.5|6.0|https://www.southampton.ac.uk/courses/computer-science-masters-msc|18.08.2027",
+"m|Data Science|36800|2:1|6.5|6.0|https://www.southampton.ac.uk/courses/data-science-masters-msc|18.08.2027",
+"m|Computational Engineering Design (Advanced Mechanical Engineering Science)|36800|2:1|6.5|6.0|https://www.southampton.ac.uk/courses/computational-engineering-design-advanced-mechanical-engineering-science-masters-msc|28.07.2027",
+"m|Management|37000|2:2|6.5|6.0|https://www.southampton.ac.uk/courses/management-masters-msc|18.08.2027",
+"m|Finance|38100|2:2|6.5|6.0|https://www.southampton.ac.uk/courses/finance-masters-msc|18.08.2027"
+]
 },
 "exeter": {
 "b": [
@@ -2136,7 +2212,20 @@
 "Weather and Climate Science|MSc"
 ],
 "bs": "https://www.exeter.ac.uk/undergraduate-degrees/",
-"ms": "https://www.exeter.ac.uk/masters-degrees/"
+"ms": "https://www.exeter.ac.uk/masters-degrees/",
+"t": [
+"b|Computer Science|31500|AAA–AAB|6.5|5.5|https://www.exeter.ac.uk/undergraduate-degrees/bsc-computer-science/",
+"b|Mechanical Engineering|31500|AAB–ABB|6.5|5.5|https://www.exeter.ac.uk/undergraduate-degrees/beng-mechanical-engineering/",
+"b|Business and Management|25700|AAB|6.5|5.5|https://www.exeter.ac.uk/undergraduate-degrees/bsc-business-and-management/",
+"b|Accounting and Finance|25700|AAB|6.5|5.5|https://www.exeter.ac.uk/undergraduate-degrees/bsc-accounting-and-finance/",
+"b|Economics|25700|A*AA–AAA|6.5|5.5|https://www.exeter.ac.uk/undergraduate-degrees/bsc-economics/",
+"b|Law|25700|AAA|6.5|5.5|https://www.exeter.ac.uk/undergraduate-degrees/llb-law/",
+"m|Computer Science|30100|2:2|6.5|5.5|https://www.exeter.ac.uk/masters-degrees/msc-computer-science/",
+"m|Data Science|30100|2:2|6.5|5.5|https://www.exeter.ac.uk/masters-degrees/msc-data-science/",
+"m|Mechanical Engineering|31300|2:2|6.5|5.5|https://www.exeter.ac.uk/masters-degrees/msc-mechanical-engineering/",
+"m|Management|31300|2:1|6.5|5.5|https://www.exeter.ac.uk/masters-degrees/msc-management/",
+"m|Finance|32600|2:1|6.5|5.5|https://www.exeter.ac.uk/masters-degrees/msc-finance/"
+]
 },
 "liverpool": {
 "b": [
@@ -2454,7 +2543,20 @@
 "Wildlife Health and Conservation​|MSc"
 ],
 "bs": "https://www.liverpool.ac.uk/courses/undergraduate",
-"ms": "https://www.liverpool.ac.uk/courses/postgraduate-taught"
+"ms": "https://www.liverpool.ac.uk/courses/postgraduate-taught",
+"t": [
+"b|Computer Science|33000|AAB|6.0|5.5|https://www.liverpool.ac.uk/courses/computer-science-bsc-hons|30.06.2027",
+"b|Mechanical Engineering|33000|AAB|6.0|5.5|https://www.liverpool.ac.uk/courses/mechanical-engineering-beng-hons|30.06.2027",
+"b|Business Management|28000|AAB|6.5|5.5|https://www.liverpool.ac.uk/courses/business-management-ba-hons|30.06.2027",
+"b|Accounting and Finance|28000|AAB|6.5|5.5|https://www.liverpool.ac.uk/courses/accounting-and-finance-bsc-hons|30.06.2027",
+"b|Economics|28000|AAB|6.5|5.5|https://www.liverpool.ac.uk/courses/economics-bsc-hons|30.06.2027",
+"b|Law|28000|AAA|6.5|5.5|https://www.liverpool.ac.uk/courses/law-llb-hons|30.06.2027",
+"m|Computer Science|34000|2:2|6.5|5.5|https://www.liverpool.ac.uk/courses/computer-science-msc|23.08.2027",
+"m|Data Science and Artificial Intelligence|32000|2:2|6.5|5.5|https://www.liverpool.ac.uk/courses/data-science-and-artificial-intelligence-msc|23.08.2027",
+"m|Advanced Mechanical Engineering|34000|2:2|6.5|6.0|https://www.liverpool.ac.uk/courses/advanced-mechanical-engineering-msc-eng|02.08.2027",
+"m|International Business|31000|2:2|6.5|6.0|https://www.liverpool.ac.uk/courses/international-business-msc|23.08.2027",
+"m|Finance|31000|2:2|6.5|6.0|https://www.liverpool.ac.uk/courses/finance-msc|23.08.2027"
+]
 },
 "newcastle": {
 "b": [
@@ -2777,7 +2879,20 @@
 "Writing Poetry|MA"
 ],
 "bs": "https://www.ncl.ac.uk/undergraduate/degrees/",
-"ms": "https://www.ncl.ac.uk/postgraduate/degrees/"
+"ms": "https://www.ncl.ac.uk/postgraduate/degrees/",
+"t": [
+"b|Computer Science|31500|AAB|||https://www.ncl.ac.uk/undergraduate/degrees/g400/",
+"b|Mechanical Engineering|30700|ABB|||https://www.ncl.ac.uk/undergraduate/degrees/h300/",
+"b|Business Management|25750|AAB|||https://www.ncl.ac.uk/undergraduate/degrees/n200/",
+"b|Accounting and Finance|25750|AAB|||https://www.ncl.ac.uk/undergraduate/degrees/n400/",
+"b|Economics|25750|AAB|||https://www.ncl.ac.uk/undergraduate/degrees/l100/",
+"b|Law|26000|AAA|||https://www.ncl.ac.uk/undergraduate/degrees/m101/",
+"m|Computer Science|33400|2:2|||https://www.ncl.ac.uk/postgraduate/degrees/5055f/",
+"m|Data Science|32800|2:2|||https://www.ncl.ac.uk/postgraduate/degrees/5543f/",
+"m|Mechanical Engineering|31100|2:2|||https://www.ncl.ac.uk/postgraduate/degrees/5120f/",
+"m|International Business|31900|2:2|||https://www.ncl.ac.uk/postgraduate/degrees/4047f/",
+"m|Finance|33050|2:2|||https://www.ncl.ac.uk/postgraduate/degrees/5149f/"
+]
 },
 "york": {
 "b": [
@@ -3126,7 +3241,20 @@
 "Zooarchaeology|MSc"
 ],
 "bs": "https://www.york.ac.uk/study/undergraduate/courses/all",
-"ms": "https://www.york.ac.uk/study/postgraduate/courses/all?mode=taught"
+"ms": "https://www.york.ac.uk/study/postgraduate/courses/all?mode=taught",
+"t": [
+"b|Computer Science|33500|AAA|6.5|6.0|https://www.york.ac.uk/study/undergraduate/courses/bsc-computer-science/",
+"b|Mechanical Engineering|33500|ABB|6.0|5.5|https://www.york.ac.uk/study/undergraduate/courses/beng-mechanical-engineering/",
+"b|Business and Management|28600|AAB|6.5|6.0|https://www.york.ac.uk/study/undergraduate/courses/ba-business-management/",
+"b|Accounting and Finance|28600|AAB|6.5|6.0|https://www.york.ac.uk/study/undergraduate/courses/bsc-accounting-finance/",
+"b|Economics|28600|AAB|6.5|6.0|https://www.york.ac.uk/study/undergraduate/courses/bsc-economics/",
+"b|Law|28600|AAA|6.5|6.0|https://www.york.ac.uk/study/undergraduate/courses/llb-law/",
+"m|Advanced Computer Science|33900|2:2|6.5|6.0|https://www.york.ac.uk/study/postgraduate-taught/courses/msc-advanced-computer-science/",
+"m|Data Science (Scientific)|33900|2:2|6.5|6.0|https://www.york.ac.uk/study/postgraduate-taught/courses/msc-data-science-scientific/",
+"m|Engineering Management|33900|2:2|6.0|5.5|https://www.york.ac.uk/study/postgraduate-taught/courses/msc-engineering-management/",
+"m|Management|32900|2:2|6.5|6.0|https://www.york.ac.uk/study/postgraduate-taught/courses/msc-management/",
+"m|Finance|34500|2:2|6.5|6.0|https://www.york.ac.uk/study/postgraduate-taught/courses/msc-finance/"
+]
 },
 "lancaster-university": {
 "b": [
@@ -3364,7 +3492,18 @@
 "Volcanology|MSc"
 ],
 "bs": "https://www.lancaster.ac.uk/study/undergraduate/courses/",
-"ms": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/"
+"ms": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/",
+"t": [
+"b|Computer Science|31700|AAB|6.0|5.5|https://www.lancaster.ac.uk/study/undergraduate/courses/computer-science-bsc-hons-g400/2027/",
+"b|Mechanical Engineering|31700|ABB|6.5|5.5|https://www.lancaster.ac.uk/study/undergraduate/courses/mechanical-engineering-beng-hons-h300/2027/",
+"b|Business Management|27100|ABB|6.5|5.5|https://www.lancaster.ac.uk/study/undergraduate/courses/business-management-bsc-hons-n102/2027/",
+"b|Accounting and Finance|27100|AAB|6.5|5.5|https://www.lancaster.ac.uk/study/undergraduate/courses/accounting-and-finance-bsc-hons-n400/2027/",
+"b|Economics|27100|AAB|6.5|5.5|https://www.lancaster.ac.uk/study/undergraduate/courses/economics-bsc-hons-l100/2027/",
+"b|Law|26300|AAB|6.5|5.5|https://www.lancaster.ac.uk/study/undergraduate/courses/law-llb-hons-m100/2027/",
+"m|Data Science|30900|2:1|6.5|6.0|https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/data-science-msc/2027/",
+"m|Management|30900|2:2|6.5|6.0|https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/management-msc/2027/",
+"m|Finance|30900|2:2|6.5|6.0|https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/finance-msc/2027/"
+]
 },
 "qub": {
 "b": [
@@ -3534,6 +3673,7 @@
 "Zoology|BSc/MSci|p"
 ],
 "m": [
+"Accounting, Finance and Analytics|MSc",
 "Actuarial Science|MSc",
 "Advanced Food Safety|MSc",
 "Advanced Healthcare Practice|MSc",
@@ -3560,6 +3700,7 @@
 "Global Advanced Professional and Clinical Practice|MSc",
 "History|MA",
 "Human Resource Management|MSc",
+"International Business|MSc",
 "International Human Rights Law|LLM",
 "International Relations|MA",
 "Irish Studies|MA",
@@ -3578,7 +3719,12 @@
 "Violence, Terrorism and Security|MA"
 ],
 "ms": "https://www.qub.ac.uk/courses/postgraduate-taught/",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science|28500||||https://www.qub.ac.uk/courses/undergraduate/computer-science-meng-g402/",
+"m|International Business|27800|2:2|||https://www.qub.ac.uk/courses/postgraduate-taught/international-business-msc/",
+"m|Accounting, Finance and Analytics|27800|2:2|||https://www.qub.ac.uk/courses/postgraduate-taught/accounting-finance-analytics-msc/"
+]
 },
 "cardiff": {
 "b": [
@@ -3803,7 +3949,17 @@
 "Wireless and Microwave Communication Engineering|MSc"
 ],
 "ms": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science|31700||6.5|5.5|https://www.cardiff.ac.uk/study/undergraduate/courses/course/computer-science-bsc",
+"b|Mechanical Engineering|31700||6.5|5.5|https://www.cardiff.ac.uk/study/undergraduate/courses/course/mechanical-engineering-beng",
+"b|Accounting and Finance||AAB–BBB|6.5|5.5|https://www.cardiff.ac.uk/study/undergraduate/courses/course/accounting-and-finance-bsc",
+"b|Economics|25450||||https://www.cardiff.ac.uk/study/undergraduate/courses/course/economics-bsc",
+"b|Law|25450||||https://www.cardiff.ac.uk/study/undergraduate/courses/course/law-llb",
+"m|Computing|33950|2:2|6.5|6.0|https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/computing-msc",
+"m|Data Science and Analytics|32450|2:2|6.5|5.5|https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/data-science-and-analytics-msc-full-time-september-start",
+"m|Finance|31700|2:2|6.5|5.5|https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/finance-msc"
+]
 },
 "university-of-reading": {
 "b": [
@@ -4043,7 +4199,17 @@
 "Typeface Design|MRes"
 ],
 "bs": "https://www.reading.ac.uk/ready-to-study/study/Undergraduate-study",
-"ms": "https://www.reading.ac.uk/ready-to-study/study/Postgraduate-study"
+"ms": "https://www.reading.ac.uk/ready-to-study/study/Postgraduate-study",
+"t": [
+"b|Computer Science|31800|ABB|6.5|5.5|https://www.reading.ac.uk/ready-to-study/study/subject-area/computer-science-ug/bsc-computer-science",
+"b|Business and Management|26850|ABB|6.5|5.5|https://www.reading.ac.uk/ready-to-study/study/subject-area/business-and-management-accounting-and-finance-ug/bsc-business-and-management",
+"b|Accounting and Finance|26850|ABB|6.5|5.5|https://www.reading.ac.uk/ready-to-study/study/subject-area/business-and-management-accounting-and-finance-ug/bsc-accounting-and-finance",
+"b|Economics|26850|ABB|6.5|5.5|https://www.reading.ac.uk/ready-to-study/study/subject-area/economics-ug/bsc-economics",
+"b|Law|26850|AAB|6.5|5.5|https://www.reading.ac.uk/ready-to-study/study/subject-area/law-ug/llb-law",
+"m|Data Science and Advanced Computing|32850|2:2|6.5|5.5|https://www.reading.ac.uk/ready-to-study/study/subject-area/computer-science-pg/msc-data-science-and-advanced-computing",
+"m|Management|30250|Good second class|6.5|5.5|https://www.henley.ac.uk/study/masters/msc-management",
+"m|Finance|30250|Good second class|6.5|5.5|https://www.icmacentre.ac.uk/study/masters/msc-finance"
+]
 },
 "university-of-strathclyde": {
 "b": [
@@ -4443,7 +4609,20 @@
 "Work & Organisational Psychology|MSc"
 ],
 "bs": "https://www.strath.ac.uk/courses/undergraduate/",
-"ms": "https://www.strath.ac.uk/courses/postgraduatetaught/"
+"ms": "https://www.strath.ac.uk/courses/postgraduatetaught/",
+"t": [
+"b|Computer Science|30300|BBB|||https://www.strath.ac.uk/courses/undergraduate/computersciencebsc/",
+"b|Mechanical Engineering|31100|ABB–BBB|||https://www.strath.ac.uk/courses/undergraduate/mechanicalengineeringbeng/",
+"b|Business|23200|ABB–BBB|||https://www.strath.ac.uk/courses/undergraduate/business/",
+"b|Accounting|23200|AAA|||https://www.strath.ac.uk/courses/undergraduate/accountingfinance/",
+"b|Economics|23200|ABB–BBB|||https://www.strath.ac.uk/courses/undergraduate/economics/",
+"b|Law|26650|AAB–BBB|||https://www.strath.ac.uk/courses/undergraduate/law/",
+"m|Advanced Computer Science|33800|2:2|6.0|5.5|https://www.strath.ac.uk/courses/postgraduatetaught/advancedcomputerscience/",
+"m|Data Analytics|29350|Second class|6.5|5.5|https://www.strath.ac.uk/courses/postgraduatetaught/dataanalytics/",
+"m|Advanced Mechanical Engineering|32800|Second class|||https://www.strath.ac.uk/courses/postgraduatetaught/advancedmechanicalengineering/",
+"m|Business & Management|29350|Second class|6.5|5.5|https://www.strath.ac.uk/courses/postgraduatetaught/businessmanagement/",
+"m|Finance|29350|Second class|6.5|5.5|https://www.strath.ac.uk/courses/postgraduatetaught/finance/"
+]
 },
 "university-of-surrey": {
 "b": [
@@ -4644,7 +4823,19 @@
 "Translation, Interpreting and AI|MA"
 ],
 "bs": "https://www.surrey.ac.uk/undergraduate",
-"ms": "https://www.surrey.ac.uk/postgraduate"
+"ms": "https://www.surrey.ac.uk/postgraduate",
+"t": [
+"b|Computer Science|28100|ABB|6.0|5.5|https://www.surrey.ac.uk/undergraduate/computer-science",
+"b|Mechanical Engineering|28100|ABB|6.0|5.5|https://www.surrey.ac.uk/undergraduate/mechanical-engineering",
+"b|Business Management|24600|ABB|6.5|5.5, writing 6.0|https://www.surrey.ac.uk/undergraduate/business-management",
+"b|Accounting and Finance|24600|ABB|6.5|5.5, writing 6.0|https://www.surrey.ac.uk/undergraduate/accounting-and-finance",
+"b|Economics|22700|AAB|6.5|5.5, writing 6.0|https://www.surrey.ac.uk/undergraduate/economics",
+"b|Law|23800|ABB|6.5|5.5, writing 6.0|https://www.surrey.ac.uk/undergraduate/law",
+"m|Artificial Intelligence|29100|2:2|6.5|5.5, writing 6.0|https://www.surrey.ac.uk/postgraduate/artificial-intelligence-msc|23.07.2027",
+"m|Data Science|26900|2:2|6.5|5.5, writing 6.0|https://www.surrey.ac.uk/postgraduate/data-science-msc|23.07.2027",
+"m|International Business Management|21500|2:2|6.5|6.0|https://www.surrey.ac.uk/postgraduate/international-business-management-msc|23.07.2027",
+"m|Banking and Finance|25800|2:2|6.5|6.0|https://www.surrey.ac.uk/postgraduate/banking-and-finance-msc|23.07.2027"
+]
 },
 "university-of-leicester": {
 "b": [
@@ -4805,7 +4996,14 @@
 "Urban Conservation|MA"
 ],
 "ms": "https://le.ac.uk/study/postgraduates/courses/27-28",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science|26000|ABB|6.0||https://le.ac.uk/courses/computer-science-bsc/2027",
+"b|Accounting and Finance|21500||6.5||https://le.ac.uk/courses/accounting-and-finance-bsc/2027",
+"b|Law|20950||6.5|writing 6.0|https://le.ac.uk/courses/law-llb/2027",
+"m|Business Analytics|26000||6.5||https://le.ac.uk/courses/business-analytics-msc/2027",
+"m|Finance|26000|Good second class|||https://le.ac.uk/courses/finance-msc/2027"
+]
 },
 "swansea-university": {
 "b": [
@@ -5076,7 +5274,20 @@
 "War and Society|MA"
 ],
 "bs": "https://www.swansea.ac.uk/undergraduate/courses/",
-"ms": "https://www.swansea.ac.uk/postgraduate/taught/"
+"ms": "https://www.swansea.ac.uk/postgraduate/taught/",
+"t": [
+"b|Computer Science|22650|ABB–CCC|6.0|5.5|https://www.swansea.ac.uk/undergraduate/courses/maths-comp-sci/computer-science/bsc-computer-science/",
+"b|Mechanical Engineering|25750|ABB–BCC|6.0|5.5|https://www.swansea.ac.uk/undergraduate/courses/aerospace-civil-electrical-mechanical-engineering/mechanical-engineering/beng-mechanical-engineering/",
+"b|Business Management|21650|BBB–CCC|6.0|5.5|https://www.swansea.ac.uk/undergraduate/courses/som/business-management/bsc-business-management/",
+"b|Accounting and Finance|21650|ABB–BCC|6.0|5.5|https://www.swansea.ac.uk/undergraduate/courses/som/accounting-finance/bsc-accounting-finance/",
+"b|Economics|21650|ABB–BCC|6.0|5.5|https://www.swansea.ac.uk/undergraduate/courses/som/economics/bsc-economics/",
+"b|Law|19150|AAB–CCC|||https://www.swansea.ac.uk/undergraduate/courses/law/llb-law/",
+"m|Computer Science|24600|2:2|6.0|5.5|https://www.swansea.ac.uk/postgraduate/taught/maths-comp-sci/computer-science/msc-computer-science/",
+"m|Applied Data Science|25400|2:2|6.0|5.5|https://www.swansea.ac.uk/postgraduate/taught/maths-comp-sci/mathematics/msc-applied-data-science/",
+"m|Mechanical Engineering|25750|2:2|6.5|5.5|https://www.swansea.ac.uk/postgraduate/taught/aerospace-civil-electrical-mechanical-engineering/mechanical/msc-mechanical-engineering/",
+"m|Management|25100|2:2|6.0|5.5|https://www.swansea.ac.uk/postgraduate/taught/som/business-management/msc-management/",
+"m|Finance|24150|2:2|6.0|5.5|https://www.swansea.ac.uk/postgraduate/taught/som/accounting-finance/msc-finance/"
+]
 },
 "brunel-university-of-london": {
 "b": [
@@ -5310,7 +5521,20 @@
 "Wireless and Computer Communication Networks|MSc"
 ],
 "bs": "https://www.brunel.ac.uk/study/courses",
-"ms": "https://www.brunel.ac.uk/study/courses"
+"ms": "https://www.brunel.ac.uk/study/courses",
+"t": [
+"b|Computer Science|17920|ABB–BBB|6.5|5.5|https://www.brunel.ac.uk/study/courses/computer-science-bsc",
+"b|Mechanical Engineering|22445|ABB–BBB|6.0|5.5|https://www.brunel.ac.uk/study/courses/mechanical-engineering-beng",
+"b|Business and Management|19895|ABB–BBB|6.5|5.5|https://www.brunel.ac.uk/study/courses/business-and-management-bsc",
+"b|Finance and Accounting|19895|ABB–BBB|6.5|5.5|https://www.brunel.ac.uk/study/courses/finance-and-accounting-bsc",
+"b|Economics|19895|ABB–BBB|6.5|5.5|https://www.brunel.ac.uk/study/courses/economics-bsc",
+"b|Law|17920|ABB–BBB|6.5|5.5|https://www.brunel.ac.uk/study/courses/law-llb",
+"m|Artificial Intelligence|25535|2:2|6.5|6.0|https://www.brunel.ac.uk/study/courses/artificial-intelligence-msc",
+"m|Data Science and Analytics|25535|2:2|6.5|6.0|https://www.brunel.ac.uk/study/courses/data-science-and-analytics-msc",
+"m|Engineering Management|25535|2:2|6.0|5.5|https://www.brunel.ac.uk/study/courses/engineering-management-msc",
+"m|Management|25535|2:2|6.5|6.0|https://www.brunel.ac.uk/study/courses/management-msc",
+"m|Finance and Accounting|25535|2:2|6.5|6.0|https://www.brunel.ac.uk/study/courses/finance-and-accounting-msc"
+]
 },
 "university-of-kent": {
 "b": [
@@ -5456,7 +5680,18 @@
 "Urban Planning and Resilience|MSc"
 ],
 "bs": "https://www.kent.ac.uk/courses/undergraduate",
-"ms": "https://www.kent.ac.uk/courses/postgraduate"
+"ms": "https://www.kent.ac.uk/courses/postgraduate",
+"t": [
+"b|Computer Science|23950|BBC|6.0|5.5|https://www.kent.ac.uk/courses/undergraduate/124/computer-science",
+"b|Business and Management|21950|BBB|6.0|5.5|https://www.kent.ac.uk/courses/undergraduate/1399/business-management",
+"b|Accounting and Finance|21950|BBB|6.0|5.5|https://www.kent.ac.uk/courses/undergraduate/235/accounting-and-finance",
+"b|Economics|21950|BBC|6.0|5.5|https://www.kent.ac.uk/courses/undergraduate/109/economics",
+"b|Law|21950|ABB|6.5|5.5|https://www.kent.ac.uk/courses/undergraduate/177/law",
+"m|Computer Science||2:2|6.0|5.5|https://www.kent.ac.uk/courses/postgraduate/243/computer-science",
+"m|Data Science|23950|2:2|6.0|5.5|https://www.kent.ac.uk/courses/postgraduate/5565/data-science",
+"m|International Business||2:2|6.0|5.5|https://www.kent.ac.uk/courses/postgraduate/299/international-business",
+"m|Finance, Investment and Risk||2:2|6.0|5.5|https://www.kent.ac.uk/courses/postgraduate/1703/finance-investment-and-risk"
+]
 },
 "aston-university": {
 "b": [
@@ -5566,7 +5801,16 @@
 "Transport Leadership|MSc"
 ],
 "ms": "https://www.aston.ac.uk/postgraduate/courses",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science|22575|BBB|||https://www.aston.ac.uk/study/courses/computer-science-bsc",
+"b|Mechanical Engineering|22575||||https://www.aston.ac.uk/study/courses/mechanical-engineering-beng",
+"b|International Business and Management|23500|BBB|||https://www.aston.ac.uk/study/courses/international-business-and-management-bsc/september-2027",
+"b|Accounting and Finance||BBB|||https://www.aston.ac.uk/study/courses/accounting-and-finance-bsc/september-2027",
+"b|Law|22575|BBB|6.0|5.5|https://www.aston.ac.uk/study/courses/law-llb/september-2027",
+"m|Artificial Intelligence with Business Strategy|24800||||https://www.aston.ac.uk/study/courses/artificial-intelligence-business-strategy-msc/september-2027",
+"m|International Business||2:2|||https://www.aston.ac.uk/study/courses/international-business-msc"
+]
 },
 "university-of-essex": {
 "b": [
@@ -5757,6 +6001,7 @@
 "World Performance|BA"
 ],
 "m": [
+"Advanced Computer Science|MSc",
 "Applications of Artificial Intelligence|MSc",
 "Applied Data Science|MSc",
 "Artificial Intelligence|MSc",
@@ -5767,13 +6012,14 @@
 "Cancer Biology|MSc",
 "Criminology|MA",
 "Curating with Professional Practice|MA",
-"Data Science|MSc",
 "Data Science and its Applications|MSc",
+"Data Science|MSc",
 "Economics|MA",
 "Electronic Engineering|MSc",
 "Entrepreneurship and Innovation|MSc",
 "Environmental Futures with Climate Change|MSc",
 "Film Studies|MA",
+"Finance|MSc",
 "Global Project Management|MSc",
 "Global Public Health|MSc",
 "Heritage and Museum Studies|MA",
@@ -5791,7 +6037,15 @@
 "Western Marxism|MA"
 ],
 "ms": "https://www.essex.ac.uk/postgraduate/masters/january-starts",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science|26325||6.0|5.5|https://www.essex.ac.uk/courses/ug00069/1/bsc-computer-science",
+"b|Business Management|23750|112 UCAS|6.0|5.5|https://www.essex.ac.uk/courses/ug00045/1/bsc-business-management",
+"b|Law|23750|128 UCAS|6.0|5.5|https://www.essex.ac.uk/courses/ug00235/1/llb-law",
+"m|Advanced Computer Science|25925|2:2|6.0|5.5|https://www.essex.ac.uk/courses/PG00435/1/MSc-Advanced-Computer-Science",
+"m|Data Science and its Applications|25075|2:2|||https://www.essex.ac.uk/courses/pg01404/1/msc-data-science-and-its-applications",
+"m|Finance||2:2|||https://www.essex.ac.uk/courses/PG00579/1/MSc-Finance"
+]
 },
 "university-of-bradford": {
 "b": [
@@ -5865,6 +6119,7 @@
 "Human Bioarchaeology and Palaeopathology|MSc",
 "Human Resource Management|MSc",
 "Innovation, Enterprise and Circular Economy|MBA",
+"International Accounting and Finance|MSc",
 "International Business and Management|MSc",
 "International Commercial Law|LLM",
 "International Relations and Security Studies|MA",
@@ -5875,7 +6130,15 @@
 "Sustainable Development|MSc"
 ],
 "ms": "https://www.bradford.ac.uk/courses/pg",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science||BBC|6.0|5.5|https://www.bradford.ac.uk/courses/ug/computer-science-bsc",
+"b|Accounting and Finance|16500||6.0|5.5|https://www.bradford.ac.uk/courses/ug/accounting-and-finance-bsc",
+"b|Law with Business and Management|16500|BBB|||https://www.bradford.ac.uk/courses/ug/law-with-business-and-management-llb",
+"m|Applied Artificial Intelligence and Data Analytics|16092|2:2|6.0||https://www.bradford.ac.uk/courses/pg/applied-artificial-intelligence-and-data-analytics",
+"m|Management|16092|2:2|6.0|5.5|https://www.bradford.ac.uk/courses/pg/management",
+"m|International Accounting and Finance|16092|2:2|6.0|5.5|https://www.bradford.ac.uk/courses/pg/international-accounting-and-finance"
+]
 },
 "university-of-huddersfield": {
 "b": [
@@ -6057,7 +6320,18 @@
 ],
 "bs": "https://courses.hud.ac.uk/",
 "ms": "https://courses.hud.ac.uk/",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science|17600|BBB–BBC|6.0|5.5|https://courses.hud.ac.uk/2027-28/undergraduate/computer-science-bsc-hons/",
+"b|Mechanical Engineering|17600|BBB–BBC|6.0|5.5|https://courses.hud.ac.uk/2027-28/undergraduate/mechanical-engineering-beng-hons/",
+"b|Business Management|17600|BBB–BBC|6.0|5.5|https://courses.hud.ac.uk/2027-28/undergraduate/business-management-ba-hons/",
+"b|Economics|17600|BBB–BBC|6.0|5.5|https://courses.hud.ac.uk/2027-28/undergraduate/economics-bsc-hons/",
+"b|Law|17600|BBB–BBC|6.0|5.5|https://courses.hud.ac.uk/2027-28/undergraduate/law-llb-hons/",
+"m|Artificial Intelligence|18700|2:2|6.0|5.5|https://courses.hud.ac.uk/2027-28/postgraduate/artificial-intelligence-msc/",
+"m|Engineering Management|18700|2:2|6.0|5.5|https://courses.hud.ac.uk/2027-28/postgraduate/engineering-management-msc/",
+"m|Management|18700|2:2|6.0|5.5|https://courses.hud.ac.uk/2027-28/postgraduate/management-msc/",
+"m|Finance|18700|2:2|6.0|5.5|https://courses.hud.ac.uk/2027-28/postgraduate/finance-msc/"
+]
 },
 "coventry-university": {
 "b": [
@@ -6339,7 +6613,20 @@
 "Virtual and Augmented Reality|MA"
 ],
 "bs": "https://www.coventry.ac.uk/study-at-coventry/undergraduate-study/course-finder/",
-"ms": "https://www.coventry.ac.uk/study-at-coventry/postgraduate-study/az-course-list/"
+"ms": "https://www.coventry.ac.uk/study-at-coventry/postgraduate-study/az-course-list/",
+"t": [
+"b|Computer Science|21300|BBB|6.0|5.5|https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/?term=2027-28",
+"b|Mechanical Engineering|21300|BBC|6.0|5.5|https://www.coventry.ac.uk/course-structure/ug/eec/mechanical-engineering-mengbeng-hons/?term=2027-28",
+"b|Business Management|18045|BBC|6.0|5.5|https://www.coventry.ac.uk/course-structure/ug/fbl/business-management-ba-hons/?term=2027-28",
+"b|Accounting and Finance|18045|BBC|6.0||https://www.coventry.ac.uk/course-structure/ug/fbl/accounting-and-finance-bsc-hons/?term=2027-28",
+"b|Economics|18045|BBC|6.0||https://www.coventry.ac.uk/course-structure/ug/fbl/economics-bsc-hons/?term=2027-28",
+"b|Law|18045|BBC|6.0|5.5|https://www.coventry.ac.uk/course-structure/ug/fbl/law-llb-hons/?term=2027-28",
+"m|Computer Science|19980|2:2|6.5|5.5|https://www.coventry.ac.uk/course-structure/pg/ees/computer-science-msc/?term=2027-28",
+"m|Data Science|19980|2:2|6.5|5.5|https://www.coventry.ac.uk/course-structure/pg/ees/data-science-msc/?term=2027-28",
+"m|Engineering Management|19980|2:2|6.5|5.5|https://www.coventry.ac.uk/course-structure/pg/ees/engineering-management-msc/?term=2027-28",
+"m|International Business Management|19980|2:2|6.5|5.5|https://www.coventry.ac.uk/course-structure/pg/cbl/international-business-management-msc/?term=2027-28",
+"m|Finance|19980|2:2|6.5|6.0|https://www.coventry.ac.uk/course-structure/pg/cbl/finance-msc/?term=2027-28"
+]
 },
 "ulster-university": {
 "b": [
@@ -6498,12 +6785,13 @@
 ],
 "m": [
 "Access to Justice|LLM",
-"Accounting|MSc",
 "Accounting and Finance|MSc",
+"Accounting|MSc",
 "Advanced Accounting|MSc",
 "Advanced Composites and Polymers|MSc",
 "Advanced Materials Engineering|MSc",
 "Animation|MA",
+"Artificial Intelligence|MSc",
 "Biomedical Engineering|MSc",
 "Business Administration|MBA",
 "Cyber Security|MSc",
@@ -6514,9 +6802,9 @@
 "Ethical and Responsible Artificial Intelligence|MSc",
 "Film and TV Production|MA",
 "Human Rights Law and Transitional Justice|LLM",
-"International Business|MSc",
 "International Business with Data Analytics|MSc",
 "International Business with Human Resource Management|MSc",
+"International Business|MSc",
 "International Commercial Law and ADR|LLM",
 "International Event Management|MSc",
 "Law|LLM",
@@ -6525,7 +6813,12 @@
 "Mechanical Engineering|MSc"
 ],
 "ms": "https://www.ulster.ac.uk/courses",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computing Science|18030|BBC|6.0|5.5|https://www.ulster.ac.uk/courses/202728/computing-science-45438",
+"b|Law|18030||||https://www.ulster.ac.uk/courses/202728/law-45431",
+"m|Artificial Intelligence|18880|Second class|6.0|5.5|https://www.ulster.ac.uk/courses/202728/artificial-intelligence-45105"
+]
 },
 "manchester-metropolitan-university": {
 "b": [
@@ -6789,7 +7082,19 @@
 "Zoo Conservation Biology|MSc"
 ],
 "bs": "https://www.mmu.ac.uk/study/undergraduate",
-"ms": "https://www.mmu.ac.uk/study/postgraduate/courses"
+"ms": "https://www.mmu.ac.uk/study/postgraduate/courses",
+"t": [
+"b|Computer Science|21500||6.0|5.5|https://www.mmu.ac.uk/study/undergraduate/course/bsc-computer-science",
+"b|Mechanical Engineering|21500|104–112 UCAS|6.0|5.5|https://www.mmu.ac.uk/study/undergraduate/course/beng-mechanical-engineering",
+"b|Business Management|20000|112–120 UCAS|6.0|5.5|https://www.mmu.ac.uk/study/undergraduate/course/ba-business-management",
+"b|Accounting and Finance|20000|104–112 UCAS|6.0|5.5|https://www.mmu.ac.uk/study/undergraduate/course/bsc-accounting-and-finance",
+"b|Economics|20000|104–112 UCAS|6.0|5.5|https://www.mmu.ac.uk/study/undergraduate/course/bsc-economics",
+"m|Computer Science|21000|2:2|6.5||https://www.mmu.ac.uk/study/postgraduate/course/msc-computer-science",
+"m|Data Science|21000|2:2|6.5||https://www.mmu.ac.uk/study/postgraduate/course/msc-data-science",
+"m|Engineering Project Management|22000|2:2|6.5||https://www.mmu.ac.uk/study/postgraduate/course/msc-engineering-project-management",
+"m|International Business Management|21000|2:2|6.5||https://www.mmu.ac.uk/study/postgraduate/course/msc-international-business-management",
+"m|Finance|21000|2:2|6.5||https://www.mmu.ac.uk/study/postgraduate/course/msc-finance"
+]
 },
 "nottingham-trent-university": {
 "b": [
@@ -6985,6 +7290,7 @@
 "Advertising and Marketing Communications|MSc",
 "Artificial Intelligence|MSc",
 "Behavioural Data Science|MSc",
+"Business Analytics and Artificial Intelligence|MSc",
 "Cancer Biology|MRes",
 "Computer Science|MSc",
 "Corporate Law|LLM",
@@ -7000,9 +7306,9 @@
 "Engineering Management|MSc",
 "Fashion Communications|MA",
 "Fashion Marketing|MA",
-"Finance|MSc",
 "Finance and Accounting|MSc",
 "Finance and Investment Banking|MSc",
+"Finance|MSc",
 "FinTech and Financial Markets|MSc",
 "Forensic Psychology|MSc",
 "Graphic Communication|MA",
@@ -7014,11 +7320,11 @@
 "International Fashion Management|MA",
 "International Relations|MA",
 "Luxury Fashion Brand Management|MA",
-"Management|MSc",
 "Management (International Business)|MSc",
 "Management (Sustainable Leadership)|MSc",
-"Marketing|MSc",
+"Management|MSc",
 "Marketing and Brand Management|MSc",
+"Marketing|MSc",
 "Material and Technology Futures|MSc",
 "Medical Engineering|MSc",
 "Molecular Biology|MRes",
@@ -7036,7 +7342,16 @@
 "TESOL|MA"
 ],
 "ms": "https://www.ntu.ac.uk/study-and-courses/postgraduate/postgraduate-course-search",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science|18400|120 UCAS|||https://www.ntu.ac.uk/course/science-and-technology/ug/bsc-hons-computer-science",
+"b|Accounting & Finance|19150|112 UCAS|6.5|5.5|https://www.ntu.ac.uk/course/nottingham-business-school/ug/bsc-hons-accounting-and-finance",
+"b|Economics|19150|112 UCAS|6.5|5.5|https://www.ntu.ac.uk/course/nottingham-business-school/ug/bsc-hons-economics",
+"b|Law|18400|120 UCAS|||https://www.ntu.ac.uk/course/nottingham-law-school/ug/llb-law-full-time",
+"m|Computer Science|20400|2:2|||https://www.ntu.ac.uk/course/science-and-technology/pg/msc-computer-science",
+"m|Business Analytics and Artificial Intelligence|21150||||https://www.ntu.ac.uk/course/nottingham-business-school/pg/msc-business-analytics-and-artificial-intelligence",
+"m|Management (International Business)||2:2|||https://www.ntu.ac.uk/course/nottingham-business-school/pg/msc-management-and-international-business"
+]
 },
 "university-of-portsmouth": {
 "b": [
@@ -7282,7 +7597,13 @@
 "Water and Environmental Engineering|MSc"
 ],
 "bs": "https://www.port.ac.uk/study/courses/undergraduate",
-"ms": "https://www.port.ac.uk/study/courses/postgraduate-taught"
+"ms": "https://www.port.ac.uk/study/courses/postgraduate-taught",
+"t": [
+"b|Computer Science|20950|BBB–BBC|||https://www.port.ac.uk/study/courses/undergraduate/bsc-meng-computer-science",
+"b|International Business|18800|104–120 UCAS|||https://www.port.ac.uk/study/courses/undergraduate/ba-hons-international-business",
+"b|Law|18800|104–120 UCAS|6.5|6.0|https://www.port.ac.uk/study/courses/undergraduate/llb-hons-law",
+"m|Project Management|19500||6.5||https://www.port.ac.uk/study/courses/postgraduate-taught/msc-project-management"
+]
 },
 "kingston-university": {
 "b": [
@@ -7399,6 +7720,7 @@
 "Finance|MSc",
 "Game Development (Design)|MA",
 "Graphic Design|MA",
+"Information Systems|MSc",
 "International Business Management|MSc",
 "Journalism|MA",
 "Logistics and Supply Chain Management|MSc",
@@ -7414,7 +7736,15 @@
 "User Experience Design|MSc"
 ],
 "ms": "https://www.kingston.ac.uk/study/postgraduate/courses",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science|20500|112–120 UCAS|6.0|5.5|https://www.kingston.ac.uk/study/undergraduate/computer-science-bsc-hons",
+"b|Accounting & Finance|19800||||https://www.kingston.ac.uk/study/undergraduate/accounting-and-finance-bsc-hons",
+"b|Economics|20500||||https://kingston.ac.uk/undergraduate/courses/economics",
+"m|Information Systems|21500||||https://www.kingston.ac.uk/study/postgraduate/information-systems-msc",
+"m|Data Science|23300||||https://www.kingston.ac.uk/study/postgraduate/data-science-msc",
+"m|International Business Management|22900||||https://www.kingston.ac.uk/study/postgraduate/international-business-management-msc"
+]
 },
 "university-of-plymouth": {
 "b": [
@@ -7663,7 +7993,19 @@
 "Zoo and Aquarium Conservation Biology|MSc"
 ],
 "bs": "https://www.plymouth.ac.uk/study/undergraduate",
-"ms": "https://www.plymouth.ac.uk/study/postgraduate"
+"ms": "https://www.plymouth.ac.uk/study/postgraduate",
+"t": [
+"b|Computer Science|19800|104 UCAS|||https://www.plymouth.ac.uk/courses/undergraduate/bsc-computer-science",
+"b|Mechanical Engineering|19800|112 UCAS|||https://www.plymouth.ac.uk/courses/undergraduate/beng-mechanical-engineering",
+"b|Business|18700||||https://www.plymouth.ac.uk/courses/undergraduate/ba-business",
+"b|Accounting and Finance|18700|112 UCAS|||https://www.plymouth.ac.uk/courses/undergraduate/ba-accounting-and-finance",
+"b|Economics|18700|112 UCAS|6.0|5.5|https://www.plymouth.ac.uk/courses/undergraduate/bsc-economics",
+"b|Law|18700|112 UCAS|||https://www.plymouth.ac.uk/courses/undergraduate/llb-law",
+"m|Artificial Intelligence|21650|2:2|6.5|5.5|https://www.plymouth.ac.uk/courses/postgraduate/msc-artificial-intelligence",
+"m|Data Science|21650|2:2|6.5|5.5|https://www.plymouth.ac.uk/courses/postgraduate/msc-data-science",
+"m|International Business|20100|2:2|6.5|5.5|https://www.plymouth.ac.uk/courses/postgraduate/msc-international-business",
+"m|Finance|20100||6.5|5.5|https://www.plymouth.ac.uk/courses/postgraduate/msc-finance"
+]
 },
 "university-of-greenwich": {
 "b": [
@@ -7775,13 +8117,14 @@
 "Computer Forensics and Cyber Security|MSc",
 "Computer Science|MSc",
 "Criminology and Criminal Psychology|MSc",
-"Data Science|MSc",
 "Data Science and its Applications|MSc",
+"Data Science|MSc",
 "Digital Marketing Management|MSc",
 "Economics|MSc",
 "Education|MA",
 "Electrical and Electronic Engineering|MSc",
 "Engineering Management|MSc",
+"Finance and Investment|MSc",
 "Fintech and Finance|MSc",
 "Formulation Science|MSc",
 "Global MBA|MBA",
@@ -7803,7 +8146,16 @@
 "Water, Waste and Environmental Engineering|MSc"
 ],
 "ms": "https://www.gre.ac.uk/postgraduate-courses",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science|18525|120 UCAS|||https://www.gre.ac.uk/undergraduate-courses/engsci/computer-science-bsc-hons",
+"b|International Business|18525||||https://www.gre.ac.uk/undergraduate-courses/business-school/international-business-ba-hons",
+"b|Accounting and Finance|18525|120 UCAS|||https://www.gre.ac.uk/undergraduate-courses/business-school/accounting-finance-ba-hons/2027",
+"b|Economics|18525|120 UCAS|||https://www.gre.ac.uk/undergraduate-courses/business-school/economics-bsc-hons/2027",
+"b|Law|18525|120 UCAS|||https://www.gre.ac.uk/undergraduate-courses/ach/law-llb-hons",
+"m|Computer Science|19450||6.5|5.5|https://www.gre.ac.uk/finance/fees",
+"m|Finance and Investment|19450|2:2|6.5|5.5|https://www.gre.ac.uk/postgraduate-courses/bus/finmaninv"
+]
 },
 "bournemouth-university": {
 "b": [
@@ -7946,7 +8298,12 @@
 "Strength and Conditioning|MSc"
 ],
 "ms": "https://www.bournemouth.ac.uk/study/postgraduate/courses/postgraduate-course-list",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science|18685|BBB–BCC|6.0|5.5|https://www.bournemouth.ac.uk/study/courses/bsc-hons-computer-science",
+"b|Law|18635|ABB–BBC|6.0|5.5|https://www.bournemouth.ac.uk/study/courses/llb-hons-law-1",
+"m|Data Science and Artificial Intelligence|19075||||https://www.bournemouth.ac.uk/study/courses/msc-data-science-artificial-intelligence"
+]
 },
 "university-of-hertfordshire": {
 "b": [
@@ -8054,6 +8411,7 @@
 "Cyber Security|MSc",
 "Data Analytics|MBA",
 "Data Science and Machine Learning|MSc",
+"Data Science|MSc",
 "Digital Marketing|MSc/MBA",
 "Early Childhood Education|MA",
 "Education|MA",
@@ -8068,14 +8426,22 @@
 "International Human Rights Law|LLM",
 "Law|LLM",
 "Logistics and Supply Chain Management|MBA",
-"Management|MSc",
 "Management with Logistics and Supply Chain Management|MSc",
+"Management|MSc",
 "Manufacturing Management|MSc",
 "Project Management|MSc/MBA",
 "Software Engineering|MSc"
 ],
 "ms": "https://www.herts.ac.uk/courses/postgraduate-masters-study",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science|17970||||https://www.herts.ac.uk/courses/undergraduate/computer-science",
+"b|Business Management|17970|BBC|6.0|5.5|https://www.herts.ac.uk/courses/undergraduate/ba-hons-business-management",
+"b|Law|17970|120 UCAS|6.0|5.5|https://www.herts.ac.uk/courses/undergraduate/bachelor-of-laws-llb-hons",
+"m|Computer Science|21580||6.0||https://www.herts.ac.uk/courses/postgraduate-masters/msc-computer-science2",
+"m|Data Science|21580||||https://www.herts.ac.uk/courses/postgraduate-masters/msc-data-science",
+"m|International Business|21580|2:2|6.5||https://www.herts.ac.uk/courses/postgraduate-masters/msc-international-business"
+]
 },
 "university-of-lincoln": {
 "b": [
@@ -8232,7 +8598,19 @@
 "Supply Chain and Logistics Management|MSc"
 ],
 "bs": "https://www.lincoln.ac.uk/course/",
-"ms": "https://www.lincoln.ac.uk/course/"
+"ms": "https://www.lincoln.ac.uk/course/",
+"t": [
+"b|Computer Science||BBC|6.0|5.5|https://www.lincoln.ac.uk/course/cmpcmsub/",
+"b|Business and Management||BCC|6.0|5.5|https://www.lincoln.ac.uk/course/bmgtbsub/",
+"b|Accountancy and Finance||BBC|7.0|6.5|https://www.lincoln.ac.uk/course/acfnbsub/",
+"b|Economics||BBC|7.0|6.5|https://www.lincoln.ac.uk/course/ecoecoub/",
+"b|Law||BBC|6.0|5.5|https://www.lincoln.ac.uk/course/lawlawub/",
+"m|Computer Science||Second class|6.0|5.5|https://www.lincoln.ac.uk/course/cmpcmpms/",
+"m|Data Science and Applied Analytics||2:2|6.0|5.5|https://www.lincoln.ac.uk/course/dasapams/",
+"m|Engineering Management||Second class|6.0|5.5|https://www.lincoln.ac.uk/course/egrmanms/",
+"m|International Business||Second class|6.0|5.5|https://www.lincoln.ac.uk/course/busintms/",
+"m|Accounting and Financial Management||Second class|6.0|5.5|https://www.lincoln.ac.uk/course/accfinms/"
+]
 },
 "university-of-westminster": {
 "b": [
@@ -8442,7 +8820,18 @@
 "Urban Design|MA"
 ],
 "bs": "https://www.westminster.ac.uk/study/subjects",
-"ms": "https://www.westminster.ac.uk/study/subjects"
+"ms": "https://www.westminster.ac.uk/study/subjects",
+"t": [
+"b|Computer Science|19000|CCC|6.0|5.5|https://www.westminster.ac.uk/computer-science-and-engineering-courses/2027-28/september/full-time/computer-science-bsc-honours",
+"b|Business Management|19000|BBC|6.0|5.5|https://www.westminster.ac.uk/business-and-management-courses/2027-28/september/full-time/business-management-ba-honours",
+"b|Accounting and Finance|19000|BBC|6.0|5.5|https://www.westminster.ac.uk/accounting-and-finance-courses/2027-28/september/full-time/accounting-and-finance-bsc-honours",
+"b|Economics|19000|BBC|6.0|5.5|https://www.westminster.ac.uk/economics-courses/2027-28/september/full-time/economics-bsc-honours",
+"b|Law|19000|CCC|6.0|5.5, writing 6.0|https://www.westminster.ac.uk/law-courses/2027-28/september/full-time/law-llb-honours",
+"m|Software Engineering (Conversion)|20760|2:2|6.5|6.0|https://www.westminster.ac.uk/computer-science-and-engineering-courses/2027-28/september/full-time/software-engineering-conversion-msc",
+"m|Data Science and Analytics|20760|2:2|6.5|6.0|https://www.westminster.ac.uk/computer-science-and-engineering-data-science-and-informatics-courses/2027-28/january/full-time/data-science-and-analytics-msc",
+"m|International Business and Management|18685|2:2|6.5|6.0|https://www.westminster.ac.uk/business-and-management-courses/2027-28/september/full-time/international-business-and-management-msc",
+"m|Finance|18685|2:2|6.5|6.0|https://www.westminster.ac.uk/accounting-and-finance-courses/2027-28/september/full-time/finance-msc"
+]
 },
 "middlesex-university": {
 "b": [
@@ -8608,7 +8997,18 @@
 "Virtual Production|MA"
 ],
 "bs": "https://www.mdx.ac.uk/courses/undergraduate/",
-"ms": "https://www.mdx.ac.uk/courses/postgraduate/"
+"ms": "https://www.mdx.ac.uk/courses/postgraduate/",
+"t": [
+"b|Computer Science|18300|BB–BBC|||https://www.mdx.ac.uk/courses/undergraduate/computer-science-bsc/2027/",
+"b|Business Management|18300|BB–BBC|||https://www.mdx.ac.uk/courses/undergraduate/business-management-ba-honours/2027/",
+"b|Accounting and Finance|18300|BB–BBC|||https://www.mdx.ac.uk/courses/undergraduate/accounting-and-finance-ba-honours/",
+"b|Economics|18300|BB–BBC|||https://www.mdx.ac.uk/courses/undergraduate/economics-bsc-honours/",
+"b|Law|18300|BB–BBC|||https://www.mdx.ac.uk/courses/undergraduate/law-llb/",
+"m|Computer Science|19600|2:2|||https://www.mdx.ac.uk/courses/postgraduate/computer-science-msc-honours/2027/",
+"m|Engineering Management|19600|2:2|||https://www.mdx.ac.uk/courses/postgraduate/engineering-management-msc/",
+"m|International Business Management|19800|2:2 + 2 yil ish tajribasi|||https://www.mdx.ac.uk/courses/postgraduate/international-business-management-msc/2027/",
+"m|International Banking and Finance|19800|2:2|||https://www.mdx.ac.uk/courses/postgraduate/banking-and-finance-msc/"
+]
 },
 "london-south-bank-university": {
 "b": [
@@ -8697,7 +9097,10 @@
 "Real Estate|MSc"
 ],
 "ms": "https://www.lsbu.ac.uk/study/january-start-courses",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science||112 UCAS|||https://www.lsbu.ac.uk/study/course-finder/computer-science"
+]
 },
 "university-of-east-london": {
 "b": [
@@ -8850,7 +9253,10 @@
 "Sustainable Energy Engineering|MSc"
 ],
 "ms": "https://www.uel.ac.uk/study/courses/january-starts",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Computer Science||112 UCAS|5.5|5.5|https://www.uel.ac.uk/undergraduate/courses/bsc-hons-computer-science"
+]
 },
 "university-of-west-london": {
 "b": [
@@ -8994,7 +9400,11 @@
 "Sustainability Business Specialist|MSc"
 ],
 "ms": "https://www.uwl.ac.uk/courses/search?query=&f[0]=level:Postgraduate",
-"mp": 1
+"mp": 1,
+"t": [
+"b|Information Technology||112 UCAS|||https://www.uwl.ac.uk/course/undergraduate/information-technology",
+"b|International Business Management|17250|112 UCAS|6.0||https://www.uwl.ac.uk/course/undergraduate/international-business-management"
+]
 }
 }
 }

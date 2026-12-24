@@ -1876,9 +1876,24 @@
 "Bakalavr kurslari sahifasi": "Bachelor's courses page",
 "Magistratura kurslari sahifasi": "Master's courses page",
 "Litsenziya: CC BY 4.0": "Licence: CC BY 4.0",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Sources: the Universitaly 2026/27 database for Italy, the official Discover Uni dataset for UK bachelor's courses (HESA/Jisc, CC BY 4.0, October 2026), and the universities' own pages for the rest. Some lists are not complete and courses change every year: open the official page before you apply."
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Sources: the Universitaly 2026/27 database for Italy, the official Discover Uni dataset for UK bachelor's courses (HESA/Jisc, CC BY 4.0, October 2026), and the universities' own pages for the rest. Some lists are not complete and courses change every year: open the official page before you apply.",
+"Hamma kurslar": "All courses",
+"Asosiy kurslar: narx va talab": "Main courses: fee and requirements",
+"Narxi, yiliga": "Fee per year",
+"Kirish bahosi": "Grades",
+"Ko'rsatilmagan": "Not stated",
+"Narxi bor kurslar, arzonidan": "With fees, cheapest first",
+"2:2 + 2 yil ish tajribasi": "2:2 + 2 years of work experience",
+"Narx: 2027/28 o'quv yili, chet ellik talaba uchun. Kurs nomini bossangiz, rasmiy sahifasi ochiladi.": "Fee: 2027/28 academic year, for an international student. Tap the course name to open its official page.",
+"AAB, BBC: Britaniya maktab imtihonlarining (A-level) baholari, UCAS: shu baholardan yig'iladigan ball. Attestat bilan odatda avval foundation yili kerak.": "AAB, BBC: grades in British school exams (A-levels). UCAS: points added up from those grades. With a school certificate you usually need a foundation year first.",
+"2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq. Second class: shu ikki darajadan biri.": "2:1 and 2:2: grade levels of a British degree, 2:1 is higher. Second class: either of these two.",
+"Narxi 2027/28 uchun tekshirilgan kurslar. Hozircha faqat Buyuk Britaniyaning asosiy kurslari: qolgan davlatlarda narx universitet sahifasida.": "Courses whose 2027/28 fee we have checked. So far only the main UK courses: for the other countries see the fee on the university page."
 },
 "p": [
+[
+"^Oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Last day: $1"
+],
 [
 "^Foundation yili bor \\((\\d+)\\)$",
 "Foundation year available ($1)"

@@ -793,14 +793,14 @@
    "category": "Universitet",
    "web": "https://www.birmingham.ac.uk",
    "short": "Birmingham",
-   "fee": "2027/28: masalan, BSc Business Management yiliga £28 680 (narx kursga qarab farq qiladi).",
+   "fee": "2027/28, kurs sahifalari bo'yicha: masalan, Law £26 220, Business Management £28 680, Computer Science £33 300.",
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc",
    "checked": "24.12.2026",
    "rg": true,
-   "feeShort": "£28 680",
-   "fy": 28680,
+   "feeShort": "£26 220–£33 300",
+   "fy": 26220,
    "due": [
     {
      "date": "13.01.2027",
@@ -816,8 +816,8 @@
    "reqNote": "Bakalavr: foundation dasturi yoki vatanda 2 yil universitet kerak. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
    "reqsrc": "https://www.birmingham.ac.uk/international/students/country/uzbekistan",
    "pg": {
-    "sum": "£30 150–£34 830",
-    "fee": "2027/28, masalan: International Development £30 150, Clinical Trials £31 500, International Business £34 830.",
+    "sum": "£30 150–£37 440",
+    "fee": "2027/28, masalan: International Development £30 150, International Business £34 830, Data Science £36 000, Accounting and Finance £37 440.",
     "dl": "Viza kerak bo'lsa, 2.07.2027 gacha topshiring.",
     "req": "O'zbekiston diplomi: Magistr yoki Specialist, bahosi yaxshi bo'lsin. 4 yillik bakalavr diplomi sahifada tilga olinmagan: shunday diplomingiz bo'lsa, oldin yozib so'rang. IELTS: umumiy 6.5.",
     "src": [
@@ -1181,6 +1181,11 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "18.08.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.5",
@@ -1189,11 +1194,12 @@
    "pg": {
     "sum": "£28 600–£38 100",
     "fee": "2027/28: ko'p kurslar £28 600–£38 100.",
-    "dl": "Muddat kursga qarab, masalan: Acoustical and Vibration Engineering 18.08.2027.",
+    "dl": "Ko'p kursda chet ellik talabalar uchun oxirgi kun: 18.08.2027. Mexanika kabi ATAS ruxsati kerak kurslarda 28.07.2027.",
     "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.5, har qismdan kamida 6.0.",
     "src": [
      "https://www.southampton.ac.uk/courses/fees/postgraduate.page",
-     "https://www.southampton.ac.uk/courses/acoustical-vibration-engineering-masters-msc"
+     "https://www.southampton.ac.uk/courses/finance-masters-msc",
+     "https://www.southampton.ac.uk/courses/computational-engineering-design-advanced-mechanical-engineering-science-masters-msc"
     ]
    },
    "fnd": {
@@ -1247,8 +1253,8 @@
    "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Universitetning birinchi yilini bitirganlar International Year One'ga topshiradi. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
    "reqsrc": "https://www.exeter.ac.uk/international-students/uzbekistan/",
    "pg": {
-    "sum": "£26 300–£31 300",
-    "fee": "2027/28, masalan: International Relations £26 300, Computer Science £30 100, International Business £31 300.",
+    "sum": "£26 300–£32 600",
+    "fee": "2027/28, masalan: International Relations £26 300, Computer Science £30 100, Management £31 300, Finance £32 600.",
     "dl": "Sentyabr 2027 uchun muddat hali e'lon qilinmagan.",
     "cost": "Depozit £2 500.",
     "req": "O'zbekiston diplomi: Bakalavr, kamida 86%. IELTS bali kurs sahifasida yoziladi.",
@@ -1300,18 +1306,22 @@
    "category": "Universitet",
    "web": "https://www.liverpool.ac.uk",
    "short": "Liverpool",
-   "fee": "2027/28: masalan, Applied Mathematics BSc £30 500. Narx har yili oshishi mumkin.",
+   "fee": "2027/28, kurs sahifalari bo'yicha: masalan, Law va Economics £28 000, Applied Mathematics £30 500, Computer Science £33 000. Narx har yili oshishi mumkin.",
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.liverpool.ac.uk/courses/applied-mathematics-bsc-hons",
    "checked": "24.12.2026",
    "rg": true,
-   "feeShort": "£30 500",
-   "fy": 30500,
+   "feeShort": "£28 000–£33 000",
+   "fy": 28000,
    "due": [
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "30.06.2027",
+     "label": "Chet ellik talabalar uchun oxirgi kun (UCAS)"
     },
     {
      "date": "23.08.2027",
@@ -1323,8 +1333,8 @@
    "reqNote": "Bakalavr: foundation tavsiya etiladi; A level, IB (28 ball) yoki SAT bilan to'g'ridan-to'g'ri topshirish mumkin. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
    "reqsrc": "https://www.liverpool.ac.uk/international/countries/uzbekistan.php",
    "pg": {
-    "sum": "£31 000",
-    "fee": "2027/28, masalan: International Business £31 000.",
+    "sum": "£31 000–£34 000",
+    "fee": "2027/28, masalan: International Business £31 000, Data Science and Artificial Intelligence £32 000, Computer Science £34 000.",
     "dl": "Chet ellik talabalar uchun oxirgi kun: 23.08.2027.",
     "cost": "Depozit £2 000.",
     "req": "O'zbekiston diplomi: Bakalavr yoki Specialist, kamida 75% (3.5/5). IELTS, masalan International Business uchun: 6.5.",
@@ -1389,14 +1399,15 @@
    "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Universitetning o'z foundation yoki tayyorlov dasturi bor. IELTS: umumiy 6.5, har qismdan kamida 5.5. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
    "reqsrc": "https://www.ncl.ac.uk/international/language/",
    "pg": {
-    "sum": "Kurs sahifasida",
-    "fee": "2027/28 narxi universitet saytida ochiq jadvalda yo'q: kurs sahifasidan qarang.",
+    "sum": "£31 100–£33 400",
+    "fee": "2027/28, masalan: Mechanical Engineering £31 100, International Business £31 900, Data Science £32 800, Computer Science £33 400.",
     "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
     "cost": "Depozit £3 000, 27.08.2027 gacha.",
     "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.5.",
     "src": [
-     "https://www.ncl.ac.uk/international/fees-funding/",
-     "https://www.ncl.ac.uk/postgraduate/degrees/4047f/"
+     "https://www.ncl.ac.uk/postgraduate/degrees/4047f/",
+     "https://www.ncl.ac.uk/postgraduate/degrees/5055f/",
+     "https://www.ncl.ac.uk/international/fees-funding/"
     ]
    },
    "fnd": {
@@ -1663,7 +1674,7 @@
    },
    "cn": [
     164,
-    42,
+    44,
     1
    ]
   },
@@ -1813,14 +1824,14 @@
    "land": "Shotlandiya",
    "category": "Universitet",
    "web": "https://www.strath.ac.uk",
-   "fee": "2027/28, kurs sahifalari bo'yicha: masalan, Journalism, Media and Communication £24 100, Law (LLB) £26 650. Har yili ko'pi bilan 10% oshadi. 2027 sentyabrdan xalqaro talabalarga Dean's Excellence stipendiyasi: yiliga £5 000.",
+   "fee": "2027/28, kurs sahifalari bo'yicha: masalan, biznes va iqtisod £23 200, Law (LLB) £26 650, Computer Science £30 300, Mechanical Engineering £31 100. Har yili ko'pi bilan 10% oshadi. 2027 sentyabrdan xalqaro talabalarga Dean's Excellence stipendiyasi: yiliga £5 000.",
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.strath.ac.uk/courses/undergraduate/law/",
    "checked": "24.12.2026",
    "short": "Strathclyde",
-   "feeShort": "£24 100–£26 650",
-   "fy": 24100,
+   "feeShort": "£23 200–£31 100",
+   "fy": 23200,
    "due": [
     {
      "date": "13.01.2027",
@@ -1831,12 +1842,13 @@
    "reqNote": "Bakalavr: tan olingan foundation dasturi yoki O'zbekiston universitetida kamida 1 yil o'qish. Shotlandiyada bakalavr 4 yil. IELTS: tabiiy va muhandislik fanlariga 6.0, qolganlariga 6.5, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
    "reqsrc": "https://www.strath.ac.uk/studywithus/englishlanguagerequirements/",
    "pg": {
-    "sum": "£32 800",
-    "fee": "Muhandislik kurslari £32 800, masalan: Machine Learning and Deep Learning, Supply Chain and Logistics Management. Boshqa kurslar narxi kurs sahifasida.",
+    "sum": "£29 350–£33 800",
+    "fee": "2027/28, masalan: Finance va Data Analytics £29 350, muhandislik kurslari £32 800, Advanced Computer Science £33 800.",
     "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
     "req": "O'zbekiston diplomi: Bakalavr, Specialist yoki Magistr, o'rtacha taxminan 4.0/5. IELTS: umumiy 6.5, har qismdan kamida 5.5; tabiiy fanlarda 6.0.",
     "src": [
-     "https://www.strath.ac.uk/courses/postgraduatetaught/machinelearningdeeplearning/",
+     "https://www.strath.ac.uk/courses/postgraduatetaught/finance/",
+     "https://www.strath.ac.uk/courses/postgraduatetaught/advancedcomputerscience/",
      "https://www.strath.ac.uk/courses/postgraduatetaught/supplychainlogisticsmanagement/"
     ]
    },
@@ -1910,19 +1922,25 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "23.07.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.5",
    "reqNote": "Bakalavr: A level yoki IB bo'lmasa, avval foundation dasturi kerak. IELTS kursga qarab: masalan, Economics uchun umumiy 6.5, yozishdan 6.0, qolganidan 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
    "reqsrc": "https://www.surrey.ac.uk/undergraduate/economics",
    "pg": {
-    "sum": "£20 700–£28 000",
-    "fee": "2027/28, masalan: International Hotel Management £20 700, International Business Management £21 500, Management (MiM) £26 900, Artificial Intelligence £28 000.",
-    "dl": "Har bir kursning o'z muddati bor, joy to'lsa oldinroq yopiladi. Ba'zi kurslarda chet ellik talabalar uchun qabul yopilgan: kurs sahifasini hozir tekshiring.",
+    "sum": "£20 700–£29 100",
+    "fee": "Sentyabr 2027, masalan: International Business Management £21 500, Banking and Finance £25 800, Data Science £26 900, Artificial Intelligence £29 100.",
+    "dl": "Sentyabr 2027 uchun chet ellik talabalarning oxirgi kuni ko'p kursda 23.07.2027. Joy to'lsa oldinroq yopiladi.",
     "req": "Britaniyaning 2:2 yoki 2:1 darajasiga teng diplom. Magistraturaga tayyorlov kursi uchun O'zbekiston bakalavri 65%. IELTS: umumiy 6.5.",
     "src": [
-     "https://www.surrey.ac.uk/postgraduate/master-management-mim-msc",
-     "https://www.surrey.ac.uk/postgraduate/artificial-intelligence-msc"
+     "https://www.surrey.ac.uk/postgraduate/artificial-intelligence-msc",
+     "https://www.surrey.ac.uk/postgraduate/data-science-msc",
+     "https://www.surrey.ac.uk/postgraduate/banking-and-finance-msc"
     ]
    },
    "fnd": {
@@ -2047,14 +2065,14 @@
    "land": "Uels",
    "category": "Universitet",
    "web": "https://www.swansea.ac.uk",
-   "fee": "Sentyabr 2027, kurs sahifasi bo'yicha: masalan, International Relations BA £20 950. Keyingi yillarda har yili 3% oshadi. Joyni tasdiqlash uchun kamida £4 000 depozit.",
+   "fee": "Sentyabr 2027, kurs sahifalari bo'yicha: masalan, Law £19 150, International Relations £20 950, biznes va iqtisod £21 650, Mechanical Engineering £25 750. Keyingi yillarda har yili 3% oshadi. Joyni tasdiqlash uchun kamida £4 000 depozit.",
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.swansea.ac.uk/undergraduate/courses/social-sciences/politics-philosophy-international-relations/ba-international-relations/",
    "checked": "24.12.2026",
    "short": "Swansea",
-   "feeShort": "£20 950 dan",
-   "fy": 20950,
+   "feeShort": "£19 150–£25 750",
+   "fy": 19150,
    "due": [
     {
      "date": "13.01.2027",
@@ -2065,8 +2083,8 @@
    "reqNote": "Bakalavr: attestat bilan avval foundation dasturi. IELTS: ko'p bakalavr kursiga 6.0, magistraturaga 6.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
    "reqsrc": "https://www.swansea.ac.uk/admissions/english-language-requirements/",
    "pg": {
-    "sum": "£24 600–£28 950",
-    "fee": "Sentyabr 2027, masalan: Computer Science £24 600, International Business £25 100, Aerospace Engineering £25 750, Mathematics £28 950.",
+    "sum": "£24 150–£28 950",
+    "fee": "Sentyabr 2027, masalan: Finance £24 150, Computer Science £24 600, International Business £25 100, Aerospace Engineering £25 750, Mathematics £28 950.",
     "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
     "req": "O'zbekiston bakalavr diplomidagi 85% Britaniyaning 2:1 darajasiga, 75% esa 2:2 darajasiga teng. IELTS: umumiy 6.5, har qismdan kamida 5.5.",
     "src": [
@@ -2215,12 +2233,12 @@
    "reqNote": "Attestat bo'yicha alohida talabni rasmiy sahifadan topmadik: arizadan oldin so'rang. IELTS: ko'p kursda umumiy 6.0, ayrimlarida 6.5, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
    "reqsrc": "https://www.kent.ac.uk/international/how-to-apply",
    "pg": {
-    "sum": "Kurs sahifasida",
-    "fee": "2027 yil yanvar qabulida, masalan, International Business £20 700. 2027 yil sentyabr narxi kurs sahifasida.",
+    "sum": "£23 950 (Data Science)",
+    "fee": "2027/28, masalan: Data Science £23 950. Boshqa kurslarning sentyabr 2027 narxi kurs sahifasida.",
     "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
     "req": "Yo'nalishga mos bakalavr diplomi. O'zbekiston diplomidan qanday ball kerakligini topmadik: arizadan oldin so'rang. IELTS: umumiy 6.0–6.5, har qismdan kamida 5.5.",
     "src": [
-     "https://www.kent.ac.uk/courses/postgraduate/299/international-business-management"
+     "https://www.kent.ac.uk/courses/postgraduate/5565/data-science"
     ]
    },
    "fnd": {
@@ -2393,7 +2411,7 @@
    },
    "cn": [
     185,
-    32,
+    34,
     1
    ]
   },
@@ -2457,7 +2475,7 @@
    },
    "cn": [
     49,
-    27,
+    28,
     1
    ]
   },
@@ -2539,14 +2557,14 @@
    "land": "Angliya",
    "category": "Universitet",
    "web": "https://www.coventry.ac.uk",
-   "fee": "2027-28: masalan, Mathematics BSc yiliga £19 680; ba'zi kurslarda 2027-28 narxi hali e'lon qilinmagan (2026-27 da £17 600).",
+   "fee": "2027-28: masalan, biznes, iqtisod va huquq kurslari yiliga £18 045, Mathematics £19 680, Computer Science va Mechanical Engineering £21 300.",
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
-   "src": "https://www.coventry.ac.uk/course-structure/ug/eec/mathematics-bsc-hons/?term=2027-28",
+   "src": "https://www.coventry.ac.uk/course-structure/ug/fbl/business-management-ba-hons/?term=2027-28",
    "checked": "24.12.2026",
    "short": "Coventry",
-   "feeShort": "£19 680",
-   "fy": 19680,
+   "feeShort": "£18 045–£21 300",
+   "fy": 18045,
    "due": [
     {
      "date": "13.01.2027",
@@ -2558,7 +2576,7 @@
    "reqsrc": "https://www.coventry.ac.uk/international-students-hub/entry-requirements/",
    "pg": {
     "sum": "£19 980",
-    "fee": "2027/28, masalan: Computer Science £19 980. Amaliyot yili bo'lsa, yana £1 950.",
+    "fee": "2027/28, masalan: Computer Science, Finance va International Business Management £19 980. Amaliyot yili bo'lsa, yana £1 950.",
     "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
     "req": "O'zbekiston diplomi: Specialist, Magistr yoki bakalavr 75% dan. IELTS: umumiy 6.5, har qismdan kamida 5.5.",
     "src": [
@@ -2682,7 +2700,7 @@
    },
    "cn": [
     152,
-    26,
+    27,
     1
    ]
   },
@@ -2821,7 +2839,7 @@
    },
    "cn": [
     187,
-    52,
+    53,
     1
    ]
   },
@@ -2903,8 +2921,8 @@
    "reqNote": "Attestat bo'yicha alohida talabni rasmiy sahifadan topmadik: arizadan oldin so'rang. IELTS: ko'p kursda umumiy 6.0, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
    "reqsrc": "https://www.kingston.ac.uk/study/international-students/english-language-entry-requirements",
    "pg": {
-    "sum": "£21 500–£22 900",
-    "fee": "2027/28, masalan: Information Systems £21 500, International Business Management £22 900.",
+    "sum": "£21 500–£23 300",
+    "fee": "2027/28, masalan: Information Systems £21 500, International Business Management £22 900, Data Science £23 300.",
     "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
     "req": "Yo'nalishga mos bakalavr diplomi. O'zbekiston diplomidan qanday ball kerakligini topmadik: arizadan oldin so'rang. IELTS kursga qarab: kurs sahifasini tekshiring.",
     "src": [
@@ -2930,7 +2948,7 @@
    },
    "cn": [
     96,
-    28,
+    29,
     1
    ]
   },
@@ -2959,8 +2977,8 @@
    "reqNote": "Bakalavr: akademik litsey diplomi va foundation dasturi (UPIC) yoki shunga teng ta'lim. Mintaqamizdan ariza faqat universitet bilan shartnomasi bor agent orqali qabul qilinadi. IELTS kursga qarab: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
    "reqsrc": "https://www.plymouth.ac.uk/international/study/international-students-country-guides/uzbekistan",
    "pg": {
-    "sum": "£20 100",
-    "fee": "Masalan: Business and Management £20 100.",
+    "sum": "£20 100–£21 650",
+    "fee": "2027/28, masalan: Finance va International Business £20 100, Artificial Intelligence va Data Science £21 650.",
     "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
     "req": "O'zbekiston diplomidagi 86–89% Britaniyaning 2:1 darajasiga, 75–85% esa 2:2 darajasiga teng. IELTS: umumiy 6.5, har qismdan kamida 5.5.",
     "src": [
@@ -3068,7 +3086,7 @@
    },
    "cn": [
     96,
-    36,
+    37,
     1
    ]
   },
@@ -3202,7 +3220,7 @@
    },
    "cn": [
     90,
-    31,
+    32,
     1
    ]
   },

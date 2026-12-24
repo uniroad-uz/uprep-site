@@ -1882,9 +1882,24 @@
 "Bakalavr kurslari sahifasi": "Бакалавриат курстарының беті",
 "Magistratura kurslari sahifasi": "Магистратура курстарының беті",
 "Litsenziya: CC BY 4.0": "Лицензия: CC BY 4.0",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Дереккөздер: Италия үшін Universitaly 2026/27 базасы, Ұлыбританияның бакалавриат курстары үшін Discover Uni мемлекеттік базасы (HESA/Jisc, CC BY 4.0, 2026 жылғы қазан), қалғандары үшін университеттердің өз беттері. Кейбір университеттерде тізім толық емес, бағдарламалар жыл сайын өзгереді: тапсырар алдында ресми бетті ашыңыз."
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Дереккөздер: Италия үшін Universitaly 2026/27 базасы, Ұлыбританияның бакалавриат курстары үшін Discover Uni мемлекеттік базасы (HESA/Jisc, CC BY 4.0, 2026 жылғы қазан), қалғандары үшін университеттердің өз беттері. Кейбір университеттерде тізім толық емес, бағдарламалар жыл сайын өзгереді: тапсырар алдында ресми бетті ашыңыз.",
+"Hamma kurslar": "Барлық курстар",
+"Asosiy kurslar: narx va talab": "Негізгі курстар: баға және талап",
+"Narxi, yiliga": "Жылдық бағасы",
+"Kirish bahosi": "Кіру бағасы",
+"Ko'rsatilmagan": "Көрсетілмеген",
+"Narxi bor kurslar, arzonidan": "Бағасы бар курстар, арзанынан",
+"2:2 + 2 yil ish tajribasi": "2:2 + 2 жыл жұмыс тәжірибесі",
+"Narx: 2027/28 o'quv yili, chet ellik talaba uchun. Kurs nomini bossangiz, rasmiy sahifasi ochiladi.": "Баға: 2027/28 оқу жылы, шетелдік студент үшін. Курс атауын бассаңыз, ресми беті ашылады.",
+"AAB, BBC: Britaniya maktab imtihonlarining (A-level) baholari, UCAS: shu baholardan yig'iladigan ball. Attestat bilan odatda avval foundation yili kerak.": "AAB, BBC: британдық мектеп емтихандарының (A-level) бағалары, UCAS: осы бағалардан жиналатын балл. Аттестатпен әдетте алдымен foundation жылы керек.",
+"2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq. Second class: shu ikki darajadan biri.": "2:1 және 2:2: британдық дипломның баға деңгейлері, 2:1 жоғарырақ. Second class: осы екі деңгейдің бірі.",
+"Narxi 2027/28 uchun tekshirilgan kurslar. Hozircha faqat Buyuk Britaniyaning asosiy kurslari: qolgan davlatlarda narx universitet sahifasida.": "Бағасы 2027/28 үшін тексерілген курстар. Әзірге тек Ұлыбританияның негізгі курстары: қалған елдерде баға университет бетінде."
 },
 "p": [
+[
+"^Oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Соңғы күн: $1"
+],
 [
 "^Foundation yili bor \\((\\d+)\\)$",
 "Foundation жылы бар ($1)"

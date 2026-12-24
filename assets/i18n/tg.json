@@ -1882,9 +1882,24 @@
 "Bakalavr kurslari sahifasi": "Саҳифаи курсҳои бакалавр",
 "Magistratura kurslari sahifasi": "Саҳифаи курсҳои магистратура",
 "Litsenziya: CC BY 4.0": "Литсензия: CC BY 4.0",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Манбаъҳо: барои Италия пойгоҳи Universitaly 2026/27, барои курсҳои бакалаври Британия пойгоҳи давлатии Discover Uni (HESA/Jisc, CC BY 4.0, октябри соли 2026), барои дигарон саҳифаҳои худи донишгоҳҳо. Дар баъзе донишгоҳҳо рӯйхат пурра нест, барномаҳо ҳар сол тағйир меёбанд: пеш аз супоридан саҳифаи расмиро кушоед."
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Манбаъҳо: барои Италия пойгоҳи Universitaly 2026/27, барои курсҳои бакалаври Британия пойгоҳи давлатии Discover Uni (HESA/Jisc, CC BY 4.0, октябри соли 2026), барои дигарон саҳифаҳои худи донишгоҳҳо. Дар баъзе донишгоҳҳо рӯйхат пурра нест, барномаҳо ҳар сол тағйир меёбанд: пеш аз супоридан саҳифаи расмиро кушоед.",
+"Hamma kurslar": "Ҳамаи курсҳо",
+"Asosiy kurslar: narx va talab": "Курсҳои асосӣ: нарх ва талабот",
+"Narxi, yiliga": "Нарх дар як сол",
+"Kirish bahosi": "Баҳои қабул",
+"Ko'rsatilmagan": "Нишон дода нашудааст",
+"Narxi bor kurslar, arzonidan": "Курсҳои нархдор, аввал арзон",
+"2:2 + 2 yil ish tajribasi": "2:2 + 2 соли таҷрибаи корӣ",
+"Narx: 2027/28 o'quv yili, chet ellik talaba uchun. Kurs nomini bossangiz, rasmiy sahifasi ochiladi.": "Нарх: соли таҳсили 2027/28, барои донишҷӯи хориҷӣ. Номи курсро пахш кунед, саҳифаи расмиаш кушода мешавад.",
+"AAB, BBC: Britaniya maktab imtihonlarining (A-level) baholari, UCAS: shu baholardan yig'iladigan ball. Attestat bilan odatda avval foundation yili kerak.": "AAB, BBC: баҳоҳои имтиҳонҳои мактаби Британия (A-level), UCAS: балле, ки аз ин баҳоҳо ҷамъ мешавад. Бо аттестат одатан аввал соли foundation лозим аст.",
+"2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq. Second class: shu ikki darajadan biri.": "2:1 ва 2:2: дараҷаҳои баҳои дипломи Британия, 2:1 баландтар аст. Second class: яке аз ин ду дараҷа.",
+"Narxi 2027/28 uchun tekshirilgan kurslar. Hozircha faqat Buyuk Britaniyaning asosiy kurslari: qolgan davlatlarda narx universitet sahifasida.": "Курсҳое, ки нархашон барои 2027/28 санҷида шудааст. Ҳоло танҳо курсҳои асосии Британияи Кабир: барои дигар кишварҳо нарх дар саҳифаи донишгоҳ аст."
 },
 "p": [
+[
+"^Oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Рӯзи охирин: $1"
+],
 [
 "^Foundation yili bor \\((\\d+)\\)$",
 "Соли Foundation ҳаст ($1)"

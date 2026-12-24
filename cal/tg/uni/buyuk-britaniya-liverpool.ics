@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:3dfa0f72b3d842f9d451@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Liverpool: UCAS\, 18:00
@@ -32,8 +32,35 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:f1a7328b5eeea181ea3c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Liverpool: Рӯзи охирин барои донишҷӯёни х
+ ориҷӣ (UCAS)
+DESCRIPTION:Рӯзи охирин барои донишҷӯёни хори
+ ҷӣ (UCAS) (30.06.2027)\n\nТалабот ва ҳуҷҷатҳо: https://
+ uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/universitetlar/li
+ verpool
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/liverpool
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Liverpool: Рӯзи охирин бар
+ ои донишҷӯёни хориҷӣ (UCAS)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Liverpool: Рӯзи охирин барои дон
+ ишҷӯёни хориҷӣ (UCAS)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:e8278cdc86de70f9917e@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270824
 SUMMARY:Liverpool: Магистратура

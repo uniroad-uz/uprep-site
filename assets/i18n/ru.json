@@ -1878,9 +1878,24 @@
 "Bakalavr kurslari sahifasi": "Страница курсов бакалавриата",
 "Magistratura kurslari sahifasi": "Страница курсов магистратуры",
 "Litsenziya: CC BY 4.0": "Лицензия: CC BY 4.0",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Источники: для Италии база Universitaly 2026/27, для бакалавриата в Великобритании государственная база Discover Uni (HESA/Jisc, CC BY 4.0, октябрь 2026 года), для остальных страницы самих университетов. У некоторых университетов список неполный, программы меняются каждый год: перед подачей откройте официальную страницу."
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Источники: для Италии база Universitaly 2026/27, для бакалавриата в Великобритании государственная база Discover Uni (HESA/Jisc, CC BY 4.0, октябрь 2026 года), для остальных страницы самих университетов. У некоторых университетов список неполный, программы меняются каждый год: перед подачей откройте официальную страницу.",
+"Hamma kurslar": "Все курсы",
+"Asosiy kurslar: narx va talab": "Основные курсы: цена и требования",
+"Narxi, yiliga": "Цена в год",
+"Kirish bahosi": "Оценки",
+"Ko'rsatilmagan": "Не указано",
+"Narxi bor kurslar, arzonidan": "С ценой, сначала дешёвые",
+"2:2 + 2 yil ish tajribasi": "2:2 + 2 года опыта работы",
+"Narx: 2027/28 o'quv yili, chet ellik talaba uchun. Kurs nomini bossangiz, rasmiy sahifasi ochiladi.": "Цена: 2027/28 учебный год, для иностранного студента. Нажмите на название курса, откроется его официальная страница.",
+"AAB, BBC: Britaniya maktab imtihonlarining (A-level) baholari, UCAS: shu baholardan yig'iladigan ball. Attestat bilan odatda avval foundation yili kerak.": "AAB, BBC: оценки британских школьных экзаменов (A-level), UCAS: баллы, которые складываются из этих оценок. С аттестатом обычно сначала нужен год foundation.",
+"2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq. Second class: shu ikki darajadan biri.": "2:1 и 2:2: уровни оценок британского диплома, 2:1 выше. Second class: один из этих двух уровней.",
+"Narxi 2027/28 uchun tekshirilgan kurslar. Hozircha faqat Buyuk Britaniyaning asosiy kurslari: qolgan davlatlarda narx universitet sahifasida.": "Курсы, цена которых проверена на 2027/28. Пока только основные курсы Великобритании: по остальным странам цена на странице университета."
 },
 "p": [
+[
+"^Oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Последний день: $1"
+],
 [
 "^Foundation yili bor \\((\\d+)\\)$",
 "Есть год Foundation ($1)"

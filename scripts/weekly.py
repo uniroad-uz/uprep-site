@@ -188,6 +188,10 @@ def uk_courses():
         for r in (x or {}).get("b", []) + (x or {}).get("m", []):
             if not re.fullmatch(r"[^|]{2,140}(\|[A-Za-z()/ ]*(\|f?p?)?)?", r):
                 out.append(f"courses.json: {u['id']} qator noto'g'ri: {r[:60]}")
+        # the main courses: level|name|fee|grades|IELTS|lowest part|official page|deadline
+        for r in (x or {}).get("t", []):
+            if not re.fullmatch(r"[bm]\|[^|]{2,140}\|(\d{5})?\|[^|]{0,40}\|([5-8]\.[05])?\|[^|]{0,40}\|https://[^|\s]+(\|\d\d\.\d\d\.\d{4})?", r):
+                out.append(f"courses.json: {u['id']} asosiy kurs qatori noto'g'ri: {r[:60]}")
     return out
 
 
