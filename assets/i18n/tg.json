@@ -1589,9 +1589,32 @@
 "Bu guruhda universitet yo'q. Boshqa guruhni yoki boshqa davlatni tanlang.": "Дар ин гурӯҳ донишгоҳ нест. Гурӯҳ ё кишвари дигарро интихоб кунед.",
 "Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan umumiy talablarni solishtiramiz: tanlangan dasturning o'z sharti qattiqroq bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "Ин кафолати қабул нест. Мо танҳо талаботи умумии саҳифаҳои расмиро муқоиса мекунем: шарти барномаи интихобшуда метавонад сахттар бошад. Хароҷоти зиндагӣ ва маблағи виза ин ҷо ба ҳисоб гирифта нашудааст.",
 "Daraja, fuqarolik va muddat bo'yicha": "Аз рӯи зина, шаҳрвандӣ ва мӯҳлат",
-"Baho, til va byudjet bo'yicha": "Аз рӯи баҳо, забон ва буҷет"
+"Baho, til va byudjet bo'yicha": "Аз рӯи баҳо, забон ва буҷет",
+"Universitet, yo'nalish yoki stipendiya": "Донишгоҳ, самт ё стипендия",
+"Universitet, yo'nalish yoki shahar": "Донишгоҳ, самт ё шаҳр",
+"Takliflar": "Пешниҳодҳо",
+"Shu yo'nalishi bor universitetlar": "Донишгоҳҳои дорои ин самт",
+"Topilmadi. Boshqa so'z yozib ko'ring.": "Ёфт нашуд. Калимаи дигар нависед.",
+"Yo'nalish bo'yicha qidirish": "Ҷустуҷӯ аз рӯи самт",
+"Hamma dasturlar": "Ҳамаи барномаҳо",
+"Yo'nalish: masalan, Data Science yoki iqtisod": "Самт: масалан, Data Science ё иқтисод",
+"Hamma yo'nalishlar": "Ҳамаи самтҳо",
+"Kirish imtihoni": "Имтиҳони қабул",
+"Imtihon: farqi yo'q": "Имтиҳон: фарқ надорад",
+"Imtihonsiz (Italiya)": "Бе имтиҳон (Италия)",
+"Bu davlat uchun dasturlar ro'yxati yo'q.": "Барои ин кишвар рӯйхати барномаҳо нест.",
+"Buyuk Britaniya universitetlarining kurslari ro'yxati bizda yo'q: ularni universitetning o'z saytidan qidiring.": "Рӯйхати курсҳои донишгоҳҳои Британияи Кабир дар мо нест: онҳоро дар сомонаи худи донишгоҳ ҷӯед.",
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Манбаъҳо: барои Италия базаи Universitaly 2026/27, барои кишварҳои дигар саҳифаҳои худи донишгоҳҳо. Рӯйхати баъзе донишгоҳҳо пурра нест, барномаҳо ҳар сол тағйир меёбанд: пеш аз супоридан саҳифаи расмиро кушоед."
 },
 "p": [
+[
+"^(\\d+) ta dastur, (\\d+) ta universitetda$",
+"$1 барнома дар $2 донишгоҳ"
+],
+[
+"^4 davlatdagi (\\d+) ta ingliz tilidagi dastur\\. O'zbekcha yozsangiz ham bo'ladi: «tibbiyot», «kompyuter», «huquq»\\.$",
+"$1 барномаи англисӣ дар 4 кишвар. Ба тоҷикӣ низ навиштан мумкин: «тиб», «компютер», «ҳуқуқ»."
+],
 [
 "^(\\d+) ta universitet ko'rsatilmadi: dasturlar ro'yxatida siz tanlagan yo'nalish ingliz tilida yo'q\\.$",
 "$1 донишгоҳ нишон дода нашуд: дар рӯйхати барномаҳо самти интихобшуда ба англисӣ нест."

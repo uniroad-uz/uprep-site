@@ -1587,9 +1587,32 @@
 "Bu guruhda universitet yo'q. Boshqa guruhni yoki boshqa davlatni tanlang.": "Bu grupta üniversite yok. Başka bir grup veya ülke seçin.",
 "Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan umumiy talablarni solishtiramiz: tanlangan dasturning o'z sharti qattiqroq bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "Bu bir kabul garantisi değildir. Yalnızca resmî sayfalardaki genel koşulları karşılaştırıyoruz: seçtiğiniz programın koşulu daha sıkı olabilir. Yaşam giderleri ve vize için gereken tutar burada hesaba katılmadı.",
 "Daraja, fuqarolik va muddat bo'yicha": "Düzey, vatandaşlık ve tarihe göre",
-"Baho, til va byudjet bo'yicha": "Not, dil ve bütçeye göre"
+"Baho, til va byudjet bo'yicha": "Not, dil ve bütçeye göre",
+"Universitet, yo'nalish yoki stipendiya": "Üniversite, alan veya burs",
+"Universitet, yo'nalish yoki shahar": "Üniversite, alan veya şehir",
+"Takliflar": "Öneriler",
+"Shu yo'nalishi bor universitetlar": "Bu alanı olan üniversiteler",
+"Topilmadi. Boshqa so'z yozib ko'ring.": "Bulunamadı. Başka bir kelime deneyin.",
+"Yo'nalish bo'yicha qidirish": "Alana göre arama",
+"Hamma dasturlar": "Tüm programlar",
+"Yo'nalish: masalan, Data Science yoki iqtisod": "Alan: örneğin Data Science veya ekonomi",
+"Hamma yo'nalishlar": "Tüm alanlar",
+"Kirish imtihoni": "Giriş sınavı",
+"Imtihon: farqi yo'q": "Sınav: fark etmez",
+"Imtihonsiz (Italiya)": "Sınavsız (İtalya)",
+"Bu davlat uchun dasturlar ro'yxati yo'q.": "Bu ülke için program listesi yok.",
+"Buyuk Britaniya universitetlarining kurslari ro'yxati bizda yo'q: ularni universitetning o'z saytidan qidiring.": "Birleşik Krallık üniversitelerinin ders listeleri bizde yok: üniversitenin kendi sitesinde arayın.",
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Kaynaklar: İtalya için Universitaly 2026/27 veri tabanı, diğer ülkeler için üniversitelerin kendi sayfaları. Bazı üniversitelerin listesi tam değildir, programlar her yıl değişir: başvurmadan önce resmî sayfayı açın."
 },
 "p": [
+[
+"^(\\d+) ta dastur, (\\d+) ta universitetda$",
+"$2 üniversitede $1 program"
+],
+[
+"^4 davlatdagi (\\d+) ta ingliz tilidagi dastur\\. O'zbekcha yozsangiz ham bo'ladi: «tibbiyot», «kompyuter», «huquq»\\.$",
+"4 ülkede İngilizce $1 program. Türkçe de arayabilirsiniz: «tıp», «bilgisayar», «hukuk»."
+],
 [
 "^(\\d+) ta universitet ko'rsatilmadi: dasturlar ro'yxatida siz tanlagan yo'nalish ingliz tilida yo'q\\.$",
 "$1 üniversite gösterilmedi: program listelerinde seçtiğiniz alan İngilizce yok."

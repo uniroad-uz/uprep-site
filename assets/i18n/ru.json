@@ -1585,9 +1585,32 @@
 "Bu guruhda universitet yo'q. Boshqa guruhni yoki boshqa davlatni tanlang.": "В этой группе нет университетов. Выберите другую группу или страну.",
 "Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan umumiy talablarni solishtiramiz: tanlangan dasturning o'z sharti qattiqroq bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "Это не гарантия поступления. Мы сравниваем только общие требования с официальных страниц: у выбранной программы условия могут быть строже. Расходы на жизнь и сумма для визы здесь не учтены.",
 "Daraja, fuqarolik va muddat bo'yicha": "По уровню, гражданству и сроку",
-"Baho, til va byudjet bo'yicha": "По баллу, языку и бюджету"
+"Baho, til va byudjet bo'yicha": "По баллу, языку и бюджету",
+"Universitet, yo'nalish yoki stipendiya": "Университет, направление или стипендия",
+"Universitet, yo'nalish yoki shahar": "Университет, направление или город",
+"Takliflar": "Подсказки",
+"Shu yo'nalishi bor universitetlar": "Университеты с этим направлением",
+"Topilmadi. Boshqa so'z yozib ko'ring.": "Не найдено. Попробуйте другое слово.",
+"Yo'nalish bo'yicha qidirish": "Поиск по направлению",
+"Hamma dasturlar": "Все программы",
+"Yo'nalish: masalan, Data Science yoki iqtisod": "Направление: например, Data Science или экономика",
+"Hamma yo'nalishlar": "Все направления",
+"Kirish imtihoni": "Вступительный экзамен",
+"Imtihon: farqi yo'q": "Экзамен: не важно",
+"Imtihonsiz (Italiya)": "Без экзамена (Италия)",
+"Bu davlat uchun dasturlar ro'yxati yo'q.": "Для этой страны списка программ нет.",
+"Buyuk Britaniya universitetlarining kurslari ro'yxati bizda yo'q: ularni universitetning o'z saytidan qidiring.": "Списка курсов британских университетов у нас нет: ищите их на сайте самого университета.",
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Источники: для Италии база Universitaly 2026/27, для остальных стран страницы самих университетов. У некоторых университетов список неполный, программы меняются каждый год: перед подачей откройте официальную страницу."
 },
 "p": [
+[
+"^(\\d+) ta dastur, (\\d+) ta universitetda$",
+"программ: $1, университетов: $2"
+],
+[
+"^4 davlatdagi (\\d+) ta ingliz tilidagi dastur\\. O'zbekcha yozsangiz ham bo'ladi: «tibbiyot», «kompyuter», «huquq»\\.$",
+"$1 программ на английском в 4 странах. Можно искать и по-русски: «медицина», «компьютер», «право»."
+],
 [
 "^(\\d+) ta universitet ko'rsatilmadi: dasturlar ro'yxatida siz tanlagan yo'nalish ingliz tilida yo'q\\.$",
 "Не показано университетов: $1. В их списке программ нет выбранного направления на английском."

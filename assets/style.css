@@ -2216,3 +2216,9 @@ main > .row{margin-top:28px}
 :root{--amber:#8A5A00}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){--amber:#E3B341} }
 :root[data-theme="dark"]{--amber:#E3B341}
+/* suggestions under the home search */
+.sugg{position:absolute;left:-1px;right:-1px;top:calc(100% + 6px);z-index:30;display:grid;max-height:min(60vh,430px);overflow:auto;padding:6px;border-radius:var(--r-md);background:var(--surface);border:1px solid var(--line-2);box-shadow:var(--sh-2)}.sugg[hidden]{display:none}
+.sg{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 10px;border-radius:var(--r-sm);color:var(--ink);text-decoration:none}.sg:hover,.sg:focus-visible{background:var(--surface-2)}.sg .txt{min-width:0;flex:1}.sg b{display:block;font-size:16px;line-height:1.3;overflow-wrap:anywhere}.sg small{display:block;font-size:14px;color:var(--muted)}.sg .flg{flex:none}
+.sg-n{margin:0;padding:12px 10px;font-size:15px;color:var(--muted)}
+.lrow > .flg{flex:none}
+@media (min-width:600px){ .finder .sugg{min-width:min(360px,80vw)} }

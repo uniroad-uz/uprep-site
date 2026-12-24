@@ -1583,9 +1583,32 @@
 "Bu guruhda universitet yo'q. Boshqa guruhni yoki boshqa davlatni tanlang.": "No universities in this group. Choose another group or country.",
 "Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan umumiy talablarni solishtiramiz: tanlangan dasturning o'z sharti qattiqroq bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "This is not a guarantee of admission. We compare only the general requirements on official pages: the programme you choose may be stricter. Living costs and the sum needed for the visa are not counted here.",
 "Daraja, fuqarolik va muddat bo'yicha": "By level, citizenship and deadline",
-"Baho, til va byudjet bo'yicha": "By grade, language and budget"
+"Baho, til va byudjet bo'yicha": "By grade, language and budget",
+"Universitet, yo'nalish yoki stipendiya": "University, field or scholarship",
+"Universitet, yo'nalish yoki shahar": "University, field or city",
+"Takliflar": "Suggestions",
+"Shu yo'nalishi bor universitetlar": "Universities with this field",
+"Topilmadi. Boshqa so'z yozib ko'ring.": "Nothing found. Try another word.",
+"Yo'nalish bo'yicha qidirish": "Search by field",
+"Hamma dasturlar": "All programmes",
+"Yo'nalish: masalan, Data Science yoki iqtisod": "Field: for example, Data Science or economics",
+"Hamma yo'nalishlar": "All fields",
+"Kirish imtihoni": "Entrance exam",
+"Imtihon: farqi yo'q": "Exam: any",
+"Imtihonsiz (Italiya)": "No exam (Italy)",
+"Bu davlat uchun dasturlar ro'yxati yo'q.": "There is no programme list for this country.",
+"Buyuk Britaniya universitetlarining kurslari ro'yxati bizda yo'q: ularni universitetning o'z saytidan qidiring.": "We do not have the course lists of UK universities: search on the university's own website.",
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Sources: the Universitaly 2026/27 database for Italy, the universities' own pages for the other countries. Some lists are not complete and programmes change every year: open the official page before you apply."
 },
 "p": [
+[
+"^(\\d+) ta dastur, (\\d+) ta universitetda$",
+"$1 programmes at $2 universities"
+],
+[
+"^4 davlatdagi (\\d+) ta ingliz tilidagi dastur\\. O'zbekcha yozsangiz ham bo'ladi: «tibbiyot», «kompyuter», «huquq»\\.$",
+"$1 English-taught programmes in 4 countries. Search by field: “medicine”, “computer”, “law”."
+],
 [
 "^(\\d+) ta universitet ko'rsatilmadi: dasturlar ro'yxatida siz tanlagan yo'nalish ingliz tilida yo'q\\.$",
 "$1 universities are not shown: their programme lists do not have your field in English."
