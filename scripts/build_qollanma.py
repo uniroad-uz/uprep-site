@@ -32,8 +32,9 @@ COUNTRIES = load("countries")
 C = {c["id"]: c for c in COUNTRIES}
 # sentences that point at a place on the site, turned to the place in this guide
 SWAP = [
-    ("Yuqoridagi \"Davlatingiz bo'yicha qoida\" qismida", "Shu bobdagi «Davlatingiz bo'yicha qoida» jadvalida"),
-    ("(yuqoridagi \"Davlatingiz bo'yicha\" qismiga qarang)", "(shu bobdagi «Davlatingiz bo'yicha» jadvaliga qarang)"),
+    ("Germaniya sahifasidagi \"Siz uchun\" qismida davlatingizni tanlab,", "«Davlatingiz bo'yicha qoida» jadvalida"),
+    ("Buyuk Britaniya sahifasidagi \"Siz uchun\" qismida davlatingizni tanlab,", "«Davlatingiz bo'yicha qoida» jadvalida"),
+    ("(Vengriya sahifasidagi \"Siz uchun\" qismiga qarang)", "(«Davlatingizdagi yuboruvchi tashkilot» jadvaliga qarang)"),
     ("«Qadamlar» bo'limida: 1–6-qadamlar", "shu bobdagi 1–6-qadamlarda"),
     ("«Stipendiyalar» sahifasida", "shu bobdagi viloyatlar jadvalida"),
     ("\"Universitetlar\" bo'limidagi ro'yxat", "Shu bobdagi universitetlar ro'yxati"),
@@ -258,6 +259,9 @@ def build(pages):
     it, liv = X["italiya"], load("living")
     out += chapter("italiya", "Italiya", it["lead"])
     out += "<div class='note'><p>Elchixona, DoV va viza qadamlari O'zbekistonda yashovchilar uchun yozilgan (Toshkentdagi elchixona). Boshqa davlatda yashasangiz, o'z davlatingizdagi Italiya elchixonasi tartibini oling.</p></div>"
+    out += "<h2>Kirish yo'llari</h2>" + "".join(f"<h4>{e(p['title'])}</h4>{paras(p['text'])}" for p in it["paths"])
+    out += "<h2>Davlatingiz bo'yicha qoida</h2>" + table(["Davlat", "Qoida"], [[f"<b>{e(r['country'])}</b>", e(r["rule"])] for r in it["rules"]], "rules") + f"<p>{e(it['accessNote'])}</p>"
+    out += "".join(f"<h2>{e(s['info']['title'])}</h2>" + ul(s["info"]["lines"]) for s in it["stats"])
     out += "".join(f"<h2>{e(s['title'])}</h2>" + "".join(block(b) for b in s["blocks"]) for s in it["sections"][:3])
     out += steps(STAGES)
     out += "<h2>Viloyat stipendiyasi (DSU)</h2>" + "".join(f"<h4>{e(v['title'])}</h4>{ul(v['lines'])}" for v in dsu["statInfo"].values())
@@ -280,7 +284,7 @@ def build(pages):
         if x.get("rules"):
             out += "<h2>Davlatingiz bo'yicha qoida</h2>" + table(["Davlat", "Qoida"], [[f"<b>{e(r['country'])}</b>", e(r["rule"])] for r in x["rules"]], "rules") + f"<p>{e(x['accessNote'])}</p>"
         if x.get("partners"):
-            out += "<h2>Davlatingiz bo'yicha</h2>" + table(["Davlat", "Yuboruvchi tashkilot", "Izoh"], [[f"<b>{e(r['country'])}</b>", e(r["body"]), e(r["note"])] for r in x["partners"]]) + f"<p>{e(x['partnersNote'])}</p>"
+            out += "<h2>Davlatingizdagi yuboruvchi tashkilot</h2>" + table(["Davlat", "Tashkilot", "Izoh"], [[f"<b>{e(r['country'])}</b>", e(r["body"]), e(r["note"])] for r in x["partners"]]) + f"<p>{e(x['partnersNote'])}</p>"
         out += numbers(x) + steps(x["steps"])
         if x.get("docsNote"):
             out += f'<div class="note">{paras(x["docsNote"])}</div>'

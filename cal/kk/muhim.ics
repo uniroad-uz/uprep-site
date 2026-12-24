@@ -942,6 +942,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:83dbc67975393c23a651@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: Foundation Year 2027/28: өтінім қабылдау ая
+ қталады (7.01.2027 бастап ашық)
+DESCRIPTION:Foundation Year 2027/28: өтінім қабылдау аяқт
+ алады (7.01.2027 бастап ашық) (07.03.2027)\n\nБарлық 
+ мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalen
+ dar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Padova: Foundation Year 2027/28: өті
+ нім қабылдау аяқталады (7.01.2027 бастап ашы
+ қ)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Padova: Foundation Year 2027/28: өтінім қа
+ былдау аяқталады (7.01.2027 бастап ашық)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:17b4743f225c726dd39a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307

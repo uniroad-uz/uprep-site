@@ -16,7 +16,7 @@
     },
     {
       "t": "Narx",
-      "d": "Davlat universitetlarida ham Foundation pullik: odatda 5 000 – 7 500 € (pastdagi jadvalga qarang). Bu bakalavr o'qish to'lovidan alohida."
+      "d": "Davlat universitetlarida ham Foundation pullik: ko'pincha 5 000–6 000 €, Turin universitetining onlayn kursi 1 300–2 000 € (pastdagi jadvalga qarang). Bu bakalavr o'qish to'lovidan alohida."
     }
   ],
   "items": [
@@ -40,9 +40,9 @@
       "uni": "unipd",
       "name": "Padova",
       "cost": "6 000 € (3 qismda); yotoqxona va ovqat alohida",
-      "when": "apply.unipd.it'da «Foundation Year 2027/28» bo'limi ochilgan",
-      "note": "Universitet yangiliklarida e'lon qilingan dastur.",
-      "url": "https://www.unipd.it/en/news/al-il-foundation-year-attrarre-talenti-internazionali"
+      "when": "2027/28 arizasi: 7.01–7.03.2027. Onlayn tanishtiruv 14.01.2027, 16:00 (Italiya vaqti)",
+      "note": "Kamida 11 yillik ta'lim, ingliz tili B2 va onlayn kirish testi (ingliz tilida). O'qish sentyabrdan iyungacha, darslarning kamida 70 foizida qatnashish shart.",
+      "url": "https://www.unipd.it/en/foundation-year"
     },
     {
       "uni": "unime",
@@ -63,15 +63,15 @@
     {
       "uni": "unito",
       "name": "Torino",
-      "cost": "Rasmiy sahifada",
+      "cost": "60 ECTS: 2 000 €, 30 ECTS: 1 300 €, ustiga 16 € lik davlat markasi (marca da bollo). Chet el attestatini baholash 70 €, qaytarilmaydi",
       "when": "Rasmiy sahifada",
-      "note": "12 yildan kam maktab ta'limi bo'lganlar uchun qo'shimcha Foundation Programme.",
-      "url": "https://en.unito.it/studying-unito/international-degree-seeking-students/application-international-students"
+      "note": "Darslar onlayn va to'liq italyan tilida: vatandan turib o'qiysiz, yakuniy imtihon Turinda. 60 ECTS kursi 11 yillik attestatni 12 yilga to'ldiradi. Boshqa universitetga topshirsangiz, sertifikatni qabul qilishini oldindan so'rang.",
+      "url": "https://en.unito.it/studying-unito/e-learning/foundation-programme-project"
     },
     {
       "uni": "unive",
       "name": "Ca' Foscari (Venetsiya)",
-      "cost": "Rasmiy sahifada",
+      "cost": "5 000 € (500 + 1 500 + 3 000 €), 2027/28",
       "when": "2027/28: 12–26.02.2027 va 12–26.03.2027; Universitaly orqali viza so'rovi 31.07.2027 gacha",
       "note": "Muddatlarda hujjat yoki viza so'rovini bermaganlar dasturdan chiqariladi.",
       "url": "https://www.unive.it/web/en/15351/applications"

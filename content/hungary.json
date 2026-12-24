@@ -5,6 +5,7 @@
   "inOne": "Stipendium Hungaricum'ga 15-yanvar 2027 gacha onlayn ariza berasiz va o'z davlatingiz vazirligidan tavsiya (nominatsiya) olasiz; bahorda universitet imtihoni yoki suhbati bo'ladi, natija 15-iyulgacha, o'qish sentyabrda.",
   "stats": [
     {
+      "k": "grant",
       "big": "0 €",
       "small": "Stipendium Hungaricum g'oliblari uchun kontrakt",
       "info": {
@@ -19,6 +20,7 @@
       }
     },
     {
+      "k": "grant",
       "big": "43 700 Ft",
       "small": "oylik stipendiya (bakalavr va magistratura)",
       "info": {
@@ -31,6 +33,7 @@
       }
     },
     {
+      "k": "due",
       "big": "15-yanvar",
       "small": "2027/28 uchun ariza muddati (14:00, Markaziy Yevropa vaqti)",
       "info": {
@@ -45,6 +48,7 @@
       }
     },
     {
+      "k": "work",
       "big": "30 soat",
       "small": "o'qish davrida haftasiga ishlash mumkin",
       "info": {
@@ -133,7 +137,7 @@
           "style": "steps",
           "items": [
             "stipendiumhungaricum.hu saytidagi Study Finder'da daraja, yo'nalish va tilni tanlang.",
-            "Faqat davlatingiz bilan kelishuvda bor yo'nalishlarni tanlash mumkin (yuqoridagi \"Davlatingiz bo'yicha\" qismiga qarang).",
+            "Faqat davlatingiz bilan kelishuvda bor yo'nalishlarni tanlash mumkin (Vengriya sahifasidagi \"Siz uchun\" qismiga qarang).",
             "Dastur sahifasida kirish talablari, til darajasi va imtihon turini o'qing.",
             "2 ta dasturni afzallik tartibida tanlaysiz: ikkalasi bitta universitetda ham, turli universitetlarda ham bo'lishi mumkin."
           ]

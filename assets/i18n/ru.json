@@ -1053,7 +1053,7 @@
 "Ro'yxat manbalari": "Источники списка",
 "Barcha kurslar": "Все курсы",
 "Kurs harflari nimani bildiradi": "Что означают буквы курсов",
-"Studienkolleg": "Штудиенколлег",
+"Studienkolleg": "Studienkolleg",
 "Faqat muddatlari tekshirilganlar": "Только с проверенными сроками",
 "Faqat Stipendium Hungaricum'dagilar": "Только участники Stipendium Hungaricum",
 "Faqat ingliz tilidagi dasturi borlar": "Только с программами на английском",
@@ -1182,7 +1182,7 @@
 "Sentyabr": "Сентябрь",
 "Shundan boshlang": "Начните с этого",
 "Sizga kerakli ro'yxat": "Нужный вам список",
-"Studienkolleglar": "Штудиенколлеги",
+"Studienkolleglar": "Studienkolleg",
 "Suratlar: Wikimedia Commons.": "Фото: Wikimedia Commons.",
 "Tabriklaymiz! Yashash ruxsatnomasi muddatini kuzating.": "Поздравляем! Следите за сроком вида на жительство.",
 "Taklif keldi": "Предложение получено",
@@ -1788,7 +1788,18 @@
 "Viza oling va joylashing": "Получите визу и устройтесь",
 "Har davlatdan eng yaqini.": "Ближайший срок по каждой стране.",
 "Yana foydali": "Ещё полезное",
-"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "На каждом этапе видно, что нужно именно для выбранной страны."
+"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "На каждом этапе видно, что нужно именно для выбранной страны.",
+"Qaysi davlatdansiz?": "Из какой вы страны?",
+"Qaysi davlatdansiz? Kirish qoidasi va viza tartibi shunga moslashadi.": "Из какой вы страны? Правило поступления и порядок визы покажем для неё.",
+"Qaysi davlatdansiz? Kirish qoidasi shunga moslashadi.": "Из какой вы страны? Правило поступления покажем для неё.",
+"Kirish qoidasi": "Правило поступления",
+"Stipendiyaga kim tavsiya beradi": "Кто выдвигает на стипендию",
+"Bakalavr kontrakti, misollar": "Стоимость бакалавриата, примеры",
+"Yiliga, 2026/27, oila daromadi Italiyadan tashqarida bo'lganda.": "В год, 2026/27, если доход семьи получен вне Италии.",
+"Sizga qaysi yo'l mos?": "Какой путь вам подходит?",
+"QS 2027 reytingida yuqori turganlari. Reyting yagona mezon emas: kontrakt, til va talabni ham solishtiring.": "Вузы, которые выше в рейтинге QS 2027. Рейтинг не единственный критерий: сравните стоимость, язык и требования.",
+"Har bir davlat sahifasida shu davlatga tegishli kirish qoidasi va viza tartibi chiqadi.": "На странице каждой страны показываются правило поступления и порядок визы для вашего государства.",
+"Davlatni tanlasangiz, davlat sahifalarida unga tegishli kirish qoidasi va viza tartibi chiqadi.": "Если выберете страну, на страницах стран появятся правило поступления и порядок визы для неё."
 },
 "p": [
 [
@@ -2649,11 +2660,11 @@
 ],
 [
 "^(\\d+) ta Studienkolleg$",
-"$1 {1|штудиенколлег|штудиенколлега|штудиенколлегов}"
+"$1 {1|Studienkolleg|Studienkolleg|Studienkolleg}"
 ],
 [
 "^Studienkolleg \\((\\d+)\\)$",
-"Штудиенколлег ($1)"
+"Studienkolleg ($1)"
 ],
 [
 "^Kurs (.+)$",

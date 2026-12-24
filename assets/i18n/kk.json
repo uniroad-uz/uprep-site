@@ -1057,7 +1057,7 @@
 "Ro'yxat manbalari": "Тізім дереккөздері",
 "Barcha kurslar": "Барлық курстар",
 "Kurs harflari nimani bildiradi": "Курс әріптері нені білдіреді",
-"Studienkolleg": "Штудиенколлег",
+"Studienkolleg": "Studienkolleg",
 "Faqat muddatlari tekshirilganlar": "Тек мерзімдері тексерілгендер",
 "Faqat Stipendium Hungaricum'dagilar": "Тек Stipendium Hungaricum қатысушылары",
 "Faqat ingliz tilidagi dasturi borlar": "Тек ағылшын тіліндегі бағдарламалары барлар",
@@ -1186,7 +1186,7 @@
 "Sentyabr": "Қыркүйек",
 "Shundan boshlang": "Осыдан бастаңыз",
 "Sizga kerakli ro'yxat": "Сізге керек тізім",
-"Studienkolleglar": "Штудиенколлегтер",
+"Studienkolleglar": "Studienkolleg-тер",
 "Suratlar: Wikimedia Commons.": "Суреттер: Wikimedia Commons.",
 "Tabriklaymiz! Yashash ruxsatnomasi muddatini kuzating.": "Құттықтаймыз! Тұруға рұқсат мерзімін қадағалаңыз.",
 "Taklif keldi": "Ұсыныс келді",
@@ -1792,7 +1792,18 @@
 "Viza oling va joylashing": "Виза алып, орналасыңыз",
 "Har davlatdan eng yaqini.": "Әр ел бойынша ең жақыны.",
 "Yana foydali": "Тағы пайдалы",
-"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "Әр кезеңде таңдалған елге не керегі көрсетіледі."
+"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "Әр кезеңде таңдалған елге не керегі көрсетіледі.",
+"Qaysi davlatdansiz?": "Қай елденсіз?",
+"Qaysi davlatdansiz? Kirish qoidasi va viza tartibi shunga moslashadi.": "Қай елденсіз? Түсу ережесі мен виза тәртібі соған қарай өзгереді.",
+"Qaysi davlatdansiz? Kirish qoidasi shunga moslashadi.": "Қай елденсіз? Түсу ережесі соған қарай өзгереді.",
+"Kirish qoidasi": "Түсу ережесі",
+"Stipendiyaga kim tavsiya beradi": "Стипендияға кім ұсынады",
+"Bakalavr kontrakti, misollar": "Бакалавриат оқу ақысы, мысалдар",
+"Yiliga, 2026/27, oila daromadi Italiyadan tashqarida bo'lganda.": "Жылына, 2026/27, отбасы табысы Италиядан тыс болғанда.",
+"Sizga qaysi yo'l mos?": "Сізге қай жол сай?",
+"QS 2027 reytingida yuqori turganlari. Reyting yagona mezon emas: kontrakt, til va talabni ham solishtiring.": "QS 2027 рейтингінде жоғары тұрғандары. Рейтинг жалғыз өлшем емес: оқу ақысын, тілін және талабын да салыстырыңыз.",
+"Har bir davlat sahifasida shu davlatga tegishli kirish qoidasi va viza tartibi chiqadi.": "Әр ел бетінде сіздің мемлекетіңізге қатысты түсу ережесі мен виза тәртібі шығады.",
+"Davlatni tanlasangiz, davlat sahifalarida unga tegishli kirish qoidasi va viza tartibi chiqadi.": "Елді таңдасаңыз, ел беттерінде соған қатысты түсу ережесі мен виза тәртібі шығады."
 },
 "p": [
 [

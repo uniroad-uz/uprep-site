@@ -1790,7 +1790,18 @@
 "Viza oling va joylashing": "Vize alın ve yerleşin",
 "Har davlatdan eng yaqini.": "Her ülkeden en yakını.",
 "Yana foydali": "Ayrıca faydalı",
-"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "Her aşamada seçilen ülke için ne gerektiği gösterilir."
+"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "Her aşamada seçilen ülke için ne gerektiği gösterilir.",
+"Qaysi davlatdansiz?": "Hangi ülkedensiniz?",
+"Qaysi davlatdansiz? Kirish qoidasi va viza tartibi shunga moslashadi.": "Hangi ülkedensiniz? Giriş kuralı ve vize düzeni buna göre değişir.",
+"Qaysi davlatdansiz? Kirish qoidasi shunga moslashadi.": "Hangi ülkedensiniz? Giriş kuralı buna göre değişir.",
+"Kirish qoidasi": "Giriş kuralı",
+"Stipendiyaga kim tavsiya beradi": "Bursa kim aday gösterir",
+"Bakalavr kontrakti, misollar": "Lisans öğrenim ücreti, örnekler",
+"Yiliga, 2026/27, oila daromadi Italiyadan tashqarida bo'lganda.": "Yıllık, 2026/27, aile geliri İtalya dışındaysa.",
+"Sizga qaysi yo'l mos?": "Size hangi yol uygun?",
+"QS 2027 reytingida yuqori turganlari. Reyting yagona mezon emas: kontrakt, til va talabni ham solishtiring.": "QS 2027 sıralamasında üstte olanlar. Sıralama tek ölçüt değil: ücreti, dili ve şartları da karşılaştırın.",
+"Har bir davlat sahifasida shu davlatga tegishli kirish qoidasi va viza tartibi chiqadi.": "Her ülke sayfasında sizin ülkenize ait giriş kuralı ve vize düzeni çıkar.",
+"Davlatni tanlasangiz, davlat sahifalarida unga tegishli kirish qoidasi va viza tartibi chiqadi.": "Ülkeyi seçerseniz ülke sayfalarında ona ait giriş kuralı ve vize düzeni çıkar."
 },
 "p": [
 [

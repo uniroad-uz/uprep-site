@@ -1786,7 +1786,18 @@
 "Viza oling va joylashing": "Get the visa and settle in",
 "Har davlatdan eng yaqini.": "The nearest date for each country.",
 "Yana foydali": "Also useful",
-"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "Each stage shows what the chosen country asks for."
+"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "Each stage shows what the chosen country asks for.",
+"Qaysi davlatdansiz?": "Which country are you from?",
+"Qaysi davlatdansiz? Kirish qoidasi va viza tartibi shunga moslashadi.": "Which country are you from? The entry rule and visa steps adjust to it.",
+"Qaysi davlatdansiz? Kirish qoidasi shunga moslashadi.": "Which country are you from? The entry rule adjusts to it.",
+"Kirish qoidasi": "Entry rule",
+"Stipendiyaga kim tavsiya beradi": "Who nominates you for the scholarship",
+"Bakalavr kontrakti, misollar": "Bachelor's tuition, examples",
+"Yiliga, 2026/27, oila daromadi Italiyadan tashqarida bo'lganda.": "Per year, 2026/27, when the family's income is earned outside Italy.",
+"Sizga qaysi yo'l mos?": "Which route suits you?",
+"QS 2027 reytingida yuqori turganlari. Reyting yagona mezon emas: kontrakt, til va talabni ham solishtiring.": "The ones ranked highest in QS 2027. Rank is not the only criterion: compare tuition, language and requirements too.",
+"Har bir davlat sahifasida shu davlatga tegishli kirish qoidasi va viza tartibi chiqadi.": "Every country page shows the entry rule and visa steps for your country.",
+"Davlatni tanlasangiz, davlat sahifalarida unga tegishli kirish qoidasi va viza tartibi chiqadi.": "If you choose a country, the country pages show its entry rule and visa steps."
 },
 "p": [
 [

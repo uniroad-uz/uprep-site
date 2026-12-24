@@ -220,44 +220,54 @@ def sources(lang, src):
     return f"<section><h2>{e(T(lang, 'Rasmiy manbalar'))}</h2><ul class=\"src\">" + "".join(f'<li><a href="{e(safe(s["url"]))}" rel="noopener">{e(s.get("label") or s["url"])}</a></li>' for s in src) + "</ul></section>"
 
 
-def stats(items):
-    items = [x for x in items or [] if isinstance(x, dict) and x.get("big")]
-    if not items:
-        return ""
-    out = '<div class="stats">'
-    for x in items:
-        info = x.get("info") or {}
-        more = f'<details><summary>{e(info.get("title"))}</summary>{ul(info.get("lines") or [])}</details>' if info.get("lines") else ""
-        out += f'<div class="stat"><b>{e(x["big"])}</b><span>{e(x.get("small"))}</span>{more}</div>'
-    return out + "</div>"
+FACT_NAMES = [("fee", "Yillik kontrakt"), ("grant", "Stipendiya"), ("due", "Ariza muddati"), ("funds", "Ko'rsatiladigan mablag'"), ("tongue", "O'qish tili"), ("after", "Attestat bilan kirish"), ("work", "O'qish vaqtida ishlash"), ("stay", "O'qishdan keyin qolish")]
+
+
+def overview(lang, cid, D):
+    """the top of a country page, the same order as in the app: route in one sentence, facts with their details, notice, entry rules, ways in"""
+    F = next(x for x in content("countries", lang, []) if x["id"] == cid)["facts"]
+    b = [f"<h1>{e(D.get('title'))}</h1>", f'<p class="lead">{e(D.get("inOne") or D.get("lead"))}</p>']
+    out = ""
+    for k, name in FACT_NAMES:
+        f = F.get(k)
+        if not f:
+            continue
+        info = [x["info"] for x in D.get("stats") or [] if x.get("k") == k and x.get("info")]
+        out += f'<div class="stat"><small>{e(T(lang, name))}</small><b>{e(f.get("v"))}</b><span>{e(f.get("n"))}</span>' + "".join(f'<details><summary>{e(x["title"])}</summary>{ul(x["lines"])}</details>' for x in info) + "</div>"
+    b.append(f'<div class="stats">{out}</div>')
+    if D.get("notice"):
+        l = D.get("noticeLink") or {}
+        b.append(f'<p class="warn">{e(D["notice"])}' + (f' <a href="{e(safe(l["url"]))}" rel="noopener">{e(l["label"])}</a>' if safe(l.get("url")) else "") + "</p>")
+    rules = D.get("rules") or D.get("partners") or []
+    if rules:
+        names = {u["id"]: u.get("short") or u.get("name") for u in content("universities", lang, [])}
+        fees = lambda r: f"<p><b>{e(T(lang, 'Bakalavr kontrakti, misollar'))}:</b> " + e(", ".join(f"{names[x['uni']]} {x['v']}" for x in r["fees"] if x["uni"] in names)) + "</p>" if r.get("fees") else ""
+        b.append(f"<section><h2>{e(T(lang, 'Kirish qoidasi' if D.get('rules') else 'Stipendiyaga kim tavsiya beradi'))}</h2>" + "".join(f"<h3>{e(r.get('country'))}</h3>" + (f"<p><b>{e(r['body'])}</b></p>" if r.get("body") else "") + f"<p>{e(r.get('rule') or r.get('note'))}</p>" + fees(r) for r in rules)
+                 + (f'<p class="note">{e(D.get("accessNote") or D.get("partnersNote"))}</p>' if (D.get("accessNote") or D.get("partnersNote")) else "") + "</section>")
+    if D.get("paths"):
+        b.append(f"<section><h2>{e(T(lang, 'Sizga qaysi yo`l mos?'.replace('`', chr(39))))}</h2>" + "".join(f"<h3>{e(p.get('title'))}</h3><p>{e(p.get('text'))}</p>" for p in D["paths"]) + "</section>")
+    for x in D.get("stats") or []:  # a detail that belongs to no fact
+        if x.get("info") and x.get("k") not in dict(FACT_NAMES):
+            b.append(f"<section><h2>{e(x['info']['title'])}</h2>{ul(x['info']['lines'])}</section>")
+    return b
 
 
 # ---------------------------------------------------------------- pages
 def italy_page(lang, site):
     I = fx(content("italy", lang, {}))
-    b = [f"<h1>{e(I.get('title'))}</h1>", f'<p class="lead">{e(I.get("lead"))}</p>', stats(I.get("stats"))]
+    b = overview(lang, "italiya", I)
     for s in I.get("sections") or []:
         b.append(f"<section><h2>{e(s.get('title'))}</h2>" + "".join(block(x) for x in s.get("blocks") or []) + "</section>")
+    b.append(sources(lang, I.get("sources")))
     h = T(lang, "Bosh sahifa")
-    page(lang, "italiya/", f"{I.get('title')}: {T(lang, 'universitetlar, stipendiya, viza')} | Uniroad", I.get("lead", "")[:300], "\n".join(b),
+    page(lang, "italiya/", f"{I.get('title')}: {T(lang, 'universitetlar, stipendiya, viza')} | Uniroad", (I.get("inOne") or I.get("lead") or "")[:300], "\n".join(b),
          [(h, ""), (I.get("title"), "italiya/")], "italiya", site=site)
 
 
 def country_page(lang, site, file, path, uz_name):
     D = content(file, lang, {})
     name = T(lang, uz_name)
-    b = [f"<h1>{e(D.get('title'))}</h1>", f'<p class="lead">{e(D.get("lead"))}</p>', stats(D.get("stats"))]
-    if D.get("notice"):
-        b.append(f'<p class="warn">{e(D["notice"])}</p>')
-    if D.get("inOne"):
-        b.append(f'<p class="tip"><b>{e(T(lang, "1 gapda"))}:</b> {e(D["inOne"])}</p>')
-    if D.get("paths"):
-        b.append(f"<section><h2>{e(T(lang, 'Qaysi yo`l sizga mos'.replace('`', chr(39))))}</h2>" + "".join(f"<h3>{e(p.get('title'))}</h3><p>{e(p.get('text'))}</p>" for p in D["paths"]) + "</section>")
-    rules = D.get("rules") or D.get("partners") or []
-    if rules:
-        head = T(lang, "Davlatingiz bo'yicha qoida") if D.get("rules") else T(lang, "Davlatingiz bo'yicha: kim tavsiya beradi")
-        b.append(f"<section><h2>{e(head)}</h2>" + "".join(f"<h3>{e(r.get('country'))}</h3>" + (f"<p><b>{e(r['body'])}</b></p>" if r.get("body") else "") + f"<p>{e(r.get('rule') or r.get('note'))}</p>" for r in rules)
-                 + (f'<p class="note">{e(D.get("accessNote") or D.get("partnersNote"))}</p>' if (D.get("accessNote") or D.get("partnersNote")) else "") + "</section>")
+    b = overview(lang, path.strip("/"), D)
     steps = D.get("steps") or []
     if steps:
         t = f"<section><h2>{e(T(lang, 'Qadamlar'))}</h2><ol class=\"steps\">"

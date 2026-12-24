@@ -28,13 +28,13 @@
    },
    "work": {
     "v": "Haftasiga 20 soat",
-    "n": "Yiliga 1 040 soatgacha.",
-    "src": "#italiya"
+    "n": "Yiliga 1 040 soatgacha. Ta'tilda ham haftasiga 20 soatdan oshmaydi.",
+    "src": "https://portist-int.ispettorato.gov.it/files/2023/01/INL-DCGiuridica-nota-24052022-permesso-soggiorno-per-studio-e-attivita-lavorativa.pdf"
    },
    "stay": {
     "v": "12 oygacha",
     "n": "Ish qidirish ruxsatnomasi, shartlar bajarilsa.",
-    "src": "#italiya"
+    "src": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-italy_en"
    },
    "grant": {
     "v": "DSU: 8 248 € gacha",
@@ -85,12 +85,12 @@
    "work": {
     "v": "Yiliga 140 to'liq kun",
     "n": "Yoki 280 yarim kun.",
-    "src": "#germaniya"
+    "src": "https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html"
    },
    "stay": {
     "v": "18 oygacha",
     "n": "Diplomdan keyin ish qidirish ruxsatnomasi.",
-    "src": "#germaniya"
+    "src": "https://www.gesetze-im-internet.de/aufenthg_2004/__20.html"
    },
    "grant": {
     "v": "DAAD va boshqalar",
@@ -141,7 +141,7 @@
    "work": {
     "v": "Haftasiga 30 soat",
     "n": "Ta'tillarda yiliga 90 kungacha to'liq ish kuni.",
-    "src": "#vengriya"
+    "src": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en"
    },
    "stay": {
     "v": "9 oygacha",

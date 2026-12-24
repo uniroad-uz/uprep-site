@@ -855,6 +855,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:83dbc67975393c23a651@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: Foundation Year 2027/28: başvuru biter (7.01.2027'den itib
+ aren açık)
+DESCRIPTION:Foundation Year 2027/28: başvuru biter (7.01.2027'den itibaren
+  açık) (07.03.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep
+ -site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Padova: Foundation Year 2027/28: başvuru biter
+  (7.01.2027'den itibaren açık)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Padova: Foundation Year 2027/28: başvuru biter (7.01.2
+ 027'den itibaren açık)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:17b4743f225c726dd39a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307

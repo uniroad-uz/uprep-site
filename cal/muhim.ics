@@ -848,6 +848,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:83dbc67975393c23a651@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: Foundation Year 2027/28: ariza tugaydi (7.01.2027 dan ochiq
+ )
+DESCRIPTION:Foundation Year 2027/28: ariza tugaydi (7.01.2027 dan ochiq) (0
+ 7.03.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#k
+ alendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Padova: Foundation Year 2027/28: ariza tugaydi (
+ 7.01.2027 dan ochiq)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Padova: Foundation Year 2027/28: ariza tugaydi (7.01.20
+ 27 dan ochiq)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:17b4743f225c726dd39a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307

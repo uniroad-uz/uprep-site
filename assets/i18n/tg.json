@@ -1057,7 +1057,7 @@
 "Ro'yxat manbalari": "Манбаъҳои рӯйхат",
 "Barcha kurslar": "Ҳамаи курсҳо",
 "Kurs harflari nimani bildiradi": "Ҳарфҳои курс чӣ маъно доранд",
-"Studienkolleg": "Штудиенколлег",
+"Studienkolleg": "Studienkolleg",
 "Faqat muddatlari tekshirilganlar": "Танҳо бо мӯҳлатҳои санҷидашуда",
 "Faqat Stipendium Hungaricum'dagilar": "Танҳо иштирокчиёни Stipendium Hungaricum",
 "Faqat ingliz tilidagi dasturi borlar": "Танҳо бо барномаҳои забони англисӣ",
@@ -1186,7 +1186,7 @@
 "Sentyabr": "Сентябр",
 "Shundan boshlang": "Аз ҳамин оғоз кунед",
 "Sizga kerakli ro'yxat": "Рӯйхати ба шумо лозим",
-"Studienkolleglar": "Штудиенколлегҳо",
+"Studienkolleglar": "Studienkolleg-ҳо",
 "Suratlar: Wikimedia Commons.": "Суратҳо: Wikimedia Commons.",
 "Tabriklaymiz! Yashash ruxsatnomasi muddatini kuzating.": "Табрик! Мӯҳлати иҷозати иқоматро пайгирӣ кунед.",
 "Taklif keldi": "Пешниҳод расид",
@@ -1792,7 +1792,18 @@
 "Viza oling va joylashing": "Виза гиред ва ҷойгир шавед",
 "Har davlatdan eng yaqini.": "Наздиктарин мӯҳлати ҳар кишвар.",
 "Yana foydali": "Боз муфид",
-"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "Дар ҳар марҳила чизи барои кишвари интихобшуда лозима нишон дода мешавад."
+"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "Дар ҳар марҳила чизи барои кишвари интихобшуда лозима нишон дода мешавад.",
+"Qaysi davlatdansiz?": "Аз кадом кишваред?",
+"Qaysi davlatdansiz? Kirish qoidasi va viza tartibi shunga moslashadi.": "Аз кадом кишваред? Қоидаи дохилшавӣ ва тартиби раводид мувофиқи он мешавад.",
+"Qaysi davlatdansiz? Kirish qoidasi shunga moslashadi.": "Аз кадом кишваред? Қоидаи дохилшавӣ мувофиқи он мешавад.",
+"Kirish qoidasi": "Қоидаи дохилшавӣ",
+"Stipendiyaga kim tavsiya beradi": "Ба стипендия кӣ тавсия медиҳад",
+"Bakalavr kontrakti, misollar": "Пули таҳсили бакалавриат, намунаҳо",
+"Yiliga, 2026/27, oila daromadi Italiyadan tashqarida bo'lganda.": "Дар як сол, 2026/27, агар даромади оила берун аз Италия бошад.",
+"Sizga qaysi yo'l mos?": "Кадом роҳ ба шумо мувофиқ аст?",
+"QS 2027 reytingida yuqori turganlari. Reyting yagona mezon emas: kontrakt, til va talabni ham solishtiring.": "Онҳое, ки дар рейтинги QS 2027 болотаранд. Рейтинг ягона меъёр нест: пули таҳсил, забон ва талаботро ҳам муқоиса кунед.",
+"Har bir davlat sahifasida shu davlatga tegishli kirish qoidasi va viza tartibi chiqadi.": "Дар саҳифаи ҳар кишвар қоидаи дохилшавӣ ва тартиби раводид барои давлати шумо нишон дода мешавад.",
+"Davlatni tanlasangiz, davlat sahifalarida unga tegishli kirish qoidasi va viza tartibi chiqadi.": "Агар кишварро интихоб кунед, дар саҳифаҳои кишварҳо қоидаи дохилшавӣ ва тартиби раводид барои он нишон дода мешавад."
 },
 "p": [
 [

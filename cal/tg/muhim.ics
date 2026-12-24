@@ -943,6 +943,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:83dbc67975393c23a651@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: Foundation Year 2027/28: қабули ариза тамом
+  мешавад (аз 7.01.2027 кушода)
+DESCRIPTION:Foundation Year 2027/28: қабули ариза тамом м
+ ешавад (аз 7.01.2027 кушода) (07.03.2027)\n\nҲамаи мӯ
+ ҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Padova: Foundation Year 2027/28: қаб
+ ули ариза тамом мешавад (аз 7.01.2027 кушода)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Padova: Foundation Year 2027/28: қабули ар
+ иза тамом мешавад (аз 7.01.2027 кушода)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:17b4743f225c726dd39a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307

@@ -5,6 +5,7 @@
   "inOne": "Attestat bilan avval Studienkolleg (1 yillik tayyorlov) o'qiysiz yoki vataningizda 1 yil universitetda o'qib, to'g'ridan-to'g'ri universitetga kirasiz; keyin bloklangan hisobga 11 904 € qo'yib, talaba vizasini olasiz.",
   "stats": [
     {
+      "k": "fee",
       "big": "0 €",
       "small": "kontrakt: ko'pchilik davlat universitetlarida",
       "info": {
@@ -18,6 +19,7 @@
       }
     },
     {
+      "k": "funds",
       "big": "11 904 €",
       "small": "viza uchun bloklangan hisob, 1 yilga",
       "info": {
@@ -33,6 +35,7 @@
       }
     },
     {
+      "k": "work",
       "big": "140 kun",
       "small": "yiliga to'liq ish kuni (yoki 280 yarim kun)",
       "info": {
@@ -47,6 +50,7 @@
       }
     },
     {
+      "k": "stay",
       "big": "18 oy",
       "small": "o'qishdan keyin ish qidirish ruxsatnomasi",
       "info": {
@@ -59,15 +63,15 @@
       }
     }
   ],
-  "notice": "DAAD sayti (daad.de) 17-dekabrdagi kiberhujumdan keyin vaqtincha o'chirilgan (DAAD xabari, 21.12.2026 holati). Dasturlar va stipendiyalar bazasi qayta ochilganda havolalar avvalgidek ishlaydi.",
+  "notice": "DAAD sayti (daad.de) 17-dekabrdagi kiberhujumdan keyin o'chirilgan va yangi yil bayramlarida ham yopiq qoladi: hozir DAAD stipendiyasiga ariza berib bo'lmaydi. 10-yanvargacha tugaydigan muddatlar uzaytiriladi (24.12.2026 holati).",
   "paths": [
     {
       "title": "Attestatdan keyin: Studienkolleg",
-      "text": "Maktabni bitirib, to'g'ridan-to'g'ri Germaniyaga borsangiz, avval Studienkolleg o'qiysiz: universitetga tayyorlaydigan 1 yillik (2 semestr) kurs. Unga kirish imtihoni bor va odatda nemis tili B1–B2 darajasi so'raladi. Oxirida Feststellungsprüfung imtihonini topshirib, o'sha yo'nalishdagi bakalavrga hujjat topshirasiz. Davlat Studienkolleglari bepul (faqat semestr to'lovi)."
+      "text": "O'zbekiston yoki Qozog'iston attestati bilan to'g'ridan-to'g'ri Germaniyaga borsangiz, avval Studienkolleg o'qiysiz: universitetga tayyorlaydigan 1 yillik (2 semestr) kurs. Tojikiston attestati bilan bunga avval vatanda 1 yil universitet kerak. Kirish imtihoni bor va odatda nemis tili B1–B2 darajasi so'raladi. Oxirida Feststellungsprüfung imtihonini topshirib, o'sha yo'nalishdagi bakalavrga hujjat topshirasiz. Davlat Studienkolleglari bepul (faqat semestr to'lovi)."
     },
     {
       "title": "Vatanda 1 yil o'qib, to'g'ridan-to'g'ri bakalavrga",
-      "text": "O'zbekiston va Qozog'istonda davlat yoki davlat tan olgan universitetda 1 yilni muvaffaqiyatli tugatsangiz, Germaniyada shu va unga yaqin yo'nalishdagi bakalavrga to'g'ridan-to'g'ri hujjat topshirish mumkin (Tojikiston uchun 2 yil). Bu yo'l Studienkollegsiz va odatda tezroq."
+      "text": "O'zbekiston va Qozog'istonda davlat yoki davlat tan olgan universitetda 1 yilni muvaffaqiyatli tugatsangiz, Germaniyada shu va unga yaqin yo'nalishdagi bakalavrga to'g'ridan-to'g'ri hujjat topshirish mumkin (Tojikiston uchun 2 yil). Bu yo'lda Studienkolleg kerak emas."
     },
     {
       "title": "Bakalavrdan keyin: magistratura",
@@ -108,14 +112,14 @@
         {
           "type": "text",
           "title": "Asosiy savol: hujjatingiz nimaga yetadi",
-          "body": "Germaniyada universitetga kirish huquqini maktab hujjati beradi. O'zbekiston, Qozog'iston va Tojikiston attestati nemis Abiturdan qisqa (11 yil), shuning uchun u to'g'ridan-to'g'ri bakalavrga yetmaydi.\n\nYuqoridagi \"Davlatingiz bo'yicha qoida\" qismida o'z holatingizni toping. Keyin aniq javobni anabin.kmk.org saytidagi \"Schulabschlüsse mit Hochschulzugang\" bo'limida tekshiring: davlatingizni tanlab, hujjatingiz nomini bosasiz."
+          "body": "Germaniyada universitetga kirish huquqini maktab hujjati beradi. O'zbekiston, Qozog'iston va Tojikiston attestati nemis Abiturdan qisqa (11 yil), shuning uchun u to'g'ridan-to'g'ri bakalavrga yetmaydi.\n\nGermaniya sahifasidagi \"Siz uchun\" qismida davlatingizni tanlab, o'z holatingizni toping. Keyin aniq javobni anabin.kmk.org saytidagi \"Schulabschlüsse mit Hochschulzugang\" bo'limida tekshiring: davlatingizni tanlab, hujjatingiz nomini bosasiz."
         },
         {
           "type": "list",
           "title": "Qaysi yo'l sizga mos",
           "style": "bullets",
           "items": [
-            "Hozir 11-sinfda bo'lsangiz va nemis tilini o'rganishga tayyor bo'lsangiz: Studienkolleg yo'li.",
+            "Hozir 11-sinfda bo'lsangiz va nemis tilini o'rganishga tayyor bo'lsangiz: Studienkolleg yo'li (Tojikistondan: avval universitetda 1 yil).",
             "Vatandagi universitetda o'qiyotgan bo'lsangiz: 1-kursni (Tojikistonda 2-kursni) yaxshi tugatib, bakalavrga to'g'ridan-to'g'ri hujjat topshiring.",
             "Bakalavr diplomingiz bo'lsa: magistratura, ko'pincha ingliz tilida.",
             "Turkiyadan: YKS natijangizni va joylashtirilgan yo'nalishingizni tekshiring."
@@ -124,7 +128,7 @@
         {
           "type": "callout",
           "style": "tip",
-          "text": "Studienkolleg yo'li uzunroq, lekin nemis tilini yaxshi o'rganasiz va Germaniyada yashashga ko'nikasiz. Vatanda 1 yil o'qish yo'li tezroq, faqat fanlaringiz Germaniyadagi yo'nalishga yaqin bo'lishi kerak."
+          "text": "Studienkolleg yo'lida nemis tilini Germaniyada o'rganasiz va u yerdagi hayotga ko'nikasiz, lekin kirish imtihoni va yana 1 yillik yashash xarajati bor. Vatanda 1 yil (Tojikistonda 2 yil) o'qisangiz, Studienkolleg kerak emas, faqat fanlaringiz Germaniyadagi yo'nalishga yaqin bo'lishi kerak."
         }
       ]
     },
@@ -471,23 +475,6 @@
           "type": "callout",
           "style": "tip",
           "text": "Talabalar yotoqxonasiga (Studierendenwerk) joyni qabul xatini olishingiz bilan so'rang: navbat uzun bo'ladi."
-        }
-      ]
-    },
-    {
-      "id": "ish",
-      "title": "Ishlash va o'qishdan keyin",
-      "blocks": [
-        {
-          "type": "list",
-          "title": "Qoidalar",
-          "style": "bullets",
-          "items": [
-            "O'qish paytida: yiliga 140 ish kuni yoki 280 yarim kun (yoki o'qish davrida haftasiga 20 soatgacha). Universitet ichidagi talaba ishlari bu hisobga kirmaydi.",
-            "Eng kam ish haqi: 2026 yilda soatiga 13,90 €, 2027 yil 1-yanvardan 14,60 €.",
-            "Diplomdan keyin: ish qidirish uchun 18 oygacha yashash ruxsatnomasi.",
-            "Mutaxassislik bo'yicha ish topsangiz: malakali mutaxassis ruxsatnomasi yoki EU Blue Card."
-          ]
         }
       ]
     },
@@ -4096,5 +4083,9 @@
     "enl": {
       "n": "Ingliz tilidagi dasturda IELTS yoki TOEFL ballini dasturning o'zi belgilaydi. Biz tekshirgan universitetlarda ko'pincha IELTS 6.0–7.0 (B2–C1) so'raladi."
     }
+  },
+  "noticeLink": {
+    "label": "DAAD'ning vaqtinchalik sayti",
+    "url": "https://www.daad-interim.de/en/"
   }
 }

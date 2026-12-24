@@ -673,6 +673,32 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:83dbc67975393c23a651@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: Foundation Year 2027/28: приём заявок закан
+ чивается (открыт с 7.01.2027)
+DESCRIPTION:Foundation Year 2027/28: приём заявок заканчи
+ вается (открыт с 7.01.2027) (07.03.2027)\n\nВсе сроки
+ : https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Padova: Foundation Year 2027/2
+ 8: приём заявок заканчивается (открыт с 7.0
+ 1.2027)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Padova: Foundation Year 2027/28: приём за
+ явок заканчивается (открыт с 7.01.2027)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:17b4743f225c726dd39a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307

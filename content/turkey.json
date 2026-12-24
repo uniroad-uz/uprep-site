@@ -3,7 +3,6 @@
  "lead": "Turkiyada davlat universitetiga TR-YÖS yoki SAT natijasi bilan kiriladi. Kontrakt ko'p universitetda yiliga taxminan 600–2 600 €, muhandislik bo'yicha eng qimmatlari Boğaziçi va Hacettepe. Bu bo'limda siz uchun tanlangan 12 ta asosiy davlat universiteti bor.",
  "updated": "24.12.2026",
  "inOne": "TR-YÖS imtihonini topshirasiz (Toshkent, Olmaota, Turkiston va Dushanbeda ham bor), har bir universitetga alohida ariza berasiz va qabul xati bilan talaba vizasini olasiz.",
- "notice": "Bu sahifa chet el fuqarolari uchun. Litseyni Turkiyada tugatgan Turkiya fuqarolari chet ellik talabalar kvotasidan foydalana olmaydi: ular YKS orqali kiradi. Litseyni to'liq chet elda tugatgan Turkiya fuqarolari esa topshira oladi.",
  "base": {
   "acad": {
    "n": "Oxirgi sinfda o'qiyotgan yoki maktabni bitirgan chet elliklar topshira oladi. Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik O'zbekiston attestati uchun alohida rasmiy qoidani topmadik: universitetdan va Turkiyaning ta'lim maslahatchisidan so'rang.",
@@ -23,6 +22,7 @@
  },
  "stats": [
   {
+   "k": "after",
    "big": "TR-YÖS",
    "small": "asosiy kirish imtihoni, yiliga 2 marta",
    "info": {
@@ -37,6 +37,7 @@
    }
   },
   {
+   "k": "fee",
    "big": "≈ 560 € dan",
    "small": "yiliga kontrakt (davlat universiteti)",
    "info": {
@@ -50,6 +51,7 @@
    }
   },
   {
+   "k": "grant",
    "big": "10.01–20.02",
    "small": "Türkiye Bursları arizasi, har yili",
    "info": {
@@ -64,6 +66,7 @@
    }
   },
   {
+   "k": "work",
    "big": "1-kursdan keyin",
    "small": "ishlash mumkin, ruxsatnoma bilan",
    "info": {

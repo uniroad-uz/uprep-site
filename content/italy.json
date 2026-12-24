@@ -1,24 +1,176 @@
 {
   "title": "Italiya",
   "lead": "Yevropaning eng qadimgi universitetlari, ingliz tilidagi yuzlab dasturlar va oilaning daromadiga qarab beriladigan stipendiya.",
+  "updated": "24.12.2026",
+  "inOne": "Universitetdan oldindan qabul (pre-acceptance) olasiz, diplomingizni DoV yoki CIMEA orqali tan oldirasiz, Universitaly'da pre-enrollment qilasiz va bir yilga {{viza}} mablag' ko'rsatib, D toifadagi talaba vizasini olasiz.",
   "stats": [
     {
-      "big": "742",
-      "small": "to'liq ingliz tilidagi dastur (2025/26)"
+      "k": "funds",
+      "info": {
+        "title": "Pulni qanday ko'rsatasiz",
+        "lines": [
+          "Pul sarflanmaydi: u sizning yoki oilangizning hisobida turadi va qayerdan kelgani ko'rinishi kerak.",
+          "Toshkentdagi elchixona so'nggi 3 oylik bank ko'chirmasini so'raydi, Ostona va Turkiyadagi idoralar 6 oylik.",
+          "Qozog'istondan topshirsangiz, bir martalik katta tushum yetarli hisoblanmaydi."
+        ]
+      }
     },
     {
-      "big": "~8 248 €",
-      "small": "yillik DSU stipendiyasi, eng ko'pi (2026/27, masalan PoliMi va UniMi)"
+      "k": "after",
+      "info": {
+        "title": "11 yillik attestatni 12 yilga qanday to'ldirasiz",
+        "lines": [
+          "Italiyada bakalavrga kirish uchun kamida 12 yillik ta'lim kerak. 11 yillik attestatga quyidagilardan bittasi qo'shiladi.",
+          "Vatandagi universitetning 1-kursidagi hamma imtihonlar topshirilgani haqida ma'lumotnoma.",
+          "Italiya universitetining Foundation sertifikati.",
+          "Tanlagan yo'nalishingizga yaqin, universitet bo'lmagan oliy maktabning kamida 1 yillik diplomi.",
+          "Bu hujjatlar faqat 1-kursga kirish huquqini beradi: bakalavrni qisqartirib o'qib bo'lmaydi."
+        ]
+      }
     },
     {
-      "big": "20 soat",
-      "small": "haftasiga rasmiy ishlash mumkin"
+      "k": "work",
+      "info": {
+        "title": "O'qish paytida ishlash",
+        "lines": [
+          "Talaba permessosi bilan haftasiga ko'pi bilan 20 soat, yiliga 1 040 soat ishlaysiz (DPR 394/1999, 14-modda).",
+          "Ta'tilda ham haftasiga 20 soatdan oshirib bo'lmaydi: buni Italiya Mehnat inspeksiyasi 2022-yilda rasman tushuntirgan.",
+          "Ko'proq ishlamoqchi bo'lsangiz, permessoni muddati tugamasdan ish permessosiga almashtirish kerak."
+        ]
+      }
     },
     {
-      "big": "90 kun",
-      "small": "180 kun ichida Shengen bo'ylab sayohat"
+      "k": "stay",
+      "info": {
+        "title": "O'qishdan keyin",
+        "lines": [
+          "Bakalavr yoki magistraturani tugatgach, talaba permessosini ish qidirish permessosiga almashtirish mumkin: shartlar bajarilsa, 1 yilgacha.",
+          "Ariza talaba permessosi tugashidan oldin beriladi. Ish topilgach, ish permessosiga almashtiriladi."
+        ]
+      }
     }
   ],
+  "paths": [
+    {
+      "title": "11 yillik attestatdan keyin: Foundation",
+      "text": "Italiya universitetining 1 yillik tayyorlov kursi: yetishmayotgan 1 yilni to'ldiradi va kirish testiga tayyorlaydi. Narxi ko'pincha 5 000–6 000 €. Turin universitetida kurs onlayn, italyan tilida va 2 000 €: faqat yakuniy imtihonga Turinga borasiz. 2027/28 arizalari: Padova 7.01–7.03.2027, Ca' Foscari 12–26.02 va 12–26.03.2027."
+    },
+    {
+      "title": "Vatanda 1-kursni tugatib, bakalavrga",
+      "text": "O'z davlatingizdagi universitetda 1-kursning hamma imtihonlarini topshirib, ma'lumotnoma (transkript) olasiz: u attestat bilan birga 12 yil talabini to'ldiradi. Italiyada baribir 1-kursdan boshlaysiz: bakalavr 3 yil, 180 ECTS."
+    },
+    {
+      "title": "Bakalavrdan keyin: magistratura",
+      "text": "Kamida 3 yillik bakalavr diplomi bilan topshirasiz. O'qish 2 yil, 120 ECTS. Odatda ingliz tili B2, CV va motivatsion xat so'raladi, ba'zi dasturlarda suhbat ham bo'ladi."
+    }
+  ],
+  "rules": [
+    {
+      "code": "UZ",
+      "country": "O'zbekiston",
+      "rule": "11 yillik attestatning o'zi yetmaydi: unga universitetning 1-kursidagi hamma imtihonlar topshirilgani haqida ma'lumotnoma yoki Foundation sertifikati qo'shiladi. 9 yillik maktabdan keyin 3 yillik akademik litsey yoki kollejni bitirgan bo'lsangiz, 12 yil to'ladi va bakalavrga to'g'ridan-to'g'ri topshirasiz.",
+      "fees": [
+        {
+          "uni": "unimi",
+          "v": "346–402 €"
+        },
+        {
+          "uni": "sapienza",
+          "v": "456 €"
+        },
+        {
+          "uni": "polito",
+          "v": "761 €"
+        },
+        {
+          "uni": "unifi",
+          "v": "939 €"
+        },
+        {
+          "uni": "unibo",
+          "v": "1 157 €"
+        }
+      ]
+    },
+    {
+      "code": "KZ",
+      "country": "Qozog'iston",
+      "rule": "Attestat yoki kollej diplomi qabul qilinadi, lekin jami 11 yil o'qigan bo'lsangiz, unga universitetning 1-kursidagi hamma imtihonlar topshirilgani haqida ma'lumotnoma yoki Foundation sertifikati qo'shiladi. Nazarboyev intellektual maktabining (NIS) 12-sinf sertifikati 12 yillik ta'lim hisoblanadi: bakalavrga to'g'ridan-to'g'ri topshirasiz.",
+      "fees": [
+        {
+          "uni": "sapienza",
+          "v": "856 €"
+        },
+        {
+          "uni": "unimi",
+          "v": "1 086–1 340 €"
+        },
+        {
+          "uni": "unibo",
+          "v": "1 157 €"
+        },
+        {
+          "uni": "polito",
+          "v": "1 397 €"
+        },
+        {
+          "uni": "unifi",
+          "v": "1 467 €"
+        }
+      ]
+    },
+    {
+      "code": "TJ",
+      "country": "Tojikiston",
+      "rule": "Universitetlarning davlatlar ro'yxatida Tojikistonni topmadik, shuning uchun umumiy qoidaga qarang: 11 yillik attestatning o'zi yetmaydi, unga universitetning 1-kursidagi hamma imtihonlar topshirilgani haqida ma'lumotnoma yoki Foundation sertifikati qo'shiladi. Davlatingizda universitetga kirish uchun milliy imtihon majburiy bo'lsa, uning natijasi ham so'ralishi mumkin: universitetdan oldindan yozib so'rang.",
+      "fees": [
+        {
+          "uni": "unimi",
+          "v": "346–402 €"
+        },
+        {
+          "uni": "sapienza",
+          "v": "456 €"
+        },
+        {
+          "uni": "polito",
+          "v": "761 €"
+        },
+        {
+          "uni": "unifi",
+          "v": "939 €"
+        },
+        {
+          "uni": "unibo",
+          "v": "1 157 €"
+        }
+      ]
+    },
+    {
+      "code": "TR",
+      "country": "Turkiya",
+      "rule": "Lise Diploması (kasb-hunar litseyiniki ham) va YKS natijasi (TYT va AYT) kerak: ball Turkiyada universitetga kirish huquqini berishi lozim. YKS o'rniga Padova universitetning 1-kursi yoki Foundation sertifikatini ham qabul qiladi; Ca' Foscari'ning o'zi YKS so'ramaydi, lekin konsullik viza uchun so'rashi mumkin. Diplom 2008-yilgacha olingan bo'lsa, 12 yilni to'ldiradigan qo'shimcha hujjat ham so'raladi.",
+      "fees": [
+        {
+          "uni": "sapienza",
+          "v": "856 €"
+        },
+        {
+          "uni": "unimi",
+          "v": "1 086–1 340 €"
+        },
+        {
+          "uni": "unifi",
+          "v": "1 467 €"
+        },
+        {
+          "uni": "polito",
+          "v": "1 709 €"
+        }
+      ]
+    }
+  ],
+  "accessNote": "Manba: MUR tartibi (2026/27 va 2027/28), Bolonya, Padova va Ca' Foscari sahifalari, Turin va Trento universitetlarining davlatlar bo'yicha ro'yxati (24.12.2026 holati). Yakuniy qarorni universitet chiqaradi.",
   "sections": [
     {
       "id": "nega",
@@ -48,7 +200,7 @@
           "items": [
             {
               "title": "Foundation",
-              "text": "1 yillik tayyorlov kursi. 11 yillik maktab attestati bilan bakalavrga kirish uchun kerak bo'lishi mumkin. Narxi universitetga qarab 1 300–5 000 €."
+              "text": "1 yillik tayyorlov kursi. 11 yillik maktab attestati bilan bakalavrga kirish uchun kerak bo'lishi mumkin. Narxi universitetga qarab 1 300–6 000 €."
             },
             {
               "title": "Bakalavr (Laurea)",
@@ -150,5 +302,59 @@
       "n": "Viza me'yori oyiga 848 €, eng yuqori viloyat stipendiyasi oyiga taxminan 598 €. Shahar narxi farq qilishi mumkin.",
       "src": "#yashash"
     }
-  }
+  },
+  "sources": [
+    {
+      "label": "MUR: xalqaro talabalar uchun tartib, 2026/27 va 2027/28 (PDF)",
+      "url": "https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf"
+    },
+    {
+      "label": "Bolonya universiteti: chet el attestati bilan kirish",
+      "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/enrolling-in-first-or-single-cycle-degree-programme-foreign-qualification"
+    },
+    {
+      "label": "Padova universiteti: xalqaro talabalar qabuli",
+      "url": "https://www.unipd.it/en/ammissione-studenti-internazionali"
+    },
+    {
+      "label": "Padova universiteti: Foundation Year",
+      "url": "https://www.unipd.it/en/foundation-year"
+    },
+    {
+      "label": "Ca' Foscari: kirish talablari",
+      "url": "https://www.unive.it/web/it/21809/requisiti-di-accesso-candidate-e-candidati-con-titolo-di-studio-internazionale"
+    },
+    {
+      "label": "Turin universiteti: davlatlar bo'yicha talablar (PDF, 11.2025)",
+      "url": "https://www.unito.it/sites/default/files/2025-12/requisiti_ammissione_2025.pdf"
+    },
+    {
+      "label": "Trento universiteti: davlatlar bo'yicha talablar (PDF, 10.2025)",
+      "url": "https://www.unitn.it/sites/default/files/2025-11/Entry_requirements.pdf"
+    },
+    {
+      "label": "Turin universiteti: onlayn Foundation",
+      "url": "https://en.unito.it/studying-unito/e-learning/foundation-programme-project"
+    },
+    {
+      "label": "Toshkent elchixonasi: talaba vizasi (PDF)",
+      "url": "https://ambtashkent.esteri.it/wp-content/uploads/2026/05/6.-Study-enrolment-and-foundation-years-ENGLISH-rev.pdf"
+    },
+    {
+      "label": "Mehnat inspeksiyasi: talaba permessosi bilan ishlash (PDF, 24.05.2022)",
+      "url": "https://portist-int.ispettorato.gov.it/files/2023/01/INL-DCGiuridica-nota-24052022-permesso-soggiorno-per-studio-e-attivita-lavorativa.pdf"
+    },
+    {
+      "label": "Yevropa Komissiyasi: Italiyada talaba (1.04.2025)",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-italy_en"
+    },
+    {
+      "label": "Universitaly",
+      "url": "https://www.universitaly.it/"
+    },
+    {
+      "label": "CIMEA",
+      "url": "https://www.cimea.it/"
+    }
+  ]
 }

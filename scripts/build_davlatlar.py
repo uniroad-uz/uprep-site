@@ -41,16 +41,21 @@ def begin(cid, x, items):
     return out + "<h2>Xarajatlar: arizadan birinchi oygacha</h2>" + table(["Nima uchun", "Qancha"], [[e(a), e(b)] for a, b in COST[cid]], "cost") + "</section>"
 
 
+def fees(r):
+    names = {u["id"]: u.get("short") or u["name"] for u in q.load("universities")}
+    return "<br><small>Bakalavr kontrakti, yiliga (2026/27, oila daromadi Italiyadan tashqarida): " + e(", ".join(f"{names[f['uni']]} {f['v']}" for f in r["fees"])) + ".</small>" if r.get("fees") else ""
+
+
 def paths(cid, x):
-    if cid == "italiya":
-        out = chapter("shart", "Kim topshira oladi va qaysi yo'l bilan", "Talablar, attestat va viza puli bo'yicha qisqa javoblar.")
-        return out + "".join(f"<h2>{e(s['title'])}</h2>" + blocks(s["blocks"]) for s in x["sections"][:3]) + "</section>"
     out = chapter("shart", "Kim topshira oladi va qaysi yo'l bilan", "Avval o'z holatingizga mos yo'lni tanlang: keyingi hamma qadam shunga bog'liq.")
     out += "".join(f"<h3>{e(p['title'])}</h3>{paras(p['text'])}" for p in x["paths"])
     if x.get("rules"):
-        out += "<h2>Davlatingiz bo'yicha qoida</h2>" + table(["Davlat", "Qoida"], [[f"<b>{e(r['country'])}</b>", e(r["rule"])] for r in x["rules"]], "rules") + f"<p>{e(x['accessNote'])}</p>"
+        out += "<h2>Davlatingiz bo'yicha qoida</h2>" + table(["Davlat", "Qoida"], [[f"<b>{e(r['country'])}</b>", e(r["rule"]) + fees(r)] for r in x["rules"]], "rules") + f"<p>{e(x['accessNote'])}</p>"
     if x.get("partners"):
         out += "<h2>Davlatingizdagi yuboruvchi tashkilot</h2>" + table(["Davlat", "Tashkilot", "Izoh"], [[f"<b>{e(r['country'])}</b>", e(r["body"]), e(r["note"])] for r in x["partners"]]) + f"<p>{e(x['partnersNote'])}</p>"
+    if cid == "italiya":  # the other countries print these under "Asosiy raqamlar" and in their own chapters
+        out += "".join(f"<h2>{e(s['info']['title'])}</h2>" + ul(s["info"]["lines"]) for s in x["stats"])
+        out += "".join(f"<h2>{e(s['title'])}</h2>" + blocks(s["blocks"]) for s in x["sections"][:3])
     if x.get("kollegs"):
         out += "<h2>Studienkolleglar</h2>" + paras(x["kollegIntro"]) + ul([f"{k['code']}: {k['text']}" for k in x["kollegCourses"]])
         out += table(["Studienkolleg", "Shahar", "Kurslar"], [[link(k["official"], k["web"]), e(k["city"]), e(k["courses"])] for k in x["kollegs"]]) + paras(x["kollegNote"])
