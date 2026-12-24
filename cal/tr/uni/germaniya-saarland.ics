@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Saarland
+X-WR-CALDESC:Saarland: başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:63b73dd1e7088a81d332@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Saarland: yaz dönemi
+DESCRIPTION:yaz dönemi (15.01.2027)\n\nŞartlar ve belgeler: https://uniro
+ ad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetlar/saarland
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetl
+ ar/saarland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Saarland: yaz dönemi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Saarland: yaz dönemi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a76e54eea92ec37b011f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Saarland: kış dönemi
+DESCRIPTION:kış dönemi (15.07.2027)\n\nŞartlar ve belgeler: https://uni
+ road-uz.github.io/uprep-site/?lang=tr#germaniya/universitetlar/saarland
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetl
+ ar/saarland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Saarland: kış dönemi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Saarland: kış dönemi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

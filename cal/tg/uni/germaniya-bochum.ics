@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · RUB Bochum
+X-WR-CALDESC:RUB Bochum: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:9a64fd6ca72243849e3d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:RUB Bochum: семестри тобистона
+DESCRIPTION:семестри тобистона (15.01.2027)\n\nТалаб
+ от ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=
+ tg#germaniya/universitetlar/bochum
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#germaniya/universitetl
+ ar/bochum
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: RUB Bochum: семестри тобис
+ тона
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: RUB Bochum: семестри тобистона
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b5ec753f60edc08504b@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:RUB Bochum: семестри зимистона
+DESCRIPTION:семестри зимистона (15.07.2027)\n\nТалаб
+ от ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=
+ tg#germaniya/universitetlar/bochum
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#germaniya/universitetl
+ ar/bochum
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: RUB Bochum: семестри зимис
+ тона
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: RUB Bochum: семестри зимистона
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

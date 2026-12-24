@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Duisburg-Essen
+X-WR-CALDESC:Duisburg-Essen: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:43b78156721076143cd0@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Duisburg-Essen: жазғы семестр\, шектеусіз
+DESCRIPTION:жазғы семестр\, шектеусіз (31.01.2027)\n\n
+ Талаптар мен құжаттар: https://uniroad-uz.github.io/upr
+ ep-site/?lang=kk#germaniya/universitetlar/duisburg-essen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#germaniya/universitetl
+ ar/duisburg-essen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Duisburg-Essen: жазғы семест
+ р\, шектеусіз
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Duisburg-Essen: жазғы семестр\, шек
+ теусіз
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:04a377c1ad87dd3315d2@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Duisburg-Essen: қысқы семестр\, орын шектеул
+ і
+DESCRIPTION:қысқы семестр\, орын шектеулі (15.06.20
+ 27)\n\nТалаптар мен құжаттар: https://uniroad-uz.github
+ .io/uprep-site/?lang=kk#germaniya/universitetlar/duisburg-essen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#germaniya/universitetl
+ ar/duisburg-essen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Duisburg-Essen: қысқы семест
+ р\, орын шектеулі
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Duisburg-Essen: қысқы семестр\, оры
+ н шектеулі
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:347002631586e6bfba43@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Duisburg-Essen: қысқы семестр\, орын шектеус
+ із
+DESCRIPTION:қысқы семестр\, орын шектеусіз (31.07.
+ 2027)\n\nТалаптар мен құжаттар: https://uniroad-uz.gith
+ ub.io/uprep-site/?lang=kk#germaniya/universitetlar/duisburg-essen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#germaniya/universitetl
+ ar/duisburg-essen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Duisburg-Essen: қысқы семест
+ р\, орын шектеусіз
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Duisburg-Essen: қысқы семестр\, оры
+ н шектеусіз
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

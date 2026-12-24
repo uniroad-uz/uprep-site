@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Saarland
+X-WR-CALDESC:Saarland: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:63b73dd1e7088a81d332@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Saarland: summer semester
+DESCRIPTION:summer semester (15.01.2027)\n\nRequirements and documents: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetlar/saa
+ rland
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/saarland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Saarland: summer semester
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Saarland: summer semester
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a76e54eea92ec37b011f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Saarland: winter semester
+DESCRIPTION:winter semester (15.07.2027)\n\nRequirements and documents: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetlar/saa
+ rland
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/saarland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Saarland: winter semester
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Saarland: winter semester
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

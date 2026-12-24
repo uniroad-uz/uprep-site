@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Saarland
+X-WR-CALDESC:Saarland: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:63b73dd1e7088a81d332@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Saarland: жазғы семестр
+DESCRIPTION:жазғы семестр (15.01.2027)\n\nТалаптар ме
+ н құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#germ
+ aniya/universitetlar/saarland
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#germaniya/universitetl
+ ar/saarland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Saarland: жазғы семестр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Saarland: жазғы семестр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a76e54eea92ec37b011f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Saarland: қысқы семестр
+DESCRIPTION:қысқы семестр (15.07.2027)\n\nТалаптар ме
+ н құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#germ
+ aniya/universitetlar/saarland
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#germaniya/universitetl
+ ar/saarland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Saarland: қысқы семестр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Saarland: қысқы семестр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,7 +1,7 @@
 {
   "title": "Germaniyada o'qish",
   "lead": "Davlat universitetlarida ko'pincha kontrakt yo'q, diplom butun dunyoda tan olinadi, o'qishdan keyin ish qidirish uchun 18 oy beriladi. Biz yo'lni attestatdan Germaniyadagi birinchi haftagacha oddiy tilda tushuntiramiz.",
-  "updated": "23.12.2026",
+  "updated": "24.12.2026",
   "inOne": "Attestat bilan avval Studienkolleg (1 yillik tayyorlov) o'qiysiz yoki vataningizda 1 yil universitetda o'qib, to'g'ridan-to'g'ri universitetga kirasiz; keyin bloklangan hisobga 11 904 € qo'yib, talaba vizasini olasiz.",
   "stats": [
     {
@@ -507,7 +507,44 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Cheklovli dasturlarda sertifikat ariza bilan, cheklovsizlarda yozilishgacha topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://uni-freiburg.de/en/studies/applying/language-certificates/",
-      "qs": "245"
+      "qs": "245",
+      "enb": {
+        "n": 1,
+        "list": [
+          "Liberal Arts and Sciences"
+        ],
+        "src": "https://uni-freiburg.de/en/studies/degree-programmes/"
+      },
+      "enm": {
+        "n": 23,
+        "list": [
+          "Applied Physics",
+          "Biomedical Sciences (Continuing Education Program)",
+          "British and North American Cultural Studies",
+          "Earth Sciences",
+          "Economics (MEP)",
+          "Embedded Systems Engineering",
+          "English Literatures and Literary Theory",
+          "Environmental Governance",
+          "Geology",
+          "Global Urban Health (Continuing Education Programme)",
+          "Mathematics",
+          "Mathematics in Data and Technology",
+          "Medical Sciences – Cardiovascular Research",
+          "Microsystems Engineering",
+          "Modern China Studies",
+          "Molecular Medicine",
+          "Neuroscience",
+          "Physics",
+          "Psychology",
+          "Social Sciences",
+          "Social and Cultural Anthropology",
+          "Solar Energy Engineering (Continuing Education Program)",
+          "Sustainable Systems Engineering"
+        ],
+        "note": "Ro'yxatga pullik magistratura dasturlari ham kiradi.",
+        "src": "https://uni-freiburg.de/en/studies/degree-programmes/"
+      }
     },
     {
       "id": "heidelberg",
@@ -522,7 +559,7 @@
       "official": "Ruprecht-Karls-Universität Heidelberg",
       "deadline": "Cheklovsiz dasturlar: qishki 1.06–31.10, yozgi 1.12–30.04. Cheklovli yoki kirish imtihonli dasturlar: 1.06–15.07 va 1.12–15.01. Tibbiyot, stomatologiya, farmatsevtika: Yevropa Ittifoqidan tashqaridagilar uchun 1.06–15.07, faqat qishki semestr.",
       "src": "https://www.uni-heidelberg.de/en/study/management-of-studies/key-dates-deadlines/application-deadlines-for-the-1st-semester-of-undergraduate-degree-programmes",
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sem": 189.8,
       "semfee": "Semestr to'lovi 189,80 € (2026/27 qishki semestri holati).",
       "semsrc": "https://www.uni-heidelberg.de/de/studienfinanzierung-fuer-internationale-studierende",
@@ -541,7 +578,45 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat o'qishga yozilishgacha topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-heidelberg.de/de/studium/service-beratung/sprachen-lernen/sprachanforderungen-fuer-internationale-studierende",
-      "qs": "86"
+      "qs": "86",
+      "enb": {
+        "n": 0,
+        "note": "American Studies va English Studies ingliz tilida, lekin nemis tilini bilish ham so'raladi.",
+        "src": "https://www.uni-heidelberg.de/en/study/fields-of-study/international-courses-and-courses-in-other-languages-than-german/degree-programmes-taught-in-english"
+      },
+      "enm": {
+        "n": 18,
+        "list": [
+          "American Studies",
+          "Biomedical Engineering",
+          "Christianity and Culture (variant of Theological Studies)",
+          "Computational Linguistics",
+          "Data and Computer Science",
+          "Economics",
+          "English Studies",
+          "International Health",
+          "Mathematics of Machine Learning and Data Science",
+          "Matter to Life",
+          "Molecular Biosciences",
+          "Molecular Systems Science and Engineering",
+          "Physics",
+          "Scientific Computing",
+          "Sociocultural Anthropology",
+          "South Asian Studies",
+          "Transcultural Studies",
+          "Translational Medical Research"
+        ],
+        "note": "Ro'yxatga pullik magistratura dasturlari ham kiradi.",
+        "src": "https://www.uni-heidelberg.de/en/study/fields-of-study/international-courses-and-courses-in-other-languages-than-german/degree-programmes-taught-in-english"
+      },
+      "sch": {
+        "v": "Kontraktdan ozod qilish",
+        "text": "Universitet xorijlik talabalarning 5 foizigacha qismini semestriga 1 500 € kontraktdan ozod qilishi mumkin. A'lo baholar va mukofotlar hisobga olinadi. Og'ir ahvol bo'yicha ozod qilish birinchi semestrda berilmaydi.",
+        "dl": "Yangi talabalar uchun: qishki semestr 15-iyulgacha, yozgi semestr 15-yanvargacha.",
+        "src": [
+          "https://www.uni-heidelberg.de/en/study/management-of-studies/semester-fees/tuition-fees-for-international-students"
+        ]
+      }
     },
     {
       "id": "kit",
@@ -572,7 +647,36 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga B1 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Ingliz tilidagi magistraturaga: IELTS 6.5, har qismdan kamida 5.5. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.intl.kit.edu/istudies/7392.php",
-      "qs": "110"
+      "qs": "110",
+      "enb": {
+        "n": 1,
+        "list": [
+          "Mechanical Engineering (International)"
+        ],
+        "note": "Arizaga ingliz tili B2 kerak. 2027/28 uchun ariza 30.04.2027 gacha.",
+        "src": "https://www.kit.edu/kit/english/pi_2025_028_studying-in-english-three-new-master-s-degree-programs-at-kit.php"
+      },
+      "enm": {
+        "n": 15,
+        "min": true,
+        "list": [
+          "Computational Modeling in Engineering",
+          "Computational and Data Sciences",
+          "Computer Science",
+          "Electrical Engineering and Information Technology",
+          "Industrial Engineering and Management",
+          "Mathematics",
+          "Mechatronics and Information Technology",
+          "Optics and Photonics"
+        ],
+        "note": "KIT 2025 yil aprelda 15 ta deb e'lon qilgan, 2026 yilda yana 3 ta qo'shildi. Ro'yxatda nomini tekshirganlarimiz.",
+        "src": "https://www.kit.edu/kit/english/pi_2025_028_studying-in-english-three-new-master-s-degree-programs-at-kit.php"
+      },
+      "enl": {
+        "v": "Ingliz tili B2",
+        "n": "Aniq talab dastur sahifasida.",
+        "src": "https://www.sle.kit.edu/english/vorstudium/master-computational-modeling-engineering.php"
+      }
     },
     {
       "id": "mannheim",
@@ -600,7 +704,29 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat ariza bilan birga topshiriladi. Bakalavr dasturlari orasida to'liq ingliz tilidagisi yo'q. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/bachelors-program/citizens-from-outside-of-the-eu-eea/",
-      "qs": "425"
+      "qs": "425",
+      "enb": {
+        "n": 0,
+        "note": "Rasmiy ro'yxatda ingliz tilidagi bakalavr yo'q.",
+        "src": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/"
+      },
+      "enm": {
+        "n": 9,
+        "min": true,
+        "list": [
+          "Business Informatics",
+          "Economics",
+          "Master in Data Science",
+          "Master in Finance, Accounting and Taxation",
+          "Master in Operations and Supply Chain Management",
+          "Master in Social Data Science",
+          "Master of Comparative Business Law",
+          "Political Science",
+          "Sociology"
+        ],
+        "note": "Biznes maktabining (MBS) pullik dasturlari hisobga kirmagan.",
+        "src": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/"
+      }
     },
     {
       "id": "stuttgart",
@@ -628,7 +754,37 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat ariza bilan birga topshiriladi. Goethe C1 ham qabul qilinadi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-stuttgart.de/en/study/application/international-degree/language-prerequisites/",
-      "qs": "318"
+      "qs": "318",
+      "enb": {
+        "n": 1,
+        "list": [
+          "Mechanical and Process Engineering Sciences"
+        ],
+        "src": "https://www.uni-stuttgart.de/en/study/study-programs/"
+      },
+      "enm": {
+        "n": 17,
+        "list": [
+          "Air Quality Control, Solid Waste and Waste Water Process Engineering (WASTE)",
+          "Chemical Sciences",
+          "Computational Linguistics",
+          "Computational Mechanics of Materials and Structures (COMMAS)",
+          "Computer Science",
+          "Electrical Engineering",
+          "Engineering Cybernetics",
+          "English and American Studies / English Linguistics",
+          "Fundamentals and Applications of Mechanical Engineering (FAME)",
+          "Geomatics for Environmental Monitoring (GEM)",
+          "Information Technology (INFOTECH)",
+          "Infrastructure Planning (MIP)",
+          "Integrated Urbanism and Sustainable Design (IUSD)",
+          "Integrative Technologies and Architectural Design Research (ITECH)",
+          "Materials Science",
+          "Physics",
+          "Water Resources Engineering and Management (WAREM)"
+        ],
+        "src": "https://www.uni-stuttgart.de/en/study/study-programs/"
+      }
     },
     {
       "id": "tuebingen",
@@ -660,7 +816,58 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat ariza bilan birga topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://uni-tuebingen.de/international/studierende-aus-dem-ausland/degree-seeking-students/bewerbung-fuer-internationale-studierende/nachweis-deutscher-sprachkenntnisse/",
-      "qs": "230"
+      "qs": "230",
+      "enb": {
+        "n": 3,
+        "list": [
+          "Computational Linguistics",
+          "English and American Studies",
+          "Interdisciplinary American Studies"
+        ],
+        "src": "https://uni-tuebingen.de/en/international/study-in-tuebingen/degree-seeking-students/programs-and-modules-for-international-students/international-degree-programs/"
+      },
+      "enm": {
+        "n": 35,
+        "list": [
+          "Advanced Quantum Physics",
+          "American Studies",
+          "Applied Environmental Geoscience",
+          "Archaeological Sciences and Human Evolution",
+          "Astro and Particle Physics",
+          "Biochemistry",
+          "Bioinformatics",
+          "Biomedical Technologies",
+          "Cellular and Molecular Neuroscience",
+          "Comparative and Middle East Politics and Society",
+          "Computational Linguistics",
+          "Computational Neuroscience",
+          "Economics",
+          "Economics and Finance",
+          "English Linguistics",
+          "English Literatures and Cultures",
+          "European Economics",
+          "Geoecology",
+          "Geosciences",
+          "Islamic and Middle Eastern Studies (English track)",
+          "Machine Learning",
+          "Management and Economics",
+          "Mathematical Physics",
+          "Medical Informatics",
+          "Molecular Medicine",
+          "Nano-Science",
+          "Neural and Behavioral Sciences",
+          "Palaeolithic Archaeology",
+          "Peace Research and International Relations",
+          "Physics",
+          "Population Based Medicine",
+          "Public Policy and Social Change",
+          "Quantitative Data Science and Methods",
+          "Social and Cultural Anthropology",
+          "Studies in the Global South"
+        ],
+        "note": "Qabul uchun nemis tili so'ralmaydi. Ayrimlarida qo'shimcha til yoki nemis tilidagi tanlov fanlari bor.",
+        "src": "https://uni-tuebingen.de/en/international/study-in-tuebingen/degree-seeking-students/programs-and-modules-for-international-students/international-degree-programs/"
+      }
     },
     {
       "id": "fau",
@@ -692,7 +899,58 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga B2 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Tibbiyot yo'nalishlarida sertifikat ariza bilan birga kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/german-language-courses-german-language-proficiency-and-language-certificates/",
-      "qs": "218"
+      "qs": "218",
+      "enb": {
+        "n": 5,
+        "list": [
+          "Artificial Intelligence",
+          "Autonomy Technologies",
+          "Clean Energy Processes",
+          "International Business Studies (IBS)",
+          "International Economic Studies (IES)"
+        ],
+        "src": "https://www.fau.eu/studying/degree-programs/special-ways-to-study/international-degree-programs/"
+      },
+      "enm": {
+        "n": 34,
+        "list": [
+          "Advanced Materials and Processes (MAP)",
+          "Advanced Optical Technologies (MAOT)",
+          "Artificial Intelligence (AI)",
+          "Autonomy Technologies",
+          "Chemistry",
+          "Chinese Studies with an Optional Focus",
+          "Clean Energy Processes",
+          "Communications and Multimedia Engineering",
+          "Computational Engineering (CE)",
+          "Computational and Applied Mathematics (CAM)",
+          "Data Science",
+          "Data Science of Human Multimodal Communication",
+          "Development Economics and International Studies (DEIS)",
+          "Earth System Dynamics and Evolution",
+          "Economics",
+          "Electromobility-ACES",
+          "English Studies",
+          "Human Rights",
+          "Information and Communication Technology (IuK)",
+          "Integrated Immunology",
+          "Integrated Life Sciences: Biology, Biomathematics and Biophysics",
+          "International Business Studies (MIBS)",
+          "International Information Systems (IIS)",
+          "Management",
+          "Materials Science and Engineering",
+          "Medical Engineering",
+          "Molecular Medicine",
+          "Molecular Science",
+          "Nanotechnology",
+          "North American Studies: Culture and Literature",
+          "Physical Activity and Health",
+          "Physical Geography: Climate and Environmental Sciences",
+          "Physics",
+          "Standards of Decision-Making Across Cultures"
+        ],
+        "src": "https://www.fau.eu/studying/degree-programs/special-ways-to-study/international-degree-programs/"
+      }
     },
     {
       "id": "tum",
@@ -701,7 +959,7 @@
       "category": "Texnika universiteti",
       "carrier": "Davlat",
       "web": "https://www.tum.de",
-      "fee": "Xorijliklar uchun kontrakt: bakalavr semestriga 2 000 yoki 3 000 €, magistratura 4 000 yoki 6 000 € (2027/28 dan oshadi)",
+      "fee": "Xorijliklar uchun bakalavr semestriga 2 000 yoki 3 000 €. 2027/28 dan yangi kelganlarga 2 300 yoki 3 400 €.",
       "short": "TUM",
       "founded": "1868",
       "ua": true,
@@ -709,15 +967,125 @@
       "deadline": "Har bir dasturning o'z ariza muddati bor: dastur sahifasida ko'rsatilgan.",
       "sem": 97,
       "semfee": "Semestr to'lovi (2026 yozi): Myunxen, Garching, Vaynshtefan va Xaylbronnda 97 €, Shtraubingda 82 €.",
-      "src": "https://www.tum.de/en/studies/fees",
-      "checked": "22.12.2026",
-      "feeShort": "2 000–6 000 €/semestr",
+      "src": "https://www.tum.de/en/studies/fees/tuition",
+      "checked": "24.12.2026",
+      "feeShort": "2 000–3 000 €/semestr",
       "fy": 4000,
       "dueNote": "Dasturga qarab",
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.tum.de/en/studies/application/application-info-portal/language-certificates",
-      "qs": "25"
+      "qs": "25",
+      "enb": {
+        "n": 5,
+        "list": [
+          "Aerospace",
+          "Geodesy and Earth Observation",
+          "Management and Data Science",
+          "Management and Technology (Heilbronn)",
+          "Sustainable Management and Technology"
+        ],
+        "note": "Singapur kampusidagi 2 ta dastur hisobga kirmagan.",
+        "src": "https://www.tum.de/en/studies/degree-programs"
+      },
+      "enm": {
+        "n": 69,
+        "list": [
+          "AI in Biomedicine",
+          "AI in Society",
+          "Aerospace Engineering",
+          "AgriFood Economics, Policy and Regulation",
+          "Agricultural Biosciences",
+          "Bioeconomy",
+          "Biomass Technology",
+          "Biomedical Engineering and Medical Physics",
+          "Biomedical Neuroscience",
+          "Cartography",
+          "Chemical Biotechnology",
+          "Communications and Electronics Engineering",
+          "Computational Mechanics",
+          "Computational Science and Engineering (CSE)",
+          "Consumer Science",
+          "Data & Society",
+          "Data Engineering and Analytics",
+          "ESPACE – Earth Oriented Space Science and Technology",
+          "Engineering Geology and Hydrogeology",
+          "Environmental Engineering",
+          "Finance and Information Management (FIM)",
+          "Geodesy and Geoinformation",
+          "Geomaterials and Geochemistry",
+          "Geophysics",
+          "Green Electronics",
+          "Health Science – Prevention and Health Promotion",
+          "Human Factors Engineering",
+          "Industrial Chemistry",
+          "Informatics",
+          "Informatics: Games Engineering",
+          "Information Engineering (at TUM Campus Heilbronn)",
+          "Information Systems",
+          "Information Technologies for the Built Environment",
+          "Integrated Circuit Design",
+          "Land Management and Geospatial Science",
+          "Landscape Architecture",
+          "Logistics Engineering and Management",
+          "Management (Heilbronn)",
+          "Management (Main Location: Munich)",
+          "Management and Digital Technology",
+          "Management and Technology",
+          "Materials Science and Engineering",
+          "Mathematical Finance and Actuarial Science",
+          "Mathematics",
+          "Mathematics in Data Science",
+          "Mathematics in Science and Engineering",
+          "Microelectronics and Chip Design",
+          "Neuroengineering",
+          "Nutrition and Biomedicine",
+          "Physics (Applied and Engineering Physics)",
+          "Politics & Technology",
+          "Power Engineering",
+          "Quantum Science & Technology",
+          "Radiation Biology",
+          "Rail and Urban Transport",
+          "Resource Efficient and Sustainable Building",
+          "Responsibility in Science, Engineering and Technology (RESET)",
+          "Risk and Safety",
+          "Robotics, Cognition, Intelligence",
+          "Science and Technology Studies (STS)",
+          "Science and Technology of Materials (STM)",
+          "Software Engineering",
+          "Sport and Exercise Science",
+          "Sustainable Energy and Processes",
+          "Sustainable Food",
+          "Sustainable Management and Technology",
+          "Sustainable Resource Management",
+          "Technology of Biogenic Resources",
+          "Transportation Systems"
+        ],
+        "note": "Ayrim dasturlar Singapur kampusida o'qitiladi: joyini dastur sahifasidan tekshiring.",
+        "src": "https://www.tum.de/en/studies/degree-programs"
+      },
+      "enl": {
+        "v": "IELTS 6.5 yoki TOEFL 88",
+        "n": "Ko'p magistratura dasturlarida shunday. Aniq talab dastur sahifasida.",
+        "src": "https://www.tum.de/en/studies/degree-programs"
+      },
+      "semsrc": "https://www.tum.de/en/studies/fees",
+      "pg": {
+        "sum": "4 000–6 000 €/semestr",
+        "fee": "Dasturga qarab semestriga 4 000 yoki 6 000 €. 2027/28 dan yangi kelganlarga 4 600 yoki 6 800 €.",
+        "src": [
+          "https://www.tum.de/en/studies/fees/tuition"
+        ],
+        "fy": 8000
+      },
+      "sch": {
+        "v": "Kontraktdan ozod qilish",
+        "text": "Universitet kontraktni kechishi mumkin, joylar cheklangan, pul qo'lga berilmaydi. Ehtiyojga qarab: 1-semestrdan, me'yoriy muddat oxirigacha; 18 oylik bank hisobi va daromad isboti kerak. Yaxshi natijaga qarab: magistratura 1-semestri uchun yoki 3-semestrdan boshlab, 2 semestrga. Semestr to'lovi baribir to'lanadi. Alohida grant ham bor: semestriga 500–1 800 €.",
+        "dl": "Ehtiyojga qarab, qishki semestr: bakalavr 15.05–15.07, magistratura 1.01–31.05. Yozgi semestr, magistratura: 1.11–15.01.",
+        "src": [
+          "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers"
+        ]
+      }
     },
     {
       "id": "lmu",
@@ -726,16 +1094,16 @@
       "category": "Universitet",
       "carrier": "Davlat",
       "web": "https://www.lmu.de",
-      "fee": "2025 yil holatida xorijliklar uchun kontrakt yo'q (Bavariya parlamenti ma'lumoti). 2026/27 uchun saytdan tekshiring",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi",
       "short": "LMU",
       "founded": "1472",
       "ua": true,
       "official": "Ludwig-Maximilians-Universität München",
       "deadline": "Xorijliklar uchun ko'p hollarda: yozgi semestrga 15-yanvar, qishki semestrga 15-iyul. Muddatni o'tkazib yuborsangiz, kamida bir semestr yo'qotasiz.",
       "src": "https://www.lmu.de/de/studium/internationale-vollzeit-studierende/fristen-und-termine/",
-      "checked": "22.12.2026",
-      "feeShort": "0 € (2025 holati)",
-      "fy": 1,
+      "checked": "24.12.2026",
+      "feeShort": "0 €",
+      "fy": 0,
       "due": [
         {
           "date": "15.01.2027",
@@ -749,7 +1117,60 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Cheklovsiz dasturlarga arizada B2 yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.lmu.de/en/study/degree-students/prerequisites/german-proficiency/",
-      "qs": "61"
+      "qs": "61",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Universitetning ingliz tilidagi dasturlar ro'yxatida faqat magistratura bor.",
+        "src": "https://www.lmu.de/en/study/all-degrees-and-programs/international-degree-programs/"
+      },
+      "enm": {
+        "n": 38,
+        "list": [
+          "American History, Culture and Society",
+          "Ancient Oriental Studies",
+          "Astrophysics",
+          "Biochemistry",
+          "Digital Cultural Heritage",
+          "Economics",
+          "English Studies",
+          "Environment and Society",
+          "Epidemiology",
+          "European and International Economic Law (LL.M.)",
+          "Evolution, Ecology and Systematics",
+          "Financial and Insurance Mathematics",
+          "Geobiology and Paleobiology",
+          "Geology",
+          "Geomaterials and Geochemistry",
+          "Geophysics",
+          "Global Public Policy",
+          "Human Biology — Principles of Health and Disease",
+          "Insurance, Executive Master",
+          "International Health",
+          "Journalism, Media & Globalisation",
+          "Logic and Philosophy of Science",
+          "Management - International Triple Degree",
+          "Management and Digital Technologies",
+          "Meteorology",
+          "Molecular and Cellular Biology",
+          "Neuro-Cognitive Psychology",
+          "Neuroscience",
+          "Physics",
+          "Plant Science",
+          "Political Science",
+          "Psychology: Learning Sciences",
+          "Quantitative Economics",
+          "Quantum Science & Technology",
+          "Software Engineering",
+          "Statistics and Data Science",
+          "Theater, Dance and Performance Research",
+          "Theoretical and Mathematical Physics"
+        ],
+        "note": "Ro'yxatga pullik magistratura dasturlari ham kiradi.",
+        "src": "https://www.lmu.de/en/study/all-degrees-and-programs/international-degree-programs/"
+      },
+      "sem": 97,
+      "semfee": "Semestr to'lovi 97 € (2026/27 qishki semestri). Malaka oshirish magistraturalari pullik.",
+      "semsrc": "https://www.lmu.de/en/workspace-for-students/abc-study-guide/continuation-of-registration/"
     },
     {
       "id": "wuerzburg",
@@ -782,7 +1203,38 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Cheklovsiz dasturlarga arizada B2 yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-wuerzburg.de/en/studying-at-jmu/studienangelegenheiten/application-and-enrolment/international-degree-seeking-students/application/german-language-skills-and-courses/",
-      "qs": "430"
+      "qs": "430",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Universitetning ingliz tilidagi dasturlar ro'yxatida faqat magistratura bor.",
+        "src": "https://www.uni-wuerzburg.de/en/international/studying-in-wuerzburg/degree-programmes/before-arrival/degree-programmes-in-english/"
+      },
+      "enm": {
+        "n": 20,
+        "list": [
+          "Adult Education and Management in Lifelong Education",
+          "Applied Earth Observation and Geoanalysis - EAGLE",
+          "Biochemistry",
+          "Chemistry",
+          "China Language and Economy",
+          "Chinese Studies",
+          "Computational Humanities",
+          "English Speaking Cultures",
+          "Exercise Science & Training",
+          "FOKUS Life Sciences",
+          "Geographic Science Approaches to Environmental Challenges (GEOSPHERES)",
+          "Global Challenges for Sustainability (Charm EU)",
+          "International Economic Policy",
+          "LL.M. Digitalization and Law",
+          "Management International",
+          "Mathematics International",
+          "Physics International",
+          "Quantum Engineering",
+          "Theology for a World in Transformation (TWT)",
+          "Translational Neuroscience"
+        ],
+        "src": "https://www.uni-wuerzburg.de/en/international/studying-in-wuerzburg/degree-programmes/before-arrival/degree-programmes-in-english/"
+      }
     },
     {
       "id": "fu-berlin",
@@ -811,7 +1263,50 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga C1 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.fu-berlin.de/en/studium/international/studium_fu/deutschkenntnisse/index.html",
-      "qs": "98"
+      "qs": "98",
+      "enb": {
+        "n": 1,
+        "list": [
+          "North American Studies"
+        ],
+        "src": "https://www.fu-berlin.de/en/studium/studienangebot/english/index.html"
+      },
+      "enm": {
+        "n": 29,
+        "list": [
+          "Archaeology of the Ancient World",
+          "Biochemistry",
+          "Bioinformatics",
+          "Chemistry",
+          "Cognitive Neuroscience",
+          "Computational Sciences",
+          "Critical Dance Studies",
+          "Data Science",
+          "Digital Studies of Ancient Texts",
+          "Economic Systems",
+          "English Studies: Literature, Language, Culture",
+          "European and International Business, Competition, and Regulatory Law",
+          "Geographies of Global Inequalities",
+          "Global East Asia",
+          "Global History",
+          "History and Societies of the Islamic World",
+          "Interdisciplinary Studies of the Middle East",
+          "International Health",
+          "Iranian Studies",
+          "Mathematics",
+          "Medical Neurosciences",
+          "Molecular Medicine",
+          "North American Studies",
+          "Ottoman and Turkish Studies",
+          "Physics",
+          "Planetary Sciences and Space Exploration",
+          "Polymer Science",
+          "Semitic Studies",
+          "Sociology – European Societies"
+        ],
+        "note": "Nemis tili so'ralmaydi. Ulardan 4 tasi pullik magistratura.",
+        "src": "https://www.fu-berlin.de/en/studium/studienangebot/english/index.html"
+      }
     },
     {
       "id": "hu-berlin",
@@ -844,7 +1339,47 @@
       "req": "Nemis tili C1",
       "reqNote": "Bakalavr nemis tilida: arizaga C1 kerak (masalan, Goethe C1 yoki DSH-1). Qabul qilingandan keyin, DSH-2 darajasidagi sertifikatingiz bo'lmasa, universitetning DSH imtihonini topshirasiz. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.hu-berlin.de/en/studies/admission/requirements_for_undergraduate_programmes/language_skills",
-      "qs": "140"
+      "qs": "140",
+      "enb": {
+        "n": 0,
+        "note": "Rasmiy ro'yxatda ingliz tilidagi bakalavr yo'q.",
+        "src": "https://www.hu-berlin.de/en/study/study-programme"
+      },
+      "enm": {
+        "n": 29,
+        "list": [
+          "American Studies",
+          "Biophysics",
+          "British Studies",
+          "Business Administration",
+          "Computational Neuroscience",
+          "Economics",
+          "Economics and Governance of Agriculture and Food",
+          "English Literatures",
+          "European History",
+          "Global Change Geography",
+          "Global History",
+          "Global Studies Programme",
+          "Horticultural and Plant Sciences",
+          "Humboldt Master of Laws",
+          "Information Systems",
+          "Integrated Natural Resource Management",
+          "International Dispute Resolution",
+          "Mind and Brain - Track Brain",
+          "Optical Sciences",
+          "Organismal Biology, Biodiversity and Evolution",
+          "Polymer Science",
+          "Psychology",
+          "Quantitative Molecular Biology",
+          "Research Training Program in Social Sciences",
+          "Science of Materials",
+          "Social Sciences (Euromasters)",
+          "Social Sciences (Trans-Atlantic Masters)",
+          "Social Sciences Global and European Transformations: European Public Governance Track",
+          "Social Sciences Global and European Transformations: German Turkish Track"
+        ],
+        "src": "https://www.hu-berlin.de/en/study/study-programme"
+      }
     },
     {
       "id": "tu-berlin",
@@ -880,7 +1415,34 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Bakalavr dasturlari orasida to'liq ingliz tilidagisi yo'q. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.tu.berlin/en/studierendensekretariat/bachelors-application-enrollment/prospective-students-with-an-international-higher-education-entrance-qualification/admission-requirements/language-skills",
-      "qs": "158"
+      "qs": "158",
+      "enb": {
+        "n": 0,
+        "note": "Rasmiy ro'yxatda ingliz tilidagi bakalavr yo'q.",
+        "src": "https://www.tu.berlin/en/studying/study-programs/all-programs-offered"
+      },
+      "enm": {
+        "n": 15,
+        "list": [
+          "Architecture Typology",
+          "Building Sustainability (MBA)",
+          "Civil Systems Engineering",
+          "Computational Neuroscience",
+          "Computer Science",
+          "Energy Management (MBA)",
+          "Environmental Planning",
+          "Environmental Science and Technology",
+          "European and International Energy Law (MBL)",
+          "Geodesy and Geoinformation Science",
+          "Global Production Engineering",
+          "Information Systems Management",
+          "Innovation Management, Entrepreneurship, and Sustainability",
+          "Polymer Science",
+          "Scientific Computing"
+        ],
+        "note": "Ro'yxatga pullik magistratura dasturlari ham kiradi.",
+        "src": "https://www.tu.berlin/en/studying/study-programs/all-programs-offered"
+      }
     },
     {
       "id": "potsdam",
@@ -909,7 +1471,49 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat o'qishga yozilishgacha topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-potsdam.de/en/studium/application-enrollment/before-application-enrollment/language-skills",
-      "qs": "500"
+      "qs": "500",
+      "enb": {
+        "n": 1,
+        "list": [
+          "Anglophone Postcolonial Studies"
+        ],
+        "src": "https://www.uni-potsdam.de/en/studium/what-to-study/english-language-courses-and-degree-programs"
+      },
+      "enm": {
+        "n": 28,
+        "list": [
+          "Anglophone Modernities in Literature and Culture",
+          "Astrophysics",
+          "Biochemistry and Molecular Biology",
+          "Bioinformatics",
+          "Chemistry of Functional Molecules and Materials",
+          "Climate, Earth, Water, Sustainability",
+          "Clinical Exercise Science (CES)",
+          "Cognitive Science",
+          "Cognitive Systems: Language, Learning and Reasoning",
+          "Computer Science",
+          "Digital Health",
+          "Ecology, Evolution, and Conservation",
+          "Economic Policy and Quantitative Methods",
+          "European Film Business and Law (LL.M.)",
+          "European Film Business and Law (MBA)",
+          "General Management",
+          "Geosciences",
+          "Intercultural Communication and Management",
+          "International Experimental and Clinical Linguistics (IECL)",
+          "International War Studies",
+          "Jewish Theology",
+          "Linguistics: Empirical and Theoretical Foundations",
+          "Mathematics",
+          "National and International Administration and Policy",
+          "Polymer Science",
+          "Public Health, Exercise, and Nutrition",
+          "Remote Sensing, geoInformation and Visualization",
+          "Toxicology"
+        ],
+        "note": "Ro'yxatga pullik magistratura dasturlari ham kiradi.",
+        "src": "https://www.uni-potsdam.de/en/studium/what-to-study/english-language-courses-and-degree-programs"
+      }
     },
     {
       "id": "bremen",
@@ -942,7 +1546,56 @@
       "req": "Nemis tili C1",
       "reqNote": "Nemis tilidagi bakalavr dasturlariga C1 kerak (masalan, Goethe C1 yoki TestDaF), ba'zi dasturlarga pastroq daraja yetadi. Sertifikat muddati: qishki semestrga 15.09, yozgi semestrga 15.03. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-bremen.de/en/studies/orientation-application/applying-for-studies/applications-from-abroad/german-language-skills-for-degree-programs",
-      "qs": "581"
+      "qs": "581",
+      "enb": {
+        "n": 2,
+        "list": [
+          "Marine Geosciences",
+          "Natural Sciences for Sustainability"
+        ],
+        "note": "Marine Geosciences uchun nemis tili A1 ham kerak.",
+        "src": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs"
+      },
+      "enm": {
+        "n": 29,
+        "list": [
+          "Applied Geosciences",
+          "Artificial Intelligence and Intelligent Systems",
+          "Biochemistry and Molecular Biology",
+          "Communication and Information Technology",
+          "Control, Microsystems, Microelectronics",
+          "Digital Media",
+          "Digital Media and Society",
+          "Ecology",
+          "Electrochemical Engineering for Sustainability",
+          "English-Speaking Cultures: Language, Text, Media",
+          "Environmental Physics",
+          "Industrial Mathematics and Data Analysis",
+          "International Relations: Global Politics and Social Theory",
+          "Management Information Systems (MIS)",
+          "Marine Biology",
+          "Marine Geosciences",
+          "Marine Microbiology",
+          "Materials Chemistry and Mineralogy",
+          "Mathematics",
+          "Media and Public Engagement",
+          "Medical Biometry / Biostatistics",
+          "Neurosciences",
+          "Physical Geography: Environmental History",
+          "Physics",
+          "Space Engineering",
+          "Space Sciences and Technologies - Sensing, Processing, Communication",
+          "Sustainable Process Engineering",
+          "The Economics of Global Challenges",
+          "Transnational Law"
+        ],
+        "src": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs"
+      },
+      "enl": {
+        "v": "Ingliz tili B2 yoki C1",
+        "n": "Dasturga qarab.",
+        "src": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs"
+      }
     },
     {
       "id": "hamburg",
@@ -973,7 +1626,33 @@
       "req": "DSH-2 yoki Goethe C1",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2, Goethe C1 yoki TestDaF (jami 15, uch qismdan 4 va bir qismdan 3). Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-hamburg.de/en/campuscenter/bewerbung/international/studium-mit-abschluss/sprachkenntnisse/deutschkenntnisse.html",
-      "qs": "209"
+      "qs": "209",
+      "enb": {
+        "n": 1,
+        "list": [
+          "Earth System(s) Physics"
+        ],
+        "src": "https://www.uni-hamburg.de/en/uhh/profil/fakten/details.html"
+      },
+      "enm": {
+        "n": 20,
+        "list": [
+          "Atmospheric Science",
+          "Data Science and Artificial Intelligence",
+          "Economics",
+          "European and European Legal Studies (LL.M.)",
+          "European and International Law (LL.M.)",
+          "Geophysics",
+          "Innovation, Business and Sustainability",
+          "Integrated Climate System Sciences",
+          "Intelligent Adaptive Systems",
+          "Ocean and Climate Physics",
+          "Political Science",
+          "Politics, Economics and Philosophy"
+        ],
+        "note": "Soni universitetning rasmiy hisobotidan. Ro'yxatda nomini tekshirganlarimiz.",
+        "src": "https://www.uni-hamburg.de/en/uhh/profil/fakten/details.html"
+      }
     },
     {
       "id": "tu-darmstadt",
@@ -996,7 +1675,46 @@
       "req": "DSH-2 yoki TestDaF",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (jami kamida 16). Arizaga B2 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/internationale_studierende/index.en.jsp",
-      "qs": "250"
+      "qs": "250",
+      "enb": {
+        "n": 0,
+        "note": "Rasmiy ro'yxatda ingliz tilidagi bakalavr yo'q.",
+        "src": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp"
+      },
+      "enm": {
+        "n": 23,
+        "list": [
+          "Aerospace Engineering",
+          "Artificial Intelligence and Machine Learning",
+          "Bio-Materials Engineering",
+          "Biomolecular Engineering",
+          "Business Administration and Engineering: Materials Science",
+          "Cognitive Science",
+          "Computer Science",
+          "Data and Discourse Studies",
+          "Ecology and Biodiversity",
+          "Entrepreneurship and Innovation Management",
+          "IT Security",
+          "Information and Communication Engineering (iCE)",
+          "Logistics and Supply Chain Management",
+          "Materials Science",
+          "Mathematics",
+          "Mechanics",
+          "Molecular and Cellular Biology",
+          "Particle Accelerator Science",
+          "Physics",
+          "Soft Matter and Materials",
+          "Sustainable Urban Development",
+          "Synthetic Biology",
+          "Tropical Hydrogeology and Environmental Engineering"
+        ],
+        "src": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp"
+      },
+      "enl": {
+        "v": "IELTS 7.0",
+        "n": "Ko'p magistratura dasturlarida shunday. Aniq talab dastur sahifasida.",
+        "src": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp"
+      }
     },
     {
       "id": "frankfurt",
@@ -1020,7 +1738,28 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat ariza bilan birga topshiriladi. Tibbiyot va stomatologiyaga DSH-3 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-frankfurt.de/en/studium/bewerbung-einschreibung/internationale-studierende/sprachkenntnisse",
-      "qs": "376"
+      "qs": "376",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Rasmiy saytda ingliz tilidagi bakalavr topmadik: universitetdan so'rang.",
+        "src": "https://www.uni-frankfurt.de/en/studium/studiengaenge"
+      },
+      "enm": {
+        "n": 8,
+        "min": true,
+        "list": [
+          "American Studies",
+          "Anglophone Literatures, Cultures and Media",
+          "Atmospheric and Climate Sciences",
+          "Linguistics",
+          "Management Science",
+          "Modern East Asian Studies",
+          "Money, Macro and Finance",
+          "Science and Technology Studies"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://www.uni-frankfurt.de/en/studium/studiengaenge"
+      }
     },
     {
       "id": "tu-braunschweig",
@@ -1052,7 +1791,30 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Cheklovsiz dasturlarga arizada B2 kursida o'qiyotganingiz yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.tu-braunschweig.de/en/international-students/application/",
-      "qs": "781–790"
+      "qs": "781–790",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Rasmiy saytda ingliz tilidagi bakalavr topmadik: universitetdan so'rang.",
+        "src": "https://www.tu-braunschweig.de/en/degree-programmes"
+      },
+      "enm": {
+        "n": 5,
+        "min": true,
+        "list": [
+          "Artificial Intelligence for Molecular Sciences",
+          "Computational Sciences in Engineering",
+          "Data Science",
+          "Quantum Technologies in Electrical and Computer Engineering",
+          "Solar System Physics"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring. Universitet qidiruvida ingliz tili belgisi bilan 11 ta dastur chiqadi.",
+        "src": "https://www.tu-braunschweig.de/en/degree-programmes"
+      },
+      "enl": {
+        "v": "Ingliz tili C1",
+        "n": "Quantum Technologies va Solar System Physics dasturlarida shunday.",
+        "src": "https://www.tu-braunschweig.de/en/degree-programmes/solar-system-physics-master"
+      }
     },
     {
       "id": "goettingen",
@@ -1084,7 +1846,53 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga A1 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Tibbiyot yo'nalishlarida sertifikat ariza bilan birga kerak. Psixologiyaga DSH-3 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://uni-goettingen.de/en/language+requirements+for+international+prospective+students/47777.html",
-      "qs": "261"
+      "qs": "261",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Universitetning ingliz tilidagi dasturlar ro'yxatida faqat magistratura bor.",
+        "src": "https://www.uni-goettingen.de/en/46551.html"
+      },
+      "enm": {
+        "n": 35,
+        "list": [
+          "Applied Computer Sciences",
+          "Applied Statistics",
+          "Cardiovascular Science",
+          "Crop Protection",
+          "Development Economics",
+          "Digital Humanities",
+          "East Asian Studies/Modern Sinology",
+          "English: Language, Literatures and Cultures",
+          "Erasmus Mundus Programme Euroculture",
+          "European Master's Degree in Plant Health in Sustainable Cropping Systems",
+          "Forest and Ecosystem Sciences",
+          "Geoscience",
+          "History of Global Markets",
+          "Information Systems",
+          "Integrated Plant and Animal Breeding (iPAB)",
+          "Intercultural Theology",
+          "International Agribusiness and Rural Development - IARD",
+          "International Economics",
+          "International Master of Science in Soils and Global Change (IMSOGLO)",
+          "International Nature Conservation - MINC",
+          "Iranian and Persianate Studies",
+          "LL.M. in European and Transnational Law of Intellectual Property and Information Technology (lipit)",
+          "Linguistics",
+          "Mathematics",
+          "Matter to Life",
+          "Modern Indian Studies",
+          "Molecular Biology",
+          "Molecular Medicine",
+          "Neurosciences",
+          "North American Studies",
+          "Physics",
+          "Sustainable Forest and Nature Management (SUFONAMA)",
+          "Sustainable International Agriculture (SIA)",
+          "TransRomania Studies: Romance languages, literatures and cultures",
+          "Tropical and International Forestry (TIF)"
+        ],
+        "src": "https://www.uni-goettingen.de/en/46551.html"
+      }
     },
     {
       "id": "hannover",
@@ -1117,7 +1925,41 @@
       "req": "Nemis tili C1",
       "reqNote": "Nemis tilidagi bakalavr: arizaga B1, o'qishga yozilishga C1 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-hannover.de/en/studium/vor-dem-studium/bewerbung-zulassung/voraussetzungen-zum-studium/sprachnachweise",
-      "qs": "470"
+      "qs": "470",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Universitetning ingliz tilidagi dasturlar ro'yxatida faqat magistratura bor.",
+        "src": "https://www.uni-hannover.de/en/studium/studienangebot/english-speaking-degree-programmes-at-luh"
+      },
+      "enm": {
+        "n": 22,
+        "list": [
+          "AI-driven Mechatronics and Robotics",
+          "Architecture and Urban Design",
+          "Computer Science",
+          "European Legal Practice LL.M Joint Degree",
+          "Geomatics",
+          "Geosciences",
+          "IT and IP Law (LL.M)",
+          "Mathematics",
+          "Mechanical Engineering",
+          "Microelectronics Engineering",
+          "Nanotechnology",
+          "Navigation and Field Robotics",
+          "North American Studies",
+          "Optical Technologies",
+          "Philosophy of Science",
+          "Physics",
+          "Quantum Engineering",
+          "Religion in the Public Sphere",
+          "Remote Sensing and GIS",
+          "Renewable Energy and Electrical Power Engineering",
+          "Territorial Development",
+          "Water Resources and Environmental Engineering"
+        ],
+        "note": "Ulardan 8 tasi nemischa dasturning inglizcha yo'nalishi.",
+        "src": "https://www.uni-hannover.de/en/studium/studienangebot/english-speaking-degree-programmes-at-luh"
+      }
     },
     {
       "id": "rwth",
@@ -1149,7 +1991,41 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat o'qishga yozilishgacha topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.rwth-aachen.de/go/id/drar/lidx/1",
-      "qs": "104"
+      "qs": "104",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Universitetning ingliz tilidagi dasturlar ro'yxatida faqat magistratura bor.",
+        "src": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/~bhba/englischsprachige-studiengaenge/?lidx=1"
+      },
+      "enm": {
+        "n": 18,
+        "list": [
+          "Applied Geophysics",
+          "Automotive Engineering",
+          "Battery Science and Technology in Engineering",
+          "Biomedical Engineering",
+          "Civil Engineering",
+          "Cognitive, Digital and Empirical English Studies",
+          "Data Science",
+          "Electrical Engineering, Information Technology and Computer Engineering",
+          "Engineering Geohazards",
+          "Integrated Digital Engineering and Asset Management for Smart Road Infrastructure",
+          "Materials Engineering (International Profile)",
+          "Media Informatics",
+          "Physics",
+          "Simulation Sciences",
+          "Software Systems Engineering",
+          "Sustainable Management",
+          "Transforming City Regions",
+          "Transport Engineering and Mobility"
+        ],
+        "src": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/~bhba/englischsprachige-studiengaenge/?lidx=1"
+      },
+      "enl": {
+        "v": "IELTS 6.0 yoki TOEFL 90 dan",
+        "n": "Ayrim dasturlarda IELTS 7.0. Aniq talab dastur sahifasida.",
+        "src": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/~bhba/englischsprachige-studiengaenge/?lidx=1"
+      }
     },
     {
       "id": "bonn",
@@ -1184,7 +2060,57 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga B2 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Iqtisodiyot kabi ayrim bakalavr dasturlariga DSH-1 yetadi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/german-language-proficiency",
-      "qs": "209"
+      "qs": "209",
+      "enb": {
+        "n": 1,
+        "list": [
+          "English Studies"
+        ],
+        "src": "https://www.uni-bonn.de/en/studying/degree-programs/degree-programs-a-z?active_layout=list&course_language=english"
+      },
+      "enm": {
+        "n": 36,
+        "list": [
+          "Agricultural Sciences and Resource Management in the Tropics and Subtropics",
+          "Agricultural and Food Economics",
+          "Applied Linguistics",
+          "Artificial Intelligence",
+          "Astrophysics",
+          "Biblical Studies",
+          "Biochemistry",
+          "Chemistry",
+          "Comparative Theological Studies",
+          "Computer Science",
+          "Crop Science",
+          "Dependency and Slavery Studies",
+          "Drug Regulatory Affairs",
+          "Economics",
+          "Ecumenical Studies",
+          "English Literatures and Cultures",
+          "European Master in Neurotechnology (EMN)",
+          "Extended Ecumenical Studies",
+          "Geodetic Engineering",
+          "Geography of Environmental Risks and Human Security",
+          "Global Health",
+          "Immunobiology: From Molecules to Integrative Systems",
+          "Life Science Informatics",
+          "Mathematics",
+          "Medical Immunosciences and Infection",
+          "Mobile Robotics",
+          "Molecular Cell Biology",
+          "Neurosciences",
+          "North American Studies",
+          "Organismic Biology, Evolutionary Biology and Palaeobiology (OEP Biology)",
+          "Physics",
+          "Physics of the Earth and Atmosphere",
+          "Planetary Health",
+          "Plant Sciences",
+          "Slavery Studies",
+          "Strategy and International Security"
+        ],
+        "note": "Ro'yxatga pullik magistratura dasturlari ham kiradi.",
+        "src": "https://www.uni-bonn.de/en/studying/degree-programs/degree-programs-a-z?active_layout=list&course_language=english"
+      }
     },
     {
       "id": "koeln",
@@ -1217,7 +2143,59 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Yevropa Ittifoqidan tashqaridagilardan ko'p bakalavr dasturlarida TestAS ham so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://uni-koeln.de/en/studying-teaching/international/study-in-cologne/international-applications/application-for-bachelor-studies-state-examination/application-procedure-for-non-eu-citizens",
-      "qs": "269"
+      "qs": "269",
+      "enb": {
+        "n": 3,
+        "list": [
+          "English Studies",
+          "Management, Economics and Social Sciences",
+          "Quantitative Biology"
+        ],
+        "note": "English Studies ikkinchi yo'nalish bilan birga o'qiladi.",
+        "src": "https://studieninteressierte.uni-koeln.de/range_of_courses/index_eng.html"
+      },
+      "enm": {
+        "n": 35,
+        "list": [
+          "African Studies and Egyptology",
+          "Biochemistry and Molecular Medicine",
+          "Business Administration - Corporate Development",
+          "Business Administration - Finance",
+          "Business Administration - Marketing",
+          "Business Administration - Supply Chain Management",
+          "Business Analytics & AI",
+          "Business Analytics & Econometrics",
+          "Chemistry",
+          "Computational Biology",
+          "Computational Sciences",
+          "Culture and Environment in Africa",
+          "Digital and Computational Archaeology",
+          "Ecology, Evolution, and Environment",
+          "Economic Research",
+          "Economics",
+          "English Studies",
+          "Executive MBA",
+          "Experimental and Clinical Neuroscience",
+          "Genetics and Biology of Aging and Regeneration",
+          "International Management (CEMS MIM)",
+          "International Master of Environmental Sciences (IMES)",
+          "Joint International Master of Environmental Sustainability (JIMES)",
+          "Knowledge and Society",
+          "Molecular Plant and Microbial Sciences",
+          "Neuroscience",
+          "North American Studies",
+          "Physics",
+          "Physics of the Earth and Atmosphere",
+          "Politics and Data Analytics",
+          "Public Governance",
+          "Social and Cultural Anthropology",
+          "Sociology: Social Research",
+          "Sociology: Social and Economic Psychology",
+          "Well-Being oriented Healthcare"
+        ],
+        "note": "Ro'yxatga pullik magistratura dasturlari ham kiradi.",
+        "src": "https://studieninteressierte.uni-koeln.de/range_of_courses/index_eng.html"
+      }
     },
     {
       "id": "muenster",
@@ -1249,7 +2227,40 @@
       "req": "DSH-2 yoki TestDaF",
       "reqNote": "Nemis tilidagi ko'p dasturlarga DSH-2 darajasi kerak, aniq daraja har dasturning qoidasida yozilgan. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-muenster.de/studieninteressierte/en/bewerbung/nichteu_bewerber_ba.html",
-      "qs": "370"
+      "qs": "370",
+      "enb": {
+        "n": 1,
+        "list": [
+          "Human Movement in Sports and Exercise"
+        ],
+        "src": "https://www.uni-muenster.de/ZSB/en/englischsprachige-studiengaenge.html"
+      },
+      "enm": {
+        "n": 19,
+        "list": [
+          "British, American and Postcolonial Studies",
+          "Business Administration",
+          "Business Chemistry",
+          "Business Development",
+          "Comparative Public Governance (Double-degree master's Programme)",
+          "Comparative and Global Law (LL.M.)",
+          "Data Science",
+          "Economics",
+          "Geoinformatics and Spatial Data Science",
+          "Geophysics",
+          "Geospatial Technologies (ERASMUS MUNDUS) - PIONEER",
+          "Information Systems",
+          "Knowledge and Communication",
+          "Mathematics",
+          "National and Transnational Studies: Literature, Culture, Language",
+          "Physics",
+          "Public Sector InnOvation and EGovERnance - PIONEER",
+          "Social Anthropology",
+          "Sports, Exercise and Human Performance"
+        ],
+        "note": "Ro'yxatga pullik magistratura dasturlari ham kiradi.",
+        "src": "https://www.uni-muenster.de/ZSB/en/englischsprachige-studiengaenge.html"
+      }
     },
     {
       "id": "mainz",
@@ -1281,7 +2292,23 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat o'qishga yozilishgacha topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.studium.uni-mainz.de/en/your-application/applying-with-international-certificates/language-proficiency/",
-      "qs": "500"
+      "qs": "500",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Rasmiy saytda ingliz tilidagi bakalavr topmadik: universitetdan so'rang.",
+        "src": "https://en.wiwi.uni-mainz.de/studies/programs/"
+      },
+      "enm": {
+        "n": 7,
+        "min": true,
+        "list": [
+          "International Economics and Public Policy",
+          "MBA",
+          "Quantitative Decision Making in Economics and Management"
+        ],
+        "note": "Iqtisodiyotda 3 ta (MBA pullik), biologiya fakultetida yana 4 ta.",
+        "src": "https://en.wiwi.uni-mainz.de/studies/programs/"
+      }
     },
     {
       "id": "tu-dresden",
@@ -1308,7 +2335,48 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://tu-dresden.de/studium/vor-dem-studium/bewerbung/studienvoraussetzungen/sprachkenntnisse?set_language=en",
-      "qs": "185"
+      "qs": "185",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Universitetning ingliz tilidagi dasturlar ro'yxatida faqat magistratura bor.",
+        "src": "https://tu-dresden.de/studium/vor-dem-studium/ressourcen/dateien/studierendenmarketing/allgemeine-flyer/englischsprachige-masterstudiengaenge?lang=en"
+      },
+      "enm": {
+        "n": 24,
+        "min": true,
+        "list": [
+          "Advanced Computational and Civil Engineering Structural Studies",
+          "Air Transport and Logistics",
+          "Biochemistry",
+          "Biology in Society",
+          "Cartography",
+          "Chemistry",
+          "Computational Modeling and Simulation",
+          "Ecosystem Services",
+          "Hydro Science and Engineering",
+          "International Studies in Intellectual Property Law and Data Law",
+          "Mathematics",
+          "Mathematics in Business and Economics",
+          "Molecular Bioengineering",
+          "Molecular Biosciences and Productive Biosystems",
+          "Nanoelectronic Systems",
+          "Organic and Molecular Electronics",
+          "Organismic and Molecular Biodiversity",
+          "Physics",
+          "Physics of Life",
+          "Public and International Economics",
+          "Regenerative Biology and Medicine",
+          "Technomathematics",
+          "Transportation Economics",
+          "Tropical Forestry"
+        ],
+        "src": "https://tu-dresden.de/studium/vor-dem-studium/ressourcen/dateien/studierendenmarketing/allgemeine-flyer/englischsprachige-masterstudiengaenge?lang=en"
+      },
+      "enl": {
+        "v": "IELTS 6.5 yoki TOEFL 79",
+        "n": "Ko'p magistratura dasturlarida shunday, ayrimlarida 5.5 dan 7.0 gacha.",
+        "src": "https://tu-dresden.de/studium/vor-dem-studium/ressourcen/dateien/studierendenmarketing/allgemeine-flyer/englischsprachige-masterstudiengaenge?lang=en"
+      }
     },
     {
       "id": "leipzig",
@@ -1341,7 +2409,55 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga B2 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Tibbiyot yo'nalishlarida sertifikat ariza bilan birga kerak. Ingliz tilidagi dasturlarga ingliz tili B2 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-leipzig.de/en/international/studying-at-leipzig-university/application-and-preparing-to-study/bachelors-diplom-state-examination",
-      "qs": "540"
+      "qs": "540",
+      "enb": {
+        "n": 2,
+        "list": [
+          "American Studies",
+          "International Physics Studies Program (Honours)"
+        ],
+        "src": "https://www.uni-leipzig.de/en/studying/prospective-students/courses-of-study"
+      },
+      "enm": {
+        "n": 29,
+        "list": [
+          "Advanced Spectroscopy in Chemistry",
+          "African Studies",
+          "American Studies",
+          "Anthropology",
+          "Biodiversity, Ecology and Evolution",
+          "Buddhist Studies and Contemplative Traditions",
+          "Chemistry and Biotechnology",
+          "Child Development and Intervention",
+          "Chinese Studies",
+          "Earth System Data Science and Remote Sensing",
+          "Economics",
+          "European Financial Markets and Institutions",
+          "European Studies",
+          "Evolutionary Anthropology",
+          "Global British Studies",
+          "Global Studies",
+          "International Physics Studies Program",
+          "Japan in the Asia Pacific",
+          "Linguistics",
+          "Mathematical Physics",
+          "Neuroscience and Behavioural Biology",
+          "Philosophy",
+          "Physics",
+          "Quantitative Economics for Sustainability",
+          "Religion and the Secular: Traditions and Transformations",
+          "Slavia Litteraria Europaea",
+          "Sport and Exercise Psychology",
+          "Structural Chemistry and Spectroscopy",
+          "Sustainable Development"
+        ],
+        "src": "https://www.uni-leipzig.de/en/studying/prospective-students/courses-of-study"
+      },
+      "enl": {
+        "v": "Ingliz tili B2",
+        "n": "Aniq talab dastur sahifasida.",
+        "src": "https://www.uni-leipzig.de/en/studying/prospective-students/courses-of-study"
+      }
     },
     {
       "id": "magdeburg",
@@ -1370,7 +2486,44 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). C1 sertifikati bilan ariza bersangiz, universitet DSH imtihoniga taklif qiladi. Ingliz tilidagi dasturlarga ingliz tili B2 yoki C1 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.ovgu.de/unimagdeburg/en/International/Incoming+_+Ways+to+the+University/International+Students/Full_Time+Studies/General+Requirements-p-107050.html",
-      "qs": "646"
+      "qs": "646",
+      "enb": {
+        "n": 4,
+        "list": [
+          "Bilingual Computer Science",
+          "Biomedical Sciences",
+          "Engineering Science",
+          "International Business and Economics"
+        ],
+        "note": "Bittasi ikki tilda: ingliz va nemis.",
+        "src": "https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Study+Programmes+in+English-p-48822.html"
+      },
+      "enm": {
+        "n": 20,
+        "list": [
+          "Advanced Semiconductor Nanotechnologies",
+          "Biomechanical Engineering",
+          "Chemical and Energy Engineering",
+          "Computational Methods in Engineering",
+          "Data and Knowledge Engineering",
+          "Digital Engineering",
+          "Economics",
+          "Electrical Engineering and Information Technology",
+          "European Studies",
+          "Financial Economics",
+          "Integrative Neuroscience",
+          "International Management, Marketing, Entrepreneurship",
+          "International Technical and Vocational Education and Training",
+          "Medical Systems Engineering",
+          "Operations Research and Business Analytics",
+          "Peace and Conflict Studies",
+          "Performance Analysis of Sport (IMPAS)",
+          "Process Safety and Environmental Engineering",
+          "Systems Engineering for Manufacturing",
+          "Visual Computing"
+        ],
+        "src": "https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Study+Programmes+in+English-p-48822.html"
+      }
     },
     {
       "id": "kiel",
@@ -1403,7 +2556,39 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.international.uni-kiel.de/en/incomings/application-admission/degree-seeking/bachelor",
-      "qs": "620"
+      "qs": "620",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Universitetning ingliz tilidagi dasturlar ro'yxatida faqat magistratura bor.",
+        "src": "https://www.uni-kiel.de/en/studies/degree-programmes/english-taught"
+      },
+      "enm": {
+        "n": 20,
+        "list": [
+          "AgriGenomics",
+          "Biological Oceanography",
+          "Climate Physics: Meteorology and Physical Oceanography",
+          "Dairy Science",
+          "Economics",
+          "Electrical and Information Engineering",
+          "English and American Literatures, Cultures, and Media",
+          "Environmental Management",
+          "Environmental and Resource Economics",
+          "Hospital Management",
+          "Marine Geosciences",
+          "Master of Law",
+          "Materials Science and Business Administration",
+          "Materials Science and Engineering",
+          "Mathematical Finance",
+          "Medical Life Sciences",
+          "Molecular Biology and Evolution",
+          "Quantitative Economics",
+          "Quantitative Finance",
+          "Sustainability, Society and the Environment"
+        ],
+        "note": "Ro'yxatga pullik magistratura dasturlari ham kiradi.",
+        "src": "https://www.uni-kiel.de/en/studies/degree-programmes/english-taught"
+      }
     },
     {
       "id": "jena",
@@ -1437,7 +2622,24 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat o'qishga yozilishgacha topshiriladi. Tibbiyot yo'nalishlarida sertifikat ariza bilan birga kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.uni-jena.de/en/7370/language-requirements",
-      "qs": "567"
+      "qs": "567",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Rasmiy saytda ingliz tilidagi bakalavr topmadik: universitetdan so'rang.",
+        "src": "https://www.uni-jena.de/en/3860/degree-programmes"
+      },
+      "enm": {
+        "n": 4,
+        "min": true,
+        "list": [
+          "Chemistry of Materials",
+          "Economics",
+          "English and American Studies",
+          "International Organisations and Crisis Management"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring. Universitet qidiruvida ingliz tili belgisi bilan 24 ta dastur chiqadi.",
+        "src": "https://www.uni-jena.de/en/3860/degree-programmes"
+      }
     },
     {
       "id": "th-deg",
@@ -1469,7 +2671,39 @@
       "req": "Ingliz yoki nemis tili B2",
       "reqNote": "Ingliz tilidagi dasturlarga ingliz tili B2 kerak. Nemis tilidagi dasturlarga nemis tili B2 kerak. O'qish tili ingliz tili bo'lgani haqidagi ma'lumotnoma qabul qilinmaydi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.th-deg.de/en/apply",
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 2,
+        "list": [
+          "Artificial Intelligence",
+          "International Management"
+        ],
+        "note": "Yana 5 ta bakalavr ingliz va nemis tilida birga o'qitiladi.",
+        "src": "https://www.th-deg.de/studying-in-english"
+      },
+      "enm": {
+        "n": 17,
+        "list": [
+          "Advanced Materials and Processes",
+          "Applied AI for Digital Production Management (in Cham)",
+          "Applied Computer Science",
+          "Artificial Intelligence and Data Science",
+          "Artificial Intelligence for Smart Sensors and Actuators (in Cham)",
+          "Automotive Software Engineering",
+          "Autonomous Mechatronic Systems",
+          "Digital Health",
+          "Electrical Engineering and Information Technology",
+          "Global Public Health",
+          "Healthy and Sustainable Buildings",
+          "High Performance Computing / Quantum Computing",
+          "International Tourism Development",
+          "Life Science Informatics",
+          "Mechatronic and Cyber-Physical Systems (in Cham)",
+          "Mechatronic and Cyber-Physical Systems (in Deggendorf)",
+          "Robotics (in Cham)"
+        ],
+        "src": "https://www.th-deg.de/studying-in-english"
+      }
     },
     {
       "id": "hochschule-rhein-waal",
@@ -1496,7 +2730,47 @@
       "req": "Ingliz yoki nemis tili B2",
       "reqNote": "Ingliz tilidagi dasturlarga ingliz tili B2 kerak. Nemis tilidagi dasturlar uchun: B2, masalan, DSH-2 yoki TestDaF 4. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.hochschule-rhein-waal.de/en/study/before-starting-university/application-process/guide-for-international-applicants",
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 16,
+        "list": [
+          "Agribusiness",
+          "Bioengineering",
+          "Engineering",
+          "Engineering for Sustainability",
+          "Environment and Energy",
+          "Gender and Diversity",
+          "Information and Communication Design",
+          "Infotronic Systems Engineering",
+          "International Business Administration",
+          "International Business and Management",
+          "International Relations",
+          "International Taxation and Law",
+          "Mobility and Logistics",
+          "Nature-Inspired Materials",
+          "Sustainable Agriculture",
+          "Sustainable Tourism"
+        ],
+        "src": "https://www.hochschule-rhein-waal.de/en/study/programmes-and-enrolment-modes/all-degree-programmes"
+      },
+      "enm": {
+        "n": 7,
+        "list": [
+          "Biological Resources",
+          "Design and Interaction",
+          "Economics and Finance",
+          "Information Engineering and Computer Science",
+          "International Management and Psychology",
+          "Sustainable Development Management",
+          "Usability Engineering"
+        ],
+        "src": "https://www.hochschule-rhein-waal.de/en/study/programmes-and-enrolment-modes/all-degree-programmes"
+      },
+      "enl": {
+        "v": "Ingliz tili B2",
+        "n": "Usability Engineering uchun C1.",
+        "src": "https://www.hochschule-rhein-waal.de/en/academics/prospective-students/current-application-period/masters-programmes"
+      }
     },
     {
       "id": "hs-anhalt",
@@ -1530,7 +2804,25 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). International Business dasturiga IELTS 6.5 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.hs-anhalt.de/en/study/paths-to-university/admission-requirements.html",
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Rasmiy saytda ingliz tilidagi bakalavr topmadik: universitetdan so'rang.",
+        "src": "https://www.hs-anhalt.de/en/sommersemester.html"
+      },
+      "enm": {
+        "n": 5,
+        "min": true,
+        "list": [
+          "Architectural and Cultural Heritage",
+          "Integrated Design",
+          "Media Engineering",
+          "Molecular Biotechnology",
+          "Photovoltaics Engineering Science"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://www.hs-anhalt.de/en/sommersemester.html"
+      }
     },
     {
       "id": "htw-berlin",
@@ -1561,7 +2853,29 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat 2 yildan eski bo'lmasligi kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.htw-berlin.de/en/studies/application/admission-requirements/language-certificate",
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 1,
+        "min": true,
+        "list": [
+          "International Business"
+        ],
+        "src": "https://www.f3.htw-berlin.de/"
+      },
+      "enm": {
+        "n": 6,
+        "min": true,
+        "list": [
+          "Business Administration and Engineering",
+          "International Business",
+          "International and Development Economics",
+          "Life Science Management",
+          "Professional IT Business and Digitalization",
+          "Project Management and Data Science"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring. Ro'yxatga pullik magistratura dasturlari ham kiradi.",
+        "src": "https://www.f3.htw-berlin.de/"
+      }
     },
     {
       "id": "hwr-berlin",
@@ -1594,7 +2908,37 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Boshqa tildagi dasturlarning talabi dastur sahifasida yozilgan. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.hwr-berlin.de/en/study/how-to-apply/admission-requirements",
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 1,
+        "list": [
+          "International Business Management"
+        ],
+        "src": "https://www.hwr-berlin.de/en/study/degree-programmes/"
+      },
+      "enm": {
+        "n": 16,
+        "list": [
+          "Berlin Full-Time MBA",
+          "Berlin Part-Time MBA",
+          "Business Intelligence and Process Management",
+          "Business Management – Digital Business Management",
+          "Business Management – Green Energy and Climate Finance",
+          "FACT (Finance, Accounting, Controlling and Taxation)",
+          "Global Supply Chain and Operations Management",
+          "International Business and Consulting: Human Resource Management",
+          "International Business and Consulting: Strategic Management",
+          "International Economics",
+          "International Finance",
+          "International Management and Digital Transformation",
+          "International Marketing Management",
+          "International Security Management",
+          "Labour Policies and Globalisation",
+          "Political Economy of European Integration"
+        ],
+        "note": "Ro'yxatga pullik magistratura dasturlari ham kiradi.",
+        "src": "https://www.hwr-berlin.de/en/study/degree-programmes/"
+      }
     },
     {
       "id": "fh-aachen",
@@ -1625,7 +2969,25 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga B2 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Ingliz tilidagi dasturlarga ingliz tili B2 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.fh-aachen.de/en/studies/applying/admission-requirements/general-admission-requirements",
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 1,
+        "min": true,
+        "list": [
+          "Global Business and Economics"
+        ],
+        "src": "https://www.fh-aachen.de/en/studies/range-of-studies-offered/degree-programmes-from-a-to-z"
+      },
+      "enm": {
+        "n": 2,
+        "min": true,
+        "list": [
+          "International Automotive Engineering",
+          "Nuclear Applications"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://www.fh-aachen.de/en/studies/range-of-studies-offered/degree-programmes-from-a-to-z"
+      }
     },
     {
       "id": "frankfurt-university",
@@ -1656,7 +3018,26 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga C1 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.frankfurt-university.de/en/start/international-admission/required-language-proficiency",
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "v": "Topilmadi",
+        "note": "Rasmiy saytda ingliz tilidagi bakalavr topmadik: universitetdan so'rang.",
+        "src": "https://www.frankfurt-university.de/en/studies/study-at-frankfurt-uas/application-for-master-studies/"
+      },
+      "enm": {
+        "n": 6,
+        "min": true,
+        "list": [
+          "Advanced Architecture",
+          "Electrical Engineering - Renewable Energy",
+          "Global Logistics",
+          "High Integrity Systems",
+          "Information Technology",
+          "Leadership & Psychology"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://www.frankfurt-university.de/en/studies/study-at-frankfurt-uas/application-for-master-studies/"
+      }
     },
     {
       "id": "th-koeln",
@@ -1678,7 +3059,36 @@
       "req": "DSH-2 yoki TestDaF",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (jami kamida 16). Arizaga C1 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://www.th-koeln.de/en/academics/german-language-skills_5986.php",
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 2,
+        "list": [
+          "Digital Games",
+          "International Business"
+        ],
+        "note": "Universitet qidiruvida ingliz tili belgisi bilan chiqqanlari: ayrimlarida nemis tili ham ishlatilishi mumkin.",
+        "src": "https://www.th-koeln.de/en/academics/programs_5797.php"
+      },
+      "enm": {
+        "n": 13,
+        "list": [
+          "3D Animation for Film & Games",
+          "Automation & IT",
+          "Communication Systems and Networks",
+          "Digital Games",
+          "Digital Narratives",
+          "Game Development and Research",
+          "Integrated Design Research",
+          "Integrated Water Resources Management",
+          "International Business and Global Transformation",
+          "Market-Oriented Corporate Management",
+          "Natural Resources Management and Development",
+          "Renewable Energy Management",
+          "Serial Storytelling"
+        ],
+        "note": "Universitet qidiruvida ingliz tili belgisi bilan chiqqanlari: ayrimlarida nemis tili ham ishlatilishi mumkin.",
+        "src": "https://www.th-koeln.de/en/academics/programs_5797.php"
+      }
     },
     {
       "id": "h-da-2",
@@ -1709,10 +3119,248 @@
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga B2 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
       "reqsrc": "https://h-da.de/en/studies/study-programmes/application-procedure/applying-with-a-foreign-certificate/required-german-skills",
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 3,
+        "list": [
+          "Animation and Game",
+          "Augmented and Virtual Reality Design",
+          "Motion Pictures"
+        ],
+        "src": "https://h-da.de/en/studies/study-programmes/study-programmes"
+      },
+      "enm": {
+        "n": 6,
+        "list": [
+          "Animation and Game",
+          "Electrical Engineering and Information Technology - International",
+          "Expanded Media",
+          "International Media Cultural Work (IMC)",
+          "Master of Business Administration (MBA)",
+          "Media, Technology and Society"
+        ],
+        "src": "https://h-da.de/en/studies/study-programmes/study-programmes"
+      }
+    },
+    {
+      "id": "bochum",
+      "land": "Shimoliy Reyn-Vestfaliya",
+      "category": "Universitet",
+      "carrier": "Davlat",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi",
+      "checked": "24.12.2026",
+      "feeShort": "0 €",
+      "fy": 0,
+      "due": [
+        {
+          "date": "15.01.2027",
+          "label": "yozgi semestr"
+        },
+        {
+          "date": "15.07.2027",
+          "label": "qishki semestr"
+        }
+      ],
+      "city": "Bochum",
+      "web": "https://www.ruhr-uni-bochum.de",
+      "short": "RUB Bochum",
+      "founded": "1962",
+      "official": "Ruhr-Universität Bochum",
+      "deadline": "Yevropa Ittifoqidan tashqaridagilar uchun birinchi bakalavr: qishki semestr maydan 15-iyulgacha, yozgi semestr noyabrdan 15-yanvargacha. Aniq ochilish kunini universitet e'lon qiladi.",
+      "sem": 380,
+      "semfee": "Semestr to'lovi 380 € (2026/27 qishki semestri, ichida Deutschlandsemesterticket 226,80 €).",
+      "semsrc": "https://studium.ruhr-uni-bochum.de/en/costs-studying-rub",
+      "src": "https://studium.ruhr-uni-bochum.de/en/application-non-eu-citizens",
+      "req": "DSH-2 yoki TestDaF 16 ball",
+      "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2, TestDaF (bitta imtihonda kamida 16 ball) yoki telc C1 Hochschule. Til sertifikati ariza bilan birga topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
+      "reqsrc": "https://international.ruhr-uni-bochum.de/en/step-2-prove-german-language-skills",
+      "qs": "402",
+      "enb": {
+        "n": 1,
+        "list": [
+          "English and American Studies"
+        ],
+        "note": "Ikkinchi yo'nalish bilan birga o'qiladi.",
+        "src": "https://studienangebot.ruhr-uni-bochum.de/en/overview/filter/language/english"
+      },
+      "enm": {
+        "n": 25,
+        "list": [
+          "Biochemistry",
+          "Chemistry",
+          "Cognitive Science",
+          "Computational Engineering",
+          "Computer Science",
+          "Development Management",
+          "Econometrics",
+          "English and American Studies",
+          "Ethics – Economics, Law and Politics",
+          "European Master’s Programme in Human Rights and Democratisation (E.MA)",
+          "Geosciences",
+          "Global Sustainability Economics",
+          "History and Philosophy of Science and Logic",
+          "International Humanitarian Action",
+          "Lasers and Photonics",
+          "Management of Smart and Sustainable Energy Systems",
+          "Materials Science and Simulation",
+          "Molecular Sciences - Spectroscopy and Simulation",
+          "Physics",
+          "Redesigning the Post-Industrial City",
+          "Religious Studies",
+          "Stem Cell Biology",
+          "Stem Cell Medicine",
+          "Subsurface Engineering",
+          "Superdiversity in Education, Organisations and Society"
+        ],
+        "src": "https://studienangebot.ruhr-uni-bochum.de/en/overview/filter/language/english"
+      }
+    },
+    {
+      "id": "duisburg-essen",
+      "land": "Shimoliy Reyn-Vestfaliya",
+      "category": "Universitet",
+      "carrier": "Davlat",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi",
+      "checked": "24.12.2026",
+      "feeShort": "0 €",
+      "fy": 0,
+      "due": [
+        {
+          "date": "31.01.2027",
+          "label": "yozgi semestr, cheklovsiz"
+        },
+        {
+          "date": "15.06.2027",
+          "label": "qishki semestr, cheklovli"
+        },
+        {
+          "date": "31.07.2027",
+          "label": "qishki semestr, cheklovsiz"
+        }
+      ],
+      "city": "Essen",
+      "web": "https://www.uni-due.de",
+      "short": "Duisburg-Essen",
+      "founded": "2003",
+      "official": "Universität Duisburg-Essen",
+      "deadline": "Cheklovli dasturlar: qishki 1.05–15.06, yozgi 1.11–15.12. Cheklovsiz dasturlar: qishki 1.05–31.07, yozgi 1.11–31.01.",
+      "apply": "Bakalavr va ayrim magistratura dasturlari uni-assist orqali, qolgan magistratura universitet portali orqali.",
+      "ua": true,
+      "sem": 367.8,
+      "semfee": "Semestr to'lovi 367,80 € (2026/27 qishki va 2027 yozgi semestrlari, ichida Deutschlandsemesterticket 226,80 €).",
+      "semsrc": "https://www.uni-due.de/studierendensekretariat/sozial_studierendenschaftsbeitrag",
+      "src": "https://www.uni-due.de/international/international-admissions-en.php",
+      "req": "DSH-2 yoki TestDaF 4",
+      "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2, TestDaF (har qismdan kamida 4) yoki telc C1 Hochschule. Cheklovsiz dasturga nemis tilisiz ham ariza berish mumkin: avval til kursi uchun qabul xati beriladi, kursni o'zingiz topasiz. Tibbiyotga DSH-3 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
+      "reqsrc": "https://www.uni-due.de/international/international-admissions-en.php",
+      "qs": "801–850",
+      "enb": {
+        "n": 0,
+        "note": "Rasmiy ro'yxatda ingliz tilidagi bakalavr yo'q.",
+        "src": "https://www.uni-due.de/en/studying/anglophone-courses.php"
+      },
+      "enm": {
+        "n": 13,
+        "list": [
+          "Advanced General Dental Practice",
+          "Contemporary East Asian Studies",
+          "Development and Governance",
+          "Econometrics",
+          "Environmental Toxicology",
+          "Implantology and Dental Surgery",
+          "Management and Technology of Water and Wastewater (ISE)",
+          "Medical Informatics",
+          "Modern East Asian Studies",
+          "Periodontology",
+          "Restorative and Aesthetic Dentistry",
+          "Specialized Orthodontics",
+          "Water Science"
+        ],
+        "note": "Stomatologiya dasturlari pullik.",
+        "src": "https://www.uni-due.de/en/studying/anglophone-courses.php"
+      }
+    },
+    {
+      "id": "saarland",
+      "land": "Saar",
+      "category": "Universitet",
+      "carrier": "Davlat",
+      "fee": "Kontrakt yo'q, faqat semestr to'lovi",
+      "checked": "24.12.2026",
+      "feeShort": "0 €",
+      "fy": 0,
+      "due": [
+        {
+          "date": "15.01.2027",
+          "label": "yozgi semestr"
+        },
+        {
+          "date": "15.07.2027",
+          "label": "qishki semestr"
+        }
+      ],
+      "city": "Saarbrücken",
+      "web": "https://www.uni-saarland.de",
+      "short": "Saarland",
+      "founded": "1948",
+      "official": "Universität des Saarlandes",
+      "deadline": "Yevropa Ittifoqidan tashqaridagilar, cheklovli dasturlar: qishki semestr 15-iyulgacha, yozgi semestr dekabr boshidan 15-yanvargacha. Ingliz tilidagi Computer Science bakalavri faqat qishki semestrda: 15-iyulgacha.",
+      "apply": "Avval uni-assist'dan VPD (dastlabki tekshiruv hujjati) kerak, keyin ariza universitetga topshiriladi.",
+      "ua": true,
+      "sem": 412.3,
+      "semfee": "Semestr to'lovi 412,30 € (2026/27 qishki semestri, ichida transport chiptasi 226,80 €).",
+      "semsrc": "https://www.uni-saarland.de/en/study/organisation/fees/semester-fee.html",
+      "src": "https://www.uni-saarland.de/en/studies/international/undergraduate-degree/no-eu-eea-applicants/restricted-entry.html",
+      "req": "DSH-2 yoki TestDaF 4",
+      "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). telc C1 qabul qilinmaydi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
+      "reqsrc": "https://www.uni-saarland.de/en/studies/international/further-info/german-language-proficiency.html",
+      "qs": "588",
+      "enb": {
+        "n": 3,
+        "list": [
+          "Computer Science",
+          "Cybersecurity",
+          "Materials Science and Mechanical Engineering ATLANTIS"
+        ],
+        "src": "https://www.uni-saarland.de/en/future/international-bachelors.html"
+      },
+      "enm": {
+        "n": 23,
+        "list": [
+          "American Studies/British Studies/English Linguistics",
+          "Bioinformatics",
+          "Biophysics",
+          "Biotechnology",
+          "Border Studies",
+          "Computer Science",
+          "Cybersecurity",
+          "Data Science and Artificial Intelligence",
+          "Educational Technology",
+          "Embedded Systems",
+          "High-Performance Sport",
+          "Language Science and Technology",
+          "Materials Chemistry",
+          "Mathematics",
+          "Mathematics and Computer Science",
+          "Media Informatics",
+          "Philosophy",
+          "Physics (international)",
+          "Quantum Engineering",
+          "Research Master's programme BioMed",
+          "Sustainable Materials and Engineering",
+          "Systems Engineering",
+          "Visual Computing"
+        ],
+        "src": "https://www.uni-saarland.de/en/future/international-masters.html"
+      },
+      "enl": {
+        "v": "Ingliz tili B2",
+        "n": "Computer Science bakalavriga B2 tavsiya etiladi va IELTS yoki TOEFL natijasi topshiriladi.",
+        "src": "https://www.uni-saarland.de/en/study/programmes/bachelor/computer-science.html"
+      }
     }
   ],
-  "uniNote": "Ro'yxatda biz tanlagan 40 ta asosiy davlat oliygohi bor: yirik universitetlar, texnika universitetlari va 9 ta amaliy fanlar universiteti. Bu reyting emas. Germaniyada boshqa oliygohlar ham ko'p: to'liq ro'yxat rektorlar konferensiyasi (HRK) saytida.\n\nKontrakt qoidasi Yevropa Ittifoqidan tashqaridan kelib, birinchi marta o'qishga kirayotganlar uchun. \"Kontrakt yo'q\" degani shu yerning qonunida birinchi oliy ta'lim uchun kontrakt yo'qligini bildiradi. Semestr to'lovi (odatda 100–450 €) har bir oliygohda alohida. Bavariyada 2024 yildan har bir oliygoh xorijliklar uchun to'lovni o'zi belgilaydi, shu sabab u yerda summa tez o'zgaradi.\n\n\"uni-assist\" belgisi: bu oliygoh uni-assist a'zosi. Lekin hamma dasturlar ham uni-assist orqali qabul qilmaydi: dastur sahifasida qaysi yo'l bilan ariza berilishini tekshiring.",
+  "uniNote": "Ro'yxatda biz tanlagan 43 ta asosiy davlat oliygohi bor: yirik universitetlar, texnika universitetlari va 9 ta amaliy fanlar universiteti. Bu reyting emas. Germaniyada boshqa oliygohlar ham ko'p: to'liq ro'yxat rektorlar konferensiyasi (HRK) saytida.\n\nKontrakt qoidasi Yevropa Ittifoqidan tashqaridan kelib, birinchi marta o'qishga kirayotganlar uchun. \"Kontrakt yo'q\" degani shu yerning qonunida birinchi oliy ta'lim uchun kontrakt yo'qligini bildiradi. Semestr to'lovi (odatda 100–450 €) har bir oliygohda alohida. Bavariyada 2024 yildan har bir oliygoh xorijliklar uchun to'lovni o'zi belgilaydi, shu sabab u yerda summa tez o'zgaradi.\n\n\"uni-assist\" belgisi: bu oliygoh uni-assist a'zosi. Lekin hamma dasturlar ham uni-assist orqali qabul qilmaydi: dastur sahifasida qaysi yo'l bilan ariza berilishini tekshiring.",
   "sources": [
     {
       "label": "anabin: maktab hujjatlari bilan oliy ta'limga kirish",
@@ -2153,6 +3801,9 @@
       "v": "≈ 692 €",
       "n": "Viza me'yori oyiga 992 € (uy-joy bilan), undan 300 € stipendiya ayirildi. Myunxen kabi shaharlarda ko'proq kerak.",
       "src": "#germaniya/yol"
+    },
+    "enl": {
+      "n": "Ingliz tilidagi dasturda IELTS yoki TOEFL ballini dasturning o'zi belgilaydi. Biz tekshirgan universitetlarda ko'pincha IELTS 6.0–7.0 (B2–C1) so'raladi."
     }
   }
 }

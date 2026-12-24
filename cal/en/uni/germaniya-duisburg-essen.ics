@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Duisburg-Essen
+X-WR-CALDESC:Duisburg-Essen: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:43b78156721076143cd0@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Duisburg-Essen: summer semester\, open admission
+DESCRIPTION:summer semester\, open admission (31.01.2027)\n\nRequirements a
+ nd documents: https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/u
+ niversitetlar/duisburg-essen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/duisburg-essen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Duisburg-Essen: summer semester\, open admission
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Duisburg-Essen: summer semester\, open admission
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:04a377c1ad87dd3315d2@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Duisburg-Essen: winter semester\, restricted admission
+DESCRIPTION:winter semester\, restricted admission (15.06.2027)\n\nRequirem
+ ents and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#germa
+ niya/universitetlar/duisburg-essen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/duisburg-essen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Duisburg-Essen: winter semester\, restricted admis
+ sion
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Duisburg-Essen: winter semester\, restricted admissio
+ n
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:347002631586e6bfba43@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Duisburg-Essen: winter semester\, unrestricted admission
+DESCRIPTION:winter semester\, unrestricted admission (31.07.2027)\n\nRequir
+ ements and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#ger
+ maniya/universitetlar/duisburg-essen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/duisburg-essen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Duisburg-Essen: winter semester\, unrestricted adm
+ ission
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Duisburg-Essen: winter semester\, unrestricted admiss
+ ion
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

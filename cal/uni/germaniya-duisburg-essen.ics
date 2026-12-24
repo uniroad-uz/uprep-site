@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Duisburg-Essen
+X-WR-CALDESC:Duisburg-Essen: ariza muddatlari. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:43b78156721076143cd0@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Duisburg-Essen: yozgi semestr\, cheklovsiz
+DESCRIPTION:yozgi semestr\, cheklovsiz (31.01.2027)\n\nTalablar va hujjatla
+ r: https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/duisb
+ urg-essen
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/duisb
+ urg-essen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Duisburg-Essen: yozgi semestr\, cheklovsiz
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Duisburg-Essen: yozgi semestr\, cheklovsiz
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:04a377c1ad87dd3315d2@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Duisburg-Essen: qishki semestr\, cheklovli
+DESCRIPTION:qishki semestr\, cheklovli (15.06.2027)\n\nTalablar va hujjatla
+ r: https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/duisb
+ urg-essen
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/duisb
+ urg-essen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Duisburg-Essen: qishki semestr\, cheklovli
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Duisburg-Essen: qishki semestr\, cheklovli
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:347002631586e6bfba43@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Duisburg-Essen: qishki semestr\, cheklovsiz
+DESCRIPTION:qishki semestr\, cheklovsiz (31.07.2027)\n\nTalablar va hujjatl
+ ar: https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/duis
+ burg-essen
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/duisb
+ urg-essen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Duisburg-Essen: qishki semestr\, cheklovsiz
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Duisburg-Essen: qishki semestr\, cheklovsiz
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
