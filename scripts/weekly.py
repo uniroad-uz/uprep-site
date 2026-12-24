@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Haftalik ma'lumot tekshiruvi uchun yordamchi.
+  python3 scripts/weekly.py list [N] [davlatlar]  yaqin/o'tgan muddatlar va eng uzoq vaqt tekshirilmagan N ta universitet
+  python3 scripts/weekly.py finish                tarjima, kalendar va JSON tekshiruvi; xato bo'lsa 1 kodi bilan tugaydi
+"""
+import json, os, re, subprocess, sys
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+os.chdir(ROOT)
+FILES = {"germaniya": "germany", "vengriya": "hungary", "buyuk-britaniya": "uk", "turkiya": "turkey", "italiya": "universities"}
+LANGS = ("ru", "en", "kk", "tg", "tr")
+DAY = re.compile(r"^(\d{1,2})\.(\d{1,2})\.(\d{4})")
+TODAY = datetime.now(timezone(timedelta(hours=5))).date()
+
+
+def day(s):
+    m = DAY.match(str(s or "").strip())
+    try:
+        return date(int(m[3]), int(m[2]), int(m[1])) if m else None
+    except ValueError:
+        return None
+
+
+def unis(name):
+    d = json.loads(Path(f"content/{name}.json").read_text())
+    return d if isinstance(d, list) else d.get("unis") or next(v for v in d.values() if isinstance(v, list))
+
+
+def urls(u):
+    out = []
+    def walk(x, key=""):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                walk(v, k)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v, key)
+        elif isinstance(x, str) and x.startswith("http") and (key.endswith("src") or key.lower().endswith("url")) and x not in out:
+            out.append(x)
+    walk(u)
+    return out
+
+
+def listing(n, countries):
+    near, passed, order = [], [], []
+    for c in countries:
+        for u in unis(FILES[c]):
+            for x in u.get("due", []) + u.get("deadlines", []):
+                d = day(x.get("date"))
+                if d and TODAY <= d <= TODAY + timedelta(days=60):
+                    near.append((d, c, u["id"], x.get("label", "")))
+                elif d and d < TODAY:
+                    passed.append((d, c, u["id"], x.get("label", "")))
+            order.append((day(u.get("checked") or u.get("admUpdated")) or date(2000, 1, 1), c, u))
+    for x in json.loads(Path("content/calendar.json").read_text()):
+        d = day(x.get("date"))
+        if d and x.get("ctry", "italiya") in countries and TODAY <= d <= TODAY + timedelta(days=60):
+            near.append((d, x.get("ctry", "italiya"), "calendar.json", x.get("tag", "") + ": " + x.get("text", "")))
+    for title, rows in (("60 KUN ICHIDAGI MUDDATLAR", near), ("O'TGAN MUDDATLAR", passed)):
+        print(f"\n== {title}: {len(rows)}")
+        for d, c, i, t in sorted(rows, key=lambda r: r[:3]):
+            print(f"{d:%d.%m.%Y} | {c} | {i} | {t}")
+    order.sort(key=lambda r: r[0])
+    print(f"\n== NAVBATDAGI {min(n, len(order))} TA UNIVERSITET (eng eski tekshirilgani birinchi)")
+    for d, c, u in order[:n]:
+        print(f"{c} | {u['id']} | tekshirilgan {d:%d.%m.%Y}")
+        for x in urls(u):
+            print("   ", x)
+
+
+def i18n(lang, *args):
+    r = subprocess.run([sys.executable, "scripts/i18n.py", *args], env=dict(os.environ, I18N_LANG=lang), capture_output=True, text=True)
+    return r.stdout + r.stderr, r.returncode
+
+
+def finish():
+    bad = []
+    names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem != "photos")
+    for p in Path("content").rglob("*.json"):
+        try:
+            json.loads(p.read_text())
+        except ValueError as e:
+            bad.append(f"JSON buzilgan: {p}: {e}")
+    if not bad:
+        for lang in LANGS:
+            for n in names:
+                out, code = i18n(lang, "todo", n, "3000")
+                m = re.search(r"# (\d+) ta", out)
+                if code or not m:
+                    bad.append(f"{lang}/{n}: todo ishlamadi")
+                elif int(m[1]):
+                    bad.append(f"{lang}/{n}: {m[1]} ta matn tarjima qilinmagan")
+            out, code = i18n(lang, "build")
+            if code:
+                bad.append(f"{lang}: build ishlamadi: {out[-200:]}")
+            Path(f"content/{lang}/photos.json").unlink(missing_ok=True)
+        r = subprocess.run([sys.executable, "scripts/build_ics.py"], capture_output=True, text=True)
+        print(r.stdout.strip()[-120:])
+        if r.returncode:
+            bad.append("build_ics ishlamadi: " + r.stderr[-200:])
+    if "noindex" not in Path("index.html").read_text():
+        bad.append("index.html da noindex yo'q")
+    print("\n".join("XATO " + b for b in bad) if bad else "HAMMASI JOYIDA")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if a[:1] == ["finish"]:
+        sys.exit(finish())
+    if a[:1] != ["list"]:
+        sys.exit(__doc__)
+    n = int(a[1]) if len(a) > 1 else 30
+    cs = a[2].split(",") if len(a) > 2 else list(FILES)
+    listing(n, cs)
