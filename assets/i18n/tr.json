@@ -1616,7 +1616,6 @@
 "Muddat o'tgan": "Süre geçti",
 "Viza hujjatlarini yig'ing; bank ko'chirmasini eng oxirida oling.": "Vize belgelerini toplayın; banka hesap dökümünü en son alın.",
 "Konsultatsiyaga yozilish": "Danışmanlık için başvuru",
-"Savolingiz va qulay vaqtingizni yuboring": "Sorunuzu ve size uygun zamanı gönderin",
 "Konsultatsiya": "Danışmanlık",
 "Savolingizni va qulay vaqtingizni yozing. Aniq vaqtni Uniroad siz bilan Telegram'da kelishadi.": "Sorunuzu ve size uygun zamanı yazın. Kesin saati Uniroad sizinle Telegram'da kararlaştırır.",
 "Nima haqida gaplashamiz?": "Ne hakkında konuşalım?",
@@ -1706,7 +1705,8 @@
 "o'qish uchun davlat": "okunabilecek ülke",
 "universitet sahifasi": "üniversite sayfası",
 "stipendiya dasturi": "burs programı",
-"sayt tili": "site dili"
+"sayt tili": "site dili",
+"Savolingizni yozing, o'zimiz siz bilan bog'lanamiz": "Sorunuzu yazın, biz sizinle iletişime geçelim"
 },
 "p": [
 [

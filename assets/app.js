@@ -2804,7 +2804,7 @@
   var CGNT = { must:"Ha, stipendiyasiz o'qiy olmayman", nice:"Bo'lsa yaxshi", no:"Shart emas" };
   var CVIA = { tg:["Telegram", "@username", "Telegram username yoki Telegram raqamingiz"], tel:["Telefon qo'ng'irog'i", "+998 90 123 45 67", "Raqamni davlat kodi bilan yozing"] };
   var CSF = null;
-  function askRow(q){ var b = rowBtn("chat", "Konsultatsiyaga yozilish", "Savolingiz va qulay vaqtingizni yuboring", "g", "#konsultatsiya" + (q ? "?" + q : "")); b.classList.add("ask-row", "no-print"); return b; }
+  function askRow(q){ var b = rowBtn("chat", "Konsultatsiyaga yozilish", "Savolingizni yozing, o'zimiz siz bilan bog'lanamiz", "g", "#konsultatsiya" + (q ? "?" + q : "")); b.classList.add("ask-row", "no-print"); return b; }
   function tzText(){ var m = -new Date().getTimezoneOffset(), a = Math.abs(m); return "UTC" + (m < 0 ? "-" : "+") + Math.floor(a / 60) + (a % 60 ? ":" + String(a % 60).padStart(2, "0") : ""); }
   /* one person of the team; without a person the place is kept and says that the details are coming */
   function teamCard(x){

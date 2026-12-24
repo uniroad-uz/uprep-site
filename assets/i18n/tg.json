@@ -1618,7 +1618,6 @@
 "Muddat o'tgan": "Мӯҳлат гузаштааст",
 "Viza hujjatlarini yig'ing; bank ko'chirmasini eng oxirida oling.": "Ҳуҷҷатҳои раводидро ҷамъ кунед; кӯчирмаи бонкро аз ҳама охир гиред.",
 "Konsultatsiyaga yozilish": "Навишта шудан ба машварат",
-"Savolingiz va qulay vaqtingizni yuboring": "Савол ва вақти қулайи худро фиристед",
 "Konsultatsiya": "Машварат",
 "Savolingizni va qulay vaqtingizni yozing. Aniq vaqtni Uniroad siz bilan Telegram'da kelishadi.": "Савол ва вақти қулайи худро нависед. Вақти аниқро Uniroad бо шумо дар Telegram мувофиқа мекунад.",
 "Nima haqida gaplashamiz?": "Дар бораи чӣ сӯҳбат мекунем?",
@@ -1708,7 +1707,8 @@
 "o'qish uchun davlat": "кишвар барои таҳсил",
 "universitet sahifasi": "саҳифаи донишгоҳ",
 "stipendiya dasturi": "барномаи стипендия",
-"sayt tili": "забони сомона"
+"sayt tili": "забони сомона",
+"Savolingizni yozing, o'zimiz siz bilan bog'lanamiz": "Саволи худро нависед, мо худамон бо шумо тамос мегирем"
 },
 "p": [
 [

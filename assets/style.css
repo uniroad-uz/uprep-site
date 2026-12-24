@@ -1680,7 +1680,7 @@ main > .crumbs:first-child{margin-top:18px}
 .uni-main .sec-head h2{font-size:21px}
 .uni-main .tiles{grid-template-columns:1fr}
 .uni-main .prose{margin:0 0 10px;font-size:16.5px;line-height:1.6;max-width:68ch}
-.tabs{flex-wrap:nowrap;gap:0;padding:0;background:none;box-shadow:none;border-radius:0;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs{flex-wrap:nowrap;gap:0;padding:0;background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;border-radius:0;border-bottom:1px solid var(--line);overflow-x:auto}
 .tabs a{flex:none;min-height:48px;display:inline-flex;align-items:center;padding:0 14px;border-radius:0;font-size:15.5px;font-weight:700;color:var(--muted);background:none!important;box-shadow:none}
 .tabs a.on{color:var(--accent)!important;box-shadow:inset 0 -3px 0 var(--gold)}
 
@@ -2246,7 +2246,7 @@ main > .row{margin-top:28px}
 .cs-pre{margin:0 0 10px;white-space:pre-wrap;overflow-wrap:anywhere;font:400 15px/1.5 var(--body);color:var(--ink)}
 .cs-ok h2{margin:0 0 8px;outline:none}.cs-ok p{margin:0 0 16px}
 .cs-lay{display:grid;gap:20px;align-items:start}.cs-side{display:contents}.cs-side > .card:first-child{order:-1}.cs-side .card{margin:0;padding:20px 22px}.cs-side h2,.ab-two h2{margin:0 0 12px;font:900 19px/1.3 var(--display)}
-@media (min-width:1024px){ .cs-lay{grid-template-columns:minmax(0,1fr) 360px;gap:28px} .cs-side{display:grid;gap:16px;position:sticky;top:96px}.cs-side > .card:first-child{order:0} .cs-form{padding:28px 30px} }
+@media (min-width:1024px){ .cs-lay{grid-template-columns:minmax(0,1fr) 360px;gap:28px} .cs-side{display:grid;gap:16px;position:sticky;top:calc(96px / var(--z,1))}.cs-side > .card:first-child{order:0} .cs-form{padding:28px 30px} }
 .cs-p{display:grid;gap:24px}.cs-p[hidden],.cs-hd[hidden],.cs-form fieldset[hidden],.cs-ck[hidden]{display:none}
 .cs-seg{grid-template-columns:repeat(2,minmax(0,1fr))}.cs-seg .fb-k{display:grid;text-align:center;align-content:center;min-height:54px;font-size:16px}.cs-seg small{font-size:14px;font-weight:400;color:var(--muted)}
 .cs-hd h2{margin:2px 0 12px;font:900 24px/1.25 var(--display);outline:none}.cs-n{margin:0;font-size:15px;color:var(--muted)}.cs-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.cs-bar i{height:5px;border-radius:9px;background:var(--surface-3)}.cs-bar i.on{background:var(--gold)}
@@ -2263,3 +2263,4 @@ main > .row{margin-top:28px}
 .appbar:has(.cchip) .topnav a svg{display:none}
 .ab-num > div{justify-content:flex-end}
 @media (min-width:1180px){ :root:is([lang="ru"],[lang="kk"],[lang="tg"]) .appbar:has(.cchip) .topnav a{padding:0 7px} }
+@media (min-width:1024px){ .tabs{top:calc(77px / var(--z,1))} [data-zoom="110"] main.wrap:not(.narrow),[data-zoom="120"] main.wrap:not(.narrow){max-width:calc(1180px / var(--z));padding-left:calc(28px / var(--z));padding-right:calc(28px / var(--z))} }

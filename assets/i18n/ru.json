@@ -1614,7 +1614,6 @@
 "Muddat o'tgan": "Срок прошёл",
 "Viza hujjatlarini yig'ing; bank ko'chirmasini eng oxirida oling.": "Соберите документы на визу; выписку из банка возьмите в самом конце.",
 "Konsultatsiyaga yozilish": "Записаться на консультацию",
-"Savolingiz va qulay vaqtingizni yuboring": "Отправьте вопрос и удобное время",
 "Konsultatsiya": "Консультация",
 "Savolingizni va qulay vaqtingizni yozing. Aniq vaqtni Uniroad siz bilan Telegram'da kelishadi.": "Напишите вопрос и удобное время. Точное время Uniroad согласует с вами в Telegram.",
 "Nima haqida gaplashamiz?": "О чём поговорим?",
@@ -1704,7 +1703,8 @@
 "o'qish uchun davlat": "стран для учёбы",
 "universitet sahifasi": "страниц вузов",
 "stipendiya dasturi": "стипендиальных программ",
-"sayt tili": "языков сайта"
+"sayt tili": "языков сайта",
+"Savolingizni yozing, o'zimiz siz bilan bog'lanamiz": "Напишите свой вопрос, и мы сами свяжемся с вами"
 },
 "p": [
 [

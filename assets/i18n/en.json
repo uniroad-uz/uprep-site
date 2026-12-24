@@ -1612,7 +1612,6 @@
 "Muddat o'tgan": "Deadline passed",
 "Viza hujjatlarini yig'ing; bank ko'chirmasini eng oxirida oling.": "Gather the visa documents; get the bank statement last of all.",
 "Konsultatsiyaga yozilish": "Request a consultation",
-"Savolingiz va qulay vaqtingizni yuboring": "Send your question and the times that suit you",
 "Konsultatsiya": "Consultation",
 "Savolingizni va qulay vaqtingizni yozing. Aniq vaqtni Uniroad siz bilan Telegram'da kelishadi.": "Write your question and the times that suit you. Uniroad will agree the exact time with you on Telegram.",
 "Nima haqida gaplashamiz?": "What shall we talk about?",
@@ -1702,7 +1701,8 @@
 "o'qish uchun davlat": "countries to study in",
 "universitet sahifasi": "university pages",
 "stipendiya dasturi": "scholarship programmes",
-"sayt tili": "site languages"
+"sayt tili": "site languages",
+"Savolingizni yozing, o'zimiz siz bilan bog'lanamiz": "Write your question and we will contact you"
 },
 "p": [
 [
