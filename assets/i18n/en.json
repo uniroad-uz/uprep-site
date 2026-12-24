@@ -1598,9 +1598,25 @@
 "Imtihonsiz (Italiya)": "No exam (Italy)",
 "Bu davlat uchun dasturlar ro'yxati yo'q.": "There is no programme list for this country.",
 "Buyuk Britaniya universitetlarining kurslari ro'yxati bizda yo'q: ularni universitetning o'z saytidan qidiring.": "We do not have the course lists of UK universities: search on the university's own website.",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Sources: the Universitaly 2026/27 database for Italy, the universities' own pages for the other countries. Some lists are not complete and programmes change every year: open the official page before you apply."
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Sources: the Universitaly 2026/27 database for Italy, the universities' own pages for the other countries. Some lists are not complete and programmes change every year: open the official page before you apply.",
+"Shu universitet so'ragan hujjatlar": "Documents this university asks for",
+"Saqlandi": "Saved",
+"Dastur, muddat va hujjatlar": "Programme, deadline and documents",
+"Bu bosqich hujjatlari tayyor": "Documents for this stage are ready",
+"Universitet so'ragan yana bir hujjat": "Another document the university asks for",
+"Tanlagan dasturim": "My programme",
+"Masalan: Computer Science": "For example: Computer Science",
+"Shu dasturning oxirgi kuni": "Last day to apply for it",
+"Tanlagan dasturimning oxirgi kuni": "Last day to apply for my programme",
+"Ro'yxat umumiy: universitet yana hujjat so'rashi mumkin. Belgilar shu davlatdagi hamma universitetlaringiz uchun umumiy.": "This is a general list: the university may ask for more. Ticks are shared by all your universities in this country.",
+"Muddat o'tgan": "Deadline passed",
+"Viza hujjatlarini yig'ing; bank ko'chirmasini eng oxirida oling.": "Gather the visa documents; get the bank statement last of all."
 },
 "p": [
+[
+"^Hozir (\\d+) ta hujjat yetishmayapti$",
+"Documents missing now: $1"
+],
 [
 "^(\\d+) ta dastur, (\\d+) ta universitetda$",
 "$1 programmes at $2 universities"

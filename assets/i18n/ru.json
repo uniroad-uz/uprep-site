@@ -1600,9 +1600,25 @@
 "Imtihonsiz (Italiya)": "Без экзамена (Италия)",
 "Bu davlat uchun dasturlar ro'yxati yo'q.": "Для этой страны списка программ нет.",
 "Buyuk Britaniya universitetlarining kurslari ro'yxati bizda yo'q: ularni universitetning o'z saytidan qidiring.": "Списка курсов британских университетов у нас нет: ищите их на сайте самого университета.",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Источники: для Италии база Universitaly 2026/27, для остальных стран страницы самих университетов. У некоторых университетов список неполный, программы меняются каждый год: перед подачей откройте официальную страницу."
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Источники: для Италии база Universitaly 2026/27, для остальных стран страницы самих университетов. У некоторых университетов список неполный, программы меняются каждый год: перед подачей откройте официальную страницу.",
+"Shu universitet so'ragan hujjatlar": "Документы, которые просит этот университет",
+"Saqlandi": "Сохранено",
+"Dastur, muddat va hujjatlar": "Программа, срок и документы",
+"Bu bosqich hujjatlari tayyor": "Документы для этого этапа готовы",
+"Universitet so'ragan yana bir hujjat": "Ещё один документ, который просит университет",
+"Tanlagan dasturim": "Моя программа",
+"Masalan: Computer Science": "Например: Computer Science",
+"Shu dasturning oxirgi kuni": "Последний день подачи на программу",
+"Tanlagan dasturimning oxirgi kuni": "Последний день подачи на мою программу",
+"Ro'yxat umumiy: universitet yana hujjat so'rashi mumkin. Belgilar shu davlatdagi hamma universitetlaringiz uchun umumiy.": "Список общий: университет может попросить и другие документы. Отметки общие для всех ваших университетов в этой стране.",
+"Muddat o'tgan": "Срок прошёл",
+"Viza hujjatlarini yig'ing; bank ko'chirmasini eng oxirida oling.": "Соберите документы на визу; выписку из банка возьмите в самом конце."
 },
 "p": [
+[
+"^Hozir (\\d+) ta hujjat yetishmayapti$",
+"Сейчас не хватает документов: $1"
+],
 [
 "^(\\d+) ta dastur, (\\d+) ta universitetda$",
 "программ: $1, университетов: $2"

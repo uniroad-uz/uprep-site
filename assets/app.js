@@ -177,7 +177,7 @@
   var PKEY = "uniroad-progress-v1", prog = {};
   try{ prog = JSON.parse(LS.getItem(PKEY) || "{}") || {}; }catch(e){ prog = {}; }
   function tickKey(id, x){ /* ticks saved earlier under a translated text move to the uz key */
-    var k = id + "|" + (UZT[x] || x), old = id + "|" + x; if(old !== k && prog[old]){ prog[k] = true; delete prog[old]; } return k;
+    var k = id + "|" + (UZS[id + "|" + x] || UZT[x] || x); [id + "|" + x, id + "|" + UZT[x]].forEach(function(old){ if(old !== k && prog[old]){ prog[k] = true; delete prog[old]; } }); return k;
   }
   function saveProg(){ try{ LS.setItem(PKEY, JSON.stringify(prog)); }catch(e){} }
   var open = {};
@@ -243,9 +243,10 @@
   function setLang(l){ try{ localStorage.setItem("uniroad-lang", l); }catch(e){} var u = location.href.replace(/([?&])lang=[a-z]{2}&?/, "$1").replace(/[?&](#|$)/, "$1"); if(u === location.href) location.reload(); else location.replace(u); }
   /* overlay keeps the uz structure: only strings that exist in both are replaced; arrays of objects match by id, otherwise by position */
   var UZT = {}; /* translated text -> uz text: ticks are saved under the uz text, so they survive a language change */
+  var UZS = {}, SCOPE = []; /* the same inside one step ("de4|Pasaport"): two uz lines may share one translation, and files load in any order */
   function overlay(b, o){
     if(o == null) return b;
-    if(typeof b === "string"){ if(typeof o !== "string" || !o.trim()) return b; if(o !== b) UZT[o] = b; return o; }
+    if(typeof b === "string"){ if(typeof o !== "string" || !o.trim()) return b; if(o !== b){ UZT[o] = b; SCOPE.forEach(function(id){ UZS[id + "|" + o] = b; }); } return o; }
     if(Array.isArray(b)){
       if(!Array.isArray(o)) return b;
       var byId = null;
@@ -254,7 +255,9 @@
     }
     if(b && typeof b === "object"){
       if(!o || typeof o !== "object" || Array.isArray(o)) return b;
+      var sc = typeof b.id === "string"; if(sc) SCOPE.push(b.id);
       for(var k in b) if(Object.prototype.hasOwnProperty.call(b, k) && Object.prototype.hasOwnProperty.call(o, k)) b[k] = overlay(b[k], o[k]);
+      if(sc) SCOPE.pop();
     }
     return b;
   }
@@ -1990,6 +1993,47 @@
   function saveTR(){ try{ LS.setItem("uniroad-track", JSON.stringify(TR)); }catch(e){} }
   function todayStr(){ var t = new Date(); return String(t.getDate()).padStart(2, "0") + "." + String(t.getMonth() + 1).padStart(2, "0") + "." + t.getFullYear(); }
   function trOf(id){ return TR[id] || {s:0, d:{}}; }
+  /* the date the student wrote for one application; it wins over the general date of the university */
+  function myDue(u){ var x = str(trOf(u.id).due), d = x && deadline(x); return d ? {d:d, date:x} : null; }
+  /* which papers matter at each status: ids of the step checklists of that country */
+  var PHASE = { italiya:[["s1"], ["s2"], ["s2"], ["s3"], ["s4"], ["s5", "s6"]], germaniya:[["de4"], ["de7"], ["de7"], ["de8"]], vengriya:[["hu3"], ["hu7"], ["hu6", "hu7"], ["hu8"]], "buyuk-britaniya":[["uk3"], ["uk7"], ["uk7"]], turkiya:[["tr3"], ["tr6"], ["tr6"], ["tr7"]] };
+  function appDocs(u){
+    var t = trOf(u.id), ids = t.rej ? [] : (PHASE[u.c] || [])[t.s] || [], G = docGroups(u.c).filter(function(g){ return ids.indexOf(g.id) >= 0 && g.items.length; });
+    var own = arr(STATE.ownDocs).filter(function(d){ return d.u === u.id; }).map(function(d){ return {key:"own|" + d.id, text:d.text, own:d.id}; });
+    if(own.length) G.push({id:"own", title:"Shu universitet so'ragan hujjatlar", items:own});
+    var L = G.reduce(function(a, g){ return a.concat(g.items); }, []); return {G:G, all:docsAll(L).length, left:docsLeft(L).length};
+  }
+  var TOPEN = {}, PLORD = null; /* PLORD: the order of the cards stays as it is while the student edits them */
+  /* one application: what is still missing now, the course, the student's own date */
+  function appFold(u, paints, again){
+    var w = el("details", "mu-f"), sm = el("summary"), st = el("span", "mf-t"), num = el("span", "mf-n"), bd = el("div", "mf-b"), t = trOf(u.id), D = appDocs(u); w.open = !!TOPEN[u.id]; w.addEventListener("toggle", function(){ TOPEN[u.id] = w.open; });
+    sm.appendChild(st); sm.appendChild(num); sm.appendChild(ic("down", "chev")); w.appendChild(sm); w.appendChild(bd);
+    function save(k, v){ var x = trOf(u.id); x.d = x.d || {}; if(v) x[k] = v; else delete x[k]; TR[u.id] = x; saveTR(); toast("Saqlandi"); }
+    paints.push(function(){
+      var A = appDocs(u); w.classList.toggle("ok", A.all > 0 && !A.left); num.textContent = A.all ? (A.all - A.left) + " / " + A.all : "";
+      st.textContent = !A.all ? "Dastur, muddat va hujjatlar" : A.left ? "Hozir " + A.left + " ta hujjat yetishmayapti" : "Bu bosqich hujjatlari tayyor";
+    });
+    D.G.forEach(function(g){
+      bd.appendChild(el("h4", null, g.sub || g.title)); var opt = false, last = null;
+      g.items.forEach(function(x){
+        if(x.opt && !opt){ opt = true; bd.appendChild(el("div", "grp", OPTH.slice(2))); } else if(!x.opt && x.head && x.head !== last) bd.appendChild(el("div", "grp", x.head)); last = x.head;
+        var row = el("div", "docs-r"), d = el("button", "doc"), bx = el("span", "box"), lb = el("span", "lbl", x.text); d.type = "button"; d.setAttribute("data-k", x.key); bx.appendChild(ic("check")); d.appendChild(bx); d.appendChild(lb); row.appendChild(d);
+        paints.push(function(){ d.setAttribute("aria-pressed", prog[x.key] ? "true" : "false"); });
+        d.onclick = function(){ if(prog[x.key]) delete prog[x.key]; else prog[x.key] = true; saveProg(); paints.forEach(function(f){ f(); }); };
+        if(x.own){ lb.setAttribute("data-notr", ""); var del = el("button", "iconbtn"); del.type = "button"; del.title = T("O'chirish"); del.setAttribute("aria-label", T("O'chirish") + ": " + x.text); del.appendChild(ic("trash")); del.onclick = function(){ STATE.ownDocs = arr(STATE.ownDocs).filter(function(y){ return y.id !== x.own; }); delete prog[x.key]; saveProg(); stSave(); again(); }; row.appendChild(del); }
+        bd.appendChild(row);
+      });
+    });
+    var f = el("form", "docs-own"), i = el("input"), b = el("button", "btn line", "Qo'shish"); i.type = "text"; i.maxLength = 120; i.name = "own"; i.autocomplete = "off"; i.placeholder = "Universitet so'ragan yana bir hujjat"; i.setAttribute("aria-label", T("Universitet so'ragan yana bir hujjat") + ": " + uName(u)); b.type = "submit"; f.appendChild(i); f.appendChild(b); bd.appendChild(f);
+    f.onsubmit = function(e){ e.preventDefault(); var v = str(i.value); if(!v){ i.focus(); return; } STATE.ownDocs = arr(STATE.ownDocs).concat([{id:String(Date.now()), c:u.c, u:u.id, text:v}]); stSave(); TOPEN[u.id] = true; again(); };
+    var g = el("div", "mf-x"), l1 = el("label", "fld"), p = el("input"), l2 = el("label", "fld"), q = el("input"), dl = el("datalist"), id = "pl-" + u.id.replace(/\W/g, "-"), iso = str(t.due).split(".").reverse().join("-");
+    l1.appendChild(el("span", null, "Tanlagan dasturim")); p.type = "text"; p.maxLength = 120; p.name = "course"; p.autocomplete = "off"; p.value = str(t.p); p.placeholder = "Masalan: Computer Science"; dl.id = id; enProgs(u).slice(0, 200).forEach(function(x){ var o = el("option"); o.value = x.name; dl.appendChild(o); }); p.setAttribute("list", id); l1.appendChild(p); l1.appendChild(dl);
+    l2.appendChild(el("span", null, "Shu dasturning oxirgi kuni")); q.type = "date"; q.name = "due"; q.value = iso; l2.appendChild(q); g.appendChild(l1); g.appendChild(l2); bd.appendChild(g);
+    p.onchange = function(){ save("p", str(p.value)); again(); }; q.onchange = function(){ var x = q.value.split("-"); if(q.value && (x.length !== 3 || +x[0] < 2025 || +x[0] > 2100)) return; save("due", q.value ? x.reverse().join(".") : ""); again(); };
+    var n = el("p", "muted-note", "Ro'yxat umumiy: universitet yana hujjat so'rashi mumkin. Belgilar shu davlatdagi hamma universitetlaringiz uchun umumiy."), lk = el("div", "mf-l"); bd.appendChild(n);
+    [["Hujjatlar ro'yxati", "#hujjatlarim/" + u.c], ["Universitet sahifasi", uHref(u)]].forEach(function(x){ var a = el("a", "textbtn", x[0]); a.href = x[1]; lk.appendChild(a); }); bd.appendChild(lk);
+    return w;
+  }
   /* application status: one select, the date it changed and the next thing to do */
   function statusPick(u, onChange){
     var t = trOf(u.id), TS = tsteps(u), w = el("div", "mu-s" + (t.rej ? " rej" : "")), sl = el("select", "cityselect"); sl.setAttribute("aria-label", T("Ariza holati") + ": " + uName(u));
@@ -2048,12 +2092,12 @@
     return {all:all, done:all - left.length, next:left[0] || null, href:"hujjatlarim/" + c};
   }
   function favDeadlines(){
-    var L = []; FAV.map(uniById).filter(Boolean).forEach(function(u){ arr(u.deadlines).forEach(function(d){ var dd = !d.open && deadline(d.date); if(dd && daysLeft(dd) >= 0) L.push({u:u, d:dd, x:d}); }); });
+    var L = []; FAV.map(uniById).filter(Boolean).forEach(function(u){ arr(u.deadlines).forEach(function(d){ var dd = !d.open && deadline(d.date); if(dd && daysLeft(dd) >= 0) L.push({u:u, d:dd, x:d}); }); var m = myDue(u), t = trOf(u.id); if(m && !t.s && !t.rej && daysLeft(m.d) >= 0) L.push({u:u, d:m.d, x:{date:m.date, label:"Tanlagan dasturimning oxirgi kuni"}}); });
     return L.sort(function(a, b){ return a.d - b.d; });
   }
   function lvlName(v){ return v === "fy" ? "Foundation" : v === "ma" ? "Magistratura" : "Bakalavr"; }
   function planView(main){
-    var c = curC(), favs = FAV.map(uniById).filter(Boolean), H = hero({cls:"compact"}), again = function(){ render(false); }; H.appendChild(heroTitle("Mening rejam"));
+    var c = curC(), favs = FAV.map(uniById).filter(Boolean), H = hero({cls:"compact"}), kept = PLORD, again = function(){ PLORD = favs.map(function(u){ return u.id; }); render(false); }; PLORD = null; H.appendChild(heroTitle("Mening rejam"));
     H.appendChild(el("p", "lead", "Saqlangan universitetlar, qadamlar va muddatlar. Hammasi shu qurilmada saqlanadi."));
     H.appendChild(personLine());
 
@@ -2068,10 +2112,10 @@
       ba.appendChild(btn("gold", "next", nx ? "Qadamni ochish" : "Hamma qadamlar", "#" + (nx ? stepHash(c, nx) : CM[c].steps))); if(nx) ba.appendChild(btn("line", null, "Hamma qadamlar", "#" + CM[c].steps));
     }
     A.appendChild(ba); two.appendChild(A);
-    var dm = c && docsMeter(c);
+    var dm = c && docsMeter(c), paints = [];
     if(dm && dm.all){
-      var B = el("section", "gcard pcard"), hb = el("div", "sb-h"), bb = el("div", "ic-btns"), pb = progBar(dm.done, dm.all); pb.setAttribute("aria-label", "Tayyor hujjatlar"); hb.appendChild(el("h2", null, "Hujjatlar")); hb.appendChild(el("span", "sb-n", dm.done + " / " + dm.all + " tayyor")); B.appendChild(hb); B.appendChild(pb);
-      B.appendChild(el("p", "pc-n", dm.next ? "Keyingi hujjat: " + dm.next.text : "Hamma hujjatlar tayyor"));
+      var B = el("section", "gcard pcard"), hb = el("div", "sb-h"), bb = el("div", "ic-btns"), bn = el("span", "sb-n"), bp = el("div"), bx = el("p", "pc-n"); hb.appendChild(el("h2", null, "Hujjatlar")); hb.appendChild(bn); B.appendChild(hb); B.appendChild(bp); B.appendChild(bx);
+      paints.push(function(){ var d = docsMeter(c), pb = progBar(d.done, d.all); pb.setAttribute("aria-label", "Tayyor hujjatlar"); bn.textContent = d.done + " / " + d.all + " tayyor"; bp.textContent = ""; bp.appendChild(pb); bx.textContent = d.next ? "Keyingi hujjat: " + d.next.text : "Hamma hujjatlar tayyor"; });
       bb.appendChild(btn("line", "doc", "Hujjatlar ro'yxati", "#" + dm.href)); B.appendChild(bb); two.appendChild(B);
     }
     main.appendChild(two);
@@ -2079,14 +2123,20 @@
     if(!favs.length){
       var e0 = el("div", "empty"); e0.appendChild(el("p", null, "Hali universitet saqlamadingiz. Ro'yxatda yurakchani bosing: universitet va uning muddati shu yerga tushadi.")); e0.appendChild(btn("line", "uni", "Universitetlarni ko'rish", "#" + (c ? CM[c].unis : "qidiruv"))); main.appendChild(sec(secHead("Universitetlarim"), e0));
     } else {
-      var g = el("ul", "mylist");
+      var g = el("ul", "mylist"), cnt = {}, sum = el("p", "mu-sum");
+      /* the applications still being prepared come first, the nearest date on top */
+      if(kept) favs.sort(function(a, b){ return kept.indexOf(a.id) - kept.indexOf(b.id); });
+      else favs = favs.map(function(u, i){ var t = trOf(u.id), q = myDue(u) || uniNext(u); return [t.rej ? 2 : t.s ? 1 : 0, !t.rej && !t.s && q && daysLeft(q.d) >= 0 ? +q.d : 9e15, i, u]; }).sort(function(a, b){ return a[0] - b[0] || a[1] - b[1] || a[2] - b[2]; }).map(function(x){ return x[3]; });
+      favs.forEach(function(u){ var t = trOf(u.id), k = t.rej ? "Rad etildi" : (tsteps(u)[t.s] || [""])[0]; cnt[k] = (cnt[k] || 0) + 1; });
+      Object.keys(cnt).forEach(function(k){ var x = el("span"); x.appendChild(el("span", null, k)); x.appendChild(el("b", null, String(cnt[k]))); sum.appendChild(x); });
       favs.forEach(function(u){
-        var k = el("li", "mine-u"), pic = el("div", "mu-i"), t = el("div", "txt"), h3 = el("h3"), a = el("a", null, uName(u)), q = uniNext(u); a.href = uHref(u); h3.appendChild(a); pic.appendChild(uniPic(u)); pic.appendChild(flag(u.c)); k.appendChild(pic);
-        t.appendChild(h3); t.appendChild(el("small", null, uPlace(u))); var st = trOf(u.id), du = el("p", "mu-d"); du.appendChild(el("span", null, "Ariza muddati")); du.appendChild(el("b", null, uDue(u))); if(q) du.appendChild(el("span", "left" + (daysLeft(q.d) <= 14 ? " soon" : ""), leftLabel(daysLeft(q.d)))); if(!st.s && !st.rej) t.appendChild(du); k.appendChild(t); k.appendChild(statusNext(u));
-        k.appendChild(statusPick(u, again)); var hb2 = heartBtn(u); hb2.addEventListener("click", again); k.appendChild(hb2); g.appendChild(k);
+        var k = el("li", "mine-u"), pic = el("div", "mu-i"), t = el("div", "txt"), h3 = el("h3"), a = el("a", null, uName(u)), q = uniNext(u), my = myDue(u), cp = str(trOf(u.id).p); if(my) q = daysLeft(my.d) >= 0 ? my : null; a.href = uHref(u); h3.appendChild(a); pic.appendChild(uniPic(u)); pic.appendChild(flag(u.c)); k.appendChild(pic);
+        t.appendChild(h3); t.appendChild(el("small", null, uPlace(u))); if(cp){ var pe = el("p", "mu-p", cp); pe.setAttribute("data-notr", ""); t.appendChild(pe); } var st = trOf(u.id), du = el("p", "mu-d"); du.appendChild(el("span", null, "Ariza muddati")); du.appendChild(el("b", null, my ? my.date : uDue(u))); if(my && !q) du.appendChild(el("span", "left soon", "Muddat o'tgan")); if(q) du.appendChild(el("span", "left" + (daysLeft(q.d) <= 14 ? " soon" : ""), leftLabel(daysLeft(q.d)))); if(!st.s && !st.rej) t.appendChild(du); k.appendChild(t); k.appendChild(statusNext(u));
+        k.appendChild(statusPick(u, again)); var hb2 = heartBtn(u); hb2.addEventListener("click", again); k.appendChild(hb2); k.appendChild(appFold(u, paints, again)); g.appendChild(k);
       });
-      var s = sec(secHead("Universitetlarim (" + favs.length + ")", "Universitet qo'shish", c ? CM[c].unis : "qidiruv"), g); if(favs.length > 1) s.appendChild(btn("line below", "list", "Saqlanganlarni taqqoslash", null, function(){ CMP = FAV.slice(0, 3); saveCmp(); go("taqqoslash"); })); main.appendChild(s);
+      var s = sec(secHead("Universitetlarim (" + favs.length + ")", "Universitet qo'shish", c ? CM[c].unis : "qidiruv"), g); if(favs.length > 1){ s.insertBefore(sum, g); s.appendChild(btn("line below", "list", "Saqlanganlarni taqqoslash", null, function(){ CMP = FAV.slice(0, 3); saveCmp(); go("taqqoslash"); })); } main.appendChild(s);
     }
+    paints.forEach(function(f){ f(); });
     var recs = arr(ME && ME.recs).map(uniById).filter(function(u){ return u && !isFav(u.id); });
     if(recs.length){ var rw = el("div", "chips"); recs.forEach(function(u){ var b = el("button", "chipf", "+ " + uName(u)); b.type = "button"; b.onclick = function(){ toggleFav(u.id); render(false); }; rw.appendChild(b); }); main.appendChild(sec(secHead("Profil tahlili tavsiyasi", "Qayta tahlil", "profil"), rw)); }
 
@@ -2935,7 +2985,7 @@
   }
   /* the Italian list follows the four answers; elsewhere it is the lists inside the steps, plus what the student added */
   function docGroups(c){
-    var G = [], own = arr(STATE.ownDocs).filter(function(d){ return d.c === c; }).map(function(d){ return {key:"own|" + d.id, text:d.text, own:d.id}; });
+    var G = [], own = arr(STATE.ownDocs).filter(function(d){ return d.c === c; }).map(function(d){ return {key:"own|" + d.id, text:d.text, own:d.id, u:d.u}; });
     if(c === "italiya") G = itDocs();
     else cSteps(c).forEach(function(s){ var L = stepDocs(s); if(L.length) G.push({id:s.id, title:plainTitle(s), sub:arr(s.blocks).filter(function(b){ return b.style === "checklist"; }).map(function(b){ return str(b.title); })[0], items:L, href:stepHash(c, s)}); });
     G.push({id:"own", title:"O'zim qo'shgan hujjatlar", items:own});
@@ -3014,7 +3064,7 @@
           function mark(){ d.setAttribute("aria-pressed", prog[x.key] ? "true" : "false"); } mark();
           d.onclick = function(){ if(prog[x.key]) delete prog[x.key]; else prog[x.key] = true; saveProg(); mark(); meter(); }; row.appendChild(d);
           if(hp){ var a = el("a", "docs-hp no-print", hp[0]); a.href = "#" + hp[1]; row.appendChild(a); }
-          if(x.own){ var del = el("button", "iconbtn no-print"); del.type = "button"; del.title = T("O'chirish"); del.setAttribute("aria-label", T("O'chirish") + ": " + x.text); del.appendChild(ic("trash")); del.onclick = function(){ STATE.ownDocs = arr(STATE.ownDocs).filter(function(y){ return y.id !== x.own; }); delete prog[x.key]; saveProg(); stSave(); OPEN.own = true; draw(); }; row.appendChild(del); d.querySelector(".lbl").setAttribute("data-notr", ""); }
+          if(x.own){ var del = el("button", "iconbtn no-print"); del.type = "button"; del.title = T("O'chirish"); del.setAttribute("aria-label", T("O'chirish") + ": " + x.text); del.appendChild(ic("trash")); del.onclick = function(){ STATE.ownDocs = arr(STATE.ownDocs).filter(function(y){ return y.id !== x.own; }); delete prog[x.key]; saveProg(); stSave(); OPEN.own = true; draw(); }; row.appendChild(del); d.querySelector(".lbl").setAttribute("data-notr", ""); var ou = x.u && uniById(x.u); if(ou) d.querySelector(".lbl").appendChild(el("small", null, uName(ou))); }
           bd.appendChild(row);
         });
         if(g.id === "own") bd.appendChild(ownForm()); else { var lk = el("a", "res-link no-print"); lk.href = "#" + g.href; lk.appendChild(el("span", null, "Qadamni ochish")); lk.appendChild(ic("next")); bd.appendChild(lk); }

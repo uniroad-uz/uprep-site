@@ -1604,9 +1604,25 @@
 "Imtihonsiz (Italiya)": "Емтихансыз (Италия)",
 "Bu davlat uchun dasturlar ro'yxati yo'q.": "Бұл ел үшін бағдарламалар тізімі жоқ.",
 "Buyuk Britaniya universitetlarining kurslari ro'yxati bizda yo'q: ularni universitetning o'z saytidan qidiring.": "Ұлыбритания университеттерінің курстар тізімі бізде жоқ: оларды университеттің өз сайтынан іздеңіз.",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Дереккөздер: Италия үшін Universitaly 2026/27 базасы, қалған елдер үшін университеттердің өз беттері. Кейбір университеттің тізімі толық емес, бағдарламалар жыл сайын өзгереді: тапсырар алдында ресми бетті ашыңыз."
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Дереккөздер: Италия үшін Universitaly 2026/27 базасы, қалған елдер үшін университеттердің өз беттері. Кейбір университеттің тізімі толық емес, бағдарламалар жыл сайын өзгереді: тапсырар алдында ресми бетті ашыңыз.",
+"Shu universitet so'ragan hujjatlar": "Осы университет сұраған құжаттар",
+"Saqlandi": "Сақталды",
+"Dastur, muddat va hujjatlar": "Бағдарлама, мерзім және құжаттар",
+"Bu bosqich hujjatlari tayyor": "Бұл кезеңнің құжаттары дайын",
+"Universitet so'ragan yana bir hujjat": "Университет сұраған тағы бір құжат",
+"Tanlagan dasturim": "Таңдаған бағдарламам",
+"Masalan: Computer Science": "Мысалы: Computer Science",
+"Shu dasturning oxirgi kuni": "Осы бағдарламаның соңғы күні",
+"Tanlagan dasturimning oxirgi kuni": "Таңдаған бағдарламамның соңғы күні",
+"Ro'yxat umumiy: universitet yana hujjat so'rashi mumkin. Belgilar shu davlatdagi hamma universitetlaringiz uchun umumiy.": "Тізім жалпы: университет басқа құжат та сұрауы мүмкін. Белгілер осы елдегі барлық университеттеріңізге ортақ.",
+"Muddat o'tgan": "Мерзімі өткен",
+"Viza hujjatlarini yig'ing; bank ko'chirmasini eng oxirida oling.": "Виза құжаттарын жинаңыз; банк көшірмесін ең соңында алыңыз."
 },
 "p": [
+[
+"^Hozir (\\d+) ta hujjat yetishmayapti$",
+"Қазір $1 құжат жетіспейді"
+],
 [
 "^(\\d+) ta dastur, (\\d+) ta universitetda$",
 "$1 бағдарлама, $2 университетте"

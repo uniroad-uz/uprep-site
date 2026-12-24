@@ -1602,9 +1602,25 @@
 "Imtihonsiz (Italiya)": "Sınavsız (İtalya)",
 "Bu davlat uchun dasturlar ro'yxati yo'q.": "Bu ülke için program listesi yok.",
 "Buyuk Britaniya universitetlarining kurslari ro'yxati bizda yo'q: ularni universitetning o'z saytidan qidiring.": "Birleşik Krallık üniversitelerinin ders listeleri bizde yok: üniversitenin kendi sitesinde arayın.",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Kaynaklar: İtalya için Universitaly 2026/27 veri tabanı, diğer ülkeler için üniversitelerin kendi sayfaları. Bazı üniversitelerin listesi tam değildir, programlar her yıl değişir: başvurmadan önce resmî sayfayı açın."
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Kaynaklar: İtalya için Universitaly 2026/27 veri tabanı, diğer ülkeler için üniversitelerin kendi sayfaları. Bazı üniversitelerin listesi tam değildir, programlar her yıl değişir: başvurmadan önce resmî sayfayı açın.",
+"Shu universitet so'ragan hujjatlar": "Bu üniversitenin istediği belgeler",
+"Saqlandi": "Kaydedildi",
+"Dastur, muddat va hujjatlar": "Program, son tarih ve belgeler",
+"Bu bosqich hujjatlari tayyor": "Bu aşamanın belgeleri hazır",
+"Universitet so'ragan yana bir hujjat": "Üniversitenin istediği başka bir belge",
+"Tanlagan dasturim": "Seçtiğim program",
+"Masalan: Computer Science": "Örneğin: Computer Science",
+"Shu dasturning oxirgi kuni": "Bu programın son günü",
+"Tanlagan dasturimning oxirgi kuni": "Seçtiğim programın son günü",
+"Ro'yxat umumiy: universitet yana hujjat so'rashi mumkin. Belgilar shu davlatdagi hamma universitetlaringiz uchun umumiy.": "Liste geneldir: üniversite başka belge de isteyebilir. İşaretler bu ülkedeki tüm üniversiteleriniz için ortaktır.",
+"Muddat o'tgan": "Süre geçti",
+"Viza hujjatlarini yig'ing; bank ko'chirmasini eng oxirida oling.": "Vize belgelerini toplayın; banka hesap dökümünü en son alın."
 },
 "p": [
+[
+"^Hozir (\\d+) ta hujjat yetishmayapti$",
+"Şu an $1 belge eksik"
+],
 [
 "^(\\d+) ta dastur, (\\d+) ta universitetda$",
 "$2 üniversitede $1 program"

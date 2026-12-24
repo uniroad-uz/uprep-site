@@ -1604,9 +1604,25 @@
 "Imtihonsiz (Italiya)": "Бе имтиҳон (Италия)",
 "Bu davlat uchun dasturlar ro'yxati yo'q.": "Барои ин кишвар рӯйхати барномаҳо нест.",
 "Buyuk Britaniya universitetlarining kurslari ro'yxati bizda yo'q: ularni universitetning o'z saytidan qidiring.": "Рӯйхати курсҳои донишгоҳҳои Британияи Кабир дар мо нест: онҳоро дар сомонаи худи донишгоҳ ҷӯед.",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Манбаъҳо: барои Италия базаи Universitaly 2026/27, барои кишварҳои дигар саҳифаҳои худи донишгоҳҳо. Рӯйхати баъзе донишгоҳҳо пурра нест, барномаҳо ҳар сол тағйир меёбанд: пеш аз супоридан саҳифаи расмиро кушоед."
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Манбаъҳо: барои Италия базаи Universitaly 2026/27, барои кишварҳои дигар саҳифаҳои худи донишгоҳҳо. Рӯйхати баъзе донишгоҳҳо пурра нест, барномаҳо ҳар сол тағйир меёбанд: пеш аз супоридан саҳифаи расмиро кушоед.",
+"Shu universitet so'ragan hujjatlar": "Ҳуҷҷатҳое, ки ин донишгоҳ мепурсад",
+"Saqlandi": "Нигоҳ дошта шуд",
+"Dastur, muddat va hujjatlar": "Барнома, мӯҳлат ва ҳуҷҷатҳо",
+"Bu bosqich hujjatlari tayyor": "Ҳуҷҷатҳои ин марҳила тайёр",
+"Universitet so'ragan yana bir hujjat": "Боз як ҳуҷҷате, ки донишгоҳ мепурсад",
+"Tanlagan dasturim": "Барномаи интихобкардаам",
+"Masalan: Computer Science": "Масалан: Computer Science",
+"Shu dasturning oxirgi kuni": "Рӯзи охирини ин барнома",
+"Tanlagan dasturimning oxirgi kuni": "Рӯзи охирини барномаи интихобкардаам",
+"Ro'yxat umumiy: universitet yana hujjat so'rashi mumkin. Belgilar shu davlatdagi hamma universitetlaringiz uchun umumiy.": "Рӯйхат умумӣ аст: донишгоҳ метавонад ҳуҷҷати дигар ҳам пурсад. Нишонаҳо барои ҳамаи донишгоҳҳои шумо дар ин кишвар умумианд.",
+"Muddat o'tgan": "Мӯҳлат гузаштааст",
+"Viza hujjatlarini yig'ing; bank ko'chirmasini eng oxirida oling.": "Ҳуҷҷатҳои раводидро ҷамъ кунед; кӯчирмаи бонкро аз ҳама охир гиред."
 },
 "p": [
+[
+"^Hozir (\\d+) ta hujjat yetishmayapti$",
+"Ҳоло $1 ҳуҷҷат намерасад"
+],
 [
 "^(\\d+) ta dastur, (\\d+) ta universitetda$",
 "$1 барнома дар $2 донишгоҳ"
