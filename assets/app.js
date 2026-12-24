@@ -646,7 +646,7 @@
     sh.hz.textContent = ""; HZ = sh.hz;
     var main = el("main", "wrap" + (wide ? "" : " narrow")); main.id = "app-main";
     CRUMBS = crumbsFor(r);
-    ({usearch:function(m){ unisView(m, {c:""}); }, photos:photosView, consult:consultView, steppick:function(m){ pickView(m, "Qadamlar", "Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.", "steps"); }, grantpick:grantSearch, ccmp:ccmpView, cquiz:cquizView, cuni:function(m){ uniView(m, r.u); }, home:homeView, italy:italyView, guide:guideView, dsu:dsuView, quiz:quizView, calc:calcView, living:livingView, news:newsView, progs:progSearchView, plan:planView, cmp:compareView, reviews:reviewsView, foundation:foundationView, noldan:noldanView, about:aboutView, plans:plansView, profile:profileView, parents:parentsView, amb:ambView, settings:settingsView, feedback:feedbackView, notif:notifView, privacy:privacyView, tpl:tplView, xat:xatView, out:outView, events:eventsView, tests:testsView, docs:docsView, unis:unisView, cities:citiesView, course:courseView, cal:calView, lib:libView, login:loginView, account:accountView, notfound:notFoundView,
+    ({usearch:function(m){ unisView(m, {c:""}); }, photos:photosView, consult:consultView, steppick:function(m){ pickView(m, "Qadamlar", "Har bir davlatning o'z 8 qadami bor. Avval davlatni tanlang.", "steps"); }, grantpick:grantSearch, ccmp:ccmpView, cquiz:cquizView, cuni:function(m){ uniView(m, r.u); }, home:homeView, italy:italyView, guide:guideView, dsu:dsuView, quiz:quizView, calc:calcView, living:function(m){ livingView(m); }, news:newsView, progs:progSearchView, plan:planView, cmp:compareView, reviews:reviewsView, foundation:foundationView, noldan:noldanView, about:aboutView, plans:plansView, profile:profileView, parents:parentsView, amb:ambView, settings:settingsView, feedback:feedbackView, notif:notifView, privacy:privacyView, tpl:tplView, xat:xatView, out:outView, events:eventsView, tests:testsView, docs:docsView, unis:unisView, cities:citiesView, course:courseView, cal:calView, lib:libView, login:loginView, account:accountView, notfound:notFoundView,
       item:function(m){ itemView(m, r.i); }, locked:function(m){ lockedView(m, r.from); }, city:function(m){ cityView(m, r.c); }, uni:function(m){ uniView(m, r.u, r.tab); }, country:function(m){ countryView(m, r); }, stage:function(m){ stageView(m, r.st, r.c || "italiya"); }
     }[r.view] || homeView)(main, r);
     if(CRUMBS){ main.insertBefore(CRUMBS, main.firstChild); CRUMBS = null; }
@@ -1132,18 +1132,39 @@
     w.appendChild(el("p", "lead", S.site.lead));
     var act = el("div", "l-act"); [["star", "Menga mosini topish", "#mos-davlat"], ["list", "Davlatlarni taqqoslash", "#davlatlar"]].forEach(function(x){ var a = el("a"); a.href = x[2]; a.appendChild(ic(x[0])); a.appendChild(el("span", null, x[1])); act.appendChild(a); }); w.appendChild(act);
     H.appendChild(L); UQ.c = UQ.max = UQ.q = ""; H.appendChild(finder());
+    var N = S.countries.reduce(function(t, k){ return t + (k.n || 0); }, 0); if(N) H.appendChild(el("p", "h-trust", COPEN.length + " ta davlat, " + N + " ta universitet. Har bir universitet sahifasida rasmiy manba va tekshirilgan sana bor."));
 
     var c = curC(), n = Object.keys(prog).filter(function(k){ return /^[a-z]{1,2}\d$/.test(k); }).length;
     if(!pub && (FAV.length || n)) main.appendChild(rowBtn("heart", ME_P.name ? ME_P.name + ", rejangizga qayting" : "Rejangizga qaytish", (c ? T(CM[c].name) + ": " : "") + T(FAV.length + " ta saqlangan universitet, " + n + " ta bajarilgan qadam"), "g", "#rejam"));
     main.appendChild(sec(secHead("Davlatni tanlang", "Hamma universitetlar", "qidiruv"), countryCards()));
-    var D = dueItems("", 6, 2);
-    if(D.length) main.appendChild(sec(secHead("Yaqin muddatlar", "Kalendar", "kalendar"), dueList(D, true)));
-    if(!pub){
-      main.appendChild(sec(secHead("Yo'nalish bo'yicha qidirish", "Hamma dasturlar", "dasturlar?daraja=&soha="), boxes(Object.keys(FIELDS).map(function(k){ return [FIELDS[k].i, FIELDS[k].t, "", "dasturlar?daraja=&soha=" + k]; }))));
+    main.appendChild(pathSec());
+    var D = dueItems("", COPEN.length, 1);
+    if(D.length) main.appendChild(sec(secHead("Yaqin muddatlar", "Kalendar", "kalendar", null, null, "Har davlatdan eng yaqini."), dueList(D, true)));
+    if(!pub){ var fb = boxes(Object.keys(FIELDS).map(function(k){ return [FIELDS[k].i, FIELDS[k].t, "", "dasturlar?daraja=&soha=" + k]; })); fb.classList.add("slim"); main.appendChild(sec(secHead("Yo'nalish bo'yicha qidirish", "Hamma dasturlar", "dasturlar?daraja=&soha="), fb)); }
+    main.appendChild(sec(secHead("Yana foydali"), tiles([pub ? ["star", "To'liq kurs", "Telegram ilovasida, shaxsiy kod bilan", "kurs"] : ["list", "Universitetlarni taqqoslash", "Uchtagacha yonma-yon", "taqqoslash"], ["users", "Ota-onalar uchun", "Xarajat, viza puli, xavfsizlik", "ota-onalar"], ["chat", "Yangiliklar", "Qabul va viza bo'yicha e'lonlar", "yangiliklar"], ["info", "Biz haqimizda", "Kimmiz, nimada yordam beramiz va qanday ishlaymiz", "biz-haqimizda"]])));
+    main.appendChild(askRow());
+  }
+  /* the whole way in four stages for the country picked here; every fact is the sourced one from countries.json */
+  var PATHC = "";
+  function pathSec(){
+    var pub = MODE === "public", sg = el("div", "seg path-c"), ol = el("ol", "path"), more = el("p", "path-m"); sg.setAttribute("role", "group"); sg.setAttribute("aria-label", "Mamlakat");
+    if(!CM[PATHC]) PATHC = curC() || COPEN[0];
+    function draw(){
+      var c = PATHC, m = CM[c], F = cInfo(c).facts || {}; ol.textContent = ""; more.textContent = "";
+      Array.prototype.forEach.call(sg.children, function(b){ var on = b.getAttribute("data-c") === c; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+      [["Universitet tanlang", "after", "Attestat bilan kirish", pub ? [["Menga mos davlat", "mos-davlat"], ["Universitetlar", m.unis]] : [["Menga mos universitet", "mos-universitet?davlat=" + c], ["Universitetlar", m.unis]]],
+       ["Pulini hisoblang", "funds", "Viza uchun mablag'", pub ? [["Davlatlarni taqqoslash", "davlatlar"]] : [["Stipendiyalar", m.grants], ["Xarajatlar kalkulyatori", "kalkulyator/" + c]]],
+       ["Hujjat va ariza topshiring", "due", "Ariza muddati", pub ? [["Kalendar", "kalendar"]] : [["Hujjatlarim", "hujjatlarim/" + c], ["Motivatsion xat", "xat"]]],
+       ["Viza oling va joylashing", "stay", "O'qishdan keyin qolish", pub ? [["Ota-onalar uchun", "ota-onalar"]] : [["Viza va keyin", c + "/viza"], ["Yashash", c === "italiya" ? "yashash" : c + "/yashash"]]]
+      ].forEach(function(x){
+        var li = el("li"), f = F[x[1]], k = el("div", "path-l"); li.appendChild(el("h3", null, x[0]));
+        if(f){ var p = el("p"); p.appendChild(el("small", null, x[2])); p.appendChild(el("b", null, f.v)); if(f.n) p.appendChild(el("small", "n", f.n)); li.appendChild(p); }
+        x[3].forEach(function(l){ var a = el("a", null, l[0]); a.href = "#" + l[1]; a.appendChild(ic("next")); k.appendChild(a); }); li.appendChild(k); ol.appendChild(li);
+      });
+      more.appendChild(btn("line", "steps", m.stepsT, "#" + m.steps));
     }
-    main.appendChild(sec(secHead("Vositalar"), boxes(pub ? [["users", "Ota-onalar uchun", "Xarajat, viza puli, xavfsizlik", "ota-onalar"], ["chat", "Yangiliklar", "Qabul va viza bo'yicha e'lonlar", "yangiliklar"], ["star", "To'liq kurs", "Telegram ilovasida, shaxsiy kod bilan", "kurs"]] :
-      [["cal", "Kalendar", "Muddatlar va o'z sanalaringiz", "kalendar"], ["wallet", "Xarajatlar kalkulyatori", "Bir yilga qancha pul kerak", "kalkulyator"], ["heart", "Mening rejam", "Saqlangan universitetlar va qadamlar", "rejam"], ["list", "Universitetlarni taqqoslash", "Uchtagacha yonma-yon", "taqqoslash"], ["users", "Ota-onalar uchun", "Xarajat, viza puli, xavfsizlik", "ota-onalar"], ["chat", "Yangiliklar", "Qabul va viza bo'yicha e'lonlar", "yangiliklar"]])));
-    main.appendChild(askRow()); main.appendChild(rowBtn("users", "Biz haqimizda", "Kimmiz, nimada yordam beramiz va qanday ishlaymiz", "g", "#biz-haqimizda"));
+    COPEN.forEach(function(c){ var b = el("button"); b.type = "button"; b.setAttribute("data-c", c); b.appendChild(flag(c)); b.appendChild(el("span", null, CM[c].brief || CM[c].name)); b.onclick = function(){ PATHC = c; draw(); }; sg.appendChild(b); });
+    draw(); return sec(secHead("Noldan vizagacha", null, null, null, null, "Har bosqichda nima kerakligi tanlangan davlatga moslashadi."), sg, ol, more);
   }
 
   /* ================= COMPARE COUNTRIES ================= */

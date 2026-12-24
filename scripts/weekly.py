@@ -109,6 +109,19 @@ def match_numbers():
     return out
 
 
+def uni_counts():
+    """countries.json "n" (shown on the home page) must equal the real number of universities"""
+    out = []
+    files = {"italiya": "universities", "germaniya": "germany", "vengriya": "hungary", "buyuk-britaniya": "uk", "turkiya": "turkey"}
+    C = json.loads(Path("content/countries.json").read_text())
+    for c in C if isinstance(C, list) else C["countries"]:
+        D = json.loads(Path(f"content/{files[c['id']]}.json").read_text())
+        n = len(D if isinstance(D, list) else D["unis"])
+        if c.get("n") != n:
+            out.append(f"countries.json: {c['id']} n={c.get('n')}, aslida {n} ta universitet")
+    return out
+
+
 def finish():
     bad = []
     names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem != "photos")
@@ -134,7 +147,7 @@ def finish():
         print(r.stdout.strip()[-120:])
         if r.returncode:
             bad.append("build_ics ishlamadi: " + r.stderr[-200:])
-    bad += grant_dates() + match_numbers()
+    bad += grant_dates() + match_numbers() + uni_counts()
     if "noindex" not in Path("index.html").read_text():
         bad.append("index.html da noindex yo'q")
     print("\n".join("XATO " + b for b in bad) if bad else "HAMMASI JOYIDA")

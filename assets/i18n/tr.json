@@ -1782,9 +1782,21 @@
 "Nimani topmadik": "Neyi bulamadık",
 "Bularni taxmin qilib yozmadik. Topshirishdan oldin rasmiy idoradan so'rang.": "Bunları tahmin ederek yazmadık. Başvurmadan önce resmî kuruma sorun.",
 "Rasmiy sahifaning o'zini o'qidik": "Resmî sayfanın kendisini okuduk",
-"Sahifa dasturlarga yopiq: qidiruv tizimidagi nusxasini o'qidik": "Sayfa programlara kapalı: arama motorundaki kopyasını okuduk"
+"Sahifa dasturlarga yopiq: qidiruv tizimidagi nusxasini o'qidik": "Sayfa programlara kapalı: arama motorundaki kopyasını okuduk",
+"Noldan vizagacha": "Sıfırdan vizeye",
+"Universitet tanlang": "Üniversite seçin",
+"Pulini hisoblang": "Parayı hesaplayın",
+"Hujjat va ariza topshiring": "Belge ve başvuruyu verin",
+"Viza oling va joylashing": "Vize alın ve yerleşin",
+"Har davlatdan eng yaqini.": "Her ülkeden en yakını.",
+"Yana foydali": "Ayrıca faydalı",
+"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "Her aşamada seçilen ülke için ne gerektiği gösterilir."
 },
 "p": [
+[
+"^(\\d+) ta davlat, (\\d+) ta universitet\\. Har bir universitet sahifasida rasmiy manba va tekshirilgan sana bor\\.$",
+"$1 ülke, $2 üniversite. Her üniversite sayfasında resmî kaynak ve kontrol tarihi var."
+],
 [
 "^(\\d+)/(\\d+) ta hujjat tayyor$",
 "$2 belgeden $1 tanesi hazır"

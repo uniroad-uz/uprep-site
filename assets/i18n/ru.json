@@ -1780,9 +1780,21 @@
 "Nimani topmadik": "Чего мы не нашли",
 "Bularni taxmin qilib yozmadik. Topshirishdan oldin rasmiy idoradan so'rang.": "Здесь мы ничего не додумывали. Перед подачей спросите в официальном ведомстве.",
 "Rasmiy sahifaning o'zini o'qidik": "Прочитали саму официальную страницу",
-"Sahifa dasturlarga yopiq: qidiruv tizimidagi nusxasini o'qidik": "Страница закрыта для программ: прочитали копию в поисковой системе"
+"Sahifa dasturlarga yopiq: qidiruv tizimidagi nusxasini o'qidik": "Страница закрыта для программ: прочитали копию в поисковой системе",
+"Noldan vizagacha": "С нуля до визы",
+"Universitet tanlang": "Выберите университет",
+"Pulini hisoblang": "Посчитайте деньги",
+"Hujjat va ariza topshiring": "Подайте документы и заявление",
+"Viza oling va joylashing": "Получите визу и устройтесь",
+"Har davlatdan eng yaqini.": "Ближайший срок по каждой стране.",
+"Yana foydali": "Ещё полезное",
+"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "На каждом этапе видно, что нужно именно для выбранной страны."
 },
 "p": [
+[
+"^(\\d+) ta davlat, (\\d+) ta universitet\\. Har bir universitet sahifasida rasmiy manba va tekshirilgan sana bor\\.$",
+"Стран: $1, университетов: $2. На странице каждого университета есть официальный источник и дата проверки."
+],
 [
 "^(\\d+)/(\\d+) ta hujjat tayyor$",
 "Готово документов: $1 из $2"

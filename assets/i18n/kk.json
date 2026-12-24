@@ -1784,9 +1784,21 @@
 "Nimani topmadik": "Нені таппадық",
 "Bularni taxmin qilib yozmadik. Topshirishdan oldin rasmiy idoradan so'rang.": "Бұларды болжап жазбадық. Тапсырмас бұрын ресми мекемеден сұраңыз.",
 "Rasmiy sahifaning o'zini o'qidik": "Ресми беттің өзін оқыдық",
-"Sahifa dasturlarga yopiq: qidiruv tizimidagi nusxasini o'qidik": "Бет бағдарламаларға жабық: іздеу жүйесіндегі көшірмесін оқыдық"
+"Sahifa dasturlarga yopiq: qidiruv tizimidagi nusxasini o'qidik": "Бет бағдарламаларға жабық: іздеу жүйесіндегі көшірмесін оқыдық",
+"Noldan vizagacha": "Нөлден визаға дейін",
+"Universitet tanlang": "Университет таңдаңыз",
+"Pulini hisoblang": "Ақшасын есептеңіз",
+"Hujjat va ariza topshiring": "Құжат пен өтініш тапсырыңыз",
+"Viza oling va joylashing": "Виза алып, орналасыңыз",
+"Har davlatdan eng yaqini.": "Әр ел бойынша ең жақыны.",
+"Yana foydali": "Тағы пайдалы",
+"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "Әр кезеңде таңдалған елге не керегі көрсетіледі."
 },
 "p": [
+[
+"^(\\d+) ta davlat, (\\d+) ta universitet\\. Har bir universitet sahifasida rasmiy manba va tekshirilgan sana bor\\.$",
+"$1 ел, $2 университет. Әр университет бетінде ресми дереккөз және тексерілген күні бар."
+],
 [
 "^(\\d+)/(\\d+) ta hujjat tayyor$",
 "$2 құжаттың $1-і дайын"

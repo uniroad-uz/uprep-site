@@ -1778,9 +1778,21 @@
 "Nimani topmadik": "What we did not find",
 "Bularni taxmin qilib yozmadik. Topshirishdan oldin rasmiy idoradan so'rang.": "We did not guess these. Ask the official office before you apply.",
 "Rasmiy sahifaning o'zini o'qidik": "We read the official page itself",
-"Sahifa dasturlarga yopiq: qidiruv tizimidagi nusxasini o'qidik": "The page is closed to programs: we read the search engine's copy"
+"Sahifa dasturlarga yopiq: qidiruv tizimidagi nusxasini o'qidik": "The page is closed to programs: we read the search engine's copy",
+"Noldan vizagacha": "From zero to the visa",
+"Universitet tanlang": "Choose a university",
+"Pulini hisoblang": "Work out the money",
+"Hujjat va ariza topshiring": "Send papers and apply",
+"Viza oling va joylashing": "Get the visa and settle in",
+"Har davlatdan eng yaqini.": "The nearest date for each country.",
+"Yana foydali": "Also useful",
+"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "Each stage shows what the chosen country asks for."
 },
 "p": [
+[
+"^(\\d+) ta davlat, (\\d+) ta universitet\\. Har bir universitet sahifasida rasmiy manba va tekshirilgan sana bor\\.$",
+"$1 countries, $2 universities. Every university page shows the official source and the date we checked it."
+],
 [
 "^(\\d+)/(\\d+) ta hujjat tayyor$",
 "$1 of $2 documents ready"

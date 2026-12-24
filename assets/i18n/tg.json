@@ -1784,9 +1784,21 @@
 "Nimani topmadik": "Чиро наёфтем",
 "Bularni taxmin qilib yozmadik. Topshirishdan oldin rasmiy idoradan so'rang.": "Инҳоро тахмин карда нанавиштем. Пеш аз супоридан аз идораи расмӣ пурсед.",
 "Rasmiy sahifaning o'zini o'qidik": "Худи саҳифаи расмиро хондем",
-"Sahifa dasturlarga yopiq: qidiruv tizimidagi nusxasini o'qidik": "Саҳифа барои барномаҳо пӯшида аст: нусхаи низоми ҷустуҷӯро хондем"
+"Sahifa dasturlarga yopiq: qidiruv tizimidagi nusxasini o'qidik": "Саҳифа барои барномаҳо пӯшида аст: нусхаи низоми ҷустуҷӯро хондем",
+"Noldan vizagacha": "Аз сифр то виза",
+"Universitet tanlang": "Донишгоҳро интихоб кунед",
+"Pulini hisoblang": "Маблағро ҳисоб кунед",
+"Hujjat va ariza topshiring": "Ҳуҷҷат ва ариза супоред",
+"Viza oling va joylashing": "Виза гиред ва ҷойгир шавед",
+"Har davlatdan eng yaqini.": "Наздиктарин мӯҳлати ҳар кишвар.",
+"Yana foydali": "Боз муфид",
+"Har bosqichda nima kerakligi tanlangan davlatga moslashadi.": "Дар ҳар марҳила чизи барои кишвари интихобшуда лозима нишон дода мешавад."
 },
 "p": [
+[
+"^(\\d+) ta davlat, (\\d+) ta universitet\\. Har bir universitet sahifasida rasmiy manba va tekshirilgan sana bor\\.$",
+"$1 кишвар, $2 донишгоҳ. Дар саҳифаи ҳар донишгоҳ манбаи расмӣ ва санаи санҷиш ҳаст."
+],
 [
 "^(\\d+)/(\\d+) ta hujjat tayyor$",
 "$1 аз $2 ҳуҷҷат омода аст"
