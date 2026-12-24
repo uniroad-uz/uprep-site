@@ -445,7 +445,39 @@
         "v": "Kirish imtihoni bor",
         "n": "Til sertifikati va o'rtacha baho bo'yicha minimal talab yo'q: qarorda asosiysi imtihon."
       },
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 8,
+        "list": [
+          "Conductive Education",
+          "Dietetics",
+          "Health Care Management with Health Tourism",
+          "Midwifery",
+          "Nursing",
+          "Optometry",
+          "Physiotherapy",
+          "Public Health Supervisor"
+        ],
+        "note": "Tibbiyot, stomatologiya va farmatsevtika alohida: ular 5–6 yillik yaxlit dastur.",
+        "src": "https://semmelweis.hu/english/education/english-language-program/"
+      },
+      "enm": {
+        "n": 4,
+        "min": true,
+        "list": [
+          "Nursing",
+          "Physiotherapy",
+          "Psychobiology",
+          "Systemic Psychology"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://semmelweis.hu/english/education/english-language-program/"
+      },
+      "til": {
+        "v": "IELTS 5.5 yoki TOEFL 50",
+        "n": "Optometriya va konduktiv pedagogika bakalavrida shunday. Tibbiyotga sertifikat shart emas: ingliz tili imtihon va suhbatda tekshiriladi.",
+        "src": "https://semmelweis.hu/admission/programs/optometry/"
+      }
     },
     {
       "id": "elte",
@@ -482,7 +514,17 @@
         "v": "50–180 €",
         "n": "Ko'pincha 100 €."
       },
-      "qs": "595"
+      "qs": "595",
+      "enb": {
+        "v": "Bor",
+        "note": "Universitet barcha darajalarda jami 100 dan ortiq inglizcha dastur borligini yozadi, bakalavr va magistraturani ajratmagan.",
+        "src": "https://apply.elte.hu/institutions/institution/4-eotvos-lorand-university"
+      },
+      "enm": {
+        "v": "Bor",
+        "note": "Universitet barcha darajalarda jami 100 dan ortiq inglizcha dastur borligini yozadi, bakalavr va magistraturani ajratmagan.",
+        "src": "https://apply.elte.hu/institutions/institution/4-eotvos-lorand-university"
+      }
     },
     {
       "id": "bme",
@@ -519,7 +561,35 @@
         "v": "Kirish imtihoni bor",
         "n": "Muhandislik bakalavriga onlayn imtihon bor: matematika va fizika (kimyo muhandisligida kimyo yoki fizika)."
       },
-      "qs": "751–760"
+      "qs": "751–760",
+      "enb": {
+        "n": 5,
+        "min": true,
+        "list": [
+          "Chemical Engineering",
+          "Civil Engineering",
+          "Computer Engineering",
+          "Electrical Engineering",
+          "Mechanical Engineering"
+        ],
+        "note": "Universitetning 2022/23 rasmiy katalogi bo'yicha: yangisini topmadik, hozirgi ro'yxatni universitetdan so'rang.",
+        "src": "https://www.bme.hu/sites/default/files/csatolmanyok/Bulletin%202022-2023_full.pdf"
+      },
+      "enm": {
+        "n": 7,
+        "min": true,
+        "list": [
+          "Architecture",
+          "Chemical Engineering",
+          "Computer Engineering",
+          "Construction Information Technology Engineering",
+          "Electrical Engineering",
+          "Environmental Engineering",
+          "Mechanical Engineering Modelling"
+        ],
+        "note": "Universitetning 2022/23 rasmiy katalogi bo'yicha: yangisini topmadik, hozirgi ro'yxatni universitetdan so'rang.",
+        "src": "https://www.bme.hu/sites/default/files/csatolmanyok/Bulletin%202022-2023_full.pdf"
+      }
     },
     {
       "id": "corvinus",
@@ -560,7 +630,36 @@
       "af": {
         "v": "100 €"
       },
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "v": "Ko'pchiligi",
+        "list": [
+          "Applied Economics",
+          "Business Informatics",
+          "Business and Management",
+          "Communication and Media Science",
+          "Data Science in Business",
+          "International Business",
+          "International Relations",
+          "Philosophy, Politics, Economy (PPE)"
+        ],
+        "note": "Universitetda 8 ta bakalavr bor, 80 foizdan ortig'ini ingliz tilida o'qish mumkin. Tilini dastur sahifasidan tekshiring.",
+        "src": "https://www.uni-corvinus.hu/post/landing-page/programmes/?lang=en"
+      },
+      "enm": {
+        "v": "Ko'pchiligi",
+        "list": [
+          "Economic Analysis",
+          "Finance",
+          "International Relations",
+          "Management and Leadership with CEMS",
+          "Marketing",
+          "Public Governance",
+          "Social Data Science"
+        ],
+        "note": "Magistraturaning taxminan 90 foizini ingliz tilida o'qish mumkin. Ro'yxatda bir qismi, tilini dastur sahifasidan tekshiring.",
+        "src": "https://www.uni-corvinus.hu/post/landing-page/programmes/?lang=en"
+      }
     },
     {
       "id": "debrecen",
@@ -598,7 +697,31 @@
         "v": "150 $",
         "n": "Kirish imtihoni 350 $."
       },
-      "qs": "600"
+      "qs": "600",
+      "enb": {
+        "n": 36,
+        "list": [
+          "Communication and Media Studies",
+          "English and American Studies",
+          "Health Care and Disease Prevention (Public Health)",
+          "Nursing and Patient Care (Physiotherapy)",
+          "Psychology",
+          "Romance Philology and Cultures (French Studies)"
+        ],
+        "note": "Yana 3 ta yaxlit tibbiyot dasturi bor. Soni universitetning rasmiy hisobotidan, ro'yxatda bir qismi.",
+        "src": "https://edu.unideb.hu/p/facts-and-figures"
+      },
+      "enm": {
+        "n": 42,
+        "list": [
+          "American Studies",
+          "English Studies",
+          "Instruction of English as a Foreign Language",
+          "Public Health"
+        ],
+        "note": "Soni universitetning rasmiy hisobotidan, ro'yxatda bir qismi.",
+        "src": "https://edu.unideb.hu/p/facts-and-figures"
+      }
     },
     {
       "id": "szeged",
@@ -635,7 +758,32 @@
         "v": "79 €",
         "n": "Har bir dastur uchun. Tibbiyotda ariza va imtihon birga 300 €."
       },
-      "qs": "633"
+      "qs": "633",
+      "enb": {
+        "n": 5,
+        "min": true,
+        "list": [
+          "Business Administration and Management",
+          "Communication and Media Studies",
+          "Computer Science",
+          "English and American Studies",
+          "Psychology"
+        ],
+        "note": "Ariza portalida barcha darajalarda jami 119 ta dastur bor. Ro'yxatda bir qismi.",
+        "src": "https://u-szeged.hu/english/study-programmes"
+      },
+      "enm": {
+        "n": 4,
+        "min": true,
+        "list": [
+          "Educational Assessment",
+          "Educational Sciences",
+          "English Studies",
+          "Instruction of English as a Foreign Language"
+        ],
+        "note": "Ariza portalida barcha darajalarda jami 119 ta dastur bor. Ro'yxatda bir qismi.",
+        "src": "https://u-szeged.hu/english/study-programmes"
+      }
     },
     {
       "id": "pecs",
@@ -672,7 +820,55 @@
         "v": "100–200 €",
         "n": "Dasturga qarab."
       },
-      "qs": "791–800"
+      "qs": "791–800",
+      "enb": {
+        "n": 18,
+        "min": true,
+        "list": [
+          "Archaeology",
+          "Business Administration and Management",
+          "Chemistry",
+          "Communication and Media Science",
+          "Designer Making (Ceramics Design)",
+          "Dietetics",
+          "Earth Sciences",
+          "Electronic Music and Media Art",
+          "English and American Studies",
+          "Geography",
+          "International Relations",
+          "Liberal Arts",
+          "Nursing",
+          "Orchestral and Choral Conducting",
+          "Pedagogy",
+          "Physics",
+          "Psychology",
+          "Social Work"
+        ],
+        "note": "Universitet barcha darajalarda 80 dan ortiq inglizcha dastur borligini yozadi. Ro'yxatda bir qismi.",
+        "src": "https://international.pte.hu/sites/international.pte.hu/files/2026-02/Program%20Guide%202026-2027%20web.pdf"
+      },
+      "enm": {
+        "n": 14,
+        "min": true,
+        "list": [
+          "Adult Education (Andragogy)",
+          "Aesthetics",
+          "American Studies",
+          "Archaeology",
+          "Balkan Studies",
+          "Business Development",
+          "Ceramics Design",
+          "English Studies",
+          "History",
+          "Instruction of English as a Foreign Language",
+          "International Relations",
+          "Management and Leadership",
+          "Social Work",
+          "Tourism Management"
+        ],
+        "note": "Universitet barcha darajalarda 80 dan ortiq inglizcha dastur borligini yozadi. Ro'yxatda bir qismi.",
+        "src": "https://international.pte.hu/sites/international.pte.hu/files/2026-02/Program%20Guide%202026-2027%20web.pdf"
+      }
     },
     {
       "id": "mate",
@@ -708,7 +904,38 @@
       "af": {
         "v": "100 €"
       },
-      "qs": "1001–1200"
+      "qs": "1001–1200",
+      "enb": {
+        "n": 12,
+        "list": [
+          "Agricultural Engineering",
+          "Agricultural and Business Digitalization",
+          "Biochemical Engineering",
+          "Business Administration and Management",
+          "Environmental Engineering",
+          "Film and Media Studies",
+          "Food Engineering",
+          "Horticultural Engineering",
+          "Landscape Management and Garden Construction Engineering",
+          "Mechanical Engineering",
+          "Tourism and Catering",
+          "Wildlife Management Engineering"
+        ],
+        "src": "https://en.uni-mate.hu/bsc-and-msc-programmes-in-english"
+      },
+      "enm": {
+        "n": 28,
+        "list": [
+          "Agricultural Biotechnology",
+          "Agricultural Economist",
+          "Agricultural Water Management Engineering",
+          "Aquaculture",
+          "Urban Systems Engineering",
+          "Viticulture and Oenology Engineering"
+        ],
+        "note": "Ro'yxatda bir qismi.",
+        "src": "https://en.uni-mate.hu/bsc-and-msc-programmes-in-english"
+      }
     },
     {
       "id": "obuda",
@@ -746,7 +973,40 @@
         "v": "150 €",
         "n": "Qaytarilmaydi."
       },
-      "qs": "1001–1200"
+      "qs": "1001–1200",
+      "enb": {
+        "n": 8,
+        "list": [
+          "Business Administration and Management",
+          "Commerce and Marketing",
+          "Computer Science Engineering",
+          "Electrical Engineering",
+          "Engineering Management",
+          "Environmental Engineering",
+          "Industrial Design Engineering",
+          "Mechatronical Engineering"
+        ],
+        "src": "https://uni-obuda.hu/wp-content/uploads/2025/11/Information_sheet_ObudaUni.pdf"
+      },
+      "enm": {
+        "n": 15,
+        "list": [
+          "Applied Mathematics",
+          "Architecture",
+          "Artificial Intelligence",
+          "Business Development",
+          "Business Informatics",
+          "Computer Science Engineering",
+          "Cyber Security Engineering",
+          "Data Science",
+          "Electrical Engineering",
+          "Marketing",
+          "Mechanical Engineering",
+          "Mechatronical Engineering"
+        ],
+        "note": "Ro'yxatda bir qismi.",
+        "src": "https://uni-obuda.hu/graduate-programs/"
+      }
     },
     {
       "id": "sze",
@@ -777,7 +1037,45 @@
       "af": {
         "v": "100 €"
       },
-      "qs": "1001–1200"
+      "qs": "1001–1200",
+      "enb": {
+        "n": 17,
+        "list": [
+          "Agricultural Engineering",
+          "Business Administration and Management",
+          "Civil Engineering",
+          "Computer Science",
+          "Food Engineering",
+          "International Business Economics",
+          "International Relations",
+          "Logistics Engineering",
+          "Nursing and Patient Care",
+          "Tourism and Hospitality",
+          "Vehicle Engineering"
+        ],
+        "note": "Ro'yxatda bir qismi.",
+        "src": "https://apply.sze.hu/courses"
+      },
+      "enm": {
+        "n": 34,
+        "list": [
+          "Architecture",
+          "Computer Science Engineering",
+          "Electrical Engineering",
+          "Health Care Management",
+          "Health Psychology",
+          "Infrastructure Civil Engineering",
+          "International Business and Economics",
+          "Marketing",
+          "Mechanical Engineering",
+          "Motorsport Engineering",
+          "Supply Chain Management",
+          "Tourism Management",
+          "Vehicle Engineering"
+        ],
+        "note": "Ro'yxatda bir qismi.",
+        "src": "https://apply.sze.hu/courses"
+      }
     },
     {
       "id": "miskolc",
@@ -809,7 +1107,46 @@
         "v": "150 €",
         "n": "Qaytarilmaydi."
       },
-      "qs": "1401+"
+      "qs": "1401+",
+      "enb": {
+        "n": 9,
+        "list": [
+          "Business Administration and Management",
+          "Chemical Engineering",
+          "Computer Science Engineering",
+          "International Relations",
+          "Logistics Engineering",
+          "Materials Engineering",
+          "Mechanical Engineering",
+          "Nursing and Patient Care",
+          "Performance"
+        ],
+        "src": "https://www.uni-miskolc.hu/wp-content/uploads/2026/09/Programme-Guide.pdf"
+      },
+      "enm": {
+        "n": 18,
+        "list": [
+          "Business Administration and Management",
+          "Central European Studies",
+          "Computer Science Engineering",
+          "Cultural Anthropology",
+          "Earth Sciences Engineering",
+          "English and American Studies",
+          "Environmental Science Engineering",
+          "European and International Business Law",
+          "Hydrogeological Engineering",
+          "International Relations",
+          "International Welding Engineering",
+          "Logistics Engineering",
+          "Materials Engineering",
+          "Mechanical Engineering",
+          "Metallurgical Engineering",
+          "Petroleum Engineering",
+          "Petroleum Geoengineering",
+          "Space Engineering"
+        ],
+        "src": "https://www.uni-miskolc.hu/wp-content/uploads/2026/09/Programme-Guide.pdf"
+      }
     },
     {
       "id": "pannon",
@@ -842,7 +1179,32 @@
         "v": "150 €",
         "n": "Qaytarilmaydi."
       },
-      "qs": "1001–1200"
+      "qs": "1001–1200",
+      "enb": {
+        "n": 5,
+        "min": true,
+        "list": [
+          "Business Administration and Management",
+          "Computer Science",
+          "Data Science in Business",
+          "International Business Economics",
+          "Tourism and Catering"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://www.gtk.uni-pannon.hu/en/for-international-applicants/"
+      },
+      "enm": {
+        "n": 4,
+        "min": true,
+        "list": [
+          "Computer Science Engineering",
+          "Management and Leadership",
+          "Marketing",
+          "Tourism Management"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://mik.uni-pannon.hu/en/for-admissions/academic-programs"
+      }
     },
     {
       "id": "univet",
@@ -883,7 +1245,25 @@
         "v": "Kirish imtihoni bor",
         "n": "Yozma imtihondan kamida 50% (biologiya va kimyo alohida 30%, ingliz tili 50%), keyin og'zaki imtihon."
       },
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "v": "1 ta yaxlit dastur",
+        "list": [
+          "Veterinary Medicine"
+        ],
+        "note": "Veterinariya 11 semestrlik yaxlit dastur: bakalavr va magistraturaga bo'linmaydi. Ingliz tilida o'qitiladi.",
+        "src": "https://univet.hu/en/education/general-information/"
+      },
+      "enm": {
+        "v": "Alohida yo'q",
+        "note": "Veterinariya 11 semestrlik yaxlit dastur: bakalavr va magistraturaga bo'linmaydi. Ingliz tilida o'qitiladi.",
+        "src": "https://univet.hu/en/education/general-information/"
+      },
+      "til": {
+        "v": "Sertifikat shart emas",
+        "n": "Ingliz tili kirish imtihonida tekshiriladi: kamida 50% kerak.",
+        "src": "https://univet.hu/en/education/admission/application/entrance-exams/"
+      }
     },
     {
       "id": "bge",
@@ -918,7 +1298,28 @@
       "af": {
         "v": "150 €"
       },
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 6,
+        "list": [
+          "Business Administration and Management",
+          "Commerce and Marketing",
+          "Communication and Media Studies",
+          "Finance and Accounting",
+          "International Business Economics",
+          "Tourism and Catering"
+        ],
+        "src": "https://uni-bge.hu/en/bachelors-program"
+      },
+      "enm": {
+        "n": 3,
+        "list": [
+          "International Economy and Business",
+          "Marketing",
+          "Tourism Management"
+        ],
+        "src": "https://uni-bge.hu/en/masters-programmes-in-english"
+      }
     },
     {
       "id": "metu",
@@ -954,7 +1355,34 @@
         "v": "150 €",
         "n": "Qaytarilmaydi."
       },
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 4,
+        "min": true,
+        "list": [
+          "Business Administration and Management",
+          "Communication and Media Studies",
+          "International Relations",
+          "Tourism and Catering"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://metropolitan.hu/en/tuition-fees"
+      },
+      "enm": {
+        "n": 7,
+        "min": true,
+        "list": [
+          "Business Development",
+          "Communication and Media Studies",
+          "International Economy and Business",
+          "MBA",
+          "Management and Leadership",
+          "Marketing",
+          "Tourism Management"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://metropolitan.hu/en/tuition-fees"
+      }
     },
     {
       "id": "nje",
@@ -981,7 +1409,34 @@
       "req": "Ingliz tili B2",
       "reqNote": "Bakalavrga B2 darajasi, MBA dasturiga IELTS 6.0 kerak.",
       "reqsrc": "https://nje.hu/en/study-programmes/in-english/preparatory-course",
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 8,
+        "list": [
+          "Business Administration and Management",
+          "Computer Science Engineering",
+          "Horticultural Engineering",
+          "International Business Economics",
+          "Logistics Engineering",
+          "Mechanical Engineering",
+          "Tourism and Catering",
+          "Vehicle Engineering"
+        ],
+        "src": "https://nje.hu/en/study-programmes/in-english"
+      },
+      "enm": {
+        "n": 2,
+        "list": [
+          "MBA",
+          "Regional and Environmental Economics"
+        ],
+        "src": "https://nje.hu/en/study-programmes/in-english"
+      },
+      "af": {
+        "v": "200 €",
+        "n": "Bir marta, birinchi yil kontrakti bilan birga to'lanadi, qaytarilmaydi.",
+        "src": "https://nje.hu/en/international-students/admission/tuition-fees-and-refund-policy"
+      }
     },
     {
       "id": "sopron",
@@ -1013,7 +1468,30 @@
         "v": "150 $",
         "n": "Qaytarilmaydi."
       },
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 3,
+        "list": [
+          "Business Administration and Management",
+          "International Business Economics",
+          "Timber Industry Engineering"
+        ],
+        "src": "https://international.uni-sopron.hu/programmes-1"
+      },
+      "enm": {
+        "n": 6,
+        "min": true,
+        "list": [
+          "Educational Science",
+          "Environmental Engineering",
+          "Geobioinformatics",
+          "International Economy and Business",
+          "Nature Conservation Engineering",
+          "Timber Industry Engineering"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://international.uni-sopron.hu/programmes-1"
+      }
     },
     {
       "id": "eszterhazy",
@@ -1049,7 +1527,35 @@
         "v": "100 €",
         "n": "Qaytarilmaydi."
       },
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 5,
+        "min": true,
+        "list": [
+          "Business Administration and Management",
+          "Computer Science",
+          "English Studies",
+          "Music Culture",
+          "Viticulture and Oenology Engineering"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://uni-eszterhazy.hu/en/m/students/prospective-students/tuition-fees-and-admission"
+      },
+      "enm": {
+        "n": 7,
+        "min": true,
+        "list": [
+          "American Studies",
+          "Artificial Intelligence",
+          "Computer Science",
+          "Geography",
+          "Graphic Design",
+          "International Relations",
+          "Management and Leadership"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://uni-eszterhazy.hu/en/m/students/prospective-students/graduate-programmes"
+      }
     },
     {
       "id": "kre",
@@ -1086,7 +1592,28 @@
         "v": "50 €",
         "n": "Har bir dastur uchun."
       },
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 2,
+        "min": true,
+        "list": [
+          "English and American Studies",
+          "Psychology"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://english.kre.hu/index.php/admission-degree-programmes/study-programmes-in-foreign-languages.html"
+      },
+      "enm": {
+        "n": 3,
+        "min": true,
+        "list": [
+          "English Studies",
+          "International Relations",
+          "Psychology"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://english.kre.hu/index.php/admission-degree-programmes/study-programmes-in-foreign-languages.html"
+      }
     },
     {
       "id": "ppke",
@@ -1126,7 +1653,34 @@
         "v": "200 €",
         "n": "Ayrim dasturlarda."
       },
-      "qs": "-"
+      "qs": "-",
+      "enb": {
+        "n": 2,
+        "min": true,
+        "list": [
+          "English and American Studies",
+          "History"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://ppke.hu/en/bachelor-s-programs"
+      },
+      "enm": {
+        "n": 9,
+        "min": true,
+        "list": [
+          "Archaeology",
+          "Bioinformatics",
+          "English Studies",
+          "History",
+          "Info-bionics Engineering",
+          "Instruction of English as a Foreign Language",
+          "International Relations",
+          "Political Science",
+          "Quantum Engineering"
+        ],
+        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "src": "https://ppke.hu/en/master-s-programs"
+      }
     }
   ],
   "uniNote": "Ro'yxatda biz tanlagan 20 ta asosiy universitet bor: hammasida ingliz tilida kamida bitta to'liq dastur bor va hammasi Stipendium Hungaricum'da qatnashadi. Bu reyting emas: Vengriyadagi barcha oliygohlar ro'yxati rektorlar konferensiyasi (MRK) saytida. To'lov va muddatlar oliygohlarning o'z portallaridan, imkon bo'lgan joyda O'zbekiston fuqaroligi tanlangan holda olindi: boshqa fuqarolik uchun farq qilishi mumkin. Stipendium Hungaricum'da qaysi dastur borligini stipendiumhungaricum.hu saytidagi Study Finder'da tekshiring: davlatingiz uchun ochiq yo'nalishlargina chiqadi. Stipendiya bilan kirganlar qabul to'lovlarini to'lamaydi. Ayrim oliygohlar 2027/28 narxlarini hali e'lon qilmagan: bunday joyda oxirgi e'lon qilingan yil yozilgan.",

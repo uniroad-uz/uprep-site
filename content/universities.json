@@ -9164,7 +9164,13 @@
     "fy": 156,
     "tuition": "O'zbekiston, Qozog'iston va Tojikiston (OECD'ga kirmaydi) fuqarolari birinchi kursda faqat 156 € to'laydi. Yetarli kredit yig'ilsa, keyingi yillarda ham shunday qoladi. Turkiya OECD a'zosi: daromadga (ISEE parificato) qarab yoki eng yuqori summa.",
     "req": "Dasturga qarab",
-    "reqNote": "Rasmiy qabul sahifasida har dasturning til talabi alohida hujjatda berilgan, uni topshirishdan oldin oching."
+    "reqNote": "Rasmiy qabul sahifasida har dasturning til talabi alohida hujjatda berilgan, uni topshirishdan oldin oching.",
+    "qs": "662",
+    "til": {
+      "v": "Ingliz tili B2",
+      "n": "Sertifikat ariza bilan birga topshiriladi. Avval ingliz tilida o'qigan bo'lsangiz, ko'p dasturga shu haqdagi ma'lumotnoma yetadi.",
+      "src": "https://www.international.univpm.it/english-language-requirement/"
+    }
   },
   {
     "id": "univaq",
@@ -9350,7 +9356,8 @@
     "feeShort": "156 € + ISEE bo'yicha",
     "fy": 156,
     "req": "Ingliz tili B2",
-    "reqNote": "Magistratura uchun. Italyan tilidagi dasturlarga italyan tili B2."
+    "reqNote": "Magistratura uchun. Italyan tilidagi dasturlarga italyan tili B2.",
+    "qs": "1001–1200"
   },
   {
     "id": "unicam",
@@ -9497,7 +9504,8 @@
     "feeShort": "456–956 €",
     "fy": 456,
     "req": "IELTS, TOEFL yoki Cambridge",
-    "reqNote": "Ingliz tilidagi dasturlar uchun sertifikat yuklash shart. MOI ma'lumotnomasi qabul qilinmaydi. Italyan tilidagi dasturlarga italyan tili B2."
+    "reqNote": "Ingliz tilidagi dasturlar uchun sertifikat yuklash shart. MOI ma'lumotnomasi qabul qilinmaydi. Italyan tilidagi dasturlarga italyan tili B2.",
+    "qs": "-"
   },
   {
     "id": "unical",
