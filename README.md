@@ -1,11 +1,14 @@
 # Uniroad (sobiq Uniroad) — chet elda o'qish platformasi
 
-Sayt: https://uniroad.org (domen Cloudflare'da, GitHub Pages'ga ulangan; eski manzil https://uniroad-uz.github.io/uprep-site/ yangisiga yo'naltiriladi)
+Sayt: https://uniroad-uz.github.io/uprep-site/ (uniroad.org domeni Cloudflare'da sotib olingan, lekin saytga hali ulanmagan)
 
 ## Matnlarni tahrirlash
 app.pagescms.org → uprep-site. Bo'limlar: Bosh sahifa, Biz haqimizda, Noldan: to'liq yo'riqnoma, Bosqichlar (kurs), Davlatlar, Italiya sahifasi, Shaharlar, Universitetlar, Kalendar, Materiallar. **Save** bosilgach sayt 1–2 daqiqada yangilanadi.
 
 **Eslatma:** «Noldan» matni CMS'da o'zgartirilsa, sahifa darhol yangilanadi, lekin `media/uniroad-noldan-yoriqnoma.pdf` fayli avtomatik o'zgarmaydi. Uni Playwright bilan `#noldan` sahifasidan qayta yaratish kerak.
+
+## To'liq qo'llanma (PDF)
+`python3 scripts/build_qollanma.py` beshala davlat bo'yicha bitta PDF yasaydi: `dist/qollanma/uniroad-toliq-qollanma.pdf`. Matn `content/` dagi ma'lumotdan olinadi, shuning uchun narx yoki sana o'zgargach qayta ishga tushirish kifoya. Fayl saytga qo'yilmagan.
 
 ## Hisob va to'lovni yoqish (bir marta)
 1. **Supabase** (supabase.com, GitHub bilan kiring) → New project.
