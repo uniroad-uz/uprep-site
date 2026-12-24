@@ -90,6 +90,25 @@ def grant_dates():
     return out
 
 
+def match_numbers():
+    """university match test tags (_m): every number must also stand in the text of the same university"""
+    out = []
+    for n in ("universities", "hungary", "uk", "turkey"):
+        D = json.loads(Path(f"content/{n}.json").read_text())
+        for u in D if isinstance(D, list) else D["unis"]:
+            m = u.get("_m")
+            if not m:
+                continue
+            text = json.dumps([u.get(k) for k in ("req", "reqNote", "pg", "exam", "til", "acad", "english", "fnd")], ensure_ascii=False)
+            nums = {float(x.replace(",", ".")) for x in re.findall(r"\d+(?:[.,]\d+)?", text)}
+            want = [x for r in m.get("i", {}).values() for x in r if not (x == 5.5 and "B2" in text)]
+            want += [x for k in "gal" for x in m.get(k, {}).values() if x] + m.get("y", []) + [m[k] for k in "s" if m.get(k)]
+            for v in want:
+                if not any(abs(v - k) < 0.01 or abs(v - k * 20) < 0.6 or abs(v - k * 25) < 0.6 for k in nums):
+                    out.append(f"{n}/{u['id']}: _m dagi {v} matnda yo'q (talab matni va _m birga yangilanadi)")
+    return out
+
+
 def finish():
     bad = []
     names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem != "photos")
@@ -115,7 +134,7 @@ def finish():
         print(r.stdout.strip()[-120:])
         if r.returncode:
             bad.append("build_ics ishlamadi: " + r.stderr[-200:])
-    bad += grant_dates()
+    bad += grant_dates() + match_numbers()
     if "noindex" not in Path("index.html").read_text():
         bad.append("index.html da noindex yo'q")
     print("\n".join("XATO " + b for b in bad) if bad else "HAMMASI JOYIDA")

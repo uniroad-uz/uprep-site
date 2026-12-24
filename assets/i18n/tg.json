@@ -1511,9 +1511,127 @@
 "Hozir yopiq. Keyingi qabulga tayyorlaning:": "Ҳоло пӯшида. Ба қабули навбатӣ омода шавед:",
 "Davlat bo'yicha to'liq ma'lumot": "Маълумоти пурра аз рӯи кишвар",
 "5 davlat stipendiyalaridan qidirish": "Ҷустуҷӯ дар стипендияҳои 5 кишвар",
-"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "Ин рӯйхат ҳамаи стипендияҳоро дар бар намегирад: танҳо онҳое ҳастанд, ки саҳифаи расмиашонро хонда санҷидаем. Агар донишгоҳи шумо дар рӯйхат набошад, ин маънои онро надорад, ки стипендия надорад. Пеш аз супоридан шарт ва мӯҳлатро дар саҳифаи расмӣ боз санҷед."
+"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "Ин рӯйхат ҳамаи стипендияҳоро дар бар намегирад: танҳо онҳое ҳастанд, ки саҳифаи расмиашонро хонда санҷидаем. Агар донишгоҳи шумо дар рӯйхат набошад, ин маънои онро надорад, ки стипендия надорад. Пеш аз супоридан шарт ва мӯҳлатро дар саҳифаи расмӣ боз санҷед.",
+"Maktab, litsey yoki kollejdan keyin": "Пас аз мактаб, литсей ё коллеҷ",
+"Bakalavr diplomingiz bor yoki oxirgi kursdasiz": "Дипломи бакалавр доред ё дар курси охир ҳастед",
+"Attestat yoki diplomingiz qaysi davlatdan?": "Аттестат ё дипломатон аз кадом кишвар аст?",
+"Bitirgansiz yoki shu yil bitirasiz": "Хатм кардаед ё имсол хатм мекунед",
+"Akademik litsey, kollej yoki 12 yillik maktab": "Литсейи академӣ, коллеҷ ё мактаби 12-сола",
+"Jami 12 yil o'qigansiz": "Ҷамъ 12 сол хондаед",
+"Universitetda 1 yil tugatganman": "Дар донишгоҳ 1 солро хатм кардаам",
+"Universitetda 2 yil yoki ko'proq": "Дар донишгоҳ 2 сол ё бештар",
+"O'rtacha bahoingiz qancha?": "Баҳои миёнаатон чанд аст?",
+"90% va yuqori": "90% ва болотар",
+"5 ballikda taxminan 4.5 dan": "Дар 5-балла тақрибан аз 4.5",
+"5 ballikda taxminan 4.0–4.4": "Дар 5-балла тақрибан 4.0–4.4",
+"5 ballikda taxminan 3.5–3.9": "Дар 5-балла тақрибан 3.5–3.9",
+"5 ballikda taxminan 3.0–3.4": "Дар 5-балла тақрибан 3.0–3.4",
+"Bilmayman": "Намедонам",
+"IELTS 7.0 va yuqori": "IELTS 7.0 ва болотар",
+"Nemis tilini o'rganishga tayyorman": "Ба омӯхтани забони олмонӣ омодаам",
+"Germaniyada tanlov ancha ko'payadi": "Дар Олмон интихоб хеле бештар мешавад",
+"Nemis tilim C1": "Забони олмониам C1",
+"DSH-2, TestDaF yoki Goethe C1": "DSH-2, TestDaF ё Goethe C1",
+"Kirish imtihoni topshirasizmi?": "Имтиҳони қабул месупоред?",
+"Imtihonsiz bo'lsin": "Бе имтиҳон бошад",
+"Ha, topshiraman": "Ҳа, месупорам",
+"SAT natijam bor: 1200+": "Натиҷаи SAT дорам: 1200+",
+"TR-YÖS natijam bor: 400+": "Натиҷаи TR-YÖS дорам: 400+",
+"Stipendiya kerak": "Стипендия лозим аст",
+"6 000 € gacha": "то 6 000 €",
+"Mos dasturlar:": "Барномаҳои мувофиқ:",
+"Ingliz tilidagi bakalavr dasturini topmadik": "Бакалавриати англисиро наёфтем",
+"Yo'nalish borligini universitet saytidan tekshiring": "Дар сомонаи донишгоҳ санҷед, ки ин самт ҳаст ё не",
+"12 yillik ta'lim kerak: avval Foundation yoki 1 yil universitet": "Таҳсили 12-сола лозим: аввал Foundation ё 1 соли донишгоҳ",
+"Ma'lumotingiz to'g'ri keladi": "Маълумотатон мувофиқ аст",
+"YKS natijasi va 4 yillik bakalavrga joylashganingiz so'raladi": "Натиҷаи YKS ва ҷойгиршавӣ ба бакалаври 4-сола талаб мешавад",
+"Davlatingiz hujjatlari bo'yicha shartni qabul bo'limidan so'rang": "Шарти ҳуҷҷатҳои кишваратонро аз шуъбаи қабул пурсед",
+"Tojikiston attestatining o'zi bilan kirib bo'lmaydi: avval 1–2 yil universitet kerak": "Танҳо бо аттестати Тоҷикистон дохил шудан мумкин нест: аввал 1–2 соли донишгоҳ лозим",
+"Avval Studienkolleg: 1 yillik tayyorlov kursi": "Аввал Studienkolleg: курси тайёрии 1-сола",
+"Ma'lumotingiz to'g'ri keladi: yaqin yo'nalishga topshirasiz": "Маълумотатон мувофиқ аст: ба самти наздик месупоред",
+"Universitetda o'qigan yilingiz 1-kursga topshirishga yetadi": "Соли дар донишгоҳ хондаатон барои курси 1 кофӣ аст",
+"Akademik litsey diplomi bilan 1-kursga topshirish mumkin": "Бо дипломи литсейи академӣ ба курси 1 супоридан мумкин",
+"Universitetda o'qiganingiz foundation o'rnini bosadimi: qabul bo'limidan so'rang": "Аз шуъбаи қабул пурсед, ки таҳсили донишгоҳиатон ҷои foundation-ро мегирад ё не",
+"Avval foundation yili kerak": "Аввал соли foundation лозим аст",
+"Attestat bilan odatda avval foundation kerak: universitetdan so'rang": "Бо аттестат одатан аввал foundation лозим: аз донишгоҳ пурсед",
+"Diplomingizdan qanday baho kerakligi yozilmagan: oldin qabul bo'limidan so'rang": "Аз дипломатон кадом баҳо лозим будан навишта нашудааст: аввал аз шуъбаи қабул пурсед",
+"4 yillik bakalavr diplomi sahifada tilga olinmagan: oldin yozib so'rang": "Дар саҳифа дипломи бакалаври 4-сола зикр нашудааст: аввал нависед ва пурсед",
+"Bakalavr yo'nalishingiz mos bo'lishi kerak: universitet fanlaringizni solishtiradi": "Самти бакалавратон бояд мувофиқ бошад: донишгоҳ фанҳоятонро муқоиса мекунад",
+"Turkiya attestati bilan YKS orqali kiriladi, chet elliklar kvotasi orqali emas": "Бо аттестати Туркия тавассути YKS дохил мешаванд, на бо квотаи хориҷиён",
+"Imtihon natijangiz yetadi:": "Натиҷаи имтиҳонатон мерасад:",
+"Imtihon balli dasturga qarab:": "Холи имтиҳон аз рӯи барнома:",
+"Kirish imtihonisiz qabul yo'q:": "Бе имтиҳони қабул намегиранд:",
+"Kirish imtihoni kerak:": "Имтиҳони қабул лозим:",
+"Kirish imtihonisiz dasturlar ham bor": "Барномаҳои бе имтиҳон ҳам ҳастанд",
+"Kirish imtihoni bor-yo'qligini dastur sahifasidan tekshiring": "Дар саҳифаи барнома санҷед, ки имтиҳони қабул ҳаст ё не",
+"Universitetning o'z kirish imtihoni bor": "Донишгоҳ имтиҳони қабули худро дорад",
+"Tibbiyot, stomatologiya va farmatsiyaga kirish imtihoni bor": "Барои тиб, стоматология ва фарматсия имтиҳони қабул ҳаст",
+"Nemis tili yetadi:": "Забони олмонӣ мерасад:",
+"Nemis tili kerak:": "Забони олмонӣ лозим:",
+"Ingliz tili talabi dastur sahifasida": "Талаби забони англисӣ дар саҳифаи барнома",
+"Inglizcha dasturda ingliz tili balingiz yetmasa, avval 1 yil tayyorlov kursi o'qiysiz": "Дар барномаи англисӣ агар холи забонатон нарасад, аввал 1 сол курси тайёрӣ мехонед",
+"Kontrakt oila daromadiga qarab: 0 € dan boshlanadi": "Пули таҳсил аз даромади оила: аз 0 € сар мешавад",
+"Kontrakt yo'q, faqat semestr to'lovi": "Пули таҳсил нест, танҳо пардохти семестр",
+"Kontrakt narxini dastur sahifasidan tekshiring": "Нархи таҳсилро дар саҳифаи барнома санҷед",
+"Kontraktsiz o'qish uchun stipendiya yutish kerak:": "Барои бепул хондан бояд стипендия гиред:",
+"Kontraktni yopadigan stipendiya yo'lini topmadik": "Стипендияеро, ки пули таҳсилро мепӯшонад, наёфтем",
+"Eng arzon kontrakti byudjetingizga to'g'ri keladi": "Арзонтарин пули таҳсил ба буҷетатон мувофиқ аст",
+"Kontrakt byudjetingizga to'g'ri keladi": "Пули таҳсил ба буҷетатон мувофиқ аст",
+"Kontrakt byudjetingizdan biroz baland": "Пули таҳсил аз буҷетатон каме баланд аст",
+"Kontrakt byudjetingizdan baland": "Пули таҳсил аз буҷетатон баланд аст",
+"Mos": "Мувофиқ",
+"Shart bilan": "Бо шарт",
+"Qiyin": "Душвор",
+"Siz aytgan ma'lumotlar tekshirgan shartlarimizga to'g'ri keladi.": "Ҷавобҳоятон ба шартҳои санҷидаи мо мувофиқанд.",
+"Kirish mumkin, lekin avval bitta yoki bir nechta shartni bajarish kerak: ular kartada yozilgan.": "Дохил шудан мумкин, вале аввал бояд як ё чанд шартро иҷро кунед: онҳо дар корт навишта шудаанд.",
+"Hozirgi ma'lumotlaringiz bilan to'siq bor: sababi kartada yozilgan.": "Бо маълумоти ҳозираатон монеа ҳаст: сабаб дар корт навишта шудааст.",
+"Javoblaringiz (o'zgartirish uchun bosing)": "Ҷавобҳоятон (барои тағйир пахш кунед)",
+"Bu guruhda universitet yo'q. Boshqa guruhni yoki boshqa davlatni tanlang.": "Дар ин гурӯҳ донишгоҳ нест. Гурӯҳ ё кишвари дигарро интихоб кунед.",
+"Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan umumiy talablarni solishtiramiz: tanlangan dasturning o'z sharti qattiqroq bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "Ин кафолати қабул нест. Мо танҳо талаботи умумии саҳифаҳои расмиро муқоиса мекунем: шарти барномаи интихобшуда метавонад сахттар бошад. Хароҷоти зиндагӣ ва маблағи виза ин ҷо ба ҳисоб гирифта нашудааст.",
+"Daraja, fuqarolik va muddat bo'yicha": "Аз рӯи зина, шаҳрвандӣ ва мӯҳлат",
+"Baho, til va byudjet bo'yicha": "Аз рӯи баҳо, забон ва буҷет"
 },
 "p": [
+[
+"^(\\d+) ta universitet ko'rsatilmadi: dasturlar ro'yxatida siz tanlagan yo'nalish ingliz tilida yo'q\\.$",
+"$1 донишгоҳ нишон дода нашуд: дар рӯйхати барномаҳо самти интихобшуда ба англисӣ нест."
+],
+[
+"^Ingliz tili sertifikati kerak: (.+)$",
+"Шаҳодатномаи забони англисӣ лозим: $1"
+],
+[
+"^Ingliz tili dasturga qarab: (.+)$",
+"Забони англисӣ аз рӯи барнома: $1"
+],
+[
+"^Ingliz tili yetadi: (.+)$",
+"Забони англисӣ мерасад: $1"
+],
+[
+"^Attestat bilan ham qabul qiladi: kamida (\\d+)%$",
+"Бо аттестат ҳам қабул мекунад: камаш $1%"
+],
+[
+"^Baho yetmaydi: kamida (\\d+)% kerak$",
+"Баҳо намерасад: камаш $1% лозим"
+],
+[
+"^Baho chegarada: kamida (\\d+)% kerak$",
+"Баҳо дар сарҳад: камаш $1% лозим"
+],
+[
+"^Bahongiz yetishini tekshiring: kamida (\\d+)% kerak$",
+"Баҳоятонро санҷед: камаш $1% лозим"
+],
+[
+"^Baho yetadi: kamida (\\d+)%$",
+"Баҳо мерасад: камаш $1%"
+],
+[
+"^Bir necha savolga javob bering: 5 davlatdagi (\\d+) ta universitetning rasmiy talablari bilan solishtiramiz va nega mos yoki mos emasligini yozamiz\\.$",
+"Ба чанд савол ҷавоб диҳед: бо талаботи расмии $1 донишгоҳи 5 кишвар муқоиса карда, менависем, ки чаро мувофиқ аст ё не."
+],
 [
 "^Muddatlar har hafta rasmiy manbalardan AI yordamida qayta tekshiriladi: Italiya to'liq, qolgan 4 davlat universitetlari navbat bilan\\. Har bir universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
 "Мӯҳлатҳо ҳар ҳафта аз манбаъҳои расмӣ бо ёрии ЗС аз нав санҷида мешаванд: Италия пурра, донишгоҳҳои 4 кишвари дигар бо навбат. Дар саҳифаи ҳар донишгоҳ санаи санҷиши охирин навишта шудааст. Ҳар сана танҳо пас аз тасдиқи манбаи расмӣ илова мешавад. Навсозии охирин: $1"

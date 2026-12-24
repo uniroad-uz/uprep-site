@@ -722,6 +722,9 @@
         "v": "IELTS 5.5 yoki TOEFL 50",
         "n": "Optometriya va konduktiv pedagogika bakalavrida shunday. Tibbiyotga sertifikat shart emas: ingliz tili imtihon va suhbatda tekshiriladi.",
         "src": "https://semmelweis.hu/admission/programs/optometry/"
+      },
+      "_m": {
+        "x": 1
       }
     },
     {
@@ -769,6 +772,17 @@
         "v": "Bor",
         "note": "Universitet barcha darajalarda jami 100 dan ortiq inglizcha dastur borligini yozadi, bakalavr va magistraturani ajratmagan.",
         "src": "https://apply.elte.hu/institutions/institution/4-eotvos-lorand-university"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            5.5,
+            7
+          ]
+        }
       }
     },
     {
@@ -834,6 +848,17 @@
         ],
         "note": "Universitetning 2022/23 rasmiy katalogi bo'yicha: yangisini topmadik, hozirgi ro'yxatni universitetdan so'rang.",
         "src": "https://www.bme.hu/sites/default/files/csatolmanyok/Bulletin%202022-2023_full.pdf"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            5.5
+          ]
+        },
+        "x": 1
       }
     },
     {
@@ -904,6 +929,13 @@
         ],
         "note": "Magistraturaning taxminan 90 foizini ingliz tilida o'qish mumkin. Ro'yxatda bir qismi, tilini dastur sahifasidan tekshiring.",
         "src": "https://www.uni-corvinus.hu/post/landing-page/programmes/?lang=en"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            6
+          ]
+        }
       }
     },
     {
@@ -966,6 +998,17 @@
         ],
         "note": "Soni universitetning rasmiy hisobotidan, ro'yxatda bir qismi.",
         "src": "https://edu.unideb.hu/p/facts-and-figures"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            5.5
+          ]
+        },
+        "x": 2
       }
     },
     {
@@ -1028,6 +1071,17 @@
         ],
         "note": "Ariza portalida barcha darajalarda jami 119 ta dastur bor. Ro'yxatda bir qismi.",
         "src": "https://u-szeged.hu/english/study-programmes"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            5.5
+          ]
+        },
+        "x": 2
       }
     },
     {
@@ -1113,6 +1167,16 @@
         ],
         "note": "Universitet barcha darajalarda 80 dan ortiq inglizcha dastur borligini yozadi. Ro'yxatda bir qismi.",
         "src": "https://international.pte.hu/sites/international.pte.hu/files/2026-02/Program%20Guide%202026-2027%20web.pdf"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            6
+          ],
+          "m": [
+            6
+          ]
+        }
       }
     },
     {
@@ -1180,6 +1244,18 @@
         ],
         "note": "Ro'yxatda bir qismi.",
         "src": "https://en.uni-mate.hu/bsc-and-msc-programmes-in-english"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5,
+            6
+          ],
+          "m": [
+            5.5,
+            6
+          ]
+        }
       }
     },
     {
@@ -1251,6 +1327,16 @@
         ],
         "note": "Ro'yxatda bir qismi.",
         "src": "https://uni-obuda.hu/graduate-programs/"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            6
+          ]
+        }
       }
     },
     {
@@ -1320,6 +1406,14 @@
         ],
         "note": "Ro'yxatda bir qismi.",
         "src": "https://apply.sze.hu/courses"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5,
+            6
+          ]
+        }
       }
     },
     {
@@ -1391,6 +1485,16 @@
           "Space Engineering"
         ],
         "src": "https://www.uni-miskolc.hu/wp-content/uploads/2026/09/Programme-Guide.pdf"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            5.5
+          ]
+        }
       }
     },
     {
@@ -1449,6 +1553,16 @@
         ],
         "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
         "src": "https://mik.uni-pannon.hu/en/for-admissions/academic-programs"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            5.5
+          ]
+        }
       }
     },
     {
@@ -1508,6 +1622,9 @@
         "v": "Sertifikat shart emas",
         "n": "Ingliz tili kirish imtihonida tekshiriladi: kamida 50% kerak.",
         "src": "https://univet.hu/en/education/admission/application/entrance-exams/"
+      },
+      "_m": {
+        "x": 1
       }
     },
     {
@@ -1564,6 +1681,16 @@
           "Tourism Management"
         ],
         "src": "https://uni-bge.hu/en/masters-programmes-in-english"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            5.5
+          ]
+        }
       }
     },
     {
@@ -1627,6 +1754,16 @@
         ],
         "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
         "src": "https://metropolitan.hu/en/tuition-fees"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            6
+          ]
+        }
       }
     },
     {
@@ -1681,6 +1818,16 @@
         "v": "200 €",
         "n": "Bir marta, birinchi yil kontrakti bilan birga to'lanadi, qaytarilmaydi.",
         "src": "https://nje.hu/en/international-students/admission/tuition-fees-and-refund-policy"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            5.5
+          ]
+        }
       }
     },
     {
@@ -1736,6 +1883,16 @@
         ],
         "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
         "src": "https://international.uni-sopron.hu/programmes-1"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            5.5
+          ]
+        }
       }
     },
     {
@@ -1800,6 +1957,16 @@
         ],
         "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
         "src": "https://uni-eszterhazy.hu/en/m/students/prospective-students/graduate-programmes"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            5.5
+          ]
+        }
       }
     },
     {
@@ -1858,6 +2025,16 @@
         ],
         "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
         "src": "https://english.kre.hu/index.php/admission-degree-programmes/study-programmes-in-foreign-languages.html"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            5.5
+          ]
+        }
       }
     },
     {
@@ -1925,6 +2102,16 @@
         ],
         "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
         "src": "https://ppke.hu/en/master-s-programs"
+      },
+      "_m": {
+        "i": {
+          "b": [
+            5.5
+          ],
+          "m": [
+            5.5
+          ]
+        }
       }
     }
   ],

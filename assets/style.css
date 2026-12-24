@@ -2202,3 +2202,17 @@ main > .row{margin-top:28px}
 .gs-t{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.gs-t .tag{height:auto;min-height:26px;padding:3px 9px;font-size:13px;white-space:pre-wrap}
 .gs-h{margin:14px 0 0;font:700 17px/1.3 var(--display)}.gs-c{grid-column:1/-1;margin:14px 0 0;font-size:16px;font-weight:700;color:var(--ink-2)}.gs-by a{text-decoration:none}
 .gs-t .tag{max-width:100%;overflow-wrap:anywhere}.gs .g-left{min-width:0}.gs .res-link{min-width:0;overflow-wrap:anywhere}
+/* match: three groups with reasons */
+.quiz.done{max-width:none}.mq-h{flex-basis:100%;margin:0 0 2px;font-size:15px;color:var(--muted)}
+.mq-t{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 14px}
+.mq-tb{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:14px 16px;border-radius:var(--r-lg);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line-2);text-align:left;color:var(--ink)}
+.mq-tb b{font:900 clamp(26px,4vw,34px)/1 var(--display)}.mq-tb span{font-size:clamp(14px,2vw,16px);font-weight:700;overflow-wrap:anywhere}.mq-tb.t0 b{color:var(--green)}.mq-tb.t1 b{color:var(--amber)}.mq-tb.t2 b{color:var(--red)}
+.mq-tb.on{box-shadow:inset 0 0 0 2px var(--navy)}
+.mq-x{margin:16px 0 0;font-size:16px;color:var(--ink-2)}
+.mq .g-h{align-items:center;flex-wrap:nowrap}.mq .g-h h3{margin:0;min-width:0;font:800 clamp(18px,2vw,20.5px)/1.25 var(--display);overflow-wrap:anywhere}.mq .g-h h3 a{color:inherit;text-decoration:none}.mq .g-h h3 a:hover{text-decoration:underline;text-underline-offset:4px}.mq .g-h .heart{position:static;flex:none}
+.mq-f{margin:6px 0 0;font-size:15.5px;color:var(--ink-2)}
+.mq-r{display:grid;gap:8px;margin:14px 0;padding:0;list-style:none}.mq-r li{display:flex;gap:10px;font-size:15.5px;line-height:1.45;min-width:0}.mq-r li > span{min-width:0;overflow-wrap:anywhere}.mq-r svg{flex:none;width:19px;height:19px;margin-top:2px;color:var(--muted)}
+.mq-r .ok svg{color:var(--green)}.mq-r .need svg{color:var(--amber)}.mq-r .no svg{color:var(--red)}
+:root{--amber:#8A5A00}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){--amber:#E3B341} }
+:root[data-theme="dark"]{--amber:#E3B341}

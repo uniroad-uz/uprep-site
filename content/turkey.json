@@ -916,6 +916,13 @@
    "acad": {
     "v": "Attestatning o'zi yetmaydi",
     "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   },
+   "_m": {
+    "y": [
+     400
+    ],
+    "s": 1200,
+    "k": "100/140"
    }
   },
   {
@@ -1139,6 +1146,15 @@
    "acad": {
     "v": "Attestat kamida 90%",
     "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   },
+   "_m": {
+    "y": [],
+    "s": 1200,
+    "a": {
+     "UZ": 90,
+     "TJ": 90
+    },
+    "k": "125/140"
    }
   },
   {
@@ -1289,6 +1305,12 @@
    "acad": {
     "v": "Attestatning o'zi yetmaydi",
     "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   },
+   "_m": {
+    "y": [
+     450
+    ],
+    "s": 1350
    }
   },
   {
@@ -1381,6 +1403,12 @@
    "acad": {
     "v": "Attestatning o'zi yetmaydi",
     "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   },
+   "_m": {
+    "y": [
+     450
+    ],
+    "s": 1100
    }
   },
   {
@@ -1487,6 +1515,12 @@
    "acad": {
     "v": "Attestatning o'zi yetmaydi",
     "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   },
+   "_m": {
+    "y": [
+     300
+    ],
+    "s": 1000
    }
   },
   {
@@ -1601,6 +1635,13 @@
    "acad": {
     "v": "Attestat 80/100, faqat bo'sh o'rinlarga",
     "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   },
+   "_m": {
+    "y": [
+     200,
+     440
+    ],
+    "s": 1100
    }
   },
   {
@@ -1688,6 +1729,11 @@
    "acad": {
     "v": "Attestatning o'zi yetmaydi",
     "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   },
+   "_m": {
+    "y": [
+     200
+    ]
    }
   },
   {
@@ -1788,6 +1834,12 @@
    "acad": {
     "v": "Attestatning o'zi yetmaydi",
     "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   },
+   "_m": {
+    "y": [
+     300,
+     425
+    ]
    }
   },
   {
@@ -1867,6 +1919,13 @@
    "acad": {
     "v": "Attestatning o'zi yetmaydi",
     "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   },
+   "_m": {
+    "y": [
+     100
+    ],
+    "s": 1100,
+    "k": "90/140"
    }
   },
   {
@@ -1953,6 +2012,9 @@
    "acad": {
     "v": "TR-YÖS bali bo'yicha",
     "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   },
+   "_m": {
+    "y": []
    }
   },
   {
@@ -2039,6 +2101,13 @@
    "acad": {
     "v": "Attestat faqat qo'shimcha bosqichda",
     "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   },
+   "_m": {
+    "y": [
+     200,
+     400
+    ],
+    "k": "120/140"
    }
   },
   {
@@ -2138,6 +2207,18 @@
    "acad": {
     "v": "Attestat 50–70/100",
     "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   },
+   "_m": {
+    "y": [
+     200,
+     400
+    ],
+    "s": 1000,
+    "a": {
+     "UZ": 70,
+     "TJ": 70
+    },
+    "k": "90/120"
    }
   }
  ],

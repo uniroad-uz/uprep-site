@@ -1505,9 +1505,127 @@
 "Hozir yopiq. Keyingi qabulga tayyorlaning:": "Closed now. Prepare for the next round:",
 "Davlat bo'yicha to'liq ma'lumot": "Full details by country",
 "5 davlat stipendiyalaridan qidirish": "Search scholarships in 5 countries",
-"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "This list does not cover every scholarship: it has only those whose official page we have read and checked. If your university is not listed, it may still offer one. Check the conditions and deadline on the official page before you apply."
+"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "This list does not cover every scholarship: it has only those whose official page we have read and checked. If your university is not listed, it may still offer one. Check the conditions and deadline on the official page before you apply.",
+"Maktab, litsey yoki kollejdan keyin": "After school, lyceum or college",
+"Bakalavr diplomingiz bor yoki oxirgi kursdasiz": "You have a bachelor's degree or are in the final year",
+"Attestat yoki diplomingiz qaysi davlatdan?": "Which country is your certificate or diploma from?",
+"Bitirgansiz yoki shu yil bitirasiz": "Finished or finishing this year",
+"Akademik litsey, kollej yoki 12 yillik maktab": "Academic lyceum, college or 12-year school",
+"Jami 12 yil o'qigansiz": "12 years of study in total",
+"Universitetda 1 yil tugatganman": "Completed 1 year at a university",
+"Universitetda 2 yil yoki ko'proq": "2 years at a university or more",
+"O'rtacha bahoingiz qancha?": "What is your average grade?",
+"90% va yuqori": "90% and above",
+"5 ballikda taxminan 4.5 dan": "About 4.5 and up out of 5",
+"5 ballikda taxminan 4.0–4.4": "About 4.0–4.4 out of 5",
+"5 ballikda taxminan 3.5–3.9": "About 3.5–3.9 out of 5",
+"5 ballikda taxminan 3.0–3.4": "About 3.0–3.4 out of 5",
+"Bilmayman": "I don't know",
+"IELTS 7.0 va yuqori": "IELTS 7.0 and above",
+"Nemis tilini o'rganishga tayyorman": "Ready to learn German",
+"Germaniyada tanlov ancha ko'payadi": "Many more options in Germany",
+"Nemis tilim C1": "My German is C1",
+"DSH-2, TestDaF yoki Goethe C1": "DSH-2, TestDaF or Goethe C1",
+"Kirish imtihoni topshirasizmi?": "Will you take an entrance exam?",
+"Imtihonsiz bo'lsin": "No exam, please",
+"Ha, topshiraman": "Yes, I will",
+"SAT natijam bor: 1200+": "I have an SAT score: 1200+",
+"TR-YÖS natijam bor: 400+": "I have a TR-YÖS score: 400+",
+"Stipendiya kerak": "I need a scholarship",
+"6 000 € gacha": "up to €6 000",
+"Mos dasturlar:": "Matching programmes:",
+"Ingliz tilidagi bakalavr dasturini topmadik": "We found no bachelor's programme in English",
+"Yo'nalish borligini universitet saytidan tekshiring": "Check the university's website for this field",
+"12 yillik ta'lim kerak: avval Foundation yoki 1 yil universitet": "12 years of schooling needed: first a Foundation year or 1 year at a university",
+"Ma'lumotingiz to'g'ri keladi": "Your education fits",
+"YKS natijasi va 4 yillik bakalavrga joylashganingiz so'raladi": "A YKS result and a place in a 4-year bachelor's programme are required",
+"Davlatingiz hujjatlari bo'yicha shartni qabul bo'limidan so'rang": "Ask the admissions office about documents from your country",
+"Tojikiston attestatining o'zi bilan kirib bo'lmaydi: avval 1–2 yil universitet kerak": "A Tajik school certificate alone is not enough: 1–2 years at a university come first",
+"Avval Studienkolleg: 1 yillik tayyorlov kursi": "First the Studienkolleg: a 1-year preparatory course",
+"Ma'lumotingiz to'g'ri keladi: yaqin yo'nalishga topshirasiz": "Your education fits: you apply for a related field",
+"Universitetda o'qigan yilingiz 1-kursga topshirishga yetadi": "Your time at a university is enough to apply for the 1st year",
+"Akademik litsey diplomi bilan 1-kursga topshirish mumkin": "You can apply for the 1st year with an academic lyceum diploma",
+"Universitetda o'qiganingiz foundation o'rnini bosadimi: qabul bo'limidan so'rang": "Ask the admissions office if your university study replaces the foundation year",
+"Avval foundation yili kerak": "A foundation year comes first",
+"Attestat bilan odatda avval foundation kerak: universitetdan so'rang": "With a school certificate a foundation year usually comes first: ask the university",
+"Diplomingizdan qanday baho kerakligi yozilmagan: oldin qabul bo'limidan so'rang": "The grade needed from your diploma is not stated: ask the admissions office first",
+"4 yillik bakalavr diplomi sahifada tilga olinmagan: oldin yozib so'rang": "The page does not mention a 4-year bachelor's degree: write and ask first",
+"Bakalavr yo'nalishingiz mos bo'lishi kerak: universitet fanlaringizni solishtiradi": "Your bachelor's field has to match: the university compares your subjects",
+"Turkiya attestati bilan YKS orqali kiriladi, chet elliklar kvotasi orqali emas": "With a Turkish school diploma you enter through YKS, not the international quota",
+"Imtihon natijangiz yetadi:": "Your exam score is enough:",
+"Imtihon balli dasturga qarab:": "The score depends on the programme:",
+"Kirish imtihonisiz qabul yo'q:": "No admission without an entrance exam:",
+"Kirish imtihoni kerak:": "An entrance exam is needed:",
+"Kirish imtihonisiz dasturlar ham bor": "Some programmes have no entrance exam",
+"Kirish imtihoni bor-yo'qligini dastur sahifasidan tekshiring": "Check the programme page for an entrance exam",
+"Universitetning o'z kirish imtihoni bor": "The university has its own entrance exam",
+"Tibbiyot, stomatologiya va farmatsiyaga kirish imtihoni bor": "Medicine, dentistry and pharmacy have an entrance exam",
+"Nemis tili yetadi:": "Your German is enough:",
+"Nemis tili kerak:": "German is needed:",
+"Ingliz tili talabi dastur sahifasida": "The English requirement is on the programme page",
+"Inglizcha dasturda ingliz tili balingiz yetmasa, avval 1 yil tayyorlov kursi o'qiysiz": "In an English-taught programme, a low English score means a 1-year preparatory course first",
+"Kontrakt oila daromadiga qarab: 0 € dan boshlanadi": "Tuition depends on family income: from €0",
+"Kontrakt yo'q, faqat semestr to'lovi": "No tuition, only the semester fee",
+"Kontrakt narxini dastur sahifasidan tekshiring": "Check the tuition on the programme page",
+"Kontraktsiz o'qish uchun stipendiya yutish kerak:": "To study without tuition you need to win a scholarship:",
+"Kontraktni yopadigan stipendiya yo'lini topmadik": "We found no scholarship that covers the tuition",
+"Eng arzon kontrakti byudjetingizga to'g'ri keladi": "The lowest tuition fits your budget",
+"Kontrakt byudjetingizga to'g'ri keladi": "The tuition fits your budget",
+"Kontrakt byudjetingizdan biroz baland": "The tuition is slightly above your budget",
+"Kontrakt byudjetingizdan baland": "The tuition is above your budget",
+"Mos": "Fits",
+"Shart bilan": "With a condition",
+"Qiyin": "Hard",
+"Siz aytgan ma'lumotlar tekshirgan shartlarimizga to'g'ri keladi.": "Your answers meet the conditions we checked.",
+"Kirish mumkin, lekin avval bitta yoki bir nechta shartni bajarish kerak: ular kartada yozilgan.": "You can get in, but one or more conditions come first: they are listed on the card.",
+"Hozirgi ma'lumotlaringiz bilan to'siq bor: sababi kartada yozilgan.": "There is an obstacle with your current details: the reason is on the card.",
+"Javoblaringiz (o'zgartirish uchun bosing)": "Your answers (tap to change)",
+"Bu guruhda universitet yo'q. Boshqa guruhni yoki boshqa davlatni tanlang.": "No universities in this group. Choose another group or country.",
+"Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan umumiy talablarni solishtiramiz: tanlangan dasturning o'z sharti qattiqroq bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "This is not a guarantee of admission. We compare only the general requirements on official pages: the programme you choose may be stricter. Living costs and the sum needed for the visa are not counted here.",
+"Daraja, fuqarolik va muddat bo'yicha": "By level, citizenship and deadline",
+"Baho, til va byudjet bo'yicha": "By grade, language and budget"
 },
 "p": [
+[
+"^(\\d+) ta universitet ko'rsatilmadi: dasturlar ro'yxatida siz tanlagan yo'nalish ingliz tilida yo'q\\.$",
+"$1 universities are not shown: their programme lists do not have your field in English."
+],
+[
+"^Ingliz tili sertifikati kerak: (.+)$",
+"An English certificate is needed: $1"
+],
+[
+"^Ingliz tili dasturga qarab: (.+)$",
+"English depends on the programme: $1"
+],
+[
+"^Ingliz tili yetadi: (.+)$",
+"Your English is enough: $1"
+],
+[
+"^Attestat bilan ham qabul qiladi: kamida (\\d+)%$",
+"Also accepts the school certificate: at least $1%"
+],
+[
+"^Baho yetmaydi: kamida (\\d+)% kerak$",
+"Your grade is too low: at least $1% is needed"
+],
+[
+"^Baho chegarada: kamida (\\d+)% kerak$",
+"Your grade is borderline: at least $1% is needed"
+],
+[
+"^Bahongiz yetishini tekshiring: kamida (\\d+)% kerak$",
+"Check your grade: at least $1% is needed"
+],
+[
+"^Baho yetadi: kamida (\\d+)%$",
+"Your grade is enough: at least $1%"
+],
+[
+"^Bir necha savolga javob bering: 5 davlatdagi (\\d+) ta universitetning rasmiy talablari bilan solishtiramiz va nega mos yoki mos emasligini yozamiz\\.$",
+"Answer a few questions: we compare them with the official requirements of $1 universities in 5 countries and say why each one fits or not."
+],
 [
 "^Muddatlar har hafta rasmiy manbalardan AI yordamida qayta tekshiriladi: Italiya to'liq, qolgan 4 davlat universitetlari navbat bilan\\. Har bir universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
 "Deadlines are re-checked every week against official sources with the help of AI: Italy in full, universities in the other 4 countries in turn. Each university page shows the date of the last check. A date is added only after an official source confirms it. Last update: $1"

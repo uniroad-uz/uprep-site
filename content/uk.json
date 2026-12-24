@@ -831,7 +831,23 @@
      "https://www.kaplanpathways.com/where-to-study/university-of-birmingham/fees-and-dates/"
     ]
    },
-   "qs": "68"
+   "qs": "68",
+   "_m": {
+    "i": {
+     "b": [
+      6,
+      7
+     ],
+     "m": [
+      6.5
+     ]
+    },
+    "u": {
+     "UZ": 2,
+     "KZ": 1
+    },
+    "h": 1
+   }
   },
   {
    "id": "leeds",
@@ -884,7 +900,20 @@
      "https://www.leeds.ac.uk/international-foundation-year/doc/ify-entry-requirements"
     ]
    },
-   "qs": "77"
+   "qs": "77",
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 70
+    }
+   }
   },
   {
    "id": "sheffield",
@@ -957,7 +986,17 @@
      }
     ]
    },
-   "qs": "82"
+   "qs": "82",
+   "_m": {
+    "i": {
+     "b": [
+      6.5
+     ],
+     "m": [
+      6.5
+     ]
+    }
+   }
   },
   {
    "id": "nottingham",
@@ -1010,7 +1049,19 @@
      "https://www.kaplanpathways.com/where-to-study/university-of-nottingham-international-college/fees-and-dates/"
     ]
    },
-   "qs": "97"
+   "qs": "97",
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ]
+    },
+    "u": {
+     "UZ": 2,
+     "KZ": 2
+    },
+    "h": 1
+   }
   },
   {
    "id": "qmul",
@@ -1074,7 +1125,17 @@
      }
     ]
    },
-   "qs": "103"
+   "qs": "103",
+   "_m": {
+    "i": {
+     "m": [
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 71
+    }
+   }
   },
   {
    "id": "southampton",
@@ -1120,7 +1181,17 @@
      "https://www.oncampus.global/our-study-centres/oncampus-southampton/oncampus-southampton-dates-and-fees"
     ]
    },
-   "qs": "111"
+   "qs": "111",
+   "_m": {
+    "i": {
+     "b": [
+      6.5
+     ],
+     "m": [
+      6.5
+     ]
+    }
+   }
   },
   {
    "id": "exeter",
@@ -1177,7 +1248,17 @@
     ],
     "dl": "28.01.2027 / 04.03.2027"
    },
-   "qs": "136"
+   "qs": "136",
+   "_m": {
+    "i": {
+     "b": [
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 86
+    }
+   }
   },
   {
    "id": "liverpool",
@@ -1230,7 +1311,21 @@
      "https://www.kaplanpathways.com/where-to-study/university-of-liverpool-international-college/fees-and-dates/"
     ]
    },
-   "qs": "139"
+   "qs": "139",
+   "_m": {
+    "i": {
+     "b": [
+      6,
+      7
+     ],
+     "m": [
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 75
+    }
+   }
   },
   {
    "id": "newcastle",
@@ -1292,7 +1387,17 @@
      }
     ]
    },
-   "qs": "149"
+   "qs": "149",
+   "_m": {
+    "i": {
+     "b": [
+      6.5
+     ],
+     "m": [
+      6.5
+     ]
+    }
+   }
   },
   {
    "id": "york",
@@ -1359,7 +1464,17 @@
      }
     ]
    },
-   "qs": "158"
+   "qs": "158",
+   "_m": {
+    "i": {
+     "b": [
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 70
+    }
+   }
   },
   {
    "id": "lancaster-university",
@@ -1422,6 +1537,16 @@
       "a": 1
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6.5
+     ],
+     "m": [
+      6.5
+     ]
+    }
    }
   },
   {
@@ -1474,7 +1599,20 @@
      "https://www.qubisc.com/en/tuition-and-scholarships"
     ]
    },
-   "qs": "174"
+   "qs": "174",
+   "_m": {
+    "i": {
+     "b": [
+      6.5
+     ],
+     "m": [
+      6
+     ]
+    },
+    "g": {
+     "UZ": 75
+    }
+   }
   },
   {
    "id": "cardiff",
@@ -1537,7 +1675,20 @@
      }
     ]
    },
-   "qs": "179"
+   "qs": "179",
+   "_m": {
+    "i": {
+     "b": [
+      6.5
+     ],
+     "m": [
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 80
+    }
+   }
   },
   {
    "id": "university-of-reading",
@@ -1581,7 +1732,17 @@
      "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/fees-and-funding-ug/international-undergraduate-student-fees"
     ]
    },
-   "qs": "196"
+   "qs": "196",
+   "_m": {
+    "i": {
+     "b": [
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 65
+    }
+   }
   },
   {
    "id": "university-of-strathclyde",
@@ -1645,6 +1806,23 @@
       "d": "31.07.2027"
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6,
+      6.5
+     ],
+     "m": [
+      6.5
+     ]
+    },
+    "u": {
+     "UZ": 1
+    },
+    "g": {
+     "UZ": 80
+    }
    }
   },
   {
@@ -1705,6 +1883,16 @@
       "d": "24.08.2027"
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6.5
+     ],
+     "m": [
+      6.5
+     ]
+    }
    }
   },
   {
@@ -1767,6 +1955,14 @@
       "k": "cut"
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6,
+      6.5
+     ]
+    }
    }
   },
   {
@@ -1826,6 +2022,19 @@
       "a": 1
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 75
+    }
    }
   },
   {
@@ -1885,6 +2094,17 @@
       "a": 1
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6,
+      7
+     ],
+     "m": [
+      6.5
+     ]
+    }
    }
   },
   {
@@ -1940,6 +2160,18 @@
       "k": "cut"
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6,
+      6.5
+     ],
+     "m": [
+      6,
+      6.5
+     ]
+    }
    }
   },
   {
@@ -1996,6 +2228,17 @@
       "k": "cut"
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6,
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 80
+    }
    }
   },
   {
@@ -2048,6 +2291,13 @@
      "https://www.essex.ac.uk/scholarships/international-undergraduate-scholarship"
     ],
     "dl": "Alohida ariza yo'q"
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ]
+    }
    }
   },
   {
@@ -2094,7 +2344,20 @@
     ]
    },
    "qs": "497",
-   "short": "Bradford"
+   "short": "Bradford",
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6
+     ]
+    },
+    "g": {
+     "UZ": 70
+    }
+   }
   },
   {
    "id": "university-of-huddersfield",
@@ -2147,7 +2410,20 @@
     ]
    },
    "qs": "521",
-   "short": "Huddersfield"
+   "short": "Huddersfield",
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6
+     ]
+    },
+    "g": {
+     "UZ": 70
+    }
+   }
   },
   {
    "id": "coventry-university",
@@ -2204,6 +2480,19 @@
       "a": 1
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 75
+    }
    }
   },
   {
@@ -2260,6 +2549,25 @@
       "k": "cut"
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6
+     ]
+    },
+    "l": {
+     "UZ": 0
+    },
+    "u": {
+     "UZ": 1
+    },
+    "g": {
+     "UZ": 70
+    }
    }
   },
   {
@@ -2316,6 +2624,16 @@
       "k": "cut"
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6.5
+     ]
+    }
    }
   },
   {
@@ -2373,6 +2691,13 @@
       "d": "26.05.2027"
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6.5
+     ]
+    }
    }
   },
   {
@@ -2412,7 +2737,17 @@
     "fee": "Foundation narxini rasmiy sahifadan topmadik: universitetdan so'rang."
    },
    "qs": "662",
-   "short": "Portsmouth"
+   "short": "Portsmouth",
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6.5
+     ]
+    }
+   }
   },
   {
    "id": "kingston-university",
@@ -2456,7 +2791,14 @@
      "https://www.kingston.ac.uk/study/international-students/english-language-entry-requirements"
     ]
    },
-   "qs": "686"
+   "qs": "686",
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ]
+    }
+   }
   },
   {
    "id": "university-of-plymouth",
@@ -2501,7 +2843,17 @@
      "https://www.navitas.com/news/article/upic-introduces-reduced-tuition-fees-and-flexible-payment-plans/"
     ]
    },
-   "qs": "691"
+   "qs": "691",
+   "_m": {
+    "i": {
+     "m": [
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 75
+    }
+   }
   },
   {
    "id": "university-of-greenwich",
@@ -2559,6 +2911,22 @@
       "k": "cut"
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6.5
+     ]
+    },
+    "l": {
+     "UZ": 80
+    },
+    "g": {
+     "UZ": 70
+    }
    }
   },
   {
@@ -2617,6 +2985,16 @@
       "a": 1
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6
+     ]
+    }
    }
   },
   {
@@ -2656,7 +3034,24 @@
     "fee": "Foundation narxini rasmiy sahifadan topmadik: universitetdan so'rang."
    },
    "qs": "851–900",
-   "short": "Hertfordshire"
+   "short": "Hertfordshire",
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6,
+      6.5
+     ]
+    },
+    "l": {
+     "UZ": 80
+    },
+    "g": {
+     "UZ": 70
+    }
+   }
   },
   {
    "id": "university-of-lincoln",
@@ -2721,6 +3116,14 @@
       "a": 1
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6,
+      7
+     ]
+    }
    }
   },
   {
@@ -2778,6 +3181,19 @@
       "k": "cut"
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 75
+    }
    }
   },
   {
@@ -2829,6 +3245,17 @@
       "k": "cut"
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6,
+      6.5
+     ]
+    }
    }
   },
   {
@@ -2873,7 +3300,20 @@
      "https://www.lsbu.ac.uk/international/your-country/uzbekistan"
     ]
    },
-   "qs": "901–950"
+   "qs": "901–950",
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6.5
+     ]
+    },
+    "u": {
+     "UZ": 1
+    }
+   }
   },
   {
    "id": "university-of-east-london",
@@ -2924,6 +3364,19 @@
       "c": "UZ"
      }
     ]
+   },
+   "_m": {
+    "i": {
+     "m": [
+      6
+     ]
+    },
+    "u": {
+     "UZ": 1
+    },
+    "g": {
+     "UZ": 70
+    }
    }
   },
   {
@@ -2986,7 +3439,20 @@
      }
     ]
    },
-   "qs": "-"
+   "qs": "-",
+   "_m": {
+    "i": {
+     "b": [
+      6
+     ],
+     "m": [
+      6.5
+     ]
+    },
+    "g": {
+     "UZ": 60
+    }
+   }
   }
  ],
  "uniNote": "Ro'yxatda biz tanlagan 40 ta universitet bor: 12 tasi yetakchi tadqiqot universitetlari birlashmasi Russell Group a'zosi. Tartib QS 2027 reytingi bo'yicha. Hammasi Home Office'ning talabalar homiylari registrida (22.12.2026), ya'ni Student visa uchun CAS bera oladi. Narx va muddatlar har bir universitetning o'z saytida tekshirilgan: sana va manba havolasi universitet sahifasida. Buyuk Britaniyada boshqa homiy oliygohlar ham bor: to'liq ro'yxat registrda.",

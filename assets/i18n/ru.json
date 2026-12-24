@@ -1507,9 +1507,127 @@
 "Hozir yopiq. Keyingi qabulga tayyorlaning:": "Сейчас закрыто. Готовьтесь к следующему набору:",
 "Davlat bo'yicha to'liq ma'lumot": "Подробно по странам",
 "5 davlat stipendiyalaridan qidirish": "Искать стипендии в 5 странах",
-"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "Это не все стипендии: здесь только те, чьи официальные страницы мы прочитали и проверили. Если вашего университета нет в списке, это не значит, что у него нет стипендий. Перед подачей ещё раз проверьте условия и срок на официальной странице."
+"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "Это не все стипендии: здесь только те, чьи официальные страницы мы прочитали и проверили. Если вашего университета нет в списке, это не значит, что у него нет стипендий. Перед подачей ещё раз проверьте условия и срок на официальной странице.",
+"Maktab, litsey yoki kollejdan keyin": "После школы, лицея или колледжа",
+"Bakalavr diplomingiz bor yoki oxirgi kursdasiz": "Есть диплом бакалавра или вы на последнем курсе",
+"Attestat yoki diplomingiz qaysi davlatdan?": "Из какой страны ваш аттестат или диплом?",
+"Bitirgansiz yoki shu yil bitirasiz": "Окончили или заканчиваете в этом году",
+"Akademik litsey, kollej yoki 12 yillik maktab": "Академический лицей, колледж или школа 12 лет",
+"Jami 12 yil o'qigansiz": "Всего 12 лет учёбы",
+"Universitetda 1 yil tugatganman": "Окончен 1 год университета",
+"Universitetda 2 yil yoki ko'proq": "2 года университета или больше",
+"O'rtacha bahoingiz qancha?": "Какой у вас средний балл?",
+"90% va yuqori": "90% и выше",
+"5 ballikda taxminan 4.5 dan": "По 5-балльной шкале примерно от 4.5",
+"5 ballikda taxminan 4.0–4.4": "По 5-балльной шкале примерно 4.0–4.4",
+"5 ballikda taxminan 3.5–3.9": "По 5-балльной шкале примерно 3.5–3.9",
+"5 ballikda taxminan 3.0–3.4": "По 5-балльной шкале примерно 3.0–3.4",
+"Bilmayman": "Не знаю",
+"IELTS 7.0 va yuqori": "IELTS 7.0 и выше",
+"Nemis tilini o'rganishga tayyorman": "Готов(а) учить немецкий",
+"Germaniyada tanlov ancha ko'payadi": "В Германии выбор станет намного больше",
+"Nemis tilim C1": "Немецкий C1",
+"DSH-2, TestDaF yoki Goethe C1": "DSH-2, TestDaF или Goethe C1",
+"Kirish imtihoni topshirasizmi?": "Будете сдавать вступительный экзамен?",
+"Imtihonsiz bo'lsin": "Лучше без экзамена",
+"Ha, topshiraman": "Да, буду сдавать",
+"SAT natijam bor: 1200+": "Есть результат SAT: 1200+",
+"TR-YÖS natijam bor: 400+": "Есть результат TR-YÖS: 400+",
+"Stipendiya kerak": "Нужна стипендия",
+"6 000 € gacha": "до 6 000 €",
+"Mos dasturlar:": "Подходящие программы:",
+"Ingliz tilidagi bakalavr dasturini topmadik": "Бакалавриата на английском не нашли",
+"Yo'nalish borligini universitet saytidan tekshiring": "Проверьте на сайте университета, есть ли это направление",
+"12 yillik ta'lim kerak: avval Foundation yoki 1 yil universitet": "Нужно 12 лет учёбы: сначала Foundation или 1 год университета",
+"Ma'lumotingiz to'g'ri keladi": "Ваше образование подходит",
+"YKS natijasi va 4 yillik bakalavrga joylashganingiz so'raladi": "Нужен результат YKS и зачисление на 4-летний бакалавриат",
+"Davlatingiz hujjatlari bo'yicha shartni qabul bo'limidan so'rang": "Условия для документов вашей страны уточните в приёмной комиссии",
+"Tojikiston attestatining o'zi bilan kirib bo'lmaydi: avval 1–2 yil universitet kerak": "С одним аттестатом Таджикистана поступить нельзя: сначала нужны 1–2 года университета",
+"Avval Studienkolleg: 1 yillik tayyorlov kursi": "Сначала Studienkolleg: подготовительный курс на 1 год",
+"Ma'lumotingiz to'g'ri keladi: yaqin yo'nalishga topshirasiz": "Ваше образование подходит: подаёте на близкое направление",
+"Universitetda o'qigan yilingiz 1-kursga topshirishga yetadi": "Ваших лет в университете хватает для подачи на 1-й курс",
+"Akademik litsey diplomi bilan 1-kursga topshirish mumkin": "С дипломом академического лицея можно подать на 1-й курс",
+"Universitetda o'qiganingiz foundation o'rnini bosadimi: qabul bo'limidan so'rang": "Спросите приёмную комиссию, заменяет ли ваш университет foundation",
+"Avval foundation yili kerak": "Сначала нужен год foundation",
+"Attestat bilan odatda avval foundation kerak: universitetdan so'rang": "С аттестатом обычно сначала нужен foundation: уточните в университете",
+"Diplomingizdan qanday baho kerakligi yozilmagan: oldin qabul bo'limidan so'rang": "Какой балл нужен по вашему диплому, не написано: сначала спросите приёмную комиссию",
+"4 yillik bakalavr diplomi sahifada tilga olinmagan: oldin yozib so'rang": "4-летний диплом бакалавра на странице не упомянут: сначала напишите и спросите",
+"Bakalavr yo'nalishingiz mos bo'lishi kerak: universitet fanlaringizni solishtiradi": "Направление бакалавриата должно подходить: университет сверит ваши предметы",
+"Turkiya attestati bilan YKS orqali kiriladi, chet elliklar kvotasi orqali emas": "С турецким аттестатом поступают через YKS, а не по квоте для иностранцев",
+"Imtihon natijangiz yetadi:": "Вашего результата хватает:",
+"Imtihon balli dasturga qarab:": "Балл зависит от программы:",
+"Kirish imtihonisiz qabul yo'q:": "Без вступительного экзамена не принимают:",
+"Kirish imtihoni kerak:": "Нужен вступительный экзамен:",
+"Kirish imtihonisiz dasturlar ham bor": "Есть и программы без вступительного экзамена",
+"Kirish imtihoni bor-yo'qligini dastur sahifasidan tekshiring": "Проверьте на странице программы, есть ли вступительный экзамен",
+"Universitetning o'z kirish imtihoni bor": "У университета свой вступительный экзамен",
+"Tibbiyot, stomatologiya va farmatsiyaga kirish imtihoni bor": "На медицину, стоматологию и фармацию есть вступительный экзамен",
+"Nemis tili yetadi:": "Немецкого хватает:",
+"Nemis tili kerak:": "Нужен немецкий:",
+"Ingliz tili talabi dastur sahifasida": "Требование к английскому на странице программы",
+"Inglizcha dasturda ingliz tili balingiz yetmasa, avval 1 yil tayyorlov kursi o'qiysiz": "Если на английской программе балла по английскому не хватит, сначала год подготовительного курса",
+"Kontrakt oila daromadiga qarab: 0 € dan boshlanadi": "Обучение зависит от дохода семьи: от 0 €",
+"Kontrakt yo'q, faqat semestr to'lovi": "Обучение бесплатное, только семестровый взнос",
+"Kontrakt narxini dastur sahifasidan tekshiring": "Стоимость уточните на странице программы",
+"Kontraktsiz o'qish uchun stipendiya yutish kerak:": "Чтобы учиться бесплатно, нужно выиграть стипендию:",
+"Kontraktni yopadigan stipendiya yo'lini topmadik": "Стипендии, покрывающей обучение, не нашли",
+"Eng arzon kontrakti byudjetingizga to'g'ri keladi": "Самая низкая цена обучения укладывается в бюджет",
+"Kontrakt byudjetingizga to'g'ri keladi": "Стоимость укладывается в бюджет",
+"Kontrakt byudjetingizdan biroz baland": "Стоимость немного выше бюджета",
+"Kontrakt byudjetingizdan baland": "Стоимость выше бюджета",
+"Mos": "Подходит",
+"Shart bilan": "С условием",
+"Qiyin": "Сложно",
+"Siz aytgan ma'lumotlar tekshirgan shartlarimizga to'g'ri keladi.": "Ваши ответы соответствуют условиям, которые мы проверили.",
+"Kirish mumkin, lekin avval bitta yoki bir nechta shartni bajarish kerak: ular kartada yozilgan.": "Поступить можно, но сначала нужно выполнить одно или несколько условий: они указаны на карточке.",
+"Hozirgi ma'lumotlaringiz bilan to'siq bor: sababi kartada yozilgan.": "С вашими данными сейчас есть препятствие: причина на карточке.",
+"Javoblaringiz (o'zgartirish uchun bosing)": "Ваши ответы (нажмите, чтобы изменить)",
+"Bu guruhda universitet yo'q. Boshqa guruhni yoki boshqa davlatni tanlang.": "В этой группе нет университетов. Выберите другую группу или страну.",
+"Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan umumiy talablarni solishtiramiz: tanlangan dasturning o'z sharti qattiqroq bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "Это не гарантия поступления. Мы сравниваем только общие требования с официальных страниц: у выбранной программы условия могут быть строже. Расходы на жизнь и сумма для визы здесь не учтены.",
+"Daraja, fuqarolik va muddat bo'yicha": "По уровню, гражданству и сроку",
+"Baho, til va byudjet bo'yicha": "По баллу, языку и бюджету"
 },
 "p": [
+[
+"^(\\d+) ta universitet ko'rsatilmadi: dasturlar ro'yxatida siz tanlagan yo'nalish ingliz tilida yo'q\\.$",
+"Не показано университетов: $1. В их списке программ нет выбранного направления на английском."
+],
+[
+"^Ingliz tili sertifikati kerak: (.+)$",
+"Нужен сертификат по английскому: $1"
+],
+[
+"^Ingliz tili dasturga qarab: (.+)$",
+"Английский зависит от программы: $1"
+],
+[
+"^Ingliz tili yetadi: (.+)$",
+"Английского хватает: $1"
+],
+[
+"^Attestat bilan ham qabul qiladi: kamida (\\d+)%$",
+"Принимает и по аттестату: минимум $1%"
+],
+[
+"^Baho yetmaydi: kamida (\\d+)% kerak$",
+"Балла не хватает: нужно минимум $1%"
+],
+[
+"^Baho chegarada: kamida (\\d+)% kerak$",
+"Балл на границе: нужно минимум $1%"
+],
+[
+"^Bahongiz yetishini tekshiring: kamida (\\d+)% kerak$",
+"Проверьте свой балл: нужно минимум $1%"
+],
+[
+"^Baho yetadi: kamida (\\d+)%$",
+"Балла хватает: минимум $1%"
+],
+[
+"^Bir necha savolga javob bering: 5 davlatdagi (\\d+) ta universitetning rasmiy talablari bilan solishtiramiz va nega mos yoki mos emasligini yozamiz\\.$",
+"Ответьте на несколько вопросов: сравним с официальными требованиями $1 университетов в 5 странах и объясним, почему подходит или нет."
+],
 [
 "^Muddatlar har hafta rasmiy manbalardan AI yordamida qayta tekshiriladi: Italiya to'liq, qolgan 4 davlat universitetlari navbat bilan\\. Har bir universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
 "Сроки каждую неделю перепроверяются по официальным источникам с помощью ИИ: Италия полностью, университеты остальных 4 стран по очереди. Дата последней проверки указана на странице каждого университета. Каждая дата добавляется только после подтверждения официальным источником. Последнее обновление: $1"

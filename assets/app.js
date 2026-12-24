@@ -375,7 +375,7 @@
   /* which page texts a hash needs before it can be drawn */
   function needsFor(){
     var h = (location.hash || "").replace(/^#/, "").split("?")[0]; if(ALIAS.hasOwnProperty(h)) h = ALIAS[h];
-    var m = { qollanma:["guide"], kurs:["guide"], yashash:["living"], foundation:["foundation"], testlar:["tests"], noldan:["noldan"], "biz-haqimizda":["about"], "ota-onalar":["parents"], maxfiylik:["privacy"], materiallar:["library"], italiya:["italy"], germaniya:["germany"], vengriya:["hungary"], "buyuk-britaniya":["uk"], turkiya:["turkey"], rejam:favFiles().concat((CM[curC()] || {}).file || []), taqqoslash:favFiles().concat((CM[curC()] || {}).file || []), kalendar:favFiles(), bildirishnomalar:favFiles(), sozlamalar:favFiles(), qidiruv:["germany", "hungary", "uk", "turkey"], stipendiyalar:["germany", "hungary", "uk", "turkey"], suratlar:["germany", "hungary", "uk", "turkey"] }[h.split("/")[0]] || (/^m-\d+$/.test(h) ? ["library"] : /^uni-/.test(h) ? ["italy"] : []);
+    var m = { qollanma:["guide"], kurs:["guide"], yashash:["living"], foundation:["foundation"], testlar:["tests"], noldan:["noldan"], "biz-haqimizda":["about"], "ota-onalar":["parents"], maxfiylik:["privacy"], materiallar:["library"], italiya:["italy"], germaniya:["germany"], vengriya:["hungary"], "buyuk-britaniya":["uk"], turkiya:["turkey"], rejam:favFiles().concat((CM[curC()] || {}).file || []), taqqoslash:favFiles().concat((CM[curC()] || {}).file || []), kalendar:favFiles(), bildirishnomalar:favFiles(), sozlamalar:favFiles(), qidiruv:["germany", "hungary", "uk", "turkey"], stipendiyalar:["germany", "hungary", "uk", "turkey"], "mos-universitet":["germany", "hungary", "uk", "turkey"], suratlar:["germany", "hungary", "uk", "turkey"] }[h.split("/")[0]] || (/^m-\d+$/.test(h) ? ["library"] : /^uni-/.test(h) ? ["italy"] : []);
     if(/^(rejam|taqqoslash|universitetlar|qidiruv|italiya|uni-|shahar-|suratlar|germaniya|vengriya|buyuk-britaniya|turkiya)/.test(h)) m = m.concat("photos");
     var kc = /^(kalkulyator|hujjatlarim)(?:\/([\w-]+))?/.exec(h); if(kc && MODE !== "public") m = (kc[1] === "kalkulyator" ? ["cost"] : favFiles()).concat((CM[CM[kc[2]] ? kc[2] : curC() || (kc[1] === "kalkulyator" ? CV.c : "")] || {}).file || []);
     return m.filter(function(n){ return !LZok[n]; });
@@ -561,7 +561,7 @@
     var sh = shell(r);
     var cc = countryOf(r); if(cc) setCountry(cc);
     if(sh.c !== curC()){ sh.c = curC(); paintShell(); }
-    var wide = ["home", "italy", "country", "cuni", "uni", "ccmp", "course", "stage", "guide", "dsu", "plans", "unis", "plan", "cal", "cmp", "calc", "docs", "notif", "xat", "settings", "usearch", "steppick", "grantpick"].indexOf(r.view) >= 0;
+    var wide = ["home", "italy", "country", "cuni", "uni", "ccmp", "course", "stage", "guide", "dsu", "plans", "unis", "plan", "cal", "cmp", "calc", "docs", "notif", "xat", "settings", "usearch", "steppick", "grantpick", "quiz"].indexOf(r.view) >= 0;
     sh.hz.textContent = ""; HZ = sh.hz;
     var main = el("main", "wrap" + (wide ? "" : " narrow")); main.id = "app-main";
     CRUMBS = crumbsFor(r);
@@ -610,7 +610,7 @@
   function flag(c){ var s = el("span", "flg"); s.setAttribute("aria-hidden", "true"); s.innerHTML = '<svg viewBox="0 0 24 16" focusable="false">' + (FLAGS[(CM[c] || {}).code] || "") + "</svg>"; return s; }
   function curC(){ return CM[STATE.country] ? STATE.country : ""; }
   function setCountry(id){ if(!CM[id] || STATE.country === id) return; STATE.country = id; stSave(); }
-  var IT_VIEWS = ["italy", "guide", "stage", "unis", "uni", "dsu", "cities", "city", "living", "foundation", "tests", "progs", "quiz", "noldan", "course"];
+  var IT_VIEWS = ["italy", "guide", "stage", "unis", "uni", "dsu", "cities", "city", "living", "foundation", "tests", "progs", "noldan", "course"];
   function countryOf(r){ return typeof r.c === "string" && CM[r.c] ? r.c : IT_VIEWS.indexOf(r.view) >= 0 ? "italiya" : ""; }
   function cInfo(c){ return S.countries.filter(function(x){ return x.id === c; })[0] || {}; }
 
@@ -703,7 +703,7 @@
     var v = r.view, c = CM[countryOf(r)], C = c ? [[c.name, c.home]] : [], P = {
       stage:[["Qadamlar", c && c.steps], [plainTitle(r.st || {})]], unis:[["Universitetlar"]], guide:[["Qadamlar"]], dsu:[["Stipendiya"]],
       uni:[["Universitetlar", c && c.unis], [r.u ? uName(r.u) : ""]], cuni:[["Universitetlar", c && c.unis], [r.u ? uName(r.u) : ""]], cities:[["Shaharlar"]], city:[["Shaharlar", "shaharlar"], [r.c && r.c.name]], living:[["Yashash"]],
-      foundation:[["Foundation"]], tests:[["Testlar"]], progs:[["Universitetlar", "universitetlar"], ["Dastur qidirish"]], quiz:[["Universitetlar", "universitetlar"], ["Menga mos universitet"]], noldan:[["Qadamlar", "qollanma"], ["Noldan: to'liq yo'riqnoma"]],
+      foundation:[["Foundation"]], tests:[["Testlar"]], progs:[["Universitetlar", "universitetlar"], ["Dastur qidirish"]], quiz:[["Universitetlar", "qidiruv"], ["Menga mos universitet"]], noldan:[["Qadamlar", "qollanma"], ["Noldan: to'liq yo'riqnoma"]],
       calc:[["Rejam", "rejam"], ["Xarajatlar kalkulyatori"]], tpl:[["Rejam", "rejam"], ["Hujjatlarim", "hujjatlarim"], ["Hujjat shablonlari"]], xat:[["Rejam", "rejam"], ["Hujjatlarim", "hujjatlarim"], ["Motivatsion xat"]], lib:[["Italiya", "italiya"], ["Materiallar"]], item:[["Materiallar", "materiallar"], [str((S.library[r.i] || {}).title)]],
       profile:[["Rejam", "rejam"], ["Profil tahlili"]], docs:[["Rejam", "rejam"], ["Hujjatlarim"]], cal:[["Rejam", "rejam"], ["Kalendar"]], notif:[["Rejam", "rejam"], ["Eslatmalar"]], plans:[["Sozlamalar", "sozlamalar"], ["Tariflar"]], feedback:[["Sozlamalar", "sozlamalar"], ["Fikr bildirish"]],
       country:r.tab ? [[{yol:"Qadamlar", universitetlar:"Universitetlar", stipendiya:"Stipendiya", studienkolleg:"Studienkolleg", yashash:"Yashash"}[r.tab] || ""]] : null
@@ -721,7 +721,7 @@
     var about = el("div", "foot-a"); about.appendChild(logo(16)); if(S.site.footer) about.appendChild(el("p", null, S.site.footer)); g.appendChild(about);
     function col(title, links){ var c = el("div"); c.appendChild(el("h2", "foot-h", title)); var ul = el("ul"); links.forEach(function(l){ var li = el("li"), a = el("a", null, l[0]); a.href = l[1]; if(/^https:/.test(l[1])){ a.target = "_blank"; a.rel = "noopener"; } li.appendChild(a); ul.appendChild(li); }); c.appendChild(ul); g.appendChild(c); }
     col("Davlatlar", COPEN.map(function(c){ return [CM[c].name, "#" + c]; }).concat([["Davlatlarni taqqoslash", "#davlatlar"]]));
-    col("Vositalar", MODE === "public" ? [["Menga mos davlat", "#mos-davlat"], ["Ota-onalar uchun", "#ota-onalar"], ["To'liq kurs", "#kurs"]] : [["Menga mos davlat", "#mos-davlat"], ["Mening rejam", "#rejam"], ["Kalendar", "#kalendar"], ["Universitetlarni taqqoslash", "#taqqoslash"], ["Ota-onalar uchun", "#ota-onalar"], ["Sozlamalar", "#sozlamalar"]]);
+    col("Vositalar", MODE === "public" ? [["Menga mos davlat", "#mos-davlat"], ["Ota-onalar uchun", "#ota-onalar"], ["To'liq kurs", "#kurs"]] : [["Menga mos universitet", "#mos-universitet"], ["Menga mos davlat", "#mos-davlat"], ["Mening rejam", "#rejam"], ["Kalendar", "#kalendar"], ["Universitetlarni taqqoslash", "#taqqoslash"], ["Ota-onalar uchun", "#ota-onalar"], ["Sozlamalar", "#sozlamalar"]]);
     col("Uniroad", [["Biz haqimizda", "#biz-haqimizda"]].concat(plansOn() ? [["Tariflar", "#tariflar"]] : []).concat(realAmb().length ? [["Talaba-elchilar", "#elchilar"]] : []).concat(realOut().length ? [["Natijalar", "#natijalar"]] : []).concat(evList().length ? [["Jonli efirlar", "#efirlar"]] : []).concat([["Yangiliklar", "#yangiliklar"], ["Fikr bildirish", "#xabar"], ["Maxfiylik siyosati", "#maxfiylik"], ["Litsenziyalar", "THIRD_PARTY_LICENSES.txt"], ["Telegram: " + tgName(), tgUrl()]]));
     w.appendChild(g);
     var p = el("p", "brand"); p.appendChild(el("span", null, "© " + new Date().getFullYear() + " Uniroad." + (S.site.updated ? " Ma'lumotlar oxirgi marta " + S.site.updated + " da yangilandi." : "")));
@@ -1209,7 +1209,7 @@
 
   /* ================= MATCH QUIZ: "Menga mos universitet" ================= */
   var FIELDS = {
-    it:   {t:"Muhandislik va IT", i:"laptop", re:/engineer|computer|informat|data|artificial|software|electronic|telecom|cyber|robot|mechatron|automat|ict\b|comput|aerospace|energy|civil|mechanic|electric/},
+    it:   {t:"Muhandislik va IT", i:"laptop", re:/engineer|computer|informat|data|artificial|software|electronic(?! music)|telecom|cyber|robot|mechatron|automat|ict\b|comput|aerospace|energy|civil|mechanic|electric/},
     econ: {t:"Iqtisod va biznes", i:"coin", re:/econom|business|manag|financ|marketing|account|bank|entrepreneur|trade|commerce|tourism/},
     med:  {t:"Tibbiyot va biologiya", i:"heart", re:/medic|pharma|biotech|biolog|biomedic|health|nursing|dent|molecular|neuro|genetic|nutrition|veterin|sport/},
     soc:  {t:"Xalqaro munosabatlar, huquq, ijtimoiy", i:"globe", re:/international relation|politic|law\b|legal|sociolog|global|diploma|communication|psycholog|language|philosoph|histor|cultur|european|governance|public|development|peace|human right|media|linguist/},
@@ -1219,15 +1219,19 @@
   var NORTH = ["Piemonte","Valle d'Aosta","Lombardia","Trentino-Alto Adige","Veneto","Friuli-Venezia Giulia","Liguria","Emilia-Romagna"], CENTER = ["Toscana","Umbria","Marche","Lazio"];
   var BIG = ["roma","milano","torino","napoli","bologna","firenze","genova","palermo","bari","venezia","padova","catania"];
   var QS = [
-    {k:"level", q:"Qaysi darajaga topshirmoqchisiz?", o:[["Bakalavr","Bakalavr","Maktab yoki kollejdan keyin (3 yil)"],["Magistratura","Magistratura","Bakalavr diplomingiz bor (2 yil)"],["Yagona sikl","5–6 yillik dastur","Tibbiyot, farmatsiya, arxitektura, huquq"]]},
+    {k:"lvl", q:"Qaysi darajaga topshirmoqchisiz?", o:[["ba","Bakalavr","Maktab, litsey yoki kollejdan keyin"],["ma","Magistratura","Bakalavr diplomingiz bor yoki oxirgi kursdasiz"]]},
+    {k:"dip", q:"Attestat yoki diplomingiz qaysi davlatdan?", o:[["UZ","O'zbekiston",""],["KZ","Qozog'iston",""],["TJ","Tojikiston",""],["TR","Turkiya",""],["XX","Boshqa davlat",""]]},
+    {k:"edu", q:"Hozirgi ma'lumotingiz?", on:function(a){ return a.lvl !== "ma"; }, o:[["s11","11 yillik maktab attestati","Bitirgansiz yoki shu yil bitirasiz"],["s12","Akademik litsey, kollej yoki 12 yillik maktab","Jami 12 yil o'qigansiz"],["u1","Universitetda 1 yil tugatganman",""],["u2","Universitetda 2 yil yoki ko'proq",""]]},
+    {k:"gr", q:"O'rtacha bahoingiz qancha?", o:[["90","90% va yuqori","5 ballikda taxminan 4.5 dan"],["80","80–89%","5 ballikda taxminan 4.0–4.4"],["70","70–79%","5 ballikda taxminan 3.5–3.9"],["60","60–69%","5 ballikda taxminan 3.0–3.4"],["0","Bilmayman",""]]},
     {k:"field", q:"Qaysi yo'nalish sizni qiziqtiradi?", o:Object.keys(FIELDS).map(function(k){ return [k, FIELDS[k].t, ""]; }).concat([["any","Hali bilmayman","Hamma yo'nalishlarni ko'rsat"]])},
-    {k:"eng", q:"Ingliz tilingiz qanday?", o:[["none","Hali sertifikat yo'q","Tayyorlanyapman"],["b2","IELTS 5.5 – 6.5 (B2)","Ko'p dasturlarga yetadi"],["c1","IELTS 7+ (C1)","Eng kuchli dasturlarga ham"]]},
-    {k:"test", q:"Kirish testiga tayyormisiz?", o:[["no","Testsiz bo'lsin","Faqat hujjatlar asosida qabul"],["yes","Ha, test topshiraman","SAT, CEnT-S, TOLC, GMAT"]]},
-    {k:"area", q:"Italiyaning qaysi qismida o'qimoqchisiz?", o:[["any","Farqi yo'q","Butun Italiya"],["north","Shimol","Milan, Turin, Bolonya, Padova…"],["center","Markaz","Rim, Florensiya, Piza, Siena…"],["south","Janub va orollar","Neapol, Bari, Sitsiliya… (arzonroq)"],["big","Faqat katta shaharlar","Rim, Milan, Turin, Neapol…"]]},
-    {k:"money", q:"O'qish xarajatini qanday qoplaysiz?", o:[["dsu","Stipendiyaga tayanaman","Faqat davlat universitetlari"],["self","Oilam to'laydi","Xususiy universitetlar ham"]]}
+    {k:"eng", q:"Ingliz tilingiz qanday?", o:[["0","Hali sertifikat yo'q","Tayyorlanyapman"],["5.5","IELTS 5.5",""],["6","IELTS 6.0",""],["6.5","IELTS 6.5",""],["7","IELTS 7.0 va yuqori",""]]},
+    {k:"lang", q:"Qaysi tilda o'qiysiz?", o:[["en","Faqat ingliz tilida",""],["loc","Nemis tilini o'rganishga tayyorman","Germaniyada tanlov ancha ko'payadi"],["de","Nemis tilim C1","DSH-2, TestDaF yoki Goethe C1"]]},
+    {k:"test", q:"Kirish imtihoni topshirasizmi?", on:function(a){ return a.lvl !== "ma"; }, o:[["no","Imtihonsiz bo'lsin","Faqat hujjatlar asosida qabul"],["will","Ha, topshiraman","SAT, TR-YÖS, CEnT-S, TOLC"],["sat","SAT natijam bor: 1200+",""],["yos","TR-YÖS natijam bor: 400+",""]]},
+    {k:"pay", q:"Kontraktga yiliga qancha to'lay olasiz?", o:[["0","To'lay olmayman","Stipendiya kerak"],["1000","1 000 € gacha",""],["3000","3 000 € gacha",""],["6000","6 000 € gacha",""],["15000","15 000 € gacha",""],["x","Undan ko'p",""]]}
   ];
   var QZ = {step:0, a:{}};
-  try{ var qs0 = JSON.parse(LS.getItem("uniroad-quiz") || "null"); if(qs0 && qs0.a) QZ = qs0; }catch(e){}
+  try{ var qs0 = JSON.parse(LS.getItem("uniroad-quiz") || "null"); if(qs0 && qs0.a){ QZ = qs0; if(QZ.a.level || QZ.a.area){ QZ = {step:0, a:{lvl:QZ.a.level === "Magistratura" ? "ma" : "ba", field:QZ.a.field || ""}}; } } }catch(e){}
+  function qzList(){ return QS.filter(function(q){ return !q.on || q.on(QZ.a); }); }
   function saveQZ(){ try{ LS.setItem("uniroad-quiz", JSON.stringify(QZ)); }catch(e){} }
   function quizMatch(a0){
     var a = a0 || QZ.a, out = [];
@@ -1252,67 +1256,159 @@
     });
     return out.sort(function(x, y){ return y.score - x.score; });
   }
+  /* ---------- match for all 5 countries ----------
+     Every reason is one line with a state: ok = met, need = can still be done, no = blocks, ask = the official page does not say or it depends on the course.
+     Any "no" puts the university into "hard", any "need" into "with a condition". No percentages: nobody can know the chance.
+     u._m holds the requirement in numbers (see the same facts in words on the university page): i IELTS, g diploma grade %, a school grade %,
+     u years at a home university, l lyceum or college diploma, h only Magistr / Specialist named, y / s TR-YÖS and SAT, k Kazakh UBT, x own entrance exam. */
+  function ielts(L){ return (L[0] === 5.5 ? "B2 (IELTS 5.5" : "IELTS " + L[0].toFixed(1)) + (L[1] ? "–" + L[1].toFixed(1) : "") + (L[0] === 5.5 ? ")" : ""); }
+  function gradeWhy(min, gr){ return gr >= min ? ["ok", "Baho yetadi: kamida " + min + "%"] : !gr ? ["ask", "Bahongiz yetishini tekshiring: kamida " + min + "% kerak"] : gr + 9 >= min ? ["need", "Baho chegarada: kamida " + min + "% kerak"] : ["no", "Baho yetmaydi: kamida " + min + "% kerak"]; }
+  function maFee(u){ var n = u.pg && /(\d[\d\s]*)/.exec(str(u.pg.sum)); return u.pg ? (n ? inEur(numv(n[1]), u.pg.cur || uCur(u)) : null) : feeEur(u); }
+  function matchUni(u, a){
+    var c = u.c || "italiya", ma = a.lvl === "ma", M = u._m || {}, R = [], d = a.dip, gr = +a.gr || 0, eng = +a.eng || 0, F = FIELDS[a.field], ps = [], de = c === "germaniya", viaDe = false;
+    function add(st, t, x){ R.push([st, t, x || ""]); }
+    /* 1. the course */
+    if(c === "italiya"){
+      ps = arr(u.programmes).filter(function(p){ return !p.online && (ma ? p.level === "Magistratura" : p.level !== "Magistratura") && (!F || F.re.test(str(p.name).toLowerCase())); });
+      if(!ps.length) return null;
+    } else {
+      var E = (ma ? u.enm : u.enb) || {}, L = arr(E.list), full = E.n != null && L.length >= E.n; ps = L.filter(function(n){ return !F || F.re.test(n.toLowerCase()); }).map(function(n){ return {name:n}; });
+      viaDe = de && a.lang !== "en" && !ps.length;
+      if(!ps.length && !viaDe){
+        if(de && !ma && !L.length) add("no", "Ingliz tilidagi bakalavr dasturini topmadik");
+        else if(full) return null;
+        else add("ask", "Yo'nalish borligini universitet saytidan tekshiring");
+      }
+      if(viaDe && F) add("ask", "Yo'nalish borligini universitet saytidan tekshiring");
+    }
+    if(ps.length) add("ok", "Mos dasturlar:", ps.slice(0, 3).map(function(p){ return p.name; }).join(", ") + (ps.length > 3 ? " +" + (ps.length - 3) : ""));
+    /* 2. education */
+    if(!ma){
+      var sch = a.edu === "s11" || a.edu === "s12", yrs = a.edu === "u1" ? 1 : a.edu === "u2" ? 2 : 0;
+      if(c === "italiya"){ if(a.edu === "s11" && d !== "TR") add("need", "12 yillik ta'lim kerak: avval Foundation yoki 1 yil universitet"); else add("ok", "Ma'lumotingiz to'g'ri keladi"); }
+      if(c === "vengriya") add("ok", "Ma'lumotingiz to'g'ri keladi");
+      if(de){
+        if(d === "TR"){ if(sch) add("need", "YKS natijasi va 4 yillik bakalavrga joylashganingiz so'raladi"); else add("ask", "Davlatingiz hujjatlari bo'yicha shartni qabul bo'limidan so'rang"); }
+        else if(d === "XX") add("ask", "Davlatingiz hujjatlari bo'yicha shartni qabul bo'limidan so'rang");
+        else if(d === "TJ" && sch) add("no", "Tojikiston attestatining o'zi bilan kirib bo'lmaydi: avval 1–2 yil universitet kerak");
+        else if(sch || (d === "TJ" && yrs < 2)) add("need", "Avval Studienkolleg: 1 yillik tayyorlov kursi");
+        else add("ok", "Ma'lumotingiz to'g'ri keladi: yaqin yo'nalishga topshirasiz");
+      }
+      if(c === "buyuk-britaniya"){
+        var uy = (M.u || {})[d], lg = (M.l || {})[d], fn = str((u.fnd || {}).sum);
+        if(uy && yrs >= uy) add("ok", "Universitetda o'qigan yilingiz 1-kursga topshirishga yetadi");
+        else if(a.edu === "s12" && d === "UZ" && lg != null && (!lg || gr >= lg)) add("ok", "Akademik litsey diplomi bilan 1-kursga topshirish mumkin");
+        else if(yrs) add("need", "Universitetda o'qiganingiz foundation o'rnini bosadimi: qabul bo'limidan so'rang");
+        else add("need", /oundation/.test(str(u.req)) || d !== "UZ" ? "Avval foundation yili kerak" : "Attestat bilan odatda avval foundation kerak: universitetdan so'rang", /^£/.test(fn) ? fn : "");
+      }
+    }
+    /* 3. grade */
+    if(ma){ var g = (M.g || {})[d]; if(g) R.push(gradeWhy(g, gr)); else if(c === "buyuk-britaniya") add("need", "Diplomingizdan qanday baho kerakligi yozilmagan: oldin qabul bo'limidan so'rang"); if(M.h && d === "UZ") add("need", "4 yillik bakalavr diplomi sahifada tilga olinmagan: oldin yozib so'rang"); add("ask", "Bakalavr yo'nalishingiz mos bo'lishi kerak: universitet fanlaringizni solishtiradi"); }
+    /* 4. entrance exam */
+    if(!ma && c === "turkiya"){
+      var ex = str((u.exam || {}).v) + (d === "KZ" && M.k ? " / UBT " + M.k : ""), at = (M.a || {})[d], y = M.y || [];
+      if(d === "TR") add("no", "Turkiya attestati bilan YKS orqali kiriladi, chet elliklar kvotasi orqali emas");
+      else if(at && a.field !== "med" && (gr >= at || !gr)) add(gr ? "ok" : "ask", "Attestat bilan ham qabul qiladi: kamida " + at + "%");
+      else if((a.test === "sat" && M.s && M.s <= 1200) || (a.test === "yos" && y.length && y[y.length - 1] <= 400)) add("ok", "Imtihon natijangiz yetadi:", ex);
+      else if((a.test === "yos" && (!y.length || y[0] <= 400)) || (a.test === "sat" && u.rid === "sakarya")) add("ask", "Imtihon balli dasturga qarab:", ex);
+      else add(a.test === "no" ? "no" : "need", a.test === "no" ? "Kirish imtihonisiz qabul yo'q:" : "Kirish imtihoni kerak:", ex);
+    }
+    if(!ma && c === "italiya"){
+      var fr = ps.filter(function(p){ return p.access === "Erkin qabul"; }).length, un = ps.filter(function(p){ return !p.access; }).length;
+      if(fr) add("ok", "Kirish imtihonisiz dasturlar ham bor"); else if(un) add("ask", "Kirish imtihoni bor-yo'qligini dastur sahifasidan tekshiring");
+      else add(a.test === "no" ? "no" : "need", a.test === "no" ? "Kirish imtihonisiz qabul yo'q:" : "Kirish imtihoni kerak:", "CEnT-S, TOLC, SAT, IMAT");
+    }
+    if(!ma && c === "vengriya" && M.x === 2){ if(a.field === "med" || a.field === "any") add("ask", "Tibbiyot, stomatologiya va farmatsiyaga kirish imtihoni bor"); }
+    else if(!ma && c === "vengriya" && M.x) add(a.test === "no" ? "no" : "need", a.test === "no" ? "Kirish imtihonisiz qabul yo'q:" : "Universitetning o'z kirish imtihoni bor");
+    /* 5. language */
+    if(viaDe) add(a.lang === "de" ? "ok" : "need", a.lang === "de" ? "Nemis tili yetadi:" : "Nemis tili kerak:", /^(th-deg|hochschule-rhein-waal)$/.test(u.rid) ? "B2" : str(u.req));
+    else if(!(de && R.some(function(x){ return x[0] === "no"; }))){
+      var I = de ? (ma ? [6, 7] : [6, 7]) : (M.i || {})[ma ? "m" : "b"];
+      if(c === "turkiya") add("ask", ma ? "Ingliz tili talabi dastur sahifasida" : "Inglizcha dasturda ingliz tili balingiz yetmasa, avval 1 yil tayyorlov kursi o'qiysiz");
+      else if(!I) add(eng ? "ask" : "need", "Ingliz tili talabi dastur sahifasida");
+      else if(eng >= I[I.length - 1]) add("ok", "Ingliz tili yetadi: " + ielts(I));
+      else if(eng >= I[0]) add("ask", "Ingliz tili dasturga qarab: " + ielts(I));
+      else add("need", "Ingliz tili sertifikati kerak: " + ielts(I));
+    }
+    /* 6. money */
+    var fee = ma ? maFee(u) : feeEur(u), pay = a.pay === "x" ? Infinity : +a.pay;
+    var rng = /[–]|dan\b|ISEE/.test(ma && u.pg ? u.pg.sum : u.feeShort);
+    if(fee === 0 && c === "italiya") add(pay ? "ok" : "ask", "Kontrakt oila daromadiga qarab: 0 € dan boshlanadi");
+    else if(fee === 0) add("ok", "Kontrakt yo'q, faqat semestr to'lovi");
+    else if(fee == null) add("ask", "Kontrakt narxini dastur sahifasidan tekshiring");
+    else if(!pay){
+      var gn = {italiya:"DSU", vengriya:d === "XX" ? "" : "Stipendium Hungaricum", "buyuk-britaniya":ma && d !== "XX" ? "Chevening" : "", turkiya:d === "TR" || d === "XX" ? "" : "Türkiye Bursları"}[c];
+      if(gn) add("need", "Kontraktsiz o'qish uchun stipendiya yutish kerak:", gn); else add("no", "Kontraktni yopadigan stipendiya yo'lini topmadik");
+    }
+    else if(fee <= pay) add("ok", rng ? "Eng arzon kontrakti byudjetingizga to'g'ri keladi" : "Kontrakt byudjetingizga to'g'ri keladi");
+    else if(fee <= pay * 1.25) add("need", "Kontrakt byudjetingizdan biroz baland");
+    else add("no", "Kontrakt byudjetingizdan baland");
+    var n = {no:0, need:0, ask:0, ok:0}; R.forEach(function(x){ n[x[0]]++; }); var W = {no:0, need:1, ask:2, ok:3};
+    return {u:u, c:c, t:n.no ? 2 : n.need ? 1 : 0, n:n, k:ps.length, fee:fee, R:R.map(function(x, i){ return [x, i]; }).sort(function(p, q){ return W[p[0][0]] - W[q[0][0]] || p[1] - q[1]; }).map(function(x){ return x[0]; })};
+  }
+  function matchAll(a){
+    var L = [], out = 0; COPEN.forEach(function(c){ cUnis(c).forEach(function(u){ var m = matchUni(u, a); if(m) L.push(m); else out++; }); });
+    L.sort(function(x, y){ return x.t - y.t || x.n.no - y.n.no || x.n.need - y.n.need || x.n.ask - y.n.ask || Math.min(y.k, 6) - Math.min(x.k, 6) || (x.fee == null ? 1e9 : x.fee) - (y.fee == null ? 1e9 : y.fee); });
+    return {L:L, out:out};
+  }
+  var TIERS = [["Mos", "Siz aytgan ma'lumotlar tekshirgan shartlarimizga to'g'ri keladi."], ["Shart bilan", "Kirish mumkin, lekin avval bitta yoki bir nechta shartni bajarish kerak: ular kartada yozilgan."], ["Qiyin", "Hozirgi ma'lumotlaringiz bilan to'siq bor: sababi kartada yozilgan."]], QT = {t:-1, c:"", n:12};
+  function matchCard(m, a){
+    var u = m.u, k = el("article", "gcard mq"), w = el("p", "gs-w"), h = el("div", "g-h"), t = el("h3"), l = el("a", null, uName(u)), ul = el("ul", "mq-r"), f = a.lvl === "ma" && u.pg ? str(u.pg.sum) : uFee(u);
+    w.appendChild(flag(m.c)); w.appendChild(el("span", null, CM[m.c].name)); w.appendChild(document.createTextNode(", ")); w.appendChild(el("span", null, uPlace(u)));
+    l.href = uHref(u); t.appendChild(l); h.appendChild(t); h.appendChild(heartBtn(u)); k.appendChild(w); k.appendChild(h);
+    if(f){ var fp = el("p", "mq-f"); fp.appendChild(el("span", null, "Kontrakt")); fp.appendChild(document.createTextNode(": ")); fp.appendChild(el("b", null, f)); k.appendChild(fp); }
+    m.R.forEach(function(x){ var li = el("li", x[0]), s = el("span"); li.appendChild(ic({ok:"check", need:"clock", no:"x", ask:"help"}[x[0]])); s.appendChild(el("span", null, x[1])); if(x[2]){ s.appendChild(document.createTextNode(" ")); s.appendChild(el("b", null, x[2])); } li.appendChild(s); ul.appendChild(li); });
+    k.appendChild(ul); k.appendChild(outLinkIn("Universitet sahifasi", uHref(u))); return k;
+  }
+  function outLinkIn(label, href){ var a = el("a", "res-link"); a.href = href; a.appendChild(el("span", null, label)); a.appendChild(ic("next")); return a; }
   function quizView(main){
-    var H = hero({cls:"compact", narrow:true});
-    H.appendChild(kicker("star", "1 daqiqalik test"));
-    H.appendChild(heroTitle("Menga mos universitet"));
-    H.appendChild(el("p", "lead", "6 ta savolga javob bering: Italiya ta'lim vazirligi bazasidagi " + progTotal() + " ta ingliz tilidagi dastur ichidan sizga moslarini topamiz."));
-    var box = el("div", "quiz"); main.appendChild(box);
+    var H = hero({cls:"compact"}), N = COPEN.reduce(function(s, c){ return s + cUnis(c).length; }, 0); H.appendChild(heroTitle("Menga mos universitet"));
+    H.appendChild(el("p", "lead", "Bir necha savolga javob bering: 5 davlatdagi " + N + " ta universitetning rasmiy talablari bilan solishtiramiz va nega mos yoki mos emasligini yozamiz."));
+    var box = el("div", "quiz"), qc = hashQuery().davlat; main.appendChild(box); if(CM[qc]) QT.c = qc;
+    if(!QZ.a.dip) QZ.pre = originSet("diploma") || "";
+    function to(n){ QZ.step = n; saveQZ(); draw(); box.scrollIntoView({behavior: REDUCED ? "auto" : "smooth", block:"start"}); }
     function draw(){
-      box.textContent = "";
-      if(QZ.step >= QS.length){ results(); return; }
-      var Q = QS[QZ.step];
-      var top = el("div", "qz-top");
-      var bar = el("div", "qz-bar"), fill = el("i"); fill.style.width = (QZ.step / QS.length * 100) + "%"; bar.appendChild(fill); top.appendChild(bar);
-      top.appendChild(el("span", "qz-n", (QZ.step + 1) + " / " + QS.length)); box.appendChild(top);
-      box.appendChild(el("h2", "qz-q", Q.q));
+      box.textContent = ""; var L = qzList(), miss = L.map(function(q){ return !QZ.a[q.k]; }).indexOf(true);
+      if(QZ.step >= L.length && miss >= 0) QZ.step = miss;
+      if(QZ.step >= L.length){ box.className = "quiz done"; results(L); return; } box.className = "quiz";
+      var Q = L[QZ.step], top = el("div", "qz-top"), bar = el("div", "qz-bar"), fill = el("i"), cur = QZ.a[Q.k] || (Q.k === "dip" ? QZ.pre : ""); fill.style.width = (QZ.step / L.length * 100) + "%"; bar.appendChild(fill); top.appendChild(bar);
+      top.appendChild(el("span", "qz-n", (QZ.step + 1) + " / " + L.length)); box.appendChild(top); box.appendChild(el("h2", "qz-q", Q.q));
       var g = el("div", "qz-opts");
       Q.o.forEach(function(o){
-        var b = el("button", "qz-opt" + (QZ.a[Q.k] === o[0] ? " on" : "")); b.type = "button";
+        var b = el("button", "qz-opt" + (cur === o[0] ? " on" : "")); b.type = "button"; b.setAttribute("aria-pressed", cur === o[0] ? "true" : "false");
         if(Q.k === "field" && FIELDS[o[0]]){ var ii = el("span", "ic"); ii.appendChild(ic(FIELDS[o[0]].i)); b.appendChild(ii); }
-        var t = el("span", "txt"); t.appendChild(el("b", null, o[1])); if(o[2]) t.appendChild(el("small", null, o[2])); b.appendChild(t);
-        b.appendChild(ic("next", "chev"));
-        b.onclick = function(){ QZ.a[Q.k] = o[0]; QZ.step++; saveQZ(); draw(); box.scrollIntoView({behavior: REDUCED ? "auto" : "smooth", block:"start"}); };
+        var t = el("span", "txt"); t.appendChild(el("b", null, o[1])); if(o[2]) t.appendChild(el("small", null, o[2])); b.appendChild(t); b.appendChild(ic("next", "chev"));
+        b.onclick = function(){ QZ.a[Q.k] = o[0]; QT.t = -1; QT.n = 12; to(QZ.back ? 99 : QZ.step + 1); };
         g.appendChild(b);
       });
       box.appendChild(g);
-      if(QZ.step > 0){ var bk = el("button", "prevlink"); bk.type = "button"; bk.appendChild(ic("back")); bk.appendChild(el("span", null, "Orqaga")); bk.onclick = function(){ QZ.step--; saveQZ(); draw(); }; box.appendChild(bk); }
+      if(QZ.step > 0){ var bk = el("button", "prevlink"); bk.type = "button"; bk.appendChild(ic("back")); bk.appendChild(el("span", null, "Orqaga")); bk.onclick = function(){ to(QZ.step - 1); }; box.appendChild(bk); }
     }
-    function results(){
-      var R = quizMatch(), a = QZ.a;
-      var sum = el("div", "qz-sum");
-      QS.forEach(function(Q, i){ var o = Q.o.filter(function(x){ return x[0] === a[Q.k]; })[0]; if(!o) return; var c = el("button", "chipf", o[1]); c.type = "button"; c.title = "O'zgartirish"; c.onclick = function(){ QZ.step = i; saveQZ(); draw(); }; sum.appendChild(c); });
+    function results(L){
+      QZ.back = 1; saveQZ();
+      var a = QZ.a, M = matchAll(a), sum = el("div", "qz-sum"); sum.appendChild(el("p", "mq-h", "Javoblaringiz (o'zgartirish uchun bosing)"));
+      L.forEach(function(Q, i){ var o = Q.o.filter(function(x){ return x[0] === a[Q.k]; })[0]; if(!o) return; var c = el("button", "chipf", o[1]); c.type = "button"; c.title = "O'zgartirish"; c.onclick = function(){ to(i); }; sum.appendChild(c); });
       box.appendChild(sum);
-      if(a.eng === "none") box.appendChild(callout({style:"warn", text:"Deyarli hamma ingliz tilidagi dasturlar B2 (IELTS 5.5–6.5) sertifikatini so'raydi. Ariza ochilishidan oldin IELTS topshirib qo'ying."}));
-      if(!R.length){
-        box.appendChild(el("div", "empty", "Bu shartlarga mos dastur topilmadi. Hudud yoki test shartini yumshatib ko'ring."));
-      } else {
-        box.appendChild(el("h2", "qz-q", R.length + " ta universitet mos keldi"));
-        var list = el("div", "qz-res");
-        R.slice(0, 12).forEach(function(r, i){
-          var u = r.u, c = el("article", "qz-card" + (i < 3 ? " top" : ""));
-          var h = el("a", "qz-h"); h.href = "#uni-" + u.id + "/yonalishlar";
-          h.appendChild(el("span", "u-mono", mono(u)));
-          var t = el("span", "txt"); t.appendChild(el("b", null, u.short || u.name)); t.appendChild(el("small", null, (r.city ? r.city.name + ", " + r.city.region : "") + " · " + str(u.type).toLowerCase())); h.appendChild(t);
-          if(i < 3) h.appendChild(el("span", "qz-rank", (i + 1) + "-o'rin"));
-          c.appendChild(h);
-          var tags = el("div", "u-tags"); tags.appendChild(el("span", "tag lang", r.ps.length + " ta mos dastur"));
-          var ag = r.city ? dsuFor(r.city.id) : null; if(ag) tags.appendChild(el("span", "tag ok", "Stipendiya: " + (ag.own ? "universitet" : ag.name)));
-          if(r.nx) tags.appendChild(el("span", "tag hot", leftLabel(daysLeft(r.nx.d))));
-          c.appendChild(tags);
-          var ul = el("ul", "qz-ps"); r.ps.slice(0, 4).forEach(function(p){ var li = el("li"); li.appendChild(el("span", null, p.name)); li.appendChild(el("small", null, p.access || p.level)); ul.appendChild(li); });
-          if(r.ps.length > 4) ul.appendChild(el("li", "more", "+ yana " + (r.ps.length - 4) + " ta"));
-          c.appendChild(ul);
-          var bx = el("div", "ic-btns"); bx.appendChild(btn("navy", "next", "Dasturlarni ko'rish", "#uni-" + u.id + "/yonalishlar"));
-          var au = safeUrl(u.applyUrl); if(au) bx.appendChild(btn("line", "link", "Ariza sahifasi", au));
-          c.appendChild(bx); list.appendChild(c);
-        });
-        box.appendChild(list);
-        if(R.length > 12) box.appendChild(el("p", "muted-note", "Eng mos 12 tasi ko'rsatildi. Qolganlarini «Universitetlar» bo'limida «Ingliz tilidagi dasturlar bor» filtri bilan ko'ring."));
+      var tabs = el("div", "mq-t"), cs = el("div", "chips one"), out = el("div"), more = btn("line more-b", "down", "Yana ko'rsatish", null, function(){ QT.n += 12; list(); });
+      tabs.setAttribute("role", "group"); tabs.setAttribute("aria-label", "Natija"); out.setAttribute("aria-live", "polite"); [tabs, cs, out, more].forEach(function(x){ box.appendChild(x); });
+      function inC(m){ return !QT.c || m.c === QT.c; }
+      function cnt(t){ return M.L.filter(function(m){ return m.t === t && inC(m); }).length; }
+      if(QT.t < 0) QT.t = cnt(0) ? 0 : cnt(1) ? 1 : 2;
+      function list(){
+        tabs.textContent = cs.textContent = out.textContent = "";
+        TIERS.forEach(function(x, i){ var b = el("button", "mq-tb t" + i + (QT.t === i ? " on" : "")); b.type = "button"; b.setAttribute("aria-pressed", QT.t === i ? "true" : "false"); b.appendChild(el("b", "num", String(cnt(i)))); b.appendChild(el("span", null, x[0])); b.onclick = function(){ QT.t = i; QT.n = 12; list(); }; tabs.appendChild(b); });
+        [""].concat(COPEN).forEach(function(c){ var b = el("button", "chipf" + (QT.c === c ? " on" : "")); b.type = "button"; b.setAttribute("aria-pressed", QT.c === c ? "true" : "false"); if(c) b.appendChild(flag(c)); b.appendChild(el("span", null, c ? CM[c].name : "Barcha davlatlar")); b.onclick = function(){ QT.c = c; QT.n = 12; list(); }; cs.appendChild(b); });
+        var R = M.L.filter(function(m){ return m.t === QT.t && inC(m); }); out.appendChild(el("p", "mq-x", TIERS[QT.t][1]));
+        if(!R.length) out.appendChild(el("div", "empty", "Bu guruhda universitet yo'q. Boshqa guruhni yoki boshqa davlatni tanlang."));
+        else { var g = el("div", "gcards"); R.slice(0, QT.n).forEach(function(m){ g.appendChild(matchCard(m, a)); }); out.appendChild(g); }
+        more.hidden = R.length <= QT.n;
       }
+      list();
+      if(M.out) box.appendChild(el("p", "note", M.out + " ta universitet ko'rsatilmadi: dasturlar ro'yxatida siz tanlagan yo'nalish ingliz tilida yo'q."));
+      box.appendChild(callout({style:"info", text:"Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan umumiy talablarni solishtiramiz: tanlangan dasturning o'z sharti qattiqroq bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan."}));
+      box.appendChild(tiles([["wallet", "Xarajatlar kalkulyatori", "Bir yilga qancha pul kerak", "kalkulyator"], ["coin", "Stipendiya qidirish", "Daraja, fuqarolik va muddat bo'yicha", "stipendiyalar"], ["globe", "Menga mos davlat", "4 ta savol, natija darhol chiqadi", "mos-davlat"]]));
       box.appendChild(shareBtn("Menga mos universitet testi", "line"));
-      var again = el("button", "markdone"); again.type = "button"; again.appendChild(ic("route")); again.appendChild(el("span", null, "Testni qaytadan boshlash")); again.onclick = function(){ QZ = {step:0, a:{}}; saveQZ(); draw(); }; box.appendChild(again);
-      box.appendChild(rowBtn("book", "Keyingi qadam: 0 dan qo'llanma", "Ariza, DoV/CIMEA, viza va stipendiya tartibi", "g", "#qollanma"));
+      var again = el("button", "markdone"); again.type = "button"; again.appendChild(ic("route")); again.appendChild(el("span", null, "Testni qaytadan boshlash")); again.onclick = function(){ QZ = {step:0, a:{}}; QT = {t:-1, c:"", n:12}; saveQZ(); draw(); }; box.appendChild(again);
     }
     draw();
     footer(main);
@@ -1885,7 +1981,7 @@
   /* called when the visitor changes level or field by hand: saved answers of the quizzes and the document list follow */
   function syncPerson(){
     var a = applyPerson();
-    if(a.full && a.full !== "Foundation") QZ.a.level = a.full; if(a.f){ QZ.a.field = a.f; PRF.a.field = a.f; } saveQZ(); savePRF();
+    if(a.full) QZ.a.lvl = a.full === "Magistratura" ? "ma" : "ba"; if(a.f){ QZ.a.field = a.f; PRF.a.field = a.f; } saveQZ(); savePRF();
     if(a.full){ DQ2.level = a.full; try{ LS.setItem("uniroad-docs-q", JSON.stringify(DQ2)); }catch(e){} }
   }
   function personLine(){
@@ -2940,10 +3036,10 @@
     if(info.firstChild) main.appendChild(sec(secHead("Bilib oling"), info));
 
     var tl = [];
-    if(IT && !pub) tl = [["star", "Menga mos universitet", "Ball, til va byudjet bo'yicha", "mos-universitet"], ["search", "Dastur qidirish", "Ingliz tilidagi yo'nalishlar", "dasturlar"], ["wallet", "Xarajatlar kalkulyatori", "Bir yilga qancha pul kerak", "kalkulyator/italiya"], ["doc", "Hujjatlarim", "Sizga kerakli ro'yxat", "hujjatlarim/italiya"], ["cap", "Foundation", "11 yillik attestat bilan", "foundation"], ["checklist", "Testlar", "IELTS, CEnT-S, TOLC, SAT", "testlar"], ["text", "Motivatsion xat", "Savollarga javob bering, qoralama tayyor", "xat"], ["folder", "Hujjat shablonlari", "CV, homiylik xati", "shablonlar"], ["pin", "Shaharlar", "Yashash narxi va stipendiya idorasi", "shaharlar"], ["home2", "Italiyada yashash", "Uy, sog'liq, ish", "yashash"]];
+    if(IT && !pub) tl = [["star", "Menga mos universitet", "Baho, til va byudjet bo'yicha", "mos-universitet?davlat=italiya"], ["search", "Dastur qidirish", "Ingliz tilidagi yo'nalishlar", "dasturlar"], ["wallet", "Xarajatlar kalkulyatori", "Bir yilga qancha pul kerak", "kalkulyator/italiya"], ["doc", "Hujjatlarim", "Sizga kerakli ro'yxat", "hujjatlarim/italiya"], ["cap", "Foundation", "11 yillik attestat bilan", "foundation"], ["checklist", "Testlar", "IELTS, CEnT-S, TOLC, SAT", "testlar"], ["text", "Motivatsion xat", "Savollarga javob bering, qoralama tayyor", "xat"], ["folder", "Hujjat shablonlari", "CV, homiylik xati", "shablonlar"], ["pin", "Shaharlar", "Yashash narxi va stipendiya idorasi", "shaharlar"], ["home2", "Italiyada yashash", "Uy, sog'liq, ish", "yashash"]];
     if(arr(D.kollegs).length) tl.push(["cap", "Studienkolleg", "Tayyorlov kurslari ro'yxati (" + arr(D.kollegs).length + ")", c + "/studienkolleg"]);
     if(D.living && !pub) tl.push(["home2", D.living.title, "Uy, sug'urta, ish va kundalik to'lovlar", c + "/yashash"]);
-    if(!IT && !pub) tl.push(["doc", "Hujjatlarim", "Sizga kerakli ro'yxat", "hujjatlarim/" + c], ["wallet", "Xarajatlar kalkulyatori", "Bir yilga qancha pul kerak", "kalkulyator/" + c], ["cal", "Kalendar", "Muddatlar va o'z sanalaringiz", "kalendar"], ["list", "Universitetlarni taqqoslash", "Uchtagacha yonma-yon", "taqqoslash"]);
+    if(!IT && !pub) tl.push(["star", "Menga mos universitet", "Baho, til va byudjet bo'yicha", "mos-universitet?davlat=" + c], ["doc", "Hujjatlarim", "Sizga kerakli ro'yxat", "hujjatlarim/" + c], ["wallet", "Xarajatlar kalkulyatori", "Bir yilga qancha pul kerak", "kalkulyator/" + c], ["cal", "Kalendar", "Muddatlar va o'z sanalaringiz", "kalendar"], ["list", "Universitetlarni taqqoslash", "Uchtagacha yonma-yon", "taqqoslash"]);
     if(tl.length) main.appendChild(sec(secHead("Vositalar"), tiles(tl)));
     if(pub) main.appendChild(courseAd(true));
     var so = el("div"); srcList(so, "", D.sources); if(so.firstChild) main.appendChild(fold(c + ":src", "Rasmiy manbalar", so, false));
@@ -3253,7 +3349,7 @@
     }
     main.appendChild(pane);
     var ex = el("div", "fp-ex"), marks = [];
-    if(!pub || !IT){ var ml = el("a", "textbtn"); ml.href = "#" + (IT && !pub ? "mos-universitet" : "mos-davlat"); ml.appendChild(ic("star")); ml.appendChild(el("span", null, IT && !pub ? "Menga mos universitet" : "Menga mos davlat")); ex.appendChild(ml); }
+    if(!pub || !IT){ var ml = el("a", "textbtn"); ml.href = "#" + (!pub ? "mos-universitet" + (c ? "?davlat=" + c : "") : "mos-davlat"); ml.appendChild(ic("star")); ml.appendChild(el("span", null, !pub ? "Menga mos universitet" : "Menga mos davlat")); ex.appendChild(ml); }
     if(hasP && !pub){ var dl = el("a", "textbtn"); dl.href = "#dasturlar"; dl.appendChild(ic("search")); dl.appendChild(el("span", null, "Dastur qidirish")); ex.appendChild(dl); }
     function mark(k, t){ var b = el("button", "chipf", t); b.type = "button"; b._k = k; b.onclick = function(){ F.belgi = F.belgi === k ? "" : k; draw(); }; marks.push(b); return b; }
     [["sh", "Stipendium Hungaricum"], ["rg", "Russell Group"], ["ua", "uni-assist orqali"]].forEach(function(x){ var n = all.filter(function(u){ return u[x[0]]; }).length; if(c && n && n < all.length) ex.appendChild(mark(x[0], x[1])); });

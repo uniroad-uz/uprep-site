@@ -1511,9 +1511,127 @@
 "Hozir yopiq. Keyingi qabulga tayyorlaning:": "Қазір жабық. Келесі қабылдауға дайындалыңыз:",
 "Davlat bo'yicha to'liq ma'lumot": "Елдер бойынша толық ақпарат",
 "5 davlat stipendiyalaridan qidirish": "5 елдің стипендияларынан іздеу",
-"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "Бұл тізімде барлық стипендия жоқ: тек ресми бетін оқып тексергендеріміз бар. Университетіңіз тізімде болмаса, оның стипендиясы жоқ деген сөз емес. Тапсырар алдында шарт пен мерзімді ресми беттен қайта тексеріңіз."
+"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "Бұл тізімде барлық стипендия жоқ: тек ресми бетін оқып тексергендеріміз бар. Университетіңіз тізімде болмаса, оның стипендиясы жоқ деген сөз емес. Тапсырар алдында шарт пен мерзімді ресми беттен қайта тексеріңіз.",
+"Maktab, litsey yoki kollejdan keyin": "Мектептен, лицейден немесе колледжден кейін",
+"Bakalavr diplomingiz bor yoki oxirgi kursdasiz": "Бакалавр дипломыңыз бар немесе соңғы курстасыз",
+"Attestat yoki diplomingiz qaysi davlatdan?": "Аттестатыңыз немесе дипломыңыз қай елден?",
+"Bitirgansiz yoki shu yil bitirasiz": "Бітірдіңіз немесе биыл бітіресіз",
+"Akademik litsey, kollej yoki 12 yillik maktab": "Академиялық лицей, колледж немесе 12 жылдық мектеп",
+"Jami 12 yil o'qigansiz": "Барлығы 12 жыл оқыдыңыз",
+"Universitetda 1 yil tugatganman": "Университетте 1 жыл бітірдім",
+"Universitetda 2 yil yoki ko'proq": "Университетте 2 жыл немесе көбірек",
+"O'rtacha bahoingiz qancha?": "Орташа бағаңыз қандай?",
+"90% va yuqori": "90% және жоғары",
+"5 ballikda taxminan 4.5 dan": "5 балдық жүйеде шамамен 4.5-тен",
+"5 ballikda taxminan 4.0–4.4": "5 балдық жүйеде шамамен 4.0–4.4",
+"5 ballikda taxminan 3.5–3.9": "5 балдық жүйеде шамамен 3.5–3.9",
+"5 ballikda taxminan 3.0–3.4": "5 балдық жүйеде шамамен 3.0–3.4",
+"Bilmayman": "Білмеймін",
+"IELTS 7.0 va yuqori": "IELTS 7.0 және жоғары",
+"Nemis tilini o'rganishga tayyorman": "Неміс тілін үйренуге дайынмын",
+"Germaniyada tanlov ancha ko'payadi": "Германияда таңдау әлдеқайда көбейеді",
+"Nemis tilim C1": "Неміс тілім C1",
+"DSH-2, TestDaF yoki Goethe C1": "DSH-2, TestDaF немесе Goethe C1",
+"Kirish imtihoni topshirasizmi?": "Түсу емтиханын тапсырасыз ба?",
+"Imtihonsiz bo'lsin": "Емтихансыз болсын",
+"Ha, topshiraman": "Иә, тапсырамын",
+"SAT natijam bor: 1200+": "SAT нәтижем бар: 1200+",
+"TR-YÖS natijam bor: 400+": "TR-YÖS нәтижем бар: 400+",
+"Stipendiya kerak": "Стипендия керек",
+"6 000 € gacha": "6 000 €-ға дейін",
+"Mos dasturlar:": "Сәйкес бағдарламалар:",
+"Ingliz tilidagi bakalavr dasturini topmadik": "Ағылшын тіліндегі бакалавриатты таппадық",
+"Yo'nalish borligini universitet saytidan tekshiring": "Бұл бағыт бар-жоғын университет сайтынан тексеріңіз",
+"12 yillik ta'lim kerak: avval Foundation yoki 1 yil universitet": "12 жылдық білім керек: алдымен Foundation немесе университеттің 1 жылы",
+"Ma'lumotingiz to'g'ri keladi": "Біліміңіз сәйкес келеді",
+"YKS natijasi va 4 yillik bakalavrga joylashganingiz so'raladi": "YKS нәтижесі және 4 жылдық бакалавриатқа орналасуыңыз сұралады",
+"Davlatingiz hujjatlari bo'yicha shartni qabul bo'limidan so'rang": "Еліңіздің құжаттары бойынша шартты қабылдау бөлімінен сұраңыз",
+"Tojikiston attestatining o'zi bilan kirib bo'lmaydi: avval 1–2 yil universitet kerak": "Тәжікстан аттестатының өзімен түсуге болмайды: алдымен университеттің 1–2 жылы керек",
+"Avval Studienkolleg: 1 yillik tayyorlov kursi": "Алдымен Studienkolleg: 1 жылдық дайындық курсы",
+"Ma'lumotingiz to'g'ri keladi: yaqin yo'nalishga topshirasiz": "Біліміңіз сәйкес келеді: жақын бағытқа тапсырасыз",
+"Universitetda o'qigan yilingiz 1-kursga topshirishga yetadi": "Университетте оқыған жылыңыз 1-курсқа тапсыруға жетеді",
+"Akademik litsey diplomi bilan 1-kursga topshirish mumkin": "Академиялық лицей дипломымен 1-курсқа тапсыруға болады",
+"Universitetda o'qiganingiz foundation o'rnini bosadimi: qabul bo'limidan so'rang": "Университетте оқығаныңыз foundation орнына жүре ме: қабылдау бөлімінен сұраңыз",
+"Avval foundation yili kerak": "Алдымен foundation жылы керек",
+"Attestat bilan odatda avval foundation kerak: universitetdan so'rang": "Аттестатпен әдетте алдымен foundation керек: университеттен сұраңыз",
+"Diplomingizdan qanday baho kerakligi yozilmagan: oldin qabul bo'limidan so'rang": "Дипломыңыздан қандай баға керегі жазылмаған: алдымен қабылдау бөлімінен сұраңыз",
+"4 yillik bakalavr diplomi sahifada tilga olinmagan: oldin yozib so'rang": "4 жылдық бакалавр дипломы бетте аталмаған: алдымен жазып сұраңыз",
+"Bakalavr yo'nalishingiz mos bo'lishi kerak: universitet fanlaringizni solishtiradi": "Бакалавриат бағытыңыз сәйкес болуы керек: университет пәндеріңізді салыстырады",
+"Turkiya attestati bilan YKS orqali kiriladi, chet elliklar kvotasi orqali emas": "Түркия аттестатымен YKS арқылы түседі, шетелдіктер квотасымен емес",
+"Imtihon natijangiz yetadi:": "Емтихан нәтижеңіз жетеді:",
+"Imtihon balli dasturga qarab:": "Емтихан балы бағдарламаға байланысты:",
+"Kirish imtihonisiz qabul yo'q:": "Түсу емтиханынсыз қабылдамайды:",
+"Kirish imtihoni kerak:": "Түсу емтиханы керек:",
+"Kirish imtihonisiz dasturlar ham bor": "Түсу емтиханынсыз бағдарламалар да бар",
+"Kirish imtihoni bor-yo'qligini dastur sahifasidan tekshiring": "Түсу емтиханы бар-жоғын бағдарлама бетінен тексеріңіз",
+"Universitetning o'z kirish imtihoni bor": "Университеттің өз түсу емтиханы бар",
+"Tibbiyot, stomatologiya va farmatsiyaga kirish imtihoni bor": "Медицина, стоматология және фармацияға түсу емтиханы бар",
+"Nemis tili yetadi:": "Неміс тілі жетеді:",
+"Nemis tili kerak:": "Неміс тілі керек:",
+"Ingliz tili talabi dastur sahifasida": "Ағылшын тілі талабы бағдарлама бетінде",
+"Inglizcha dasturda ingliz tili balingiz yetmasa, avval 1 yil tayyorlov kursi o'qiysiz": "Ағылшынша бағдарламада тіл балыңыз жетпесе, алдымен 1 жыл дайындық курсын оқисыз",
+"Kontrakt oila daromadiga qarab: 0 € dan boshlanadi": "Оқу ақысы отбасы табысына қарай: 0 €-дан басталады",
+"Kontrakt yo'q, faqat semestr to'lovi": "Оқу ақысы жоқ, тек семестр төлемі",
+"Kontrakt narxini dastur sahifasidan tekshiring": "Оқу ақысын бағдарлама бетінен тексеріңіз",
+"Kontraktsiz o'qish uchun stipendiya yutish kerak:": "Тегін оқу үшін стипендия жеңіп алу керек:",
+"Kontraktni yopadigan stipendiya yo'lini topmadik": "Оқу ақысын жабатын стипендия таппадық",
+"Eng arzon kontrakti byudjetingizga to'g'ri keladi": "Ең төмен оқу ақысы бюджетіңізге сай",
+"Kontrakt byudjetingizga to'g'ri keladi": "Оқу ақысы бюджетіңізге сай",
+"Kontrakt byudjetingizdan biroz baland": "Оқу ақысы бюджетіңізден сәл жоғары",
+"Kontrakt byudjetingizdan baland": "Оқу ақысы бюджетіңізден жоғары",
+"Mos": "Сәйкес",
+"Shart bilan": "Шартпен",
+"Qiyin": "Қиын",
+"Siz aytgan ma'lumotlar tekshirgan shartlarimizga to'g'ri keladi.": "Жауаптарыңыз біз тексерген шарттарға сай.",
+"Kirish mumkin, lekin avval bitta yoki bir nechta shartni bajarish kerak: ular kartada yozilgan.": "Түсуге болады, бірақ алдымен бір немесе бірнеше шартты орындау керек: олар картада жазылған.",
+"Hozirgi ma'lumotlaringiz bilan to'siq bor: sababi kartada yozilgan.": "Қазіргі деректеріңізбен кедергі бар: себебі картада жазылған.",
+"Javoblaringiz (o'zgartirish uchun bosing)": "Жауаптарыңыз (өзгерту үшін басыңыз)",
+"Bu guruhda universitet yo'q. Boshqa guruhni yoki boshqa davlatni tanlang.": "Бұл топта университет жоқ. Басқа топты немесе елді таңдаңыз.",
+"Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan umumiy talablarni solishtiramiz: tanlangan dasturning o'z sharti qattiqroq bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "Бұл қабылдау кепілдігі емес. Біз тек ресми беттердегі жалпы талаптарды салыстырамыз: таңдаған бағдарламаның өз шарты қатаңырақ болуы мүмкін. Күнкөріс шығыны мен визаға керек сома мұнда есептелмеген.",
+"Daraja, fuqarolik va muddat bo'yicha": "Деңгей, азаматтық және мерзім бойынша",
+"Baho, til va byudjet bo'yicha": "Баға, тіл және бюджет бойынша"
 },
 "p": [
+[
+"^(\\d+) ta universitet ko'rsatilmadi: dasturlar ro'yxatida siz tanlagan yo'nalish ingliz tilida yo'q\\.$",
+"$1 университет көрсетілмеді: бағдарламалар тізімінде сіз таңдаған бағыт ағылшын тілінде жоқ."
+],
+[
+"^Ingliz tili sertifikati kerak: (.+)$",
+"Ағылшын тілі сертификаты керек: $1"
+],
+[
+"^Ingliz tili dasturga qarab: (.+)$",
+"Ағылшын тілі бағдарламаға байланысты: $1"
+],
+[
+"^Ingliz tili yetadi: (.+)$",
+"Ағылшын тілі жетеді: $1"
+],
+[
+"^Attestat bilan ham qabul qiladi: kamida (\\d+)%$",
+"Аттестатпен де қабылдайды: кемінде $1%"
+],
+[
+"^Baho yetmaydi: kamida (\\d+)% kerak$",
+"Баға жетпейді: кемінде $1% керек"
+],
+[
+"^Baho chegarada: kamida (\\d+)% kerak$",
+"Баға шекарада: кемінде $1% керек"
+],
+[
+"^Bahongiz yetishini tekshiring: kamida (\\d+)% kerak$",
+"Бағаңыз жететінін тексеріңіз: кемінде $1% керек"
+],
+[
+"^Baho yetadi: kamida (\\d+)%$",
+"Баға жетеді: кемінде $1%"
+],
+[
+"^Bir necha savolga javob bering: 5 davlatdagi (\\d+) ta universitetning rasmiy talablari bilan solishtiramiz va nega mos yoki mos emasligini yozamiz\\.$",
+"Бірнеше сұраққа жауап беріңіз: 5 елдегі $1 университеттің ресми талаптарымен салыстырып, неге сәйкес не сәйкес емесін жазамыз."
+],
 [
 "^Muddatlar har hafta rasmiy manbalardan AI yordamida qayta tekshiriladi: Italiya to'liq, qolgan 4 davlat universitetlari navbat bilan\\. Har bir universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
 "Мерзімдер апта сайын ресми дереккөздерден ЖИ көмегімен қайта тексеріледі: Италия толық, қалған 4 елдің университеттері кезекпен. Әр университет бетінде соңғы тексерілген күні жазылған. Әр күн ресми дереккөз растағаннан кейін ғана қосылады. Соңғы жаңарту: $1"
