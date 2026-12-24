@@ -31,4 +31,27 @@ DESCRIPTION:Ертең: York: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:acc4121be53727483050@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:York: Магистратура
+DESCRIPTION:Магистратура (25.08.2027)\n\nТалаптар ме
+ н құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#buyu
+ k-britaniya/universitetlar/york
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/univer
+ sitetlar/york
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: York: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: York: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -169,6 +169,38 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ff0aec4cacaed22fadf6@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Oxford\, Cambridge: Стипендияи Gates Cambridge ва би
+ сёр курсҳои магистратура: рӯзи охирин (в
+ обаста ба курс\, саҳифаи курсро санҷед)
+DESCRIPTION:Стипендияи Gates Cambridge ва бисёр курсҳ
+ ои магистратура: рӯзи охирин (вобаста ба 
+ курс\, саҳифаи курсро санҷед) (06.01.2027)\n\nҲа
+ маи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#
+ kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Oxford\, Cambridge: Стипендияи
+  Gates Cambridge ва бисёр курсҳои магистратура: 
+ рӯзи охирин (вобаста ба курс\, саҳифаи ку
+ рсро санҷед)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Oxford\, Cambridge: Стипендияи Gates Camb
+ ridge ва бисёр курсҳои магистратура: рӯзи о
+ хирин (вобаста ба курс\, саҳифаи курсро с
+ анҷед)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:c99ac04095eca26a175f@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270112
@@ -406,6 +438,33 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: Tor Vergata: Global Governance (бакалаври
  ат) 2027/28: даври 2 анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6330fed6a7695f1be9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Exeter: Стипендияи Exeter Excellence (£15 000)\, маг
+ истратура: рӯзи охирини давраи 1
+DESCRIPTION:Стипендияи Exeter Excellence (£15 000)\, магис
+ тратура: рӯзи охирини давраи 1 (28.01.2027)\n\nҲ
+ амаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=t
+ g#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Exeter: Стипендияи Exeter Exce
+ llence (£15 000)\, магистратура: рӯзи охирини да
+ враи 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Exeter: Стипендияи Exeter Excellence (£1
+ 5 000)\, магистратура: рӯзи охирини давраи 1
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -725,6 +784,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:506a52c5680b1d2bfb79@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Exeter: Стипендияи Exeter Excellence (£15 000)\, бак
+ алавр: рӯзи охирини давраи 1
+DESCRIPTION:Стипендияи Exeter Excellence (£15 000)\, бакал
+ авр: рӯзи охирини давраи 1 (04.03.2027)\n\nҲамаи 
+ мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalenda
+ r
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Exeter: Стипендияи Exeter Exce
+ llence (£15 000)\, бакалавр: рӯзи охирини давраи
+  1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Exeter: Стипендияи Exeter Excellence (£1
+ 5 000)\, бакалавр: рӯзи охирини давраи 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:715e45b68ca527d6a448@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270304
@@ -849,6 +935,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: Palermo: Магистратура 2027/28: даъв
  ати 1 анҷом меёбад (non-EU)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d94c1dd6819e7aed0928@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Bristol: Стипендияҳои Think Big: рӯзи охирин 
+ (13:00\, вақти Британия)
+DESCRIPTION:Стипендияҳои Think Big: рӯзи охирин (13:0
+ 0\, вақти Британия) (19.03.2027)\n\nҲамаи мӯҳлатҳ
+ о: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Bristol: Стипендияҳои Think 
+ Big: рӯзи охирин (13:00\, вақти Британия)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Bristol: Стипендияҳои Think Big: рӯз
+ и охирин (13:00\, вақти Британия)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

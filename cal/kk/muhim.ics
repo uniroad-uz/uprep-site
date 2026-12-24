@@ -174,6 +174,38 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ff0aec4cacaed22fadf6@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Oxford\, Cambridge: Gates Cambridge стипендиясы және
+  көптеген магистратура курсы: соңғы күн (
+ курсқа қарай\, курс бетін тексеріңіз)
+DESCRIPTION:Gates Cambridge стипендиясы және көптеге
+ н магистратура курсы: соңғы күн (курсқа қ
+ арай\, курс бетін тексеріңіз) (06.01.2027)\n\nБа
+ рлық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang
+ =kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Oxford\, Cambridge: Gates Cambridge ст
+ ипендиясы және көптеген магистратура ку
+ рсы: соңғы күн (курсқа қарай\, курс бетін 
+ тексеріңіз)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Oxford\, Cambridge: Gates Cambridge стипенд
+ иясы және көптеген магистратура курсы: с
+ оңғы күн (курсқа қарай\, курс бетін тексе
+ ріңіз)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:c99ac04095eca26a175f@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270112
@@ -412,6 +444,33 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: Tor Vergata: Global Governance (бакалаври
  ат) 2027/28: 2-раунд аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6330fed6a7695f1be9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Exeter Excellence стипендиясы (£15 000)\, магист
+ ратура: 1-кезеңнің соңғы күні
+DESCRIPTION:Exeter Excellence стипендиясы (£15 000)\, маги
+ стратура: 1-кезеңнің соңғы күні (28.01.2027)\n\n
+ Барлық мерзімдер: https://uniroad-uz.github.io/uprep-site/?
+ lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Exeter Excellence стипендиясы
+  (£15 000)\, магистратура: 1-кезеңнің соңғы кү
+ ні
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Exeter Excellence стипендиясы (£15 000)
+ \, магистратура: 1-кезеңнің соңғы күні
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -727,6 +786,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:506a52c5680b1d2bfb79@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Exeter Excellence стипендиясы (£15 000)\, бакала
+ вриат: 1-кезеңнің соңғы күні
+DESCRIPTION:Exeter Excellence стипендиясы (£15 000)\, бака
+ лавриат: 1-кезеңнің соңғы күні (04.03.2027)\n\nБ
+ арлық мерзімдер: https://uniroad-uz.github.io/uprep-site/?la
+ ng=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Exeter Excellence стипендиясы
+  (£15 000)\, бакалавриат: 1-кезеңнің соңғы күн
+ і
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Exeter Excellence стипендиясы (£15 000)
+ \, бакалавриат: 1-кезеңнің соңғы күні
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:715e45b68ca527d6a448@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270304
@@ -851,6 +937,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: Palermo: Магистратура 2027/28: 1-хаб
  арландыру аяқталады (non-EU)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d94c1dd6819e7aed0928@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Bristol: Think Big стипендиялары: соңғы күн (1
+ 3:00\, Британия уақыты)
+DESCRIPTION:Think Big стипендиялары: соңғы күн (13:00\
+ , Британия уақыты) (19.03.2027)\n\nБарлық мерзім
+ дер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Bristol: Think Big стипендиял
+ ары: соңғы күн (13:00\, Британия уақыты)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Bristol: Think Big стипендиялары: со
+ ңғы күн (13:00\, Британия уақыты)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

@@ -10,6 +10,38 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:ff0aec4cacaed22fadf6@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Oxford\, Cambridge: Стипендия Gates Cambridge и мног
+ ие магистерские курсы: последний день (з
+ ависит от курса\, проверьте его страницу)
+DESCRIPTION:Стипендия Gates Cambridge и многие магист
+ ерские курсы: последний день (зависит от 
+ курса\, проверьте его страницу) (06.01.2027)\n\n
+ Все сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalend
+ ar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Oxford\, Cambridge: Стипе
+ ндия Gates Cambridge и многие магистерские курс
+ ы: последний день (зависит от курса\, пров
+ ерьте его страницу)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Oxford\, Cambridge: Стипендия Gates Camb
+ ridge и многие магистерские курсы: последн
+ ий день (зависит от курса\, проверьте его 
+ страницу)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:38dc7d030468e306877e@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270113
@@ -32,6 +64,34 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Завтра: UCAS: Приём на осень 2027: основ
  ной срок подачи (18:00\, британское время)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6330fed6a7695f1be9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Exeter: Стипендия Exeter Excellence (£15 000)\, маги
+ стратура: последний день 1-го раунда
+DESCRIPTION:Стипендия Exeter Excellence (£15 000)\, магист
+ ратура: последний день 1-го раунда (28.01.2027)
+ \n\nВсе сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#ka
+ lendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Exeter: Стипендия Exe
+ ter Excellence (£15 000)\, магистратура: последний 
+ день 1-го раунда
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Exeter: Стипендия Exeter Excellence (£1
+ 5 000)\, магистратура: последний день 1-го ра
+ унда
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -60,6 +120,60 @@ ACTION:DISPLAY
 DESCRIPTION:Завтра: UCAS: Открывается UCAS Extra: допо
  лнительный выбор для тех\, у кого нет пре
  дложений
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:506a52c5680b1d2bfb79@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Exeter: Стипендия Exeter Excellence (£15 000)\, бака
+ лавриат: последний день 1-го раунда
+DESCRIPTION:Стипендия Exeter Excellence (£15 000)\, бакала
+ вриат: последний день 1-го раунда (04.03.2027)\n
+ \nВсе сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kale
+ ndar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Exeter: Стипендия Exe
+ ter Excellence (£15 000)\, бакалавриат: последний д
+ ень 1-го раунда
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Exeter: Стипендия Exeter Excellence (£1
+ 5 000)\, бакалавриат: последний день 1-го рау
+ нда
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d94c1dd6819e7aed0928@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Bristol: Стипендии Think Big: последний день 
+ (13:00\, время Великобритании)
+DESCRIPTION:Стипендии Think Big: последний день (13:0
+ 0\, время Великобритании) (19.03.2027)\n\nВсе сро
+ ки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Bristol: Стипендии Th
+ ink Big: последний день (13:00\, время Великобр
+ итании)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Bristol: Стипендии Think Big: после
+ дний день (13:00\, время Великобритании)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

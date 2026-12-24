@@ -31,4 +31,27 @@ DESCRIPTION:Tomorrow: Bristol: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:b04413f0f40390a6f783@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Bristol: Master's
+DESCRIPTION:Master's (12.08.2027)\n\nRequirements and documents: https://un
+ iroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/universitetlar/bris
+ tol
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
+ sitetlar/bristol
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bristol: Master's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bristol: Master's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

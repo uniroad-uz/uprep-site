@@ -10,6 +10,31 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:ff0aec4cacaed22fadf6@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Oxford\, Cambridge: Gates Cambridge scholarship and many master's c
+ ourses: last day (depends on the course\, check its page)
+DESCRIPTION:Gates Cambridge scholarship and many master's courses: last day
+  (depends on the course\, check its page) (06.01.2027)\n\nAll deadlines: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Oxford\, Cambridge: Gates Cambridge scholarship an
+ d many master's courses: last day (depends on the course\, check its page)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Oxford\, Cambridge: Gates Cambridge scholarship and m
+ any master's courses: last day (depends on the course\, check its page)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:38dc7d030468e306877e@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270113
@@ -35,6 +60,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:5d6330fed6a7695f1be9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Exeter Excellence scholarship (£15 000)\, master's: last day of ro
+ und 1
+DESCRIPTION:Exeter Excellence scholarship (£15 000)\, master's: last day o
+ f round 1 (28.01.2027)\n\nAll deadlines: https://uniroad-uz.github.io/upre
+ p-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Exeter Excellence scholarship (£15 000)\, master'
+ s: last day of round 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Exeter Excellence scholarship (£15 000)\, master's: 
+ last day of round 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:223aff607828ec10deed@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270225
@@ -55,6 +105,55 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: UCAS Extra opens: one more choice for applicants with
  out an offer
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:506a52c5680b1d2bfb79@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Exeter Excellence scholarship (£15 000)\, bachelor's: last day of 
+ round 1
+DESCRIPTION:Exeter Excellence scholarship (£15 000)\, bachelor's: last day
+  of round 1 (04.03.2027)\n\nAll deadlines: https://uniroad-uz.github.io/up
+ rep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Exeter Excellence scholarship (£15 000)\, bachelo
+ r's: last day of round 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Exeter Excellence scholarship (£15 000)\, bachelor's
+ : last day of round 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d94c1dd6819e7aed0928@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Bristol: Think Big scholarships: last day (13:00\, UK time)
+DESCRIPTION:Think Big scholarships: last day (13:00\, UK time) (19.03.2027)
+ \n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalend
+ ar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bristol: Think Big scholarships: last day (13:00\,
+  UK time)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bristol: Think Big scholarships: last day (13:00\, UK
+  time)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

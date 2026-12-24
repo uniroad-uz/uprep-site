@@ -30,4 +30,96 @@ DESCRIPTION:Ertaga: Glasgow: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:dc382fc724ff0d578372@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Glasgow: Magistratura\, 1-muddat
+DESCRIPTION:Magistratura\, 1-muddat (04.02.2027)\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/gl
+ asgow
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /glasgow
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Glasgow: Magistratura\, 1-muddat
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Glasgow: Magistratura\, 1-muddat
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:243f09bde6356d6648f7@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Glasgow: Magistratura\, 2-muddat
+DESCRIPTION:Magistratura\, 2-muddat (25.03.2027)\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/gl
+ asgow
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /glasgow
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Glasgow: Magistratura\, 2-muddat
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Glasgow: Magistratura\, 2-muddat
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d61afebdaca442a03ef0@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Glasgow: Magistratura\, 3-muddat
+DESCRIPTION:Magistratura\, 3-muddat (13.05.2027)\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/gl
+ asgow
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /glasgow
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Glasgow: Magistratura\, 3-muddat
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Glasgow: Magistratura\, 3-muddat
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:78e2b39934351f4eaaae@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Glasgow: Magistratura\, 4-muddat
+DESCRIPTION:Magistratura\, 4-muddat (08.07.2027)\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/gl
+ asgow
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /glasgow
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Glasgow: Magistratura\, 4-muddat
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Glasgow: Magistratura\, 4-muddat
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

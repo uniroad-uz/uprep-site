@@ -9,6 +9,31 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:b60ee4c261d69422426c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Imperial: Магистратура\, мӯҳлати 1
+DESCRIPTION:Магистратура\, мӯҳлати 1 (06.01.2027)\n\nТ
+ алабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=tg#buyuk-britaniya/universitetlar/imperial
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/imperial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Imperial: Магистратура\, м
+ ӯҳлати 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Imperial: Магистратура\, мӯҳлати
+  1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:c6788e2ed04a17fd49e0@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270113
@@ -28,6 +53,81 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: Imperial: UCAS\, 18:00
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f687bad28ab3639e4d34@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Imperial: Магистратура\, мӯҳлати 2
+DESCRIPTION:Магистратура\, мӯҳлати 2 (10.03.2027)\n\nТ
+ алабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=tg#buyuk-britaniya/universitetlar/imperial
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/imperial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Imperial: Магистратура\, м
+ ӯҳлати 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Imperial: Магистратура\, мӯҳлати
+  2
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:325d31321f114a6ea612@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Imperial: Магистратура\, мӯҳлати 3
+DESCRIPTION:Магистратура\, мӯҳлати 3 (28.04.2027)\n\nТ
+ алабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=tg#buyuk-britaniya/universitetlar/imperial
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/imperial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Imperial: Магистратура\, м
+ ӯҳлати 3
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Imperial: Магистратура\, мӯҳлати
+  3
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37c1c8f5991cd84ecad8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Imperial: Магистратура\, мӯҳлати 4
+DESCRIPTION:Магистратура\, мӯҳлати 4 (16.06.2027)\n\nТ
+ алабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=tg#buyuk-britaniya/universitetlar/imperial
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/imperial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Imperial: Магистратура\, м
+ ӯҳлати 4
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Imperial: Магистратура\, мӯҳлати
+  4
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

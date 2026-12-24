@@ -31,4 +31,26 @@ DESCRIPTION:Tomorrow: QMUL: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:da78299c561db0426ddb@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:QMUL: Master's
+DESCRIPTION:Master's (20.09.2027)\n\nRequirements and documents: https://un
+ iroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/universitetlar/qmul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
+ sitetlar/qmul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: QMUL: Master's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: QMUL: Master's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

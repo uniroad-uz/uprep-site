@@ -375,5 +375,36 @@
     "ctry": "niderlandiya",
     "grant": true,
     "uni": "niderlandiya/saxion"
+  },
+  {
+    "date": "06.01.2027",
+    "tag": "Oxford, Cambridge",
+    "text": "Gates Cambridge stipendiyasi va ko'p magistratura kurslari: oxirgi kun (kursga qarab, kurs sahifasini tekshiring)",
+    "ctry": "buyuk-britaniya",
+    "grant": true
+  },
+  {
+    "date": "28.01.2027",
+    "tag": "Exeter",
+    "text": "Exeter Excellence stipendiyasi (£15 000), magistratura: 1-bosqichning oxirgi kuni",
+    "ctry": "buyuk-britaniya",
+    "grant": true,
+    "uni": "buyuk-britaniya/exeter"
+  },
+  {
+    "date": "04.03.2027",
+    "tag": "Exeter",
+    "text": "Exeter Excellence stipendiyasi (£15 000), bakalavr: 1-bosqichning oxirgi kuni",
+    "ctry": "buyuk-britaniya",
+    "grant": true,
+    "uni": "buyuk-britaniya/exeter"
+  },
+  {
+    "date": "19.03.2027",
+    "tag": "Bristol",
+    "text": "Think Big stipendiyalari: oxirgi kun (13:00, Britaniya vaqti)",
+    "ctry": "buyuk-britaniya",
+    "grant": true,
+    "uni": "buyuk-britaniya/bristol"
   }
 ]

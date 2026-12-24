@@ -31,4 +31,100 @@ DESCRIPTION:Завтра: Glasgow: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:dc382fc724ff0d578372@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Glasgow: Магистратура\, срок 1
+DESCRIPTION:Магистратура\, срок 1 (04.02.2027)\n\nТреб
+ ования и документы: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=ru#buyuk-britaniya/universitetlar/glasgow
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/glasgow
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Glasgow: Магистрату
+ ра\, срок 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Glasgow: Магистратура\, срок 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:243f09bde6356d6648f7@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Glasgow: Магистратура\, срок 2
+DESCRIPTION:Магистратура\, срок 2 (25.03.2027)\n\nТреб
+ ования и документы: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=ru#buyuk-britaniya/universitetlar/glasgow
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/glasgow
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Glasgow: Магистрату
+ ра\, срок 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Glasgow: Магистратура\, срок 2
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d61afebdaca442a03ef0@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Glasgow: Магистратура\, срок 3
+DESCRIPTION:Магистратура\, срок 3 (13.05.2027)\n\nТреб
+ ования и документы: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=ru#buyuk-britaniya/universitetlar/glasgow
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/glasgow
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Glasgow: Магистрату
+ ра\, срок 3
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Glasgow: Магистратура\, срок 3
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:78e2b39934351f4eaaae@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Glasgow: Магистратура\, срок 4
+DESCRIPTION:Магистратура\, срок 4 (08.07.2027)\n\nТреб
+ ования и документы: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=ru#buyuk-britaniya/universitetlar/glasgow
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/glasgow
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Glasgow: Магистрату
+ ра\, срок 4
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Glasgow: Магистратура\, срок 4
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

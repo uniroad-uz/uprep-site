@@ -31,4 +31,27 @@ DESCRIPTION:Tomorrow: Birmingham: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:cee08951c7a194413974@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Birmingham: Master's
+DESCRIPTION:Master's (02.07.2027)\n\nRequirements and documents: https://un
+ iroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/universitetlar/birm
+ ingham
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
+ sitetlar/birmingham
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Birmingham: Master's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Birmingham: Master's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

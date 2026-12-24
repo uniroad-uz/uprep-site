@@ -31,4 +31,27 @@ DESCRIPTION:Yarın: Warwick: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:d6079e9da24eb9e155f4@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Warwick: Yüksek lisans
+DESCRIPTION:Yüksek lisans (02.08.2027)\n\nŞartlar ve belgeler: https://un
+ iroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/universitetlar/warw
+ ick
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/univer
+ sitetlar/warwick
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Warwick: Yüksek lisans
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Warwick: Yüksek lisans
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

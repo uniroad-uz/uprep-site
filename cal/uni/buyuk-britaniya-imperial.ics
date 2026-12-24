@@ -9,6 +9,29 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:b60ee4c261d69422426c@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Imperial: Magistratura\, 1-muddat
+DESCRIPTION:Magistratura\, 1-muddat (06.01.2027)\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/im
+ perial
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /imperial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Imperial: Magistratura\, 1-muddat
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Imperial: Magistratura\, 1-muddat
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:c6788e2ed04a17fd49e0@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270113
@@ -27,6 +50,75 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Imperial: UCAS\, 18:00
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f687bad28ab3639e4d34@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Imperial: Magistratura\, 2-muddat
+DESCRIPTION:Magistratura\, 2-muddat (10.03.2027)\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/im
+ perial
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /imperial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Imperial: Magistratura\, 2-muddat
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Imperial: Magistratura\, 2-muddat
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:325d31321f114a6ea612@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Imperial: Magistratura\, 3-muddat
+DESCRIPTION:Magistratura\, 3-muddat (28.04.2027)\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/im
+ perial
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /imperial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Imperial: Magistratura\, 3-muddat
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Imperial: Magistratura\, 3-muddat
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37c1c8f5991cd84ecad8@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Imperial: Magistratura\, 4-muddat
+DESCRIPTION:Magistratura\, 4-muddat (16.06.2027)\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/im
+ perial
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /imperial
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Imperial: Magistratura\, 4-muddat
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Imperial: Magistratura\, 4-muddat
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

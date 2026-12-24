@@ -31,4 +31,27 @@ DESCRIPTION:Yarın: Nottingham: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:33039ca7a5f979403bcd@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Nottingham: Yüksek lisans
+DESCRIPTION:Yüksek lisans (09.08.2027)\n\nŞartlar ve belgeler: https://un
+ iroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/universitetlar/nott
+ ingham
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/univer
+ sitetlar/nottingham
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Nottingham: Yüksek lisans
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Nottingham: Yüksek lisans
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

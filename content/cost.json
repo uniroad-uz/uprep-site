@@ -184,7 +184,8 @@
         "k": "ihs",
         "v": 776,
         "t": "Tibbiy yig'im (IHS)",
-        "n": "Butun viza muddati uchun oldindan to'lanadi: 3 yillik kursda kamida £2 328 birdaniga."
+        "n": "Butun viza muddati uchun oldindan to'lanadi: 3 yillik kursda kamida £2 328 birdaniga.",
+        "nm": "Butun viza muddati uchun oldindan to'lanadi. Viza kursdan uzunroq beriladi, shuning uchun summa ko'proq bo'lishi mumkin."
       }
     ],
     "once": [

@@ -157,6 +157,35 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ff0aec4cacaed22fadf6@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Oxford\, Cambridge: Gates Cambridge bursu ve birçok yüksek lisans
+  bölümü: son gün (bölüme göre değişir\, bölüm sayfasını kontr
+ ol edin)
+DESCRIPTION:Gates Cambridge bursu ve birçok yüksek lisans bölümü: son 
+ gün (bölüme göre değişir\, bölüm sayfasını kontrol edin) (06.01.
+ 2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#k
+ alendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Oxford\, Cambridge: Gates Cambridge bursu ve bi
+ rçok yüksek lisans bölümü: son gün (bölüme göre değişir\, böl
+ üm sayfasını kontrol edin)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Oxford\, Cambridge: Gates Cambridge bursu ve birçok y
+ üksek lisans bölümü: son gün (bölüme göre değişir\, bölüm sayf
+ asını kontrol edin)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:c99ac04095eca26a175f@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270112
@@ -370,6 +399,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Yarın: Tor Vergata: Global Governance (lisans) 2027/28: 2. tur
   sona eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6330fed6a7695f1be9@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Exeter Excellence bursu (£15 000)\, yüksek lisans: 1. turun son g
+ ünü
+DESCRIPTION:Exeter Excellence bursu (£15 000)\, yüksek lisans: 1. turun s
+ on günü (28.01.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/upre
+ p-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Exeter Excellence bursu (£15 000)\, yüksek li
+ sans: 1. turun son günü
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Exeter Excellence bursu (£15 000)\, yüksek lisans: 1.
+  turun son günü
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -661,6 +715,30 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:506a52c5680b1d2bfb79@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Exeter Excellence bursu (£15 000)\, lisans: 1. turun son günü
+DESCRIPTION:Exeter Excellence bursu (£15 000)\, lisans: 1. turun son gün
+ ü (04.03.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/
+ ?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Exeter Excellence bursu (£15 000)\, lisans: 1.
+  turun son günü
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Exeter Excellence bursu (£15 000)\, lisans: 1. turun s
+ on günü
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:715e45b68ca527d6a448@uniroad
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270304
@@ -775,6 +853,30 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Yarın: Palermo: Yüksek lisans 2027/28: 1. ilan sona eriyor (n
  on-EU)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d94c1dd6819e7aed0928@uniroad
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Bristol: Think Big bursları: son gün (13:00\, İngiltere saati)
+DESCRIPTION:Think Big bursları: son gün (13:00\, İngiltere saati) (19.03
+ .2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#
+ kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bristol: Think Big bursları: son gün (13:00\,
+  İngiltere saati)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bristol: Think Big bursları: son gün (13:00\, İngilt
+ ere saati)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

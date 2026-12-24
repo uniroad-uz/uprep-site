@@ -1,7 +1,7 @@
 {
  "title": "Buyuk Britaniyada o'qish",
  "lead": "Buyuk Britaniyada bakalavr odatda 3 yil (Shotlandiyada 4 yil), magistratura ko'pincha 1 yil. O'qish pullik: Russell Group universitetlarida 2027/28 xalqaro kontrakt yiliga taxminan £24 600 dan boshlanadi. 2027-yil sentyabr uchun UCAS orqali asosiy ariza muddati 13-yanvar 2027, 18:00 (Buyuk Britaniya vaqti).",
- "updated": "23.12.2026",
+ "updated": "24.12.2026",
  "inOne": "Kurs tanlab UCAS orqali 13-yanvar 2027 gacha ariza berasiz, taklif (offer) va CAS raqamini olasiz, kontrakt va yashash uchun pulni 28 kun bankda ko'rsatib, Student visa olasiz: yig'im £558 va yiliga £776 tibbiy yig'im.",
  "notice": "1-yanvar 2027 dan Graduate visa (o'qishdan keyin ishlash vizasi) 2 yildan 18 oyga qisqaradi; PhD uchun 3 yil qoladi. Oxford, Cambridge va tibbiyot kurslarining 2027 yilgi UCAS muddati (15-oktyabr 2026) o'tib ketdi.",
  "stats": [
@@ -127,7 +127,7 @@
     {
      "type": "callout",
      "style": "tip",
-     "text": "Universitet qoshidagi xalqaro kollejlar (Home Office registrida 8 ta): Bournemouth University International College, Glasgow International College, Nottingham Trent International College, University of Brighton International College, University of Essex International College, University of Liverpool International College, University of Nottingham International College, UWE Bristol's International College. Ko'p universitetlarning o'z foundation dasturi ham bor."
+     "text": "Foundation narxi 2027/28 da ko'pincha £21 000–£31 000, arzonroqlari Wrexham (£11 000), Chester (1-yil £11 750), Leeds Beckett (£14 850), Salford (£16 000) va Bradford'da (£16 500). Durham va Sheffield kollejlari 11 yillik attestatdan keyin yana 1 yil o'qigan bo'lishni so'raydi. Har bir universitetning foundation narxi va attestat talabi uning sahifasida."
     }
    ]
   },
@@ -210,7 +210,7 @@
     {
      "type": "text",
      "title": "Magistratura uchun",
-     "body": "Magistratura arizasi odatda universitetning o'z saytida beriladi, har bir dasturning o'z muddati bor. Ko'p dasturlar joylar to'lguncha qabul qiladi, shuning uchun erta topshirgan yaxshi."
+     "body": "Magistratura arizasi UCAS'da emas, universitetning o'z saytida beriladi. Bir nechta universitetga topshirish mumkin; ariza to'lovi universitetga qarab: ko'pida bepul, masalan Warwick'da £75, Imperial'da £90. Ko'p yetakchi universitetlarda viza kerak bo'lganlar uchun oxirgi kun iyul va avgust 2027 ga to'g'ri keladi, Oxford va Cambridge'da esa yanvar. Taklif olgach, odatda £1 000–£4 500 depozit to'lanadi. Aniq sana, narx va diplom talabi har bir universitet sahifasining «Magistratura» qismida."
     }
    ]
   },
@@ -334,7 +334,8 @@
      "title": "Asosiy xarajatlar",
      "style": "bullets",
      "items": [
-      "Kontrakt (2027/28, tekshirilgan universitetlar bo'yicha): Russell Group'da yiliga taxminan £24 600 dan (Queen's University Belfast); boshqa universitetlarda arzonroq kurslar bor, masalan BPP'da £11 000 (Accounting and Finance), York St John'da £12 300 dan, Queen Margaret'da £13 500. Eng qimmatlari Oxford (£66 580 gacha) va tibbiyot (Cambridge'da £70 554).",
+      "Bakalavr kontrakti (2027/28): Russell Group'da yiliga taxminan £24 600 dan (Queen's University Belfast); arzonroqlari York St John (£12 300 dan), Queen Margaret (£13 500 dan) va Wrexham (£13 790). Eng qimmatlari Oxford (£66 580 gacha) va tibbiyot (Cambridge'da £70 554).",
+      "Magistratura kontrakti (2027/28, odatda 1 yil): yetakchi universitetlarda ko'p kurslar £25 000–£45 000, arzonroqlarida £12 000–£20 000 (York St John'da £12 000 dan). Foundation yili: ko'pincha £21 000–£31 000.",
       "Yashash uchun Home Office talab qiladigan summa: Londonda oyiga £1 570, London tashqarisida oyiga £1 203.",
       "Student visa: £558. Tibbiy yig'im: yiliga £776, viza bilan birga oldindan to'lanadi.",
       "UCAS ariza to'lovi: £34.50.",
@@ -370,11 +371,46 @@
  ],
  "scholarships": [
   {
+   "name": "Gates Cambridge",
+   "amount": "To'liq: kontrakt, yashash uchun 12 oyga £23 152 (2026/27), aviachipta, viza va tibbiy yig'im",
+   "who": "Cambridge'da 1 yillik kunduzgi magistratura yoki PhD o'qimoqchi bo'lgan, Britaniyadan boshqa har qanday davlat fuqarosi. MBA, MFin, MASt va PGCE kirmaydi. Alohida sayt yo'q: Cambridge arizasining o'zida so'raysiz.",
+   "when": "Kursga qarab 8.12.2026 (o'tgan) yoki 6.01.2027, 23:59 (Britaniya vaqti)",
+   "url": "https://www.gatescambridge.org/apply/eligibility/"
+  },
+  {
+   "name": "Clarendon Fund (Oxford)",
+   "amount": "To'liq: kontrakt va yashash puli",
+   "who": "Oxford magistraturasi yoki PhD'ga topshirgan hamma: fuqarolik va yo'nalish cheklanmagan. Alohida ariza yo'q, o'zi ko'rib chiqiladi.",
+   "when": "Kursingizning dekabr yoki yanvar muddatigacha",
+   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon"
+  },
+  {
+   "name": "Weidenfeld-Hoffmann (Oxford)",
+   "amount": "To'liq: kontrakt va yashash puli, liderlik dasturi",
+   "who": "O'zbekiston, Qozog'iston, Tojikiston va Turkiya ro'yxatda bor. Faqat Oxford'ning ro'yxatdagi magistratura kurslari uchun; o'qishdan keyin vatanga qaytish niyati kerak. Oxford arizasida shu stipendiyani belgilaysiz.",
+   "when": "Kursingizning dekabr yoki yanvar muddatigacha",
+   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme"
+  },
+  {
    "name": "Chevening (Buyuk Britaniya hukumati)",
    "amount": "Magistratura uchun hukumat stipendiyasi",
    "who": "Bakalavrdan keyin kamida 2 yil (2 800 soat) ish tajribasi; o'qishdan keyin vataningizga kamida 2 yilga qaytish; 3 ta kursga topshirib, muddatgacha kamida bittasidan shartsiz taklif olish. O'zbekiston, Qozog'iston, Tojikiston va Turkiya ro'yxatda bor.",
    "when": "2027/28 uchun qabul yopilgan; keyingi qabul chevening.org saytida e'lon qilinadi",
    "url": "https://www.chevening.org/apply/eligibility/"
+  },
+  {
+   "name": "Exeter Excellence",
+   "amount": "£15 000 chegirma: bakalavrga har yili, magistraturaga 1-yil",
+   "who": "Hamma davlatdan, o'z hisobidan o'qiydiganlar: 150 ta bakalavrga, 150 ta magistraturaga. Bakalavr uchun A level AAB, magistratura uchun 2:1 darajasiga teng natija kerak. Exeter'ning xalqaro kollejidagi foundation'dan o'tganlarga berilmaydi.",
+   "when": "1-bosqich: bakalavr 4.03.2027, magistratura 28.01.2027 gacha",
+   "url": "https://www.exeter.ac.uk/study/funding/exeterexcellence/"
+  },
+  {
+   "name": "Glasgow Global Leadership",
+   "amount": "Magistratura uchun £10 000 chegirma, 350 ta",
+   "who": "O'zbekiston, Qozog'iston, Tojikiston va Turkiya ro'yxatda bor. 1 yillik kunduzgi magistraturaga taklif olgan va baholari Britaniyaning 1st class darajasiga teng bo'lganlar.",
+   "when": "Hozir ochiq, javob 6 hafta ichida. Yopilish kuni hali aytilmagan (odatda avgust oxiri)",
+   "url": "https://www.gla.ac.uk/scholarships/globalleadershipscholarship/"
   },
   {
    "name": "GREAT Scholarships 2027",
@@ -386,7 +422,7 @@
   {
    "name": "Universitetlarning o'z stipendiyalari",
    "amount": "Universitetga qarab",
-   "who": "Masalan, 2027 kirish uchun: Imperial (xalqaro talabalarga yiliga £15 000, kamida 300 ta), Sheffield (£10 000 gacha, alohida arizasiz), Cardiff (£3 500 yoki £5 000 chegirma), Southampton (yiliga £3 000, 4 yilgacha).",
+   "who": "2027 kirish uchun, masalan: Imperial (bakalavrga yiliga £15 000), Sheffield (bakalavrga yiliga £2 500), Cardiff (£3 500, Turkiyaga £5 000), Queen Mary (magistraturaga £5 000 yoki £6 000), UCL (magistraturaga £15 000), Huddersfield (£4 000 gacha). Universitetning o'z stipendiyasi uning sahifasida yozilgan.",
    "when": "Har bir universitet sahifasida",
    "url": "https://www.imperial.ac.uk/study/fees-and-funding/undergraduate/tuition-fees/"
   },
@@ -413,14 +449,35 @@
    "deadline": "2027-yil sentyabr uchun UCAS muddati 15.10.2026, 18:00 edi (o'tib ketgan). 2028-yil uchun sanalarni UCAS keyinroq e'lon qiladi.",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/course-fees",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£39 620–£66 580",
    "fy": 39620,
-   "dueNote": "Muddat o'tib ketgan",
+   "dueNote": "Magistratura: yanvar 2027",
    "req": "Qo'shimcha malaka + IELTS 7.5",
    "reqNote": "Bakalavr: attestatning o'zi yetmaydi, A level yoki IB kabi qo'shimcha malaka kerak. IELTS: umumiy 7.5, har qismdan kamida 7.0. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.ox.ac.uk/admissions/undergraduate/applying/for-international-students/english-language-requirements-visas"
+   "reqsrc": "https://www.ox.ac.uk/admissions/undergraduate/applying/for-international-students/english-language-requirements-visas",
+   "pg": {
+    "sum": "£40 730–£52 630",
+    "fee": "2027/28, masalan: Modern South Asian Studies £40 730, Global Governance and Diplomacy £43 150, Advanced Computer Science £46 350, Magister Juris £52 630.",
+    "dl": "Muddat kursga qarab, masalan: Advanced Computer Science 6.01.2027, Mathematical Sciences 27.01.2027. Ba'zi kurslarda 2.12.2026 o'tib ketdi.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bali kurs sahifasida yoziladi.",
+    "src": [
+     "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science",
+     "https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-sciences",
+     "https://www.ox.ac.uk/admissions/graduate/courses/magister-juris"
+    ]
+   },
+   "fnd": {
+    "req": "Chet ellik talabalar uchun o'z foundation dasturini topmadik."
+   },
+   "sch": {
+    "text": "Clarendon va Weidenfeld-Hoffmann: kontrakt va yashash pulini to'laydi. Kursning dekabr yoki yanvar muddatigacha topshiriladi.",
+    "src": [
+     "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon",
+     "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme"
+    ]
+   }
   },
   {
    "id": "cambridge",
@@ -434,14 +491,35 @@
    "deadline": "2027-yil sentyabr uchun UCAS muddati 15.10.2026, 18:00 edi (o'tib ketgan). 2028-yil uchun sanalarni UCAS keyinroq e'lon qiladi.",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£30 798–£70 554",
    "fy": 30798,
-   "dueNote": "Muddat o'tib ketgan",
+   "dueNote": "Magistratura: yanvar 2027",
    "req": "IELTS 7.5",
    "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Qozog'iston attestatining o'zi yetmaydi, Turkiya Lise diplomasidan kamida 85 so'raladi. IELTS: umumiy 7.5, har qismdan kamida 7.0.",
-   "reqsrc": "https://www.undergraduate.study.cam.ac.uk/international-students/international-entry-requirements"
+   "reqsrc": "https://www.undergraduate.study.cam.ac.uk/international-students/international-entry-requirements",
+   "pg": {
+    "sum": "£41 733–£43 296 (2026/27)",
+    "fee": "2027/28 narxini topmadik. 2026/27 da: Digital Humanities £41 733, Population Health Sciences £43 296.",
+    "dl": "Muddat kursga qarab, masalan: English 6.01.2027, Development Studies 26.01.2027. Ba'zi kurslarda 8.12.2026 o'tib ketdi.",
+    "cost": "Ariza to'lovi £85.",
+    "req": "O'zbekiston diplomi: Magistr yoki Specialist, kamida 80% (2:1). 4 yillik bakalavr diplomi sahifada tilga olinmagan: shunday diplomingiz bo'lsa, oldin yozib so'rang. IELTS kursga qarab 7.0–7.5.",
+    "src": [
+     "https://www.postgraduate.study.cam.ac.uk/apply/before/international-qualifications",
+     "https://www.postgraduate.study.cam.ac.uk/apply/deadlines",
+     "https://www.cdh.cam.ac.uk/mphil/"
+    ]
+   },
+   "fnd": {
+    "req": "Chet ellik talabalar uchun o'z foundation dasturini topmadik."
+   },
+   "sch": {
+    "text": "Gates Cambridge: hamma xarajatni qoplaydi. Muddat kursga qarab, ko'pincha 6.01.2027.",
+    "src": [
+     "https://www.gatescambridge.org/apply/timeline/"
+    ]
+   }
   },
   {
    "id": "imperial",
@@ -455,7 +533,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.imperial.ac.uk/study/fees-and-funding/undergraduate/tuition-fees/",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£47 800",
    "fy": 47800,
@@ -463,11 +541,55 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "06.01.2027",
+     "label": "Magistratura, 1-muddat",
+     "pg": true
+    },
+    {
+     "date": "10.03.2027",
+     "label": "Magistratura, 2-muddat",
+     "pg": true
+    },
+    {
+     "date": "28.04.2027",
+     "label": "Magistratura, 3-muddat",
+     "pg": true
+    },
+    {
+     "date": "16.06.2027",
+     "label": "Magistratura, 4-muddat",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.5–7.0",
-   "reqNote": "Foundation dasturlaridan faqat UCL (UPCSE) va Warwick (IFP) dasturlari qabul qilinadi. Bakalavr uchun attestat talabini topmadik: arizadan oldin qabul bo'limidan so'rang. Magistratura: bakalavr diplomida 85%, Specialist Diploma'da 4.5/5. IELTS: umumiy 6.5, har qismdan kamida 6.0. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.imperial.ac.uk/study/apply/postgraduate-taught/entry-requirements/accepted-qualifications/"
+   "reqNote": "Foundation dasturlaridan faqat UCL (UPCSE) va Warwick (IFP) dasturlari qabul qilinadi. Bakalavr uchun attestat talabini topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.5, har qismdan kamida 6.0. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.imperial.ac.uk/study/apply/postgraduate-taught/entry-requirements/accepted-qualifications/",
+   "pg": {
+    "sum": "£37 800–£51 350",
+    "fee": "2027/28: kursga qarab £37 800–£51 350.",
+    "dl": "Qabul bosqichlari yopiladigan kunlar: 6.01.2027, 10.03.2027, 28.04.2027, 16.06.2027.",
+    "cost": "Ariza to'lovi £90, Business School £125.",
+    "req": "O'zbekiston diplomi: Bakalavr, kamida 85%. O'zbekiston diplomi: Specialist, kamida 4.5/5. IELTS kursga qarab 6.5–7.0.",
+    "src": [
+     "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-taught/tuition-fees/",
+     "https://www.imperial.ac.uk/study/apply/postgraduate-taught/entry-requirements/accepted-qualifications/",
+     "https://www.imperial.ac.uk/study/courses/postgraduate-taught/applied-mathematics/"
+    ]
+   },
+   "fnd": {
+    "req": "Chet ellik talabalar uchun o'z foundation dasturini topmadik. Faqat UCL (UPCSE) va Warwick (IFP) foundation dasturlarini qabul qiladi.",
+    "src": [
+     "https://www.imperial.ac.uk/study/fees-and-funding/undergraduate/tuition-fees/"
+    ]
+   },
+   "sch": {
+    "text": "Bakalavr: yiliga £15 000, kamida 300 talabaga.",
+    "src": [
+     "https://www.imperial.ac.uk/study/fees-and-funding/undergraduate/tuition-fees/"
+    ]
+   }
   },
   {
    "id": "ucl",
@@ -481,7 +603,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.ucl.ac.uk/digital-presence-services/degree-fees-drupal/index.php?coursetype=undergraduate&year=2027",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£30 700–£48 600",
    "fy": 30700,
@@ -492,8 +614,35 @@
     }
    ],
    "req": "Universitetda 2 yil + IELTS 6.5",
-   "reqNote": "Bakalavr: universitetda 2 yil, o'rtacha 86%. Magistratura: diplomdagi 86% Britaniyaning 2:1 darajasiga, 71% esa 2:2 darajasiga teng. IELTS: umumiy 6.5, har qismdan kamida 6.0. Ba'zi kurslar yuqoriroq ball so'raydi. Baholar 2024/25 jadvalidan: yangisini universitetdan so'rang. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.ucl.ac.uk/prospective-students/international/uzbekistan"
+   "reqNote": "Bakalavr: universitetda 2 yil, o'rtacha 86%. IELTS: umumiy 6.5, har qismdan kamida 6.0. Ba'zi kurslar yuqoriroq ball so'raydi. Baholar 2024/25 jadvalidan: yangisini universitetdan so'rang. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.ucl.ac.uk/prospective-students/international/uzbekistan",
+   "pg": {
+    "sum": "£36 800–£52 600",
+    "fee": "2027/28, masalan: History £36 800, Computer Science £44 400, Computational Finance £52 600.",
+    "dl": "Muddat kursga qarab, masalan: Computer Science 22.03.2027, History 30.07.2027.",
+    "req": "O'zbekiston diplomidagi 86% Britaniyaning 2:1 darajasiga, 71% esa 2:2 darajasiga teng. Baholar jadvali 2024/25 yilniki. IELTS bali kurs sahifasida yoziladi.",
+    "src": [
+     "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc",
+     "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/history-ma",
+     "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computational-finance-msc",
+     "https://www.ucl.ac.uk/prospective-students/international/graduate-equivalent-international-qualifications-202425"
+    ]
+   },
+   "fnd": {
+    "official": "Undergraduate Preparatory Certificate (UPC)",
+    "sum": "£29 500–£31 000",
+    "fee": "2027/28: £29 500, arxitektura £31 000. Ariza to'lovi £130. Ariza 18.06.2027 gacha.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.ucl.ac.uk/study/clie/upc-foundation/how-apply"
+    ]
+   },
+   "sch": {
+    "text": "UCL Global Master's Scholarship: magistratura uchun £15 000, oila daromadiga qarab, ariza 6.05.2027 gacha.",
+    "src": [
+     "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship"
+    ]
+   }
   },
   {
    "id": "lse",
@@ -507,7 +656,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Table-of-Fees",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£30 400–£41 900",
    "fy": 30400,
@@ -518,8 +667,23 @@
     }
    ],
    "req": "Qo'shimcha malaka + IELTS 7.0",
-   "reqNote": "Bakalavr: attestatning o'zi yetmaydi, A level yoki IB kabi qo'shimcha malaka kerak. Magistratura: diplomda kamida 80% yoki 4.0/5. IELTS: umumiy 7.0, har qismdan kamida 7.0. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.lse.ac.uk/study-at-lse/international-students/country-pages/uzbekistan"
+   "reqNote": "Bakalavr: attestatning o'zi yetmaydi, A level yoki IB kabi qo'shimcha malaka kerak. IELTS: umumiy 7.0, har qismdan kamida 7.0. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.lse.ac.uk/study-at-lse/international-students/country-pages/uzbekistan",
+   "pg": {
+    "sum": "£32 000–£53 600",
+    "fee": "2027/28: kursga qarab £32 000–£53 600.",
+    "dl": "Qat'iy muddat yo'q: joylar to'lguncha qabul qiladi, erta topshirgan yaxshi. Moliyaviy yordam so'rasangiz, 22.04.2027 gacha.",
+    "cost": "Depozit: kontraktning 10% i.",
+    "req": "O'zbekiston diplomi: Magistr yoki Specialist, kamida 80% (4.0/5). 4 yillik bakalavr diplomi sahifada tilga olinmagan: shunday diplomingiz bo'lsa, oldin yozib so'rang. IELTS bali kurs sahifasida yoziladi.",
+    "src": [
+     "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Fees-and-funding/table-of-fees-2027.pdf",
+     "https://lse.ac.uk/study-at-lse/international-students/country-pages/uzbekistan",
+     "https://www.lse.ac.uk/study-at-lse/graduate/available-programmes"
+    ]
+   },
+   "fnd": {
+    "req": "Chet ellik talabalar uchun o'z foundation dasturini topmadik."
+   }
   },
   {
    "id": "kcl",
@@ -533,7 +697,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.kcl.ac.uk/study/undergraduate/fees-and-funding/tuition-fees",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£35 900–£40 600",
    "fy": 35900,
@@ -544,8 +708,29 @@
     }
    ],
    "req": "IELTS 6.0–7.5",
-   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Universitetning o'z foundation yoki tayyorlov dasturi bor. Magistraturaga Qozog'iston diplomidan odatda 3.33/4, Turkiya diplomidan 3.0/4 so'raladi (2:1 darajasi). IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
-   "reqsrc": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements"
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Universitetning o'z foundation yoki tayyorlov dasturi bor. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
+   "reqsrc": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+   "pg": {
+    "sum": "£35 900–£54 200",
+    "fee": "2027/28, masalan: Mathematics £35 900, Physics £38 100, LLM £40 600, Clinical Pharmacology £54 200.",
+    "dl": "Ko'p kurslarda birinchi muddat mart 2027, chet elliklar uchun oxirgisi iyul 2027.",
+    "cost": "Depozit £2 000.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Qozog'iston diplomidan odatda 3.33/4, Turkiya diplomidan 3.0/4 so'raladi (2:1 darajasi). IELTS bali kurs sahifasida yoziladi.",
+    "src": [
+     "https://www.kcl.ac.uk/study/postgraduate-taught/courses/mathematics-msc/fees",
+     "https://www.kcl.ac.uk/study/postgraduate-taught/courses/clinical-pharmacology-msc/fees",
+     "https://www.kcl.ac.uk/study/postgraduate-taught/how-to-apply/post-application"
+    ]
+   },
+   "fnd": {
+    "official": "King's International Foundation",
+    "sum": "£28 150 (2026/27)",
+    "fee": "2026/27: £28 150. 2027/28 narxi hali chiqmagan. Ariza to'lovi £75. Depozit £6 000.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.kcl.ac.uk/study/international-foundation/how-to-apply"
+    ]
+   }
   },
   {
    "id": "edinburgh",
@@ -559,7 +744,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/full-time-new-students",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£31 100 dan",
    "fy": 31100,
@@ -571,7 +756,29 @@
    ],
    "req": "Attestat 70% + foundation + IELTS 6.5",
    "reqNote": "Bakalavr: attestatda kamida 70% va bir yillik foundation dasturi kerak. IELTS: umumiy 6.5, har qismdan kamida 5.5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.ed.ac.uk/studying/international/country/asia/central-west-asia/uzbekistan"
+   "reqsrc": "https://www.ed.ac.uk/studying/international/country/asia/central-west-asia/uzbekistan",
+   "pg": {
+    "sum": "£33 600–£47 680",
+    "fee": "2027/28, masalan: AI for Business £33 600, Management £36 540, MBA £47 680.",
+    "dl": "Muddat kursga qarab, masalan: International Relations 31.05.2027.",
+    "cost": "Ariza to'lovi £50–60.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS, masalan International Relations uchun: 7.0.",
+    "src": [
+     "https://www.business-school.ed.ac.uk/msc/management/fees-living-expenses",
+     "https://study.ed.ac.uk/programmes/postgraduate-taught/687-international-relations",
+     "https://study.ed.ac.uk/postgraduate/applying/application-deadlines"
+    ]
+   },
+   "fnd": {
+    "official": "International Foundation Programme",
+    "sum": "£31 100",
+    "fee": "2027/28: £31 100.",
+    "req": "O'zbekiston, Qozog'iston, Tojikiston attestati: o'rtacha 4, Turkiya diplomasi 70%.",
+    "src": [
+     "https://cahss.ed.ac.uk/international-and-study-abroad/foundation-programme/applying-for-ifp/fees-and-finance",
+     "https://cahss.ed.ac.uk/sites/default/files/2026-10/IFP%20Academic%20Entry%20Requirements%202027.pdf"
+    ]
+   }
   },
   {
    "id": "manchester",
@@ -585,7 +792,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00544/bsc-chemistry/fees-and-funding/",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£31 400–£39 700",
    "fy": 31400,
@@ -596,8 +803,29 @@
     }
    ],
    "req": "Foundation + IELTS 6.5",
-   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Biznes magistraturalariga Specialist Diploma kamida 80%. IELTS: umumiy 6.5, har qismdan kamida 6.0. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.socialsciences.manchester.ac.uk/study/international-students/country-specific-information/asia/"
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. IELTS: umumiy 6.5, har qismdan kamida 6.0. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.socialsciences.manchester.ac.uk/study/international-students/country-specific-information/asia/",
+   "pg": {
+    "sum": "£30 900–£41 400",
+    "fee": "2027/28, masalan: International Relations £30 900, International Business and Management £34 800, Statistics £39 200, Machine Learning £41 400.",
+    "dl": "Qabul bosqichma-bosqich: sanalar kurs sahifasida.",
+    "cost": "Depozit £1 000–£2 500.",
+    "req": "O'zbekiston diplomi: Specialist, kamida 80%. Bu biznes maktabining talabi, boshqa fakultetlarniki farq qilishi mumkin. IELTS, masalan International Relations uchun: 7.0.",
+    "src": [
+     "https://www.manchester.ac.uk/study/masters/courses/list/10872/ma-international-relations-standard/",
+     "https://www.manchester.ac.uk/study/masters/courses/list/21576/msc-machine-learning/",
+     "https://www.alliancembs.manchester.ac.uk/study/masters/masters-entry-requirements/international-entry-requirements/"
+    ]
+   },
+   "fnd": {
+    "official": "INTO Manchester, International Foundation",
+    "sum": "£28 150–£30 500",
+    "fee": "2027/28: 3 trimestr £28 150–£29 500, 4 trimestr £29 650–£30 500.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.intostudy.com/en/universities/the-university-of-manchester/scholarships"
+    ]
+   }
   },
   {
    "id": "bristol",
@@ -611,7 +839,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english-with-study-abroad/",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£26 500–£33 600",
    "fy": 26500,
@@ -619,11 +847,43 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "12.08.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation; IELTS kursga qarab",
-   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Magistratura: diplomda kamida 80% yoki 4.2/5. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.bristol.ac.uk/international/countries/uzbekistan.html"
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.bristol.ac.uk/international/countries/uzbekistan.html",
+   "pg": {
+    "sum": "£29 300–£38 300",
+    "fee": "2027/28, masalan: Education £29 300, Management £34 500, Wireless Communications £38 300.",
+    "dl": "Chet ellik talabalar uchun oxirgi kun: 12.08.2027.",
+    "req": "O'zbekiston diplomi: Specialist yoki Magistr, kamida 80% (4.2/5). 4 yillik bakalavr diplomi sahifada tilga olinmagan: shunday diplomingiz bo'lsa, oldin yozib so'rang. IELTS bali kurs sahifasida yoziladi.",
+    "src": [
+     "https://www.bristol.ac.uk/study/postgraduate/taught/msc-education/",
+     "https://www.bristol.ac.uk/study/postgraduate/taught/msc-wireless-communications-and-signal-processing/",
+     "https://www.bristol.ac.uk/international/countries/uzbekistan.html"
+    ]
+   },
+   "fnd": {
+    "official": "International Foundation Programme",
+    "sum": "£27 975–£29 120",
+    "fee": "2027/28: biznes va iqtisod £27 975, tabiiy fanlar va muhandislik £29 120.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-business-and-economics/",
+     "https://www.bristol.ac.uk/study/undergraduate/2027/international-foundation-programme/international-foundation-programme-science-technology-engineering-and-mathematics/"
+    ]
+   },
+   "sch": {
+    "text": "Think Big: bitta ariza bilan bir nechta stipendiyaga ko'rib chiqiladi, ariza 19.03.2027, 13:00 gacha.",
+    "src": [
+     "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/"
+    ]
+   }
   },
   {
    "id": "warwick",
@@ -637,7 +897,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://warwick.ac.uk/services/finance/studentfinance/fees/overseasfees/",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£29 260–£37 310",
    "fy": 29260,
@@ -645,11 +905,36 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "02.08.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.0–6.5",
-   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. IELTS magistraturaga: umumiy 6.5, har qismdan kamida 6.0. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://warwick.ac.uk/study/international/admissions/entry-requirements/uzbekistan/"
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://warwick.ac.uk/study/international/admissions/entry-requirements/uzbekistan/",
+   "pg": {
+    "sum": "£21 950–£48 000",
+    "fee": "2027/28: kursga qarab £21 950–£48 000. MBA £62 500.",
+    "dl": "Chet ellik talabalar uchun oxirgi kun: 2.08.2027.",
+    "cost": "Ariza to'lovi £75.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS kursga qarab 6.5–7.0.",
+    "src": [
+     "https://warwick.ac.uk/services/finance/studentfinance/fees/postgraduatefees/",
+     "https://warwick.ac.uk/study/postgraduate/apply/deadlines/"
+    ]
+   },
+   "fnd": {
+    "official": "Warwick International Foundation Programme (IFP)",
+    "sum": "£28 510–£31 610",
+    "fee": "2027/28: £28 510, uzaytirilgan dastur £31 610. Ariza to'lovi £75. Depozit £2 000. Ariza 10.08.2027 gacha.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://warwick.ac.uk/study/international-foundation-programme/dates/"
+    ]
+   }
   },
   {
    "id": "glasgow",
@@ -663,7 +948,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£28 275–£33 708",
    "fy": 28275,
@@ -671,11 +956,58 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "04.02.2027",
+     "label": "Magistratura, 1-muddat",
+     "pg": true
+    },
+    {
+     "date": "25.03.2027",
+     "label": "Magistratura, 2-muddat",
+     "pg": true
+    },
+    {
+     "date": "13.05.2027",
+     "label": "Magistratura, 3-muddat",
+     "pg": true
+    },
+    {
+     "date": "08.07.2027",
+     "label": "Magistratura, 4-muddat",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.5",
    "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Universitetning o'z foundation yoki tayyorlov dasturi bor. IELTS: umumiy 6.5, har qismdan kamida 6.0. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
-   "reqsrc": "https://www.gla.ac.uk/international/englishlanguage/requirements/"
+   "reqsrc": "https://www.gla.ac.uk/international/englishlanguage/requirements/",
+   "pg": {
+    "sum": "£27 390–£37 089",
+    "fee": "2027/28, masalan: History £27 390, Global Development £30 390, International Business £34 815, Management £37 089.",
+    "dl": "Qabul bosqichlari yopiladigan kunlar: 4.02.2027, 25.03.2027, 13.05.2027, 8.07.2027.",
+    "cost": "Depozit £2 000.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.5, har qismdan kamida 6.0.",
+    "src": [
+     "https://www.gla.ac.uk/postgraduate/taught/history/",
+     "https://www.gla.ac.uk/postgraduate/taught/internationalbusiness/",
+     "https://www.gla.ac.uk/postgraduate/taught/managementmsc/"
+    ]
+   },
+   "fnd": {
+    "official": "Glasgow International College (Kaplan), Foundation Certificate",
+    "sum": "£24 350 dan",
+    "fee": "2027/28: san'at, biznes va huquq £24 350 dan, tabiiy fanlar va muhandislik £25 990 dan.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.kaplanpathways.com/where-to-study/glasgow-international-college/fees-and-dates/"
+    ]
+   },
+   "sch": {
+    "text": "Global Leadership: magistratura uchun £10 000 chegirma, 350 ta. O'zbekiston, Qozog'iston, Tojikiston va Turkiya ro'yxatda bor, a'lo baho kerak.",
+    "src": [
+     "https://www.gla.ac.uk/scholarships/globalleadershipscholarship/"
+    ]
+   }
   },
   {
    "id": "durham",
@@ -689,7 +1021,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.durham.ac.uk/study/courses/general-engineering-h100/",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£29 500–£36 000",
    "fy": 29500,
@@ -701,7 +1033,34 @@
    ],
    "req": "Foundation + IELTS 6.0–7.0",
    "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Universitetning o'z foundation yoki tayyorlov dasturi bor. IELTS: umumiy 6.5, har qismdan kamida 6.0. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
-   "reqsrc": "https://www.durham.ac.uk/study/international/entry-requirements/english-language-requirements/"
+   "reqsrc": "https://www.durham.ac.uk/study/international/entry-requirements/english-language-requirements/",
+   "pg": {
+    "sum": "£27 500–£41 000",
+    "fee": "2027/28, masalan: Education £27 500, International Business £34 500, MBA £41 000.",
+    "dl": "Chet elliklar kurs boshlanishidan kamida 8 hafta oldin topshiradi.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bali kurs sahifasida yoziladi.",
+    "src": [
+     "https://www.durham.ac.uk/study/courses/education-x9k907/",
+     "https://www.durham.ac.uk/business/courses/international-business-n2pd09/",
+     "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/"
+    ]
+   },
+   "fnd": {
+    "official": "Durham University International Study Centre, International Foundation Year",
+    "sum": "£26 500–£28 750 (2026/27)",
+    "fee": "2026/27: gumanitar fanlar, huquq va ijtimoiy fanlar £26 500, biznes va iqtisod £27 500, tabiiy fanlar va muhandislik £28 750. 2027/28 narxi hali chiqmagan.",
+    "req": "O'zbekiston attestati: 4.0. Muhim: 11 yillik attestatdan keyin yana 1 yil o'qigan bo'lishingiz kerak.",
+    "src": [
+     "https://www.durhamisc.com/how-to-apply/fees",
+     "https://www.durhamisc.com/how-to-apply/entry-requirements"
+    ]
+   },
+   "sch": {
+    "text": "Inspiring Excellence: magistratura uchun £5 000 yoki £10 000, bosqichlar 15.03.2027 va 1.05.2027 da yopiladi.",
+    "src": [
+     "https://www.durham.ac.uk/study/scholarships/international/durham-inspiring-excellence-scholarships/postgraduate/"
+    ]
+   }
   },
   {
    "id": "birmingham",
@@ -715,7 +1074,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£28 680",
    "fy": 28680,
@@ -723,11 +1082,36 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "02.07.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.0–7.0",
    "reqNote": "Bakalavr: foundation dasturi yoki vatanda 2 yil universitet kerak. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.birmingham.ac.uk/international/students/country/uzbekistan"
+   "reqsrc": "https://www.birmingham.ac.uk/international/students/country/uzbekistan",
+   "pg": {
+    "sum": "£30 150–£34 830",
+    "fee": "2027/28, masalan: International Development £30 150, Clinical Trials £31 500, International Business £34 830.",
+    "dl": "Viza kerak bo'lsa, 2.07.2027 gacha topshiring.",
+    "req": "O'zbekiston diplomi: Magistr yoki Specialist, bahosi yaxshi bo'lsin. 4 yillik bakalavr diplomi sahifada tilga olinmagan: shunday diplomingiz bo'lsa, oldin yozib so'rang. IELTS: umumiy 6.5.",
+    "src": [
+     "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc",
+     "https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-development-msc",
+     "https://www.birmingham.ac.uk/study/international/country/uzbekistan"
+    ]
+   },
+   "fnd": {
+    "official": "Birmingham Foundation Pathways (Kaplan)",
+    "sum": "£25 320 dan",
+    "fee": "2027/28: san'at, biznes va huquq £25 320 dan, muhandislik, tabiiy fanlar va tibbiyot £27 300 dan.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.kaplanpathways.com/where-to-study/university-of-birmingham/fees-and-dates/"
+    ]
+   }
   },
   {
    "id": "southampton",
@@ -741,7 +1125,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.southampton.ac.uk/courses/fees/undergraduate/tuition-fees.page",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£26 800–£34 100",
    "fy": 26800,
@@ -753,7 +1137,26 @@
    ],
    "req": "Foundation + IELTS 6.5",
    "reqNote": "Foundation yili: attestatda kamida 4/5, IELTS 5.5. IELTS: umumiy 6.5, har qismdan kamida 6.0. Qozog'iston attestatidan 4.0/5, Turkiya Lise diplomasidan 3.5/5 yoki 70% so'raladi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies"
+   "reqsrc": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies",
+   "pg": {
+    "sum": "£28 600–£38 100",
+    "fee": "2027/28: ko'p kurslar £28 600–£38 100.",
+    "dl": "Muddat kursga qarab, masalan: Acoustical and Vibration Engineering 18.08.2027.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.5, har qismdan kamida 6.0.",
+    "src": [
+     "https://www.southampton.ac.uk/courses/fees/postgraduate.page",
+     "https://www.southampton.ac.uk/courses/acoustical-vibration-engineering-masters-msc"
+    ]
+   },
+   "fnd": {
+    "official": "OnCampus Southampton",
+    "sum": "£24 995–£31 500",
+    "fee": "2027/28: biznes, huquq va ijtimoiy fanlar £24 995, tabiiy fanlar va muhandislik £28 995, tibbiyot £31 500. Ustiga ro'yxatga olish to'lovi £450.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.oncampus.global/our-study-centres/oncampus-southampton/oncampus-southampton-dates-and-fees"
+    ]
+   }
   },
   {
    "id": "leeds",
@@ -767,7 +1170,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.leeds.ac.uk/undergraduate-fees/doc/fees-undergraduate-fees",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£26 500–£33 700",
    "fy": 26500,
@@ -775,11 +1178,37 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "30.07.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.0",
-   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Magistratura: diplomdagi 80% yoki 4.0/5 Britaniyaning 2:1 darajasiga, 70% yoki 3.0/5 esa 2:2 darajasiga teng. IELTS: bakalavrga 6.0, magistraturaga 6.5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.leeds.ac.uk/dir-record/profiles/21952/uzbekistan"
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. IELTS: bakalavrga 6.0, magistraturaga 6.5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.leeds.ac.uk/dir-record/profiles/21952/uzbekistan",
+   "pg": {
+    "sum": "£27 300–£33 700",
+    "fee": "2027/28, masalan: International Relations £27 300, Mathematics £30 000, Economics £31 200, Management £33 700.",
+    "dl": "Chet ellik talabalar uchun oxirgi kun: 30.07.2027.",
+    "req": "O'zbekiston diplomidagi 80% (4.0/5) Britaniyaning 2:1 darajasiga, 70% (3.0/5) esa 2:2 darajasiga teng. IELTS: umumiy 6.5.",
+    "src": [
+     "https://courses.leeds.ac.uk/f819/international-relations-ma",
+     "https://courses.leeds.ac.uk/f669/mathematics-msc",
+     "https://www.leeds.ac.uk/dir-record/profiles/21952/uzbekistan"
+    ]
+   },
+   "fnd": {
+    "official": "International Foundation Year",
+    "sum": "£25 500–£26 000",
+    "fee": "2027/28: biznes, huquq va ijtimoiy fanlar £25 500, muhandislik, tabiiy fanlar va sog'liqni saqlash £26 000.",
+    "req": "O'zbekiston attestati: o'rtacha 4 va tegishli 2 ta fandan 4.",
+    "src": [
+     "https://www.leeds.ac.uk/international-foundation-year/doc/ify-fees-scholarships",
+     "https://www.leeds.ac.uk/international-foundation-year/doc/ify-entry-requirements"
+    ]
+   }
   },
   {
    "id": "sheffield",
@@ -793,7 +1222,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://sheffield.ac.uk/new-students/tuition-fees/undergraduate-overseas",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£27 650–£34 670",
    "fy": 27650,
@@ -801,11 +1230,44 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "26.08.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.5",
    "reqNote": "International Year One: attestatda kamida 4.0 va yana 1 yil o'qish. IELTS: umumiy 6.5, har qismdan kamida 6.0. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://sheffield.ac.uk/undergraduate/apply/international-qualifications"
+   "reqsrc": "https://sheffield.ac.uk/undergraduate/apply/international-qualifications",
+   "pg": {
+    "sum": "Kurs sahifasida",
+    "fee": "2027/28 narxi universitet saytida ochiq jadvalda yo'q: kurs sahifasidan qarang.",
+    "dl": "Viza kerak bo'lsa, 26.08.2027 gacha topshiring. Ba'zi kurslar ertaroq yopiladi.",
+    "cost": "Depozit £2 000.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.5.",
+    "src": [
+     "https://sheffield.ac.uk/postgraduate/taught/apply/deadlines",
+     "https://sheffield.ac.uk/postgraduate/taught/courses/2027/international-relations-ma"
+    ]
+   },
+   "fnd": {
+    "official": "University of Sheffield International College (USIC), International Foundation Year",
+    "sum": "£23 900–£25 500 (2026/27)",
+    "fee": "2026/27: biznes, huquq va ijtimoiy fanlar £23 900, tabiiy fanlar va muhandislik £25 500. 2027/28 narxi hali chiqmagan.",
+    "req": "O'zbekiston attestati: 4.0. Muhim: 11 yillik attestatdan keyin yana 1 yil o'qigan bo'lishingiz kerak.",
+    "src": [
+     "https://usic.sheffield.ac.uk/how-to-apply/fees",
+     "https://usic.sheffield.ac.uk/how-to-apply/entry-requirements"
+    ]
+   },
+   "sch": {
+    "text": "Bakalavr: yiliga £2 500, alohida arizasiz. Magistratura: £7 000, bizning davlatlardan faqat Turkiya fuqarolariga.",
+    "src": [
+     "https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/international-undergraduate-scholarship-2027",
+     "https://sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027"
+    ]
+   }
   },
   {
    "id": "nottingham",
@@ -819,7 +1281,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.nottingham.ac.uk/fees/tuitionfees/202728/undergraduate.aspx",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£26 200–£34 800",
    "fy": 26200,
@@ -827,11 +1289,37 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "09.08.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.0",
    "reqNote": "Bakalavr: foundation dasturi yoki vatanda 1–2 yil universitet kerak. Universitet yo'lida o'rtacha baho: ijtimoiy fanlarga 4, tabiiy fan va muhandislikka 3. IELTS: umumiy 6.0, har qismdan kamida 5.5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/uzbekistan.aspx"
+   "reqsrc": "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/uzbekistan.aspx",
+   "pg": {
+    "sum": "£26 900–£37 600",
+    "fee": "2027/28: ko'p kurslar £26 900–£37 600.",
+    "dl": "Chet ellik talabalar uchun oxirgi kun: 9.08.2027.",
+    "cost": "Depozit £4 500.",
+    "req": "O'zbekiston diplomi: Specialist yoki Magistr, bahosi yaxshi bo'lsin. Yo'l-yo'riq bahosi: 81% (4.5/5) a'lo, 71% (4.0/5) yaxshi, 61% (3.5/5) qoniqarli. 4 yillik bakalavr diplomi sahifada tilga olinmagan: shunday diplomingiz bo'lsa, oldin yozib so'rang. IELTS bali kurs sahifasida yoziladi.",
+    "src": [
+     "https://www.nottingham.ac.uk/fees/tuitionfees/202728/postgraduate-taught.aspx",
+     "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html",
+     "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/uzbekistan.aspx"
+    ]
+   },
+   "fnd": {
+    "official": "University of Nottingham International College (Kaplan)",
+    "sum": "£23 920 dan",
+    "fee": "2027/28: biznes, huquq va ijtimoiy fanlar £23 920 dan, tabiiy fanlar va muhandislik £25 630 dan.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.kaplanpathways.com/where-to-study/university-of-nottingham-international-college/fees-and-dates/"
+    ]
+   }
   },
   {
    "id": "qmul",
@@ -845,7 +1333,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/english/",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£28 300–£30 950",
    "fy": 28300,
@@ -853,11 +1341,42 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "20.09.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation; IELTS kursga qarab",
-   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Magistratura: diplomdagi 80% yoki 4.0/5 Britaniyaning 2:1 darajasiga, 71% yoki 3.5/5 esa 2:2 darajasiga teng. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.qmul.ac.uk/international-students/regions/turkiye-caucasus-and-central-asia/entry-requirements/uzbekistan/"
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.qmul.ac.uk/international-students/regions/turkiye-caucasus-and-central-asia/entry-requirements/uzbekistan/",
+   "pg": {
+    "sum": "£28 950–£39 850",
+    "fee": "2027/28, masalan: Global Public Health £28 950, Mathematics £31 450, Finance £36 950, Critical Care £39 850.",
+    "dl": "Viza kerak bo'lsa, 20.09.2027 gacha topshiring. Ba'zi kurslar ertaroq yopiladi.",
+    "cost": "Depozit £2 000.",
+    "req": "O'zbekiston diplomidagi 80% (4.0/5) Britaniyaning 2:1 darajasiga, 71% (3.5/5) esa 2:2 darajasiga teng. IELTS, masalan Mathematics uchun: 6.5.",
+    "src": [
+     "https://www.qmul.ac.uk/postgraduate/taught/deadlines/",
+     "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/mathematics-msc/"
+    ]
+   },
+   "fnd": {
+    "official": "International Foundation Year",
+    "sum": "£26 750",
+    "fee": "2027/28: £26 750.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.qmul.ac.uk/international-students/pathway-programmes/ify/science-and-engineering/"
+    ]
+   },
+   "sch": {
+    "text": "Magistratura: Global Talent £6 000 (2:1 kerak) yoki Global Merit £5 000. Hamma davlatga, 2027-yil aprelgacha.",
+    "src": [
+     "https://www.qmul.ac.uk/scholarships/items/global-talent-scholarship-pgt-2027.html"
+    ]
+   }
   },
   {
    "id": "exeter",
@@ -871,7 +1390,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.exeter.ac.uk/undergraduate-degrees/fees/",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£25 700–£32 150",
    "fy": 25700,
@@ -882,8 +1401,37 @@
     }
    ],
    "req": "Foundation + IELTS 6.5",
-   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Universitetning birinchi yilini bitirganlar International Year One'ga topshiradi. Magistratura: diplomda kamida 86%. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.exeter.ac.uk/international-students/uzbekistan/"
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Universitetning birinchi yilini bitirganlar International Year One'ga topshiradi. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.exeter.ac.uk/international-students/uzbekistan/",
+   "pg": {
+    "sum": "£26 300–£31 300",
+    "fee": "2027/28, masalan: International Relations £26 300, Computer Science £30 100, International Business £31 300.",
+    "dl": "Sentyabr 2027 uchun muddat hali e'lon qilinmagan.",
+    "cost": "Depozit £2 500.",
+    "req": "O'zbekiston diplomi: Bakalavr, kamida 86%. IELTS bali kurs sahifasida yoziladi.",
+    "src": [
+     "https://www.exeter.ac.uk/masters-degrees/ma-international-relations/",
+     "https://www.exeter.ac.uk/masters-degrees/msc-computer-science/",
+     "https://www.exeter.ac.uk/international-students/uzbekistan/"
+    ]
+   },
+   "fnd": {
+    "official": "University of Exeter International Study Centre, International Foundation",
+    "sum": "£17 500–£21 950",
+    "fee": "2027/28: 2 trimestr £17 500, 3 trimestr £20 950, 4 trimestr £21 950.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://exeterisc.com/en/tuition-and-scholarship"
+    ]
+   },
+   "sch": {
+    "text": "Exeter Excellence: £15 000. Magistratura (faqat 1-yil): ariza 28.01.2027 gacha. Bakalavr (har yili): 4.03.2027 gacha.",
+    "src": [
+     "https://www.exeter.ac.uk/study/funding/exeterexcellence/",
+     "https://www.exeter.ac.uk/study/funding/award/?id=5911",
+     "https://www.exeter.ac.uk/study/funding/award/?id=5910"
+    ]
+   }
   },
   {
    "id": "york",
@@ -897,7 +1445,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.york.ac.uk/study/undergraduate/courses/beng-engineering/",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£27 800–£33 500",
    "fy": 27800,
@@ -905,11 +1453,43 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "25.08.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.5",
-   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Magistratura: diplomdagi 80% yoki 4.0/5 Britaniyaning 2:1 darajasiga, 70% yoki 3.0/5 esa 2:2 darajasiga teng. IELTS: umumiy 6.5, har qismdan kamida 6.0. Ba'zi muhandislik kurslariga IELTS 6.0 yetadi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.york.ac.uk/study/international/your-country/uzbekistan/"
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. IELTS: umumiy 6.5, har qismdan kamida 6.0. Ba'zi muhandislik kurslariga IELTS 6.0 yetadi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.york.ac.uk/study/international/your-country/uzbekistan/",
+   "pg": {
+    "sum": "£27 840–£34 500",
+    "fee": "2027/28: ko'p kurslar £27 840–£34 500.",
+    "dl": "Chet ellik talabalar uchun oxirgi kun: 25.08.2027.",
+    "cost": "Depozit £3 000.",
+    "req": "O'zbekiston diplomidagi 80% (4.0/5) Britaniyaning 2:1 darajasiga, 70% (3.0/5) esa 2:2 darajasiga teng. IELTS bali kurs sahifasida yoziladi.",
+    "src": [
+     "https://www.york.ac.uk/study/postgraduate-taught/fees/international/",
+     "https://www.york.ac.uk/study/postgraduate-taught/apply/",
+     "https://www.york.ac.uk/study/international/your-country/uzbekistan/"
+    ]
+   },
+   "fnd": {
+    "official": "University of York International Pathway College (Kaplan)",
+    "sum": "£23 430 dan",
+    "fee": "2027/28: biznes, huquq va ijtimoiy fanlar £23 430 dan, tabiiy fanlar va muhandislik £25 100 dan.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.kaplanpathways.com/where-to-study/university-of-york-international-pathway-college/fees-and-dates/"
+    ]
+   },
+   "sch": {
+    "text": "Magistratura: 1-yil uchun £10 000 gacha, taklif olganlar alohida arizasiz ko'rib chiqiladi.",
+    "src": [
+     "https://www.york.ac.uk/study/postgraduate-taught/funding/international/international-masters-achievement-scholarship/"
+    ]
+   }
   },
   {
    "id": "newcastle",
@@ -923,7 +1503,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.ncl.ac.uk/undergraduate/degrees/l250/",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£25 350–£31 500",
    "fy": 25350,
@@ -935,7 +1515,33 @@
    ],
    "req": "Foundation + IELTS 6.5",
    "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. Universitetning o'z foundation yoki tayyorlov dasturi bor. IELTS: umumiy 6.5, har qismdan kamida 5.5. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
-   "reqsrc": "https://www.ncl.ac.uk/international/language/"
+   "reqsrc": "https://www.ncl.ac.uk/international/language/",
+   "pg": {
+    "sum": "Kurs sahifasida",
+    "fee": "2027/28 narxi universitet saytida ochiq jadvalda yo'q: kurs sahifasidan qarang.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "cost": "Depozit £3 000, 27.08.2027 gacha.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.5.",
+    "src": [
+     "https://www.ncl.ac.uk/international/fees-funding/",
+     "https://www.ncl.ac.uk/postgraduate/degrees/4047f/"
+    ]
+   },
+   "fnd": {
+    "official": "Newcastle University International Study Centre, International Foundation",
+    "sum": "£23 950–£29 500",
+    "fee": "2027/28: 3 trimestr £23 950–£26 200, 4 trimestr £28 850–£29 500.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.nclisc.com/en/tuition-and-scholarships"
+    ]
+   },
+   "sch": {
+    "text": "Bakalavr: yiliga £7 000, bizning davlatlardan faqat Turkiyada yashovchilarga; UCAS orqali 13.01.2027 gacha.",
+    "src": [
+     "https://www.ncl.ac.uk/undergraduate/fees-funding/scholarships-bursaries/vc-international/"
+    ]
+   }
   },
   {
    "id": "liverpool",
@@ -949,7 +1555,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.liverpool.ac.uk/courses/applied-mathematics-bsc-hons",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£30 500",
    "fy": 30500,
@@ -957,11 +1563,37 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "23.08.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.0–7.0",
-   "reqNote": "Bakalavr: foundation tavsiya etiladi; A level, IB (28 ball) yoki SAT bilan to'g'ridan-to'g'ri topshirish mumkin. Magistratura: diplomda kamida 75% yoki 3.5/5. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.liverpool.ac.uk/international/countries/uzbekistan.php"
+   "reqNote": "Bakalavr: foundation tavsiya etiladi; A level, IB (28 ball) yoki SAT bilan to'g'ridan-to'g'ri topshirish mumkin. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.liverpool.ac.uk/international/countries/uzbekistan.php",
+   "pg": {
+    "sum": "£31 000",
+    "fee": "2027/28, masalan: International Business £31 000.",
+    "dl": "Chet ellik talabalar uchun oxirgi kun: 23.08.2027.",
+    "cost": "Depozit £2 000.",
+    "req": "O'zbekiston diplomi: Bakalavr yoki Specialist, kamida 75% (3.5/5). IELTS, masalan International Business uchun: 6.5.",
+    "src": [
+     "https://www.liverpool.ac.uk/courses/international-business-msc/2027",
+     "https://www.liverpool.ac.uk/postgraduate-taught/applying/online/",
+     "https://www.liverpool.ac.uk/international/countries/uzbekistan.php"
+    ]
+   },
+   "fnd": {
+    "official": "University of Liverpool International College (Kaplan)",
+    "sum": "£23 430 dan",
+    "fee": "2027/28: biznes, huquq va ijtimoiy fanlar £23 430 dan, tabiiy fanlar va muhandislik £25 100 dan.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.kaplanpathways.com/where-to-study/university-of-liverpool-international-college/fees-and-dates/"
+    ]
+   }
   },
   {
    "id": "cardiff",
@@ -975,7 +1607,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.cardiff.ac.uk/study/undergraduate/tuition-fees/international-undergraduate-fees",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£25 450–£31 700",
    "fy": 25450,
@@ -986,8 +1618,36 @@
     }
    ],
    "req": "Attestat 4.0/5 + foundation + IELTS 6.5",
-   "reqNote": "Bakalavr: attestatda kamida 4.0/5 va bir yillik foundation dasturi kerak. Magistratura: diplomda taxminan 80% yoki 4.0/5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.cardiff.ac.uk/study/international/your-country/asia/uzbekistan/entry-requirements-uzbekistan"
+   "reqNote": "Bakalavr: attestatda kamida 4.0/5 va bir yillik foundation dasturi kerak. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.cardiff.ac.uk/study/international/your-country/asia/uzbekistan/entry-requirements-uzbekistan",
+   "pg": {
+    "sum": "£25 450–£33 950",
+    "fee": "2027/28, masalan: Law LLM £25 450, Business Management £29 700, Artificial Intelligence £33 950.",
+    "dl": "Ko'p kurslar avgust oxirigacha qabul qiladi.",
+    "cost": "Depozit £3 000.",
+    "req": "O'zbekiston diplomi: Bakalavr yoki Specialist, kamida 80% (4.0/5). IELTS: umumiy 6.5, har qismdan kamida 5.5.",
+    "src": [
+     "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/artificial-intelligence-msc",
+     "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/law-llm",
+     "https://www.cardiff.ac.uk/study/international/your-country/asia/uzbekistan/entry-requirements-uzbekistan"
+    ]
+   },
+   "fnd": {
+    "official": "Cardiff University International Study Centre",
+    "sum": "£22 250–£25 250 (2026/27)",
+    "fee": "2026/27: £22 250–£25 250. 2027/28 narxi hali chiqmagan.",
+    "req": "O'zbekiston attestati: o'rtacha 4, akademik litsey diplomi 3.5.",
+    "src": [
+     "https://isc.cardiff.ac.uk/how-to-apply/fees",
+     "https://isc.cardiff.ac.uk/programmes/entry-requirements"
+    ]
+   },
+   "sch": {
+    "text": "Bakalavr: £3 500 chegirma, Turkiyadan £5 000, alohida arizasiz. Tibbiyot va stomatologiya kirmaydi.",
+    "src": [
+     "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vice-chancellors-international-scholarship-ug"
+    ]
+   }
   },
   {
    "id": "qub",
@@ -1001,7 +1661,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.qub.ac.uk/Study/international-students/tuition-fees/",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "rg": true,
    "feeShort": "£24 600–£28 500",
    "fy": 24600,
@@ -1009,11 +1669,36 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "13.08.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.5",
-   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Magistratura: diplomdagi 80% Britaniyaning 2:1 darajasiga, 75% esa 2:2 darajasiga teng. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.qub.ac.uk/Study/international-students/your-country/uzbekistan/"
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.qub.ac.uk/Study/international-students/your-country/uzbekistan/",
+   "pg": {
+    "sum": "£24 400–£29 000",
+    "fee": "2027/28: ma'ruzali kurslar £24 400, laboratoriyali £29 000, Business School £27 800, MBA £25 000.",
+    "dl": "Universitet 13.08.2027 gacha topshirishni tavsiya qiladi.",
+    "cost": "Depozit £1 000.",
+    "req": "O'zbekiston diplomidagi 80% Britaniyaning 2:1 darajasiga, 75% esa 2:2 darajasiga teng. IELTS, masalan Management uchun: 6.0.",
+    "src": [
+     "https://www.qub.ac.uk/Study/international-students/tuition-fees/",
+     "https://www.qub.ac.uk/Study/international-students/your-country/uzbekistan/"
+    ]
+   },
+   "fnd": {
+    "official": "Queen's University Belfast International Study Centre, International Foundation",
+    "sum": "£14 450–£24 500",
+    "fee": "2027/28: 2 trimestr £14 450, 3 trimestr £19 950–£21 450, 4 trimestr £22 250–£22 500, 5 trimestr £23 500–£24 500.",
+    "req": "O'zbekiston attestati: bahosi yaxshi (Good).",
+    "src": [
+     "https://www.qubisc.com/en/tuition-and-scholarships"
+    ]
+   }
   },
   {
    "id": "york-st-john-university",
@@ -1026,7 +1711,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.yorksj.ac.uk/courses/undergraduate/business-management/international-business-ba-hons/",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£12 300–£15 200",
    "fy": 12300,
    "due": [
@@ -1036,8 +1721,27 @@
     }
    ],
    "req": "Foundation + IELTS 6.0",
-   "reqNote": "Foundation yili: attestatda 4/5 yoki 75%, akademik litsey diplomida 55%. 1-kursga foundation orqali kiriladi. Magistratura talabini universitetdan so'rang. IELTS: umumiy 6.0, har qismdan kamida 5.5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.yorksj.ac.uk/international/how-to-apply/your-country/uzbekistan/"
+   "reqNote": "Foundation yili: attestatda 4/5 yoki 75%, akademik litsey diplomida 55%. 1-kursga foundation orqali kiriladi. IELTS: umumiy 6.0, har qismdan kamida 5.5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.yorksj.ac.uk/international/how-to-apply/your-country/uzbekistan/",
+   "pg": {
+    "sum": "£12 000",
+    "fee": "2027/28, masalan: International Business £12 000, MBA £12 000.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "cost": "Depozit: kontraktning 50% i.",
+    "req": "Talabni universitetning o'zidan so'rash kerak: york.intl@yorksj.ac.uk. IELTS: umumiy 6.0, har qismdan kamida 5.5.",
+    "src": [
+     "https://www.yorksj.ac.uk/courses/postgraduate/business-management/international-business-msc/",
+     "https://www.yorksj.ac.uk/international/how-to-apply/"
+    ]
+   },
+   "fnd": {
+    "official": "University International Foundation Programme",
+    "fee": "Foundation narxini rasmiy sahifadan topmadik: universitetdan so'rang.",
+    "req": "O'zbekiston attestati: 4/5 yoki 75%, akademik litsey diplomi 55%.",
+    "src": [
+     "https://www.yorksj.ac.uk/international/how-to-apply/"
+    ]
+   }
   },
   {
    "id": "queen-margaret-university",
@@ -1050,7 +1754,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.qmu.ac.uk/current-students/current-students-general-information/fees-and-charges/2027-28-undergraduate-fees",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£13 500–£17 325",
    "fy": 13500,
    "due": [
@@ -1060,8 +1764,26 @@
     }
    ],
    "req": "IELTS 6.0–6.5",
-   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. IELTS magistraturaga: umumiy 6.5, har qismdan kamida 6.0. Ba'zi kurslar yuqoriroq ball so'raydi.",
-   "reqsrc": "https://www.qmu.ac.uk/study-here/international-students/english-language-requirements"
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. Ba'zi kurslar yuqoriroq ball so'raydi.",
+   "reqsrc": "https://www.qmu.ac.uk/study-here/international-students/english-language-requirements",
+   "pg": {
+    "sum": "£18 950–£19 860",
+    "fee": "2027/28: ko'p kurslar £18 950, sog'liqni saqlash £19 860.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.5, har qismdan kamida 6.0.",
+    "src": [
+     "https://www.qmu.ac.uk/current-students/current-students-general-information/fees-and-charges/2027-28-postgraduate-fees"
+    ]
+   },
+   "fnd": {
+    "fee": "Foundation narxini rasmiy sahifadan topmadik: universitetdan so'rang."
+   },
+   "sch": {
+    "text": "Bakalavr va magistratura: 1 yilga £3 000, birinchi muddat 31.03.2027.",
+    "src": [
+     "https://www.qmu.ac.uk/study-here/international-students/qmu-international-scholarship"
+    ]
+   }
   },
   {
    "id": "wrexham-university",
@@ -1074,7 +1796,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://wrexham.ac.uk/international-students/international-fees/",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£13 790",
    "fy": 13790,
    "due": [
@@ -1085,7 +1807,25 @@
    ],
    "req": "IELTS 6.0",
    "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.0, har qismdan kamida 5.5.",
-   "reqsrc": "https://wrexham.ac.uk/international-students/english-language-requirements/"
+   "reqsrc": "https://wrexham.ac.uk/international-students/english-language-requirements/",
+   "pg": {
+    "sum": "£14 500–£15 500",
+    "fee": "2027/28: kursga qarab £14 500–£15 500.",
+    "dl": "Sentyabr 2027 uchun muddat hali e'lon qilinmagan.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bali kurs sahifasida yoziladi.",
+    "src": [
+     "https://wrexham.ac.uk/international-students/international-fees/"
+    ]
+   },
+   "fnd": {
+    "official": "Pre-Bachelor, International Foundation",
+    "sum": "£11 000",
+    "fee": "2027/28: £11 000.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://wrexham.ac.uk/international-students/international-fees/"
+    ]
+   }
   },
   {
    "id": "edge-hill-university",
@@ -1098,7 +1838,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.edgehill.ac.uk/course/english-2/",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£15 000",
    "fy": 15000,
    "due": [
@@ -1108,8 +1848,20 @@
     }
    ],
    "req": "IELTS 6.0",
-   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. IELTS magistraturaga: umumiy 6.5, har qismdan kamida 6.0.",
-   "reqsrc": "https://www.edgehill.ac.uk/departments/support/international/english-language-requirements/"
+   "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5.",
+   "reqsrc": "https://www.edgehill.ac.uk/departments/support/international/english-language-requirements/",
+   "pg": {
+    "sum": "£15 500",
+    "fee": "2027/28, masalan: Special Educational Needs £15 500.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.5, har qismdan kamida 6.0.",
+    "src": [
+     "https://www.edgehill.ac.uk/course/education-special-educational-needs/"
+    ]
+   },
+   "fnd": {
+    "fee": "Foundation narxini rasmiy sahifadan topmadik: universitetdan so'rang."
+   }
   },
   {
    "id": "university-of-chester",
@@ -1122,7 +1874,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.chester.ac.uk/international/fees-scholarships-and-finance/fees/",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£15 450",
    "fy": 15450,
    "due": [
@@ -1132,8 +1884,28 @@
     }
    ],
    "req": "Foundation + IELTS 6.0",
-   "reqNote": "Foundation yili: attestatda kamida 3/5 yoki 60%. Bakalavr: attestat va foundation (55%) yoki universitetning birinchi yili (65%). Magistratura: bakalavr diplomida 70%, Specialist Diploma'da 65%. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. IELTS magistraturaga: umumiy 6.5, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.chester.ac.uk/international/countries/uzbekistan/"
+   "reqNote": "Foundation yili: attestatda kamida 3/5 yoki 60%. Bakalavr: attestat va foundation (55%) yoki universitetning birinchi yili (65%). IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.chester.ac.uk/international/countries/uzbekistan/",
+   "pg": {
+    "sum": "£16 000",
+    "fee": "2027/28: ko'p kurslar £16 000, MBA £16 200.",
+    "dl": "Qat'iy muddat yo'q: joylar to'lguncha qabul qiladi, erta topshirgan yaxshi. Universitet iyul oxirigacha topshirishni tavsiya qiladi.",
+    "req": "O'zbekiston diplomi: Bakalavr yoki Magistr, kamida 70%. O'zbekiston diplomi: Specialist, kamida 65%. IELTS: umumiy 6.5, har qismdan kamida 5.5.",
+    "src": [
+     "https://www.chester.ac.uk/international/fees-scholarships-and-finance/fees/",
+     "https://www.chester.ac.uk/international/countries/uzbekistan/"
+    ]
+   },
+   "fnd": {
+    "official": "Bachelor's degree including Foundation Year",
+    "sum": "£11 750",
+    "fee": "2027/28: 1-yil £11 750.",
+    "req": "O'zbekiston attestati: kamida 3/5 yoki 60%.",
+    "src": [
+     "https://www.chester.ac.uk/international/fees-scholarships-and-finance/fees/",
+     "https://www.chester.ac.uk/international/countries/uzbekistan/"
+    ]
+   }
   },
   {
    "id": "plymouth-marjon-university",
@@ -1146,7 +1918,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.marjon.ac.uk/courses/fees-and-funding/",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£15 605",
    "fy": 15605,
    "due": [
@@ -1157,7 +1929,19 @@
    ],
    "req": "IELTS 6.0–6.5",
    "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: bakalavrga 6.0, magistraturaga 6.5. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
-   "reqsrc": "https://www.marjon.ac.uk/courses/business-management-and-enterprise/"
+   "reqsrc": "https://www.marjon.ac.uk/courses/business-management-and-enterprise/",
+   "pg": {
+    "sum": "£16 500",
+    "fee": "Kurs sahifalarida £16 500, o'quv yili yozilmagan: arizadan oldin so'rang.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.5.",
+    "src": [
+     "https://www.marjon.ac.uk/courses/msc-psychology/"
+    ]
+   },
+   "fnd": {
+    "fee": "Foundation narxini rasmiy sahifadan topmadik: universitetdan so'rang."
+   }
   },
   {
    "id": "cardiff-metropolitan-university",
@@ -1170,7 +1954,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£16 000",
    "fy": 16000,
    "due": [
@@ -1181,7 +1965,25 @@
    ],
    "req": "IELTS 6.0",
    "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bali kursga qarab farq qiladi: kurs sahifasini tekshiring.",
-   "reqsrc": "https://www.cardiffmet.ac.uk/international-students/english-language-requirements/"
+   "reqsrc": "https://www.cardiffmet.ac.uk/international-students/english-language-requirements/",
+   "pg": {
+    "sum": "£17 600",
+    "fee": "2027/28: £17 600, MBA £19 500.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bali kurs sahifasida yoziladi.",
+    "src": [
+     "https://www.cardiffmet.ac.uk/support/fees-and-finance/tuition-fees/academic-year-202728/"
+    ]
+   },
+   "fnd": {
+    "official": "Foundation leading to BSc (Hons) Health",
+    "sum": "£17 000 (2026/27)",
+    "fee": "2026/27: 1-yil sog'liqni saqlash £17 000. 2027/28 narxi hali chiqmagan.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang.",
+    "src": [
+     "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/"
+    ]
+   }
   },
   {
    "id": "liverpool-hope-university",
@@ -1194,7 +1996,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.hope.ac.uk/international/feesandscholarships/internationaltuitionfees/",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£16 000",
    "fy": 16000,
    "due": [
@@ -1205,7 +2007,19 @@
    ],
    "req": "IELTS 6.0",
    "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: o'qish va yozishdan 6.0, qolgan qismlardan 5.5.",
-   "reqsrc": "https://www.hope.ac.uk/englishlanguagerequirements/"
+   "reqsrc": "https://www.hope.ac.uk/englishlanguagerequirements/",
+   "pg": {
+    "sum": "£17 325–£18 375",
+    "fee": "2027/28: kursga qarab £17 325–£18 375.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.0.",
+    "src": [
+     "https://www.hope.ac.uk/international/feesandscholarships/internationaltuitionfees/"
+    ]
+   },
+   "fnd": {
+    "fee": "Foundation narxini rasmiy sahifadan topmadik: universitetdan so'rang."
+   }
   },
   {
    "id": "university-of-bradford",
@@ -1218,7 +2032,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.bradford.ac.uk/money/fees/undergraduate-international-students-including-eu-students",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£16 500–£17 312",
    "fy": 16500,
    "due": [
@@ -1228,8 +2042,28 @@
     }
    ],
    "req": "Foundation + IELTS 6.0",
-   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. Magistratura: diplomdagi 80% Britaniyaning 2:1 darajasiga, 70% esa 2:2 darajasiga teng. IELTS: umumiy 6.0, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.bradford.ac.uk/international/country/uzbekistan/"
+   "reqNote": "Bakalavr: attestat bilan to'g'ridan-to'g'ri 1-kursga olinmaydi, avval foundation dasturi, A level yoki IB kerak. IELTS: umumiy 6.0, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.bradford.ac.uk/international/country/uzbekistan/",
+   "pg": {
+    "sum": "£16 092–£19 988",
+    "fee": "2027/28: ma'ruzali kurslar £16 092, tabiiy fanlar va muhandislik £19 988.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "req": "O'zbekiston diplomidagi 80% Britaniyaning 2:1 darajasiga, 70% esa 2:2 darajasiga teng. IELTS: umumiy 6.0.",
+    "src": [
+     "https://www.bradford.ac.uk/money/fees/pgt-international",
+     "https://www.bradford.ac.uk/international/country/uzbekistan/"
+    ]
+   },
+   "fnd": {
+    "official": "Foundation Year",
+    "sum": "£16 500",
+    "fee": "2027/28: £16 500.",
+    "req": "11 yillik attestat bilan 1-kursga emas, foundation'ga olinadi.",
+    "src": [
+     "https://www.bradford.ac.uk/money/fees/pgt-international",
+     "https://www.bradford.ac.uk/international/country/uzbekistan/"
+    ]
+   }
   },
   {
    "id": "university-of-salford",
@@ -1242,7 +2076,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.salford.ac.uk/international/fees-and-funding",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£16 920–£22 140",
    "fy": 16920,
    "due": [
@@ -1252,8 +2086,28 @@
     }
    ],
    "req": "IELTS 6.0",
-   "reqNote": "Bakalavr uchun attestat talabini topmadik: arizadan oldin qabul bo'limidan so'rang. Magistratura: Specialist Diploma kamida 65%. Toshkentdagi WIUT bitiruvchilariga 2:2 darajasi yetadi. Foundation yiliga IELTS 4.5 yetadi. IELTS: umumiy 6.0, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.salford.ac.uk/international/your-country-or-region/salford-and-uzbekistan"
+   "reqNote": "Bakalavr uchun attestat talabini topmadik: arizadan oldin qabul bo'limidan so'rang. Foundation yiliga IELTS 4.5 yetadi. IELTS: umumiy 6.0, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.salford.ac.uk/international/your-country-or-region/salford-and-uzbekistan",
+   "pg": {
+    "sum": "£16 920–£22 140",
+    "fee": "2027/28: kursga qarab £16 920–£22 140. International Business £17 460.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "cost": "Depozit £7 500.",
+    "req": "O'zbekiston diplomi: Specialist, kamida 65%. Toshkentdagi WIUT bitiruvchilariga 2:2 darajasi yetadi. IELTS: umumiy 6.0.",
+    "src": [
+     "https://www.salford.ac.uk/courses/postgraduate/international-business",
+     "https://www.salford.ac.uk/international/your-country-or-region/salford-and-uzbekistan"
+    ]
+   },
+   "fnd": {
+    "official": "International Foundation Year",
+    "sum": "£16 000",
+    "fee": "2027/28: £16 000.",
+    "req": "Attestatdan qanday baho kerakligini topmadik: arizadan oldin so'rang. IELTS UKVI 4.5.",
+    "src": [
+     "https://www.salford.ac.uk/courses/foundation-year/international-foundation-year"
+    ]
+   }
   },
   {
    "id": "teesside-university",
@@ -1266,7 +2120,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.tees.ac.uk/sections/international/fees.cfm",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£17 000",
    "fy": 17000,
    "due": [
@@ -1276,8 +2130,27 @@
     }
    ],
    "req": "IELTS 5.5–6.5",
-   "reqNote": "Universitetning birinchi yilini kamida 65% bilan bitirgan bo'lsangiz, 1-kursga topshirasiz. Magistratura: Specialist Diploma kamida 65%. Toshkentdagi WIUT bitiruvchilariga 2:2 darajasi yetadi. IELTS: bakalavrga 5.5–6.0, magistraturaga 6.0–6.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.tees.ac.uk/sections/international/country_details.cfm?country_id=123"
+   "reqNote": "Universitetning birinchi yilini kamida 65% bilan bitirgan bo'lsangiz, 1-kursga topshirasiz. IELTS: bakalavrga 5.5–6.0, magistraturaga 6.0–6.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.tees.ac.uk/sections/international/country_details.cfm?country_id=123",
+   "pg": {
+    "sum": "£17 000",
+    "fee": "2027/28: £17 000.",
+    "dl": "Sentyabr 2027 uchun muddat hali e'lon qilinmagan.",
+    "req": "O'zbekiston diplomi: Specialist, kamida 65%. Toshkentdagi WIUT bitiruvchilariga 2:2 darajasi yetadi. IELTS kursga qarab 6.0–6.5.",
+    "src": [
+     "https://www.tees.ac.uk/sections/international/fees.cfm",
+     "https://www.tees.ac.uk/sections/international/application_deadlines.cfm"
+    ]
+   },
+   "fnd": {
+    "fee": "Foundation narxini rasmiy sahifadan topmadik: universitetdan so'rang."
+   },
+   "sch": {
+    "text": "Global Excellence: 1-yil uchun £2 000, a'lo baholilarga.",
+    "src": [
+     "https://www.tees.ac.uk/sections/international/scholarships.cfm"
+    ]
+   }
   },
   {
    "id": "leeds-beckett-university",
@@ -1290,7 +2163,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.leedsbeckett.ac.uk/international-students/course-fees-and-living-costs/",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£17 345",
    "fy": 17345,
    "due": [
@@ -1301,7 +2174,27 @@
    ],
    "req": "Foundation + IELTS 6.0",
    "reqNote": "Foundation yili: attestatda 3.0. International Year One: 4.0. IELTS: umumiy 6.0, har qismdan kamida 5.5. Ba'zi kurslar yuqoriroq ball so'raydi. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.leedsbeckett.ac.uk/international-students/english-language-requirements/"
+   "reqsrc": "https://www.leedsbeckett.ac.uk/international-students/english-language-requirements/",
+   "pg": {
+    "sum": "£18 995",
+    "fee": "2027/28: ko'p kurslar £18 995.",
+    "dl": "Muddat kursga qarab, masalan: International Business Law 31.08.2027.",
+    "cost": "Depozit: kontraktning 10% i.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.0.",
+    "src": [
+     "https://www.leedsbeckett.ac.uk/courses/international-business-law-master-of-laws-llm/",
+     "https://www.leedsbeckett.ac.uk/international-students/course-fees-and-living-costs/"
+    ]
+   },
+   "fnd": {
+    "official": "International Foundation Year",
+    "sum": "£14 850",
+    "fee": "2027/28: £14 850.",
+    "req": "O'zbekiston attestati: kamida 3.0.",
+    "src": [
+     "https://www.leedsbeckett.ac.uk/courses/international-foundation-year/"
+    ]
+   }
   },
   {
    "id": "university-of-huddersfield",
@@ -1314,7 +2207,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://courses.hud.ac.uk/2027-28/undergraduate/english-ba-hons/",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£17 600",
    "fy": 17600,
    "due": [
@@ -1324,8 +2217,27 @@
     }
    ],
    "req": "IELTS 6.0",
-   "reqNote": "Attestat talabi London kampusi sahifasidan: foundation yoki Year One yo'li uchun 4.0. Magistratura: diplomda kamida 70%. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.hud.ac.uk/international/courses-and-entry-requirements/international-entry-requirements/"
+   "reqNote": "Attestat talabi London kampusi sahifasidan: foundation yoki Year One yo'li uchun 4.0. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.hud.ac.uk/international/courses-and-entry-requirements/international-entry-requirements/",
+   "pg": {
+    "sum": "£18 700",
+    "fee": "2027/28: £18 700, MBA £19 690.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "req": "O'zbekiston diplomi: Bakalavr, kamida 70%. IELTS: umumiy 6.0.",
+    "src": [
+     "https://www.hud.ac.uk/international/fees-and-funding/",
+     "https://courses.hud.ac.uk/2027-28/postgraduate/management-with-international-business-msc/"
+    ]
+   },
+   "fnd": {
+    "fee": "Foundation narxini rasmiy sahifadan topmadik: universitetdan so'rang."
+   },
+   "sch": {
+    "text": "Baholarga qarab £1 500, £2 500 yoki £4 000 chegirma, alohida arizasiz: bakalavrga har yili, magistraturaga bir marta.",
+    "src": [
+     "https://www.hud.ac.uk/international/scholarships/"
+    ]
+   }
   },
   {
    "id": "university-of-south-wales",
@@ -1338,7 +2250,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.southwales.ac.uk/international/fees-scholarships/international/",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£17 600",
    "fy": 17600,
    "due": [
@@ -1349,7 +2261,20 @@
    ],
    "req": "IELTS 6.0",
    "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.0, har qismdan kamida 5.5.",
-   "reqsrc": "https://www.southwales.ac.uk/international/english-language-programmes/requirements/"
+   "reqsrc": "https://www.southwales.ac.uk/international/english-language-programmes/requirements/",
+   "pg": {
+    "sum": "£18 300–£19 400",
+    "fee": "2027/28, masalan: Management £18 300, MBA £18 300, MBA Global £19 400.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS bali kurs sahifasida yoziladi.",
+    "src": [
+     "https://www.southwales.ac.uk/courses/msc-management/",
+     "https://www.southwales.ac.uk/courses/mba-global/"
+    ]
+   },
+   "fnd": {
+    "fee": "Foundation narxini rasmiy sahifadan topmadik: universitetdan so'rang."
+   }
   },
   {
    "id": "university-of-portsmouth",
@@ -1362,7 +2287,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.port.ac.uk/study/international-students/tuition-fees",
-   "checked": "22.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£17 750–£20 950",
    "fy": 17750,
    "due": [
@@ -1373,7 +2298,20 @@
    ],
    "req": "IELTS 6.0",
    "reqNote": "O'zbekiston hujjatlari uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.0, har qismdan kamida 5.5. Ba'zi kurslar yuqoriroq ball so'raydi.",
-   "reqsrc": "https://www.port.ac.uk/study/international-students/english-language-requirements"
+   "reqsrc": "https://www.port.ac.uk/study/international-students/english-language-requirements",
+   "pg": {
+    "sum": "£17 750–£20 950",
+    "fee": "2027/28: kursga qarab £17 750–£20 950. Project Management £19 500.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS, masalan Project Management uchun: 6.5.",
+    "src": [
+     "https://www.port.ac.uk/study/courses/postgraduate-taught/msc-project-management",
+     "https://www.port.ac.uk/study/international-students/tuition-fees"
+    ]
+   },
+   "fnd": {
+    "fee": "Foundation narxini rasmiy sahifadan topmadik: universitetdan so'rang."
+   }
   },
   {
    "id": "university-of-hertfordshire",
@@ -1386,7 +2324,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.herts.ac.uk/international/scholarships-and-fees/fees",
-   "checked": "23.12.2026",
+   "checked": "24.12.2026",
    "feeShort": "£17 970",
    "fy": 17970,
    "due": [
@@ -1396,8 +2334,21 @@
     }
    ],
    "req": "IELTS 6.0",
-   "reqNote": "Bakalavr: akademik litsey diplomi 4.0 yoki kollej diplomi 4.0 (60%), matematikadan ijobiy baho. Magistratura: diplomdagi 80% Britaniyaning 2:1 darajasiga, 70% esa 2:2 darajasiga teng. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. IELTS magistraturaga: 6.0–6.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
-   "reqsrc": "https://www.herts.ac.uk/international/guidance-for-your-region/europe-and-central-asia/uzbekistan"
+   "reqNote": "Bakalavr: akademik litsey diplomi 4.0 yoki kollej diplomi 4.0 (60%), matematikadan ijobiy baho. IELTS bakalavrga: umumiy 6.0, har qismdan kamida 5.5. Shartlar O'zbekiston hujjatlari uchun: boshqa davlatlarniki universitet saytida.",
+   "reqsrc": "https://www.herts.ac.uk/international/guidance-for-your-region/europe-and-central-asia/uzbekistan",
+   "pg": {
+    "sum": "£19 025–£21 580",
+    "fee": "2027/28: kursga qarab £19 025–£21 580.",
+    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "req": "O'zbekiston diplomidagi 80% Britaniyaning 2:1 darajasiga, 70% esa 2:2 darajasiga teng. IELTS kursga qarab 6.0–6.5.",
+    "src": [
+     "https://www.herts.ac.uk/international/scholarships-and-fees/fees",
+     "https://www.herts.ac.uk/international/guidance-for-your-region/europe-and-central-asia/uzbekistan"
+    ]
+   },
+   "fnd": {
+    "fee": "Foundation narxini rasmiy sahifadan topmadik: universitetdan so'rang."
+   }
   }
  ],
  "uniNote": "Ro'yxatda 40 ta asosiy universitet bor: yetakchi tadqiqot universitetlari birlashmasi Russell Group'ning 24 ta a'zosi va kontrakti nisbatan arzon 16 ta universitet. Hammasi Home Office'ning talabalar homiylari registrida (22.12.2026), ya'ni Student visa uchun CAS bera oladi. Narx va muddatlar har bir universitetning o'z saytida tekshirilgan: sana va manba havolasi universitet sahifasida. Buyuk Britaniyada boshqa homiy oliygohlar ham bor: to'liq ro'yxat registrda.",
