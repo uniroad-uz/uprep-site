@@ -3,17 +3,17 @@ VERSION:2.0
 PRODID:-//Uniroad//Muddatlar//UZ
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Uniroad · University of Hertfordshire
-X-WR-CALDESC:University of Hertfordshire: ariza muddatlari. Uniroad.
+X-WR-CALNAME:Uniroad · Hertfordshire
+X-WR-CALDESC:Hertfordshire: ariza muddatlari. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:c3a231ac2a029014fe6a@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:University of Hertfordshire: UCAS\, 18:00
+SUMMARY:Hertfordshire: UCAS\, 18:00
 DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nTalablar va hujjatlar: https://uni
  road-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/university-of
  -hertfordshire
@@ -22,12 +22,12 @@ URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: University of Hertfordshire: UCAS\, 18:00
+DESCRIPTION:1 hafta qoldi: Hertfordshire: UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: University of Hertfordshire: UCAS\, 18:00
+DESCRIPTION:Ertaga: Hertfordshire: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

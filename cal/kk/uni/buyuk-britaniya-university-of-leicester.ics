@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//KK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Leicester
+X-WR-CALDESC:Leicester: өтінім мерзімдері. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fe79802bb550b9978529@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Leicester: UCAS\, 18:00
+DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТалаптар мен құжат
+ тар: https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/u
+ niversitetlar/university-of-leicester
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/univer
+ sitetlar/university-of-leicester
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Leicester: UCAS\, 18:00
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Leicester: UCAS\, 18:00
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c747ba94bef3be3d3228@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Leicester: Магистратура
+DESCRIPTION:Магистратура (23.07.2027)\n\nТалаптар ме
+ н құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#buyu
+ k-britaniya/universitetlar/university-of-leicester
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/univer
+ sitetlar/university-of-leicester
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Leicester: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Leicester: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

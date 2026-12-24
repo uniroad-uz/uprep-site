@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ff0aec4cacaed22fadf6@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Oxford\, Cambridge: Gates Cambridge scholarship and many master's c
@@ -36,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:38dc7d030468e306877e@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:UCAS: Autumn 2027 entry: main application deadline (18:00\, UK time
@@ -61,7 +61,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5d6330fed6a7695f1be9@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Exeter Excellence scholarship (£15 000)\, master's: last day of ro
@@ -86,7 +86,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:223aff607828ec10deed@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:UCAS Extra opens: one more choice for applicants without an offer
@@ -110,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:506a52c5680b1d2bfb79@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Exeter Excellence scholarship (£15 000)\, bachelor's: last day of 
@@ -134,32 +134,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d94c1dd6819e7aed0928@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:Bristol: Think Big scholarships: last day (13:00\, UK time)
-DESCRIPTION:Think Big scholarships: last day (13:00\, UK time) (19.03.2027)
- \n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalend
- ar
+UID:4b28b0b658262c1ec12d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Nottingham Trent: Scholarship for international students (up to 50%
+  of tuition): last day
+DESCRIPTION:Scholarship for international students (up to 50% of tuition): 
+ last day (26.05.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep
+ -site/?lang=en#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Bristol: Think Big scholarships: last day (13:00\,
-  UK time)
+DESCRIPTION:1 week left: Nottingham Trent: Scholarship for international st
+ udents (up to 50% of tuition): last day
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bristol: Think Big scholarships: last day (13:00\, UK
-  time)
+DESCRIPTION:Tomorrow: Nottingham Trent: Scholarship for international stude
+ nts (up to 50% of tuition): last day
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8d48f9584839cd46a9b4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:UCAS: Last day to apply before Clearing (18:00\, UK time)
@@ -183,7 +184,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:49d2a1202f9a94e7d8c4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:UCAS: The very last day to apply for 2027 entry (18:00\, UK time)

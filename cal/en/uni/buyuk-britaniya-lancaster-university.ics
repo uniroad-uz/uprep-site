@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Lancaster
+X-WR-CALDESC:Lancaster: application deadlines. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4f6e324fd37a7cda0fb1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Lancaster: UCAS\, 18:00
+DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nRequirements and documents: https:
+ //uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/universitetlar/
+ lancaster-university
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
+ sitetlar/lancaster-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Lancaster: UCAS\, 18:00
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Lancaster: UCAS\, 18:00
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3abeceac8266b66b3a8@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Lancaster: Master's
+DESCRIPTION:Master's (28.07.2027)\n\nRequirements and documents: https://un
+ iroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/universitetlar/lanc
+ aster-university
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
+ sitetlar/lancaster-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Lancaster: Master's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Lancaster: Master's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

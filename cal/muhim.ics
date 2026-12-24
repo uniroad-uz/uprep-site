@@ -866,31 +866,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d94c1dd6819e7aed0928@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:Bristol: Think Big stipendiyalari: oxirgi kun (13:00\, Britaniya va
- qti)
-DESCRIPTION:Think Big stipendiyalari: oxirgi kun (13:00\, Britaniya vaqti) 
- (19.03.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/
- #kalendar
-URL:https://uniroad-uz.github.io/uprep-site/#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Bristol: Think Big stipendiyalari: oxirgi kun (1
- 3:00\, Britaniya vaqti)
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ertaga: Bristol: Think Big stipendiyalari: oxirgi kun (13:00\, 
- Britaniya vaqti)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e2b357ca4a616547db69@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
@@ -1093,6 +1068,31 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: TR-YÖS: 2027/1 natijalari chiqadi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b28b0b658262c1ec12d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Nottingham Trent: Chet ellik talabalar stipendiyasi (kontraktning 5
+ 0% igacha): oxirgi kun
+DESCRIPTION:Chet ellik talabalar stipendiyasi (kontraktning 50% igacha): ox
+ irgi kun (26.05.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/up
+ rep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Nottingham Trent: Chet ellik talabalar stipendiy
+ asi (kontraktning 50% igacha): oxirgi kun
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Nottingham Trent: Chet ellik talabalar stipendiyasi (ko
+ ntraktning 50% igacha): oxirgi kun
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

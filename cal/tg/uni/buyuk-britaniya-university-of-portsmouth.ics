@@ -3,18 +3,17 @@ VERSION:2.0
 PRODID:-//Uniroad//Muddatlar//TG
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Uniroad · University of Portsmouth
-X-WR-CALDESC:University of Portsmouth: мӯҳлатҳои ариза. Uniro
- ad.
+X-WR-CALNAME:Uniroad · Portsmouth
+X-WR-CALDESC:Portsmouth: мӯҳлатҳои ариза. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:44d8bdf8855bb7f6ed8b@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:University of Portsmouth: UCAS\, 18:00
+SUMMARY:Portsmouth: UCAS\, 18:00
 DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТалабот ва ҳуҷҷатҳ
  о: https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/unive
  rsitetlar/university-of-portsmouth
@@ -23,12 +22,12 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: University of Portsmouth: UCAS\, 18:00
+DESCRIPTION:1 ҳафта монд: Portsmouth: UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: University of Portsmouth: UCAS\, 18:00
+DESCRIPTION:Фардо: Portsmouth: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

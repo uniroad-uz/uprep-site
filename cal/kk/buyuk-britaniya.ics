@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ff0aec4cacaed22fadf6@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Oxford\, Cambridge: Gates Cambridge стипендиясы және
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:38dc7d030468e306877e@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:UCAS: 2027 жылғы күзгі қабылдау: негізгі 
@@ -71,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5d6330fed6a7695f1be9@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Exeter Excellence стипендиясы (£15 000)\, магист
@@ -98,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:223aff607828ec10deed@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:UCAS Extra ашылады: ұсыныс алмағандарға қ
@@ -123,7 +123,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:506a52c5680b1d2bfb79@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Exeter Excellence стипендиясы (£15 000)\, бакала
@@ -149,33 +149,36 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d94c1dd6819e7aed0928@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:Bristol: Think Big стипендиялары: соңғы күн (1
- 3:00\, Британия уақыты)
-DESCRIPTION:Think Big стипендиялары: соңғы күн (13:00\
- , Британия уақыты) (19.03.2027)\n\nБарлық мерзім
- дер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+UID:4b28b0b658262c1ec12d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Nottingham Trent: Шетелдік студенттер шәкір
+ тақысы (оқу ақысының 50% дейін): соңғы күн
+DESCRIPTION:Шетелдік студенттер шәкіртақысы (
+ оқу ақысының 50% дейін): соңғы күн (26.05.2027)\n\
+ nБарлық мерзімдер: https://uniroad-uz.github.io/uprep-site/
+ ?lang=kk#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Bristol: Think Big стипендиял
- ары: соңғы күн (13:00\, Британия уақыты)
+DESCRIPTION:1 апта қалды: Nottingham Trent: Шетелдік ст
+ уденттер шәкіртақысы (оқу ақысының 50% де
+ йін): соңғы күн
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Bristol: Think Big стипендиялары: со
- ңғы күн (13:00\, Британия уақыты)
+DESCRIPTION:Ертең: Nottingham Trent: Шетелдік студентт
+ ер шәкіртақысы (оқу ақысының 50% дейін): со
+ ңғы күн
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8d48f9584839cd46a9b4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:UCAS: Clearing алдындағы өтінім берудің со
@@ -202,7 +205,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:49d2a1202f9a94e7d8c4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:UCAS: 2027 жылғы қабылдауға ең соңғы өтін

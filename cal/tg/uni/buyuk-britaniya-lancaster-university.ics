@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Lancaster
+X-WR-CALDESC:Lancaster: мӯҳлатҳои ариза. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:4f6e324fd37a7cda0fb1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Lancaster: UCAS\, 18:00
+DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТалабот ва ҳуҷҷатҳ
+ о: https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/unive
+ rsitetlar/lancaster-university
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/lancaster-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Lancaster: UCAS\, 18:00
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Lancaster: UCAS\, 18:00
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3abeceac8266b66b3a8@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Lancaster: Магистратура
+DESCRIPTION:Магистратура (28.07.2027)\n\nТалабот ва ҳ
+ уҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-bri
+ taniya/universitetlar/lancaster-university
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/lancaster-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Lancaster: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Lancaster: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

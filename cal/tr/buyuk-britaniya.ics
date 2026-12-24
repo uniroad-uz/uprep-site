@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ff0aec4cacaed22fadf6@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Oxford\, Cambridge: Gates Cambridge bursu ve birçok yüksek lisans
@@ -40,7 +40,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:38dc7d030468e306877e@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:UCAS: 2027 güz alımı: ana başvuru tarihi (18:00\, Birleşik Kra
@@ -65,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5d6330fed6a7695f1be9@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Exeter Excellence bursu (£15 000)\, yüksek lisans: 1. turun son g
@@ -90,7 +90,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:223aff607828ec10deed@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:UCAS Extra açılır: teklif alamayanlar için ek tercih
@@ -114,7 +114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:506a52c5680b1d2bfb79@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Exeter Excellence bursu (£15 000)\, lisans: 1. turun son günü
@@ -137,32 +137,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d94c1dd6819e7aed0928@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:Bristol: Think Big bursları: son gün (13:00\, İngiltere saati)
-DESCRIPTION:Think Big bursları: son gün (13:00\, İngiltere saati) (19.03
- .2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#
- kalendar
+UID:4b28b0b658262c1ec12d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Nottingham Trent: Yabancı öğrenci bursu (öğrenim ücretinin %5
+ 0'sine kadar): son gün
+DESCRIPTION:Yabancı öğrenci bursu (öğrenim ücretinin %50'sine kadar):
+  son gün (26.05.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/upre
+ p-site/?lang=tr#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Bristol: Think Big bursları: son gün (13:00\,
-  İngiltere saati)
+DESCRIPTION:1 hafta kaldı: Nottingham Trent: Yabancı öğrenci bursu (ö
+ ğrenim ücretinin %50'sine kadar): son gün
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Bristol: Think Big bursları: son gün (13:00\, İngilt
- ere saati)
+DESCRIPTION:Yarın: Nottingham Trent: Yabancı öğrenci bursu (öğrenim 
+ ücretinin %50'sine kadar): son gün
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8d48f9584839cd46a9b4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:UCAS: Clearing öncesi başvurunun son günü (18:00\, Birleşik Kr
@@ -187,7 +188,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:49d2a1202f9a94e7d8c4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:UCAS: 2027 alımı için en son başvuru günü (18:00\, Birleşik 

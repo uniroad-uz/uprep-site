@@ -874,30 +874,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d94c1dd6819e7aed0928@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:Bristol: Think Big bursları: son gün (13:00\, İngiltere saati)
-DESCRIPTION:Think Big bursları: son gün (13:00\, İngiltere saati) (19.03
- .2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#
- kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Bristol: Think Big bursları: son gün (13:00\,
-  İngiltere saati)
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Yarın: Bristol: Think Big bursları: son gün (13:00\, İngilt
- ere saati)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e2b357ca4a616547db69@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
@@ -1106,6 +1082,31 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Yarın: TR-YÖS: 2027/1 sonuçları çıkar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b28b0b658262c1ec12d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Nottingham Trent: Yabancı öğrenci bursu (öğrenim ücretinin %5
+ 0'sine kadar): son gün
+DESCRIPTION:Yabancı öğrenci bursu (öğrenim ücretinin %50'sine kadar):
+  son gün (26.05.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/upre
+ p-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Nottingham Trent: Yabancı öğrenci bursu (ö
+ ğrenim ücretinin %50'sine kadar): son gün
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Nottingham Trent: Yabancı öğrenci bursu (öğrenim 
+ ücretinin %50'sine kadar): son gün
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

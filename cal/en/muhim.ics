@@ -851,30 +851,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d94c1dd6819e7aed0928@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:Bristol: Think Big scholarships: last day (13:00\, UK time)
-DESCRIPTION:Think Big scholarships: last day (13:00\, UK time) (19.03.2027)
- \n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalend
- ar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 week left: Bristol: Think Big scholarships: last day (13:00\,
-  UK time)
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bristol: Think Big scholarships: last day (13:00\, UK
-  time)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e2b357ca4a616547db69@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
@@ -1078,6 +1054,31 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: TR-YÖS: 2027/1 results come out
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b28b0b658262c1ec12d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Nottingham Trent: Scholarship for international students (up to 50%
+  of tuition): last day
+DESCRIPTION:Scholarship for international students (up to 50% of tuition): 
+ last day (26.05.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep
+ -site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Nottingham Trent: Scholarship for international st
+ udents (up to 50% of tuition): last day
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Nottingham Trent: Scholarship for international stude
+ nts (up to 50% of tuition): last day
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

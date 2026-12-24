@@ -3317,8 +3317,8 @@
     if(IT){ sr.push({l:"Viloyat stipendiyasi (DSU)", v:dsu && dsu.amount ? dsu.amount : ((S.dsu || {}).national || {}).fuoriSede || "", n:u.scholarship || (dsu && dsu.deadline ? "Ariza: " + dsu.deadline : "") || "Oila daromadi va mulkiga qarab beriladi. Kontraktdan ham ozod bo'lasiz.", src:u.dsuUrl || (dsu || {}).url || S.dsu.national.sourceUrl}); arr((S.dsu || {}).uniScholarships).filter(function(x){ return x.uni === u.id; }).forEach(function(x){ sr.push({l:x.title, n:x.text, src:x.url}); }); }
     else { if((u.sch || {}).text) sr.push({l:"Universitetning o'z stipendiyasi", v:u.sch.v, n:u.sch.text, src:arr(u.sch.src)[0]}); sr.push(B.sch ? {l:"Davlat stipendiyasi", v:B.sch.v, n:B.sch.n, src:B.sch.src} : {v:(F.grant || {}).v, n:(F.grant || {}).n, src:(F.grant || {}).src}); }
     group("Stipendiya va yashash", [["Stipendiya: summa va nimani qoplaydi", sr], ["Stipendiyadan keyin oyiga qancha kerak", [it("", afterOf(u)), !IT && u.live ? {l:"Shu shaharda yashash", v:u.live.v, n:u.live.n, src:u.live.src} : null]]]);
-    var dl = IT ? u.deadlineNote : u.deadline, sd = IT ? dsu && !u.scholarship ? "" : (dsu || {}).deadline : (B.sch || {}).dl || (F.grant && u.sh ? (F.due || {}).v : "");
-    group("Muddatlar", [["Ariza muddatlari", [{l:u.pg ? BA : "", v:uDue(u), n:dl}, pg.dl ? {l:MA, n:pg.dl} : null], agendaOf(u)], ["Stipendiya muddati", [{v:sd, src:sd ? IT ? (dsu || {}).url : (B.sch || {}).src : ""}]]]);
+    var dl = IT ? u.deadlineNote : u.deadline, sd = IT ? dsu && !u.scholarship ? "" : (dsu || {}).deadline : (u.sch || {}).dl || (B.sch || {}).dl || (F.grant && u.sh ? (F.due || {}).v : "");
+    group("Muddatlar", [["Ariza muddatlari", [{l:u.pg ? BA : "", v:uDue(u), n:dl}, pg.dl ? {l:MA, n:pg.dl} : null], agendaOf(u)], ["Stipendiya muddati", [{v:sd, src:sd ? IT ? (dsu || {}).url : (u.sch || {}).dl ? arr(u.sch.src)[0] : (B.sch || {}).src : ""}]]]);
     if(pub && IT) G.forEach(function(g){ g.rows.forEach(function(r){ if(!r.items.length) r.items.push({v:"To'liq kursda"}); }); });
     return G;
   }

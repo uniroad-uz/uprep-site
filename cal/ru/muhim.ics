@@ -971,32 +971,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d94c1dd6819e7aed0928@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:Bristol: Стипендии Think Big: последний день 
- (13:00\, время Великобритании)
-DESCRIPTION:Стипендии Think Big: последний день (13:0
- 0\, время Великобритании) (19.03.2027)\n\nВсе сро
- ки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Bristol: Стипендии Th
- ink Big: последний день (13:00\, время Великобр
- итании)
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Завтра: Bristol: Стипендии Think Big: после
- дний день (13:00\, время Великобритании)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e2b357ca4a616547db69@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
@@ -1223,6 +1197,35 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Завтра: TR-YÖS: 2027/1: выходят результа
  ты
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b28b0b658262c1ec12d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Nottingham Trent: Стипендия для иностранных 
+ студентов (до 50% стоимости обучения): пос
+ ледний день
+DESCRIPTION:Стипендия для иностранных студент
+ ов (до 50% стоимости обучения): последний д
+ ень (26.05.2027)\n\nВсе сроки: https://uniroad-uz.github.io/upr
+ ep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Nottingham Trent: Стипен
+ дия для иностранных студентов (до 50% стои
+ мости обучения): последний день
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Nottingham Trent: Стипендия для ин
+ остранных студентов (до 50% стоимости обу
+ чения): последний день
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
