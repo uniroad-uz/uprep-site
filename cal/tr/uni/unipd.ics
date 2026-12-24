@@ -9,28 +9,54 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:f1376f6df2d268c287ac@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: 2027/28: yurt dışında yaşayan non-EU\, ana ilan (birço
- k program)
-DESCRIPTION:2027/28: yurt dışında yaşayan non-EU\, ana ilan (birçok pr
- ogram) (07.01 – 07.03.2027)\nBaşvuru: https://apply.unipd.it/\n\nŞartl
- ar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipd
- /qabul
+UID:f5bce2a1422d517d3928@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova: 2027/28: kontenjan sınırı olmayan programlar\, 2. çağr
+ ı
+DESCRIPTION:2027/28: kontenjan sınırı olmayan programlar\, 2. çağrı (
+ 01.12.2026 – 01.03.2027)\nBaşvuru: https://apply.unipd.it/\n\nŞartlar 
+ ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipd/qa
+ bul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipd/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Padova: 2027/28: yurt dışında yaşayan non-E
- U\, ana ilan (birçok program)
+DESCRIPTION:1 hafta kaldı: Padova: 2027/28: kontenjan sınırı olmayan pr
+ ogramlar\, 2. çağrı
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Padova: 2027/28: yurt dışında yaşayan non-EU\, ana 
- ilan (birçok program)
+DESCRIPTION:Yarın: Padova: 2027/28: kontenjan sınırı olmayan programlar
+ \, 2. çağrı
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b798bc67c3287a012a4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: 2027/28: sınırlı kontenjanlı programlar\, yurt dışın
+ da yaşayan non-EU
+DESCRIPTION:2027/28: sınırlı kontenjanlı programlar\, yurt dışında y
+ aşayan non-EU (07.01 – 07.03.2027)\nBaşvuru: https://apply.unipd.it/\n
+ \nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#u
+ ni-unipd/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipd/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Padova: 2027/28: sınırlı kontenjanlı progra
+ mlar\, yurt dışında yaşayan non-EU
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Padova: 2027/28: sınırlı kontenjanlı programlar\, y
+ urt dışında yaşayan non-EU
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

@@ -9,27 +9,51 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:f1376f6df2d268c287ac@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: 2027/28: chet elda yashovchi non-EU\, asosiy chaqiriq (ko'p
-  dasturlar)
-DESCRIPTION:2027/28: chet elda yashovchi non-EU\, asosiy chaqiriq (ko'p das
- turlar) (07.01 – 07.03.2027)\nAriza: https://apply.unipd.it/\n\nTalablar
-  va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-unipd/qabul
+UID:f5bce2a1422d517d3928@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova: 2027/28: joyi cheklanmagan dasturlar\, 2-chaqiriq
+DESCRIPTION:2027/28: joyi cheklanmagan dasturlar\, 2-chaqiriq (01.12.2026 
+ – 01.03.2027)\nAriza: https://apply.unipd.it/\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#uni-unipd/qabul
 URL:https://uniroad-uz.github.io/uprep-site/#uni-unipd/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Padova: 2027/28: chet elda yashovchi non-EU\, as
- osiy chaqiriq (ko'p dasturlar)
+DESCRIPTION:1 hafta qoldi: Padova: 2027/28: joyi cheklanmagan dasturlar\, 2
+ -chaqiriq
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Padova: 2027/28: chet elda yashovchi non-EU\, asosiy ch
- aqiriq (ko'p dasturlar)
+DESCRIPTION:Ertaga: Padova: 2027/28: joyi cheklanmagan dasturlar\, 2-chaqir
+ iq
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b798bc67c3287a012a4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: 2027/28: joyi cheklangan dasturlar\, chet elda yashovchi no
+ n-EU
+DESCRIPTION:2027/28: joyi cheklangan dasturlar\, chet elda yashovchi non-EU
+  (07.01 – 07.03.2027)\nAriza: https://apply.unipd.it/\n\nTalablar va huj
+ jatlar: https://uniroad-uz.github.io/uprep-site/#uni-unipd/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unipd/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Padova: 2027/28: joyi cheklangan dasturlar\, che
+ t elda yashovchi non-EU
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Padova: 2027/28: joyi cheklangan dasturlar\, chet elda 
+ yashovchi non-EU
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

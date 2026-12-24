@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:90b6bae9e57c14015f70@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Politecnico di Milano: Магистратура 2027/28: early bird
@@ -36,29 +36,58 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8a002e36b2adcf005cc5@uniroad
-DTSTAMP:20261223T000000Z
+UID:2362edc4c8c59633207a@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:Politecnico di Milano: Магистратура 2027/28: даъва
- ти умумӣ
-DESCRIPTION:Магистратура 2027/28: даъвати умумӣ (01
- .10.2026 – 28.01.2027)\nАриза: https://www.polimi.it/en/prospective
- -students/how-to-apply/admission-to-laurea-magistrale/foreign-qualificatio
- n/application\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.
- github.io/uprep-site/?lang=tg#uni-polimi/qabul
+SUMMARY:Politecnico di Milano: Магистратура 2027/28: меъмо
+ рӣ ва дизайн\, даъвати умумӣ
+DESCRIPTION:Магистратура 2027/28: меъморӣ ва диза
+ йн\, даъвати умумӣ (01.10.2026 – 28.01.2027)\nАриза: 
+ https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-la
+ urea-magistrale/foreign-qualification/application\n\nТалабот ва 
+ ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-pol
+ imi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-polimi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 ҳафта монд: Politecnico di Milano: Магистра
- тура 2027/28: даъвати умумӣ
+ тура 2027/28: меъморӣ ва дизайн\, даъвати уму
+ мӣ
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: Politecnico di Milano: Магистратура 202
- 7/28: даъвати умумӣ
+ 7/28: меъморӣ ва дизайн\, даъвати умумӣ
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a0a162afd0c77eef9f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Politecnico di Milano: Магистратура 2027/28: муҳан
+ дисӣ\, даъвати 2
+DESCRIPTION:Магистратура 2027/28: муҳандисӣ\, даъв
+ ати 2 (12.01 – 25.02.2027)\nАриза: https://www.polimi.it/en/pros
+ pective-students/how-to-apply/admission-to-laurea-magistrale/foreign-quali
+ fication/application\n\nТалабот ва ҳуҷҷатҳо: https://unir
+ oad-uz.github.io/uprep-site/?lang=tg#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Politecnico di Milano: Магистра
+ тура 2027/28: муҳандисӣ\, даъвати 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Politecnico di Milano: Магистратура 202
+ 7/28: муҳандисӣ\, даъвати 2
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

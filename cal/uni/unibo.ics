@@ -9,16 +9,16 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:5fa08c667d9cbd700a4c@uniroad
-DTSTAMP:20261223T000000Z
+UID:ae4d604ee778b5ae9fbd@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Bologna (Unibo): Magistratura 2027/28: 1-oqim (faqat non-EU\, Artif
  icial Intelligence'dan tashqari)
 DESCRIPTION:Magistratura 2027/28: 1-oqim (faqat non-EU\, Artificial Intelli
- gence'dan tashqari) (noyabr oxiri 2026 – 12.01.2027)\nAriza: https://stu
- denti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nTalablar va hujjatlar: h
- ttps://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
+ gence'dan tashqari) (26.11.2026 – 12.01.2027)\nAriza: https://studenti.u
+ nibo.it/sol/welcome.htm?siteLanguage=en\n\nTalablar va hujjatlar: https://
+ uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -35,8 +35,30 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:7bc986e7190dfd2efc19@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Bologna (Unibo): Magistratura 2027/28: 2-oqim
+DESCRIPTION:Magistratura 2027/28: 2-oqim (13.01 – 09.03.2027)\nAriza: htt
+ ps://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nTalablar va hujj
+ atlar: https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Magistratura 2027/28: 2-oqim
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Bologna (Unibo): Magistratura 2027/28: 2-oqim
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:9d268d54a783f7bb1470@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Bologna (Unibo): Magistratura 2027/28: 3-oqim tugaydi
@@ -59,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:003151846bf25d83e235@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Bologna (Unibo): Magistratura 2027/28: 4-oqim tugaydi
@@ -82,7 +104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:940a31350cc16b5e886e@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Bologna (Unibo): Magistratura 2027/28: 5-oqim tugaydi

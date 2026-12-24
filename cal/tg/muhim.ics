@@ -465,27 +465,30 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6bbd48c587982dc60c16@uniroad
+UID:c42f88ddec69ce6fc7aa@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:PoliMi: Politecnico di Milano: даъвати умумии маги
- стратура анҷом меёбад
-DESCRIPTION:Politecnico di Milano: даъвати умумии магист
- ратура анҷом меёбад (28.01.2027)\n\nҲамаи мӯҳла
- тҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+SUMMARY:PoliMi: Politecnico di Milano: даъвати магистрату
+ раи меъморӣ ва дизайн анҷом меёбад
+DESCRIPTION:Politecnico di Milano: даъвати магистратура
+ и меъморӣ ва дизайн анҷом меёбад (28.01.2027)\n
+ \nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?la
+ ng=tg#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 ҳафта монд: PoliMi: Politecnico di Milano: даъв
- ати умумии магистратура анҷом меёбад
+ ати магистратураи меъморӣ ва дизайн анҷ
+ ом меёбад
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: PoliMi: Politecnico di Milano: даъвати ум
- умии магистратура анҷом меёбад
+DESCRIPTION:Фардо: PoliMi: Politecnico di Milano: даъвати ма
+ гистратураи меъморӣ ва дизайн анҷом меё
+ бад
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -724,6 +727,34 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:7a1cec495f96e1388675@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:PoliMi: Politecnico di Milano: магистратураи муҳа
+ ндисӣ 2027/28\, даъвати 2 анҷом меёбад
+DESCRIPTION:Politecnico di Milano: магистратураи муҳанд
+ исӣ 2027/28\, даъвати 2 анҷом меёбад (25.02.2027)\n\n
+ Ҳамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang
+ =tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliMi: Politecnico di Milano: маги
+ стратураи муҳандисӣ 2027/28\, даъвати 2 анҷо
+ м меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliMi: Politecnico di Milano: магистрату
+ раи муҳандисӣ 2027/28\, даъвати 2 анҷом меёба
+ д
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:223aff607828ec10deed@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270225
@@ -774,6 +805,34 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: Ca' Foscari: Foundation Year 2027/28: ҷараён
  и феврал ба охир мерасад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e78b8e139d783f9c7f2f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova: Падова 2027/28: барномаҳои бе маҳду
+ дияти ҷой\, даъвати 2 анҷом меёбад
+DESCRIPTION:Падова 2027/28: барномаҳои бе маҳдуди
+ яти ҷой\, даъвати 2 анҷом меёбад (01.03.2027)\n\n
+ Ҳамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang
+ =tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Padova: Падова 2027/28: барно
+ маҳои бе маҳдудияти ҷой\, даъвати 2 анҷом 
+ меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Padova: Падова 2027/28: барномаҳои 
+ бе маҳдудияти ҷой\, даъвати 2 анҷом меёба
+ д
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -884,27 +943,56 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c3980e5def426e114209@uniroad
+UID:17b4743f225c726dd39a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: non-EU-и муқими хориҷ\, даъвати асос
- ӣ анҷом меёбад
-DESCRIPTION:Padova: non-EU-и муқими хориҷ\, даъвати ас
- осӣ анҷом меёбад (07.03.2027)\n\nҲамаи мӯҳлатҳо
- : https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+SUMMARY:Padova: Падова: барномаҳои дорои ҷойи ма
+ ҳдуд\, даъват барои non-EU-и муқими хориҷа а
+ нҷом меёбад
+DESCRIPTION:Падова: барномаҳои дорои ҷойи маҳд
+ уд\, даъват барои non-EU-и муқими хориҷа анҷ
+ ом меёбад (07.03.2027)\n\nҲамаи мӯҳлатҳо: https://uni
+ road-uz.github.io/uprep-site/?lang=tg#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Padova: non-EU-и муқими хори
- ҷ\, даъвати асосӣ анҷом меёбад
+DESCRIPTION:1 ҳафта монд: Padova: Падова: барномаҳо
+ и дорои ҷойи маҳдуд\, даъват барои non-EU-и м
+ уқими хориҷа анҷом меёбад
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Padova: non-EU-и муқими хориҷ\, даъ
- вати асосӣ анҷом меёбад
+DESCRIPTION:Фардо: Padova: Падова: барномаҳои доро
+ и ҷойи маҳдуд\, даъват барои non-EU-и муқими 
+ хориҷа анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15799ef08c99d1856d06@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Болоня: Магистратура 2027/28: марҳилаи 2 
+ анҷом меёбад (соати 13:00)
+DESCRIPTION:Магистратура 2027/28: марҳилаи 2 анҷом
+  меёбад (соати 13:00) (09.03.2027)\n\nҲамаи мӯҳлатҳ
+ о: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Болоня: Магистратура 2
+ 027/28: марҳилаи 2 анҷом меёбад (соати 13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Болоня: Магистратура 2027/28: м
+ арҳилаи 2 анҷом меёбад (соати 13:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -958,28 +1046,30 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e2b357ca4a616547db69@uniroad
+UID:2e040727cd96249486ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina: онҳое\, ки раводид лозим доранд\,
-  даъвати 1 анҷом меёбад
-DESCRIPTION:Messina: онҳое\, ки раводид лозим доран
- д\, даъвати 1 анҷом меёбад (19.03.2027)\n\nҲамаи 
- мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalenda
- r
+SUMMARY:Messina: Мессина: даъвати 2 барои онҳое\, 
+ ки виза лозим доранд\, анҷом меёбад
+DESCRIPTION:Мессина: даъвати 2 барои онҳое\, ки 
+ виза лозим доранд\, анҷом меёбад (19.03.2027)\n\
+ nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lan
+ g=tg#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Messina: онҳое\, ки раводи
- д лозим доранд\, даъвати 1 анҷом меёбад
+DESCRIPTION:1 ҳафта монд: Messina: Мессина: даъвати 
+ 2 барои онҳое\, ки виза лозим доранд\, анҷо
+ м меёбад
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Messina: онҳое\, ки раводид лози
- м доранд\, даъвати 1 анҷом меёбад
+DESCRIPTION:Фардо: Messina: Мессина: даъвати 2 баро
+ и онҳое\, ки виза лозим доранд\, анҷом меё
+ бад
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

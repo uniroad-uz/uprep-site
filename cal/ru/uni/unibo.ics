@@ -10,17 +10,17 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:5fa08c667d9cbd700a4c@uniroad
-DTSTAMP:20261223T000000Z
+UID:ae4d604ee778b5ae9fbd@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Bologna (Unibo): Магистратура 2027/28: 1-й поток 
  (только non-EU\, кроме Artificial Intelligence)
 DESCRIPTION:Магистратура 2027/28: 1-й поток (только
-  non-EU\, кроме Artificial Intelligence) (конец ноября 202
- 6 – 12.01.2027)\nЗаявка: https://studenti.unibo.it/sol/welcome.htm
- ?siteLanguage=en\n\nТребования и документы: https://un
- iroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
+  non-EU\, кроме Artificial Intelligence) (26.11.2026 – 12.01.2027)\
+ nЗаявка: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n
+ \nТребования и документы: https://uniroad-uz.github.io
+ /uprep-site/?lang=ru#uni-unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -39,8 +39,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:7bc986e7190dfd2efc19@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Bologna (Unibo): Магистратура 2027/28: 2-й поток
+DESCRIPTION:Магистратура 2027/28: 2-й поток (13.01 – 09
+ .03.2027)\nЗаявка: https://studenti.unibo.it/sol/welcome.htm?siteLan
+ guage=en\n\nТребования и документы: https://uniroad-uz
+ .github.io/uprep-site/?lang=ru#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): Магист
+ ратура 2027/28: 2-й поток
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Bologna (Unibo): Магистратура 2027/28
+ : 2-й поток
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:9d268d54a783f7bb1470@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Bologna (Unibo): Магистратура 2027/28: 3-й поток 
@@ -66,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:003151846bf25d83e235@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Bologna (Unibo): Магистратура 2027/28: 4-й поток 
@@ -92,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:940a31350cc16b5e886e@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Bologna (Unibo): Магистратура 2027/28: 5-й поток 

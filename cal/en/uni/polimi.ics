@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:90b6bae9e57c14015f70@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Politecnico di Milano: Master's 2027/28: early bird (also for the s
@@ -36,27 +36,55 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8a002e36b2adcf005cc5@uniroad
-DTSTAMP:20261223T000000Z
+UID:2362edc4c8c59633207a@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:Politecnico di Milano: Master's 2027/28: general call
-DESCRIPTION:Master's 2027/28: general call (01.10.2026 – 28.01.2027)\nApp
- ly: https://www.polimi.it/en/prospective-students/how-to-apply/admission-t
- o-laurea-magistrale/foreign-qualification/application\n\nRequirements and 
- documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polimi/qab
- ul
+SUMMARY:Politecnico di Milano: Master's 2027/28: architecture and design\, 
+ general call
+DESCRIPTION:Master's 2027/28: architecture and design\, general call (01.10
+ .2026 – 28.01.2027)\nApply: https://www.polimi.it/en/prospective-student
+ s/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/applic
+ ation\n\nRequirements and documents: https://uniroad-uz.github.io/uprep-si
+ te/?lang=en#uni-polimi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polimi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Politecnico di Milano: Master's 2027/28: general c
- all
+DESCRIPTION:1 week left: Politecnico di Milano: Master's 2027/28: architect
+ ure and design\, general call
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Politecnico di Milano: Master's 2027/28: general call
+DESCRIPTION:Tomorrow: Politecnico di Milano: Master's 2027/28: architecture
+  and design\, general call
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a0a162afd0c77eef9f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Politecnico di Milano: Master's 2027/28: engineering\, call 2
+DESCRIPTION:Master's 2027/28: engineering\, call 2 (12.01 – 25.02.2027)\n
+ Apply: https://www.polimi.it/en/prospective-students/how-to-apply/admissio
+ n-to-laurea-magistrale/foreign-qualification/application\n\nRequirements a
+ nd documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polimi/
+ qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Politecnico di Milano: Master's 2027/28: engineeri
+ ng\, call 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Politecnico di Milano: Master's 2027/28: engineering\
+ , call 2
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

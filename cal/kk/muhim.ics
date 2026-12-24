@@ -471,28 +471,30 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6bbd48c587982dc60c16@uniroad
+UID:c42f88ddec69ce6fc7aa@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:PoliMi: Politecnico di Milano: магистратура жалпы 
- хабарландыруы аяқталады
-DESCRIPTION:Politecnico di Milano: магистратура жалпы ха
- барландыруы аяқталады (28.01.2027)\n\nБарлық м
- ерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalenda
- r
+SUMMARY:PoliMi: Politecnico di Milano: сәулет және дизайн 
+ магистратурасына қабылдау аяқталады
+DESCRIPTION:Politecnico di Milano: сәулет және дизайн ма
+ гистратурасына қабылдау аяқталады (28.01.20
+ 27)\n\nБарлық мерзімдер: https://uniroad-uz.github.io/uprep
+ -site/?lang=kk#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: PoliMi: Politecnico di Milano: маги
- стратура жалпы хабарландыруы аяқталады
+DESCRIPTION:1 апта қалды: PoliMi: Politecnico di Milano: сәул
+ ет және дизайн магистратурасына қабылда
+ у аяқталады
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: PoliMi: Politecnico di Milano: магистрату
- ра жалпы хабарландыруы аяқталады
+DESCRIPTION:Ертең: PoliMi: Politecnico di Milano: сәулет жән
+ е дизайн магистратурасына қабылдау аяқт
+ алады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -728,6 +730,34 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:7a1cec495f96e1388675@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:PoliMi: Politecnico di Milano: инженерия магистра
+ турасы 2027/28\, 2-қабылдау аяқталады
+DESCRIPTION:Politecnico di Milano: инженерия магистрату
+ расы 2027/28\, 2-қабылдау аяқталады (25.02.2027)\n\n
+ Барлық мерзімдер: https://uniroad-uz.github.io/uprep-site/?
+ lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: PoliMi: Politecnico di Milano: инже
+ нерия магистратурасы 2027/28\, 2-қабылдау ая
+ қталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: PoliMi: Politecnico di Milano: инженерия 
+ магистратурасы 2027/28\, 2-қабылдау аяқталад
+ ы
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:223aff607828ec10deed@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270225
@@ -774,6 +804,34 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: Ca' Foscari: Foundation Year 2027/28: ақпан а
  ғыны аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e78b8e139d783f9c7f2f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova: Падуя 2027/28: орын саны шектелмеге
+ н бағдарламалар\, 2-қабылдау аяқталады
+DESCRIPTION:Падуя 2027/28: орын саны шектелмеген б
+ ағдарламалар\, 2-қабылдау аяқталады (01.03.20
+ 27)\n\nБарлық мерзімдер: https://uniroad-uz.github.io/uprep
+ -site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Padova: Падуя 2027/28: орын с
+ аны шектелмеген бағдарламалар\, 2-қабылд
+ ау аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Padova: Падуя 2027/28: орын саны ше
+ ктелмеген бағдарламалар\, 2-қабылдау аяқ
+ талады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -884,28 +942,56 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c3980e5def426e114209@uniroad
+UID:17b4743f225c726dd39a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: шетелде тұратын non-EU\, негізгі ха
- барландыру аяқталады
-DESCRIPTION:Padova: шетелде тұратын non-EU\, негізгі 
- хабарландыру аяқталады (07.03.2027)\n\nБарлық 
- мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalen
- dar
+SUMMARY:Padova: Падуя: орын саны шектеулі бағдар
+ ламалар\, шетелде тұратын non-EU үшін қабыл
+ дау аяқталады
+DESCRIPTION:Падуя: орын саны шектеулі бағдарла
+ малар\, шетелде тұратын non-EU үшін қабылда
+ у аяқталады (07.03.2027)\n\nБарлық мерзімдер: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Padova: шетелде тұратын no
- n-EU\, негізгі хабарландыру аяқталады
+DESCRIPTION:1 апта қалды: Padova: Падуя: орын саны ш
+ ектеулі бағдарламалар\, шетелде тұратын 
+ non-EU үшін қабылдау аяқталады
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Padova: шетелде тұратын non-EU\, не
- гізгі хабарландыру аяқталады
+DESCRIPTION:Ертең: Padova: Падуя: орын саны шектеу
+ лі бағдарламалар\, шетелде тұратын non-EU ү
+ шін қабылдау аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15799ef08c99d1856d06@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Болонья: Магистратура 2027/28: 2-ағым аяқ
+ талады (сағат 13:00)
+DESCRIPTION:Магистратура 2027/28: 2-ағым аяқталады
+  (сағат 13:00) (09.03.2027)\n\nБарлық мерзімдер: https
+ ://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Болонья: Магистратура
+  2027/28: 2-ағым аяқталады (сағат 13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Болонья: Магистратура 2027/28: 2
+ -ағым аяқталады (сағат 13:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -958,27 +1044,27 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e2b357ca4a616547db69@uniroad
+UID:2e040727cd96249486ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina: визасы қажеттер\, 1-хабарландыру
-  аяқталады
-DESCRIPTION:Messina: визасы қажеттер\, 1-хабарланды
- ру аяқталады (19.03.2027)\n\nБарлық мерзімдер: h
- ttps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+SUMMARY:Messina: Мессина: виза қажет талапкерлер
+ ге 2-қабылдау аяқталады
+DESCRIPTION:Мессина: виза қажет талапкерлерге 
+ 2-қабылдау аяқталады (19.03.2027)\n\nБарлық мер
+ зімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Messina: визасы қажеттер\,
-  1-хабарландыру аяқталады
+DESCRIPTION:1 апта қалды: Messina: Мессина: виза қаж
+ ет талапкерлерге 2-қабылдау аяқталады
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Messina: визасы қажеттер\, 1-хаба
- рландыру аяқталады
+DESCRIPTION:Ертең: Messina: Мессина: виза қажет тал
+ апкерлерге 2-қабылдау аяқталады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

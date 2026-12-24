@@ -9,30 +9,55 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:f1376f6df2d268c287ac@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: 2027/28: шетелде тұратын non-EU\, негіз
- гі хабарландыру (көп бағдарлама)
-DESCRIPTION:2027/28: шетелде тұратын non-EU\, негізгі 
- хабарландыру (көп бағдарлама) (07.01 – 07.03.20
- 27)\nӨтінім: https://apply.unipd.it/\n\nТалаптар мен құ
- жаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipd/q
- abul
+UID:f5bce2a1422d517d3928@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova: 2027/28: орын саны шектелмеген бағд
+ арламалар\, 2-қабылдау
+DESCRIPTION:2027/28: орын саны шектелмеген бағдар
+ ламалар\, 2-қабылдау (01.12.2026 – 01.03.2027)\nӨтін
+ ім: https://apply.unipd.it/\n\nТалаптар мен құжаттар:
+  https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipd/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipd/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Padova: 2027/28: шетелде тұра
- тын non-EU\, негізгі хабарландыру (көп бағда
- рлама)
+DESCRIPTION:1 апта қалды: Padova: 2027/28: орын саны ше
+ ктелмеген бағдарламалар\, 2-қабылдау
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Padova: 2027/28: шетелде тұратын non-
- EU\, негізгі хабарландыру (көп бағдарлама)
+DESCRIPTION:Ертең: Padova: 2027/28: орын саны шектелме
+ ген бағдарламалар\, 2-қабылдау
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b798bc67c3287a012a4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: 2027/28: орын саны шектеулі бағдарл
+ амалар\, шетелде тұратын non-EU
+DESCRIPTION:2027/28: орын саны шектеулі бағдарлам
+ алар\, шетелде тұратын non-EU (07.01 – 07.03.2027)\nӨ
+ тінім: https://apply.unipd.it/\n\nТалаптар мен құжат
+ тар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipd/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unipd/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Padova: 2027/28: орын саны ше
+ ктеулі бағдарламалар\, шетелде тұратын no
+ n-EU
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Padova: 2027/28: орын саны шектеулі
+  бағдарламалар\, шетелде тұратын non-EU
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

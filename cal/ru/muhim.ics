@@ -474,28 +474,30 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6bbd48c587982dc60c16@uniroad
+UID:c42f88ddec69ce6fc7aa@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:PoliMi: Politecnico di Milano: заканчивается общи
- й набор в магистратуру
-DESCRIPTION:Politecnico di Milano: заканчивается общий н
- абор в магистратуру (28.01.2027)\n\nВсе сроки: ht
- tps://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+SUMMARY:PoliMi: Politecnico di Milano: завершается набор в
+  магистратуру по архитектуре и дизайну
+DESCRIPTION:Politecnico di Milano: завершается набор в м
+ агистратуру по архитектуре и дизайну (28.0
+ 1.2027)\n\nВсе сроки: https://uniroad-uz.github.io/uprep-site/?lan
+ g=ru#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Осталась 1 неделя: PoliMi: Politecnico di Milano:
-  заканчивается общий набор в магистрату
- ру
+  завершается набор в магистратуру по арх
+ итектуре и дизайну
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: PoliMi: Politecnico di Milano: заканчива
- ется общий набор в магистратуру
+DESCRIPTION:Завтра: PoliMi: Politecnico di Milano: завершает
+ ся набор в магистратуру по архитектуре и
+  дизайну
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -735,6 +737,34 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:7a1cec495f96e1388675@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:PoliMi: Politecnico di Milano: завершается 2-й набо
+ р в инженерную магистратуру 2027/28
+DESCRIPTION:Politecnico di Milano: завершается 2-й набор 
+ в инженерную магистратуру 2027/28 (25.02.2027)\n\n
+ Все сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalend
+ ar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliMi: Politecnico di Milano:
+  завершается 2-й набор в инженерную магис
+ тратуру 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliMi: Politecnico di Milano: завершает
+ ся 2-й набор в инженерную магистратуру 2027
+ /28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:223aff607828ec10deed@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270225
@@ -784,6 +814,34 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Завтра: Ca' Foscari: Foundation Year 2027/28: февра
  льный поток заканчивается
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e78b8e139d783f9c7f2f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova: Падуя 2027/28: завершается 2-й набор 
+ на программы без ограничения мест
+DESCRIPTION:Падуя 2027/28: завершается 2-й набор на
+  программы без ограничения мест (01.03.2027)\n\
+ nВсе сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalen
+ dar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Padova: Падуя 2027/28: з
+ авершается 2-й набор на программы без огр
+ аничения мест
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Padova: Падуя 2027/28: завершаетс
+ я 2-й набор на программы без ограничения 
+ мест
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -894,30 +952,57 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c3980e5def426e114209@uniroad
+UID:17b4743f225c726dd39a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: не из ЕС\, проживающие за границе
- й\, заканчивается основной набор
-DESCRIPTION:Padova: не из ЕС\, проживающие за грани
- цей\, заканчивается основной набор (07.03.202
- 7)\n\nВсе сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#
- kalendar
+SUMMARY:Padova: Падуя: завершается набор на прог
+ раммы с ограниченным числом мест для non-EU
+ \, живущих за рубежом
+DESCRIPTION:Падуя: завершается набор на програ
+ ммы с ограниченным числом мест для non-EU\, 
+ живущих за рубежом (07.03.2027)\n\nВсе сроки: http
+ s://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Padova: не из ЕС\, пр
- оживающие за границей\, заканчивается ос
- новной набор
+DESCRIPTION:Осталась 1 неделя: Padova: Падуя: завер
+ шается набор на программы с ограниченны
+ м числом мест для non-EU\, живущих за рубежо
+ м
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Padova: не из ЕС\, проживающие 
- за границей\, заканчивается основной наб
- ор
+DESCRIPTION:Завтра: Padova: Падуя: завершается наб
+ ор на программы с ограниченным числом ме
+ ст для non-EU\, живущих за рубежом
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15799ef08c99d1856d06@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Болонья: Магистратура 2027/28: завершае
+ тся 2-й поток (13:00)
+DESCRIPTION:Магистратура 2027/28: завершается 2-й 
+ поток (13:00) (09.03.2027)\n\nВсе сроки: https://uniroad-uz.g
+ ithub.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Болонья: Магистр
+ атура 2027/28: завершается 2-й поток (13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Болонья: Магистратура 2027/28:
+  завершается 2-й поток (13:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -971,27 +1056,28 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e2b357ca4a616547db69@uniroad
+UID:2e040727cd96249486ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina: нуждающиеся в визе\, заканчивае
- тся 1-й набор
-DESCRIPTION:Messina: нуждающиеся в визе\, заканчив
- ается 1-й набор (19.03.2027)\n\nВсе сроки: https://unir
- oad-uz.github.io/uprep-site/?lang=ru#kalendar
+SUMMARY:Messina: Мессина: завершается 2-й набор д
+ ля тех\, кому нужна виза
+DESCRIPTION:Мессина: завершается 2-й набор для 
+ тех\, кому нужна виза (19.03.2027)\n\nВсе сроки: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Messina: нуждающиес
- я в визе\, заканчивается 1-й набор
+DESCRIPTION:Осталась 1 неделя: Messina: Мессина: за
+ вершается 2-й набор для тех\, кому нужна в
+ иза
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Messina: нуждающиеся в визе\, з
- аканчивается 1-й набор
+DESCRIPTION:Завтра: Messina: Мессина: завершается 2
+ -й набор для тех\, кому нужна виза
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

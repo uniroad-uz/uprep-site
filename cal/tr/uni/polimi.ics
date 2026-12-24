@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:90b6bae9e57c14015f70@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Politecnico di Milano: Yüksek lisans 2027/28: early bird (burs iç
@@ -36,28 +36,56 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8a002e36b2adcf005cc5@uniroad
-DTSTAMP:20261223T000000Z
+UID:2362edc4c8c59633207a@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:Politecnico di Milano: Yüksek lisans 2027/28: genel ilan
-DESCRIPTION:Yüksek lisans 2027/28: genel ilan (01.10.2026 – 28.01.2027)\
- nBaşvuru: https://www.polimi.it/en/prospective-students/how-to-apply/admi
- ssion-to-laurea-magistrale/foreign-qualification/application\n\nŞartlar v
- e belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polimi/qa
- bul
+SUMMARY:Politecnico di Milano: Yüksek lisans 2027/28: mimarlık ve tasarı
+ m\, genel çağrı
+DESCRIPTION:Yüksek lisans 2027/28: mimarlık ve tasarım\, genel çağrı 
+ (01.10.2026 – 28.01.2027)\nBaşvuru: https://www.polimi.it/en/prospectiv
+ e-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualificati
+ on/application\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep
+ -site/?lang=tr#uni-polimi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polimi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta kaldı: Politecnico di Milano: Yüksek lisans 2027/28: 
- genel ilan
+ mimarlık ve tasarım\, genel çağrı
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Politecnico di Milano: Yüksek lisans 2027/28: genel il
- an
+DESCRIPTION:Yarın: Politecnico di Milano: Yüksek lisans 2027/28: mimarlı
+ k ve tasarım\, genel çağrı
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a0a162afd0c77eef9f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Politecnico di Milano: Yüksek lisans 2027/28: mühendislik\, 2. ç
+ ağrı
+DESCRIPTION:Yüksek lisans 2027/28: mühendislik\, 2. çağrı (12.01 – 2
+ 5.02.2027)\nBaşvuru: https://www.polimi.it/en/prospective-students/how-to
+ -apply/admission-to-laurea-magistrale/foreign-qualification/application\n\
+ nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#un
+ i-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Politecnico di Milano: Yüksek lisans 2027/28: 
+ mühendislik\, 2. çağrı
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Politecnico di Milano: Yüksek lisans 2027/28: mühendi
+ slik\, 2. çağrı
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

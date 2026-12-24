@@ -511,7 +511,21 @@
         "label": "Trentino Trasporti",
         "url": "https://www.trentinotrasporti.it/"
       }
-    ]
+    ],
+    "living": {
+      "year": "2026",
+      "total": "≈ 460 – 910 €",
+      "room": "300 – 700 € (kommunalsiz)",
+      "food": "150 – 200 €",
+      "transport": "70 € yiliga",
+      "note": "Raqamlar Trento universitetining rasmiy sahifasidan; umumiy byudjet shu raqamlar yig'indisi. Opera Universitaria yotoqxonasi oyiga 190 – 390 € (kommunal bilan).",
+      "sources": [
+        {
+          "label": "Università di Trento: Cost of living (rasmiy)",
+          "url": "https://www.unitn.it/en/international/coming-unitrento/all-you-need-know/cost-living"
+        }
+      ]
+    }
   },
   {
     "id": "perugia",
@@ -593,6 +607,20 @@
     "intro": "",
     "points": [],
     "pros": [],
-    "cons": []
+    "cons": [],
+    "living": {
+      "year": "2026",
+      "total": "≈ 1 000 €",
+      "room": "≈ 450 € (kommunal bilan)",
+      "food": "≈ 450 €",
+      "transport": "",
+      "note": "Verona universitetining almashinuv talabalari uchun rasmiy taxminiy oylik byudjeti: xona 450 €, oziq-ovqat 450 €, kitoblar 50 €, transport va boshqa xarajatlar 50 €.",
+      "sources": [
+        {
+          "label": "Università di Verona: Cost of living (rasmiy)",
+          "url": "https://www.univr.it/en/our-services/incoming-students-and-staff/exchange-students"
+        }
+      ]
+    }
   }
 ]

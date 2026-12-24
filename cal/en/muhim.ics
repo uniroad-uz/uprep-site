@@ -416,26 +416,27 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6bbd48c587982dc60c16@uniroad
+UID:c42f88ddec69ce6fc7aa@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:PoliMi: Politecnico di Milano: master's general call closes
-DESCRIPTION:Politecnico di Milano: master's general call closes (28.01.2027
- )\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalen
- dar
+SUMMARY:PoliMi: Politecnico di Milano: architecture and design master's cal
+ l closes
+DESCRIPTION:Politecnico di Milano: architecture and design master's call cl
+ oses (28.01.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=en#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: PoliMi: Politecnico di Milano: master's general ca
- ll closes
+DESCRIPTION:1 week left: PoliMi: Politecnico di Milano: architecture and de
+ sign master's call closes
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: PoliMi: Politecnico di Milano: master's general call 
- closes
+DESCRIPTION:Tomorrow: PoliMi: Politecnico di Milano: architecture and desig
+ n master's call closes
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -644,6 +645,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:7a1cec495f96e1388675@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:PoliMi: Politecnico di Milano: engineering master's 2027/28\, call 
+ 2 closes
+DESCRIPTION:Politecnico di Milano: engineering master's 2027/28\, call 2 cl
+ oses (25.02.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliMi: Politecnico di Milano: engineering master'
+ s 2027/28\, call 2 closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliMi: Politecnico di Milano: engineering master's 2
+ 027/28\, call 2 closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:223aff607828ec10deed@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270225
@@ -687,6 +713,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: Ca' Foscari: Foundation Year 2027/28: February round 
  closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e78b8e139d783f9c7f2f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova: Padua 2027/28: call 2 closes for programmes with unlimited 
+ places
+DESCRIPTION:Padua 2027/28: call 2 closes for programmes with unlimited plac
+ es (01.03.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/
+ ?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Padova: Padua 2027/28: call 2 closes for programme
+ s with unlimited places
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Padova: Padua 2027/28: call 2 closes for programmes w
+ ith unlimited places
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -788,23 +839,48 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c3980e5def426e114209@uniroad
+UID:17b4743f225c726dd39a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: non-EU living abroad\, main call closes
-DESCRIPTION:Padova: non-EU living abroad\, main call closes (07.03.2027)\n\
- nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+SUMMARY:Padova: Padua: call closes for programmes with limited places\, non
+ -EU living abroad
+DESCRIPTION:Padua: call closes for programmes with limited places\, non-EU 
+ living abroad (07.03.2027)\n\nAll deadlines: https://uniroad-uz.github.io/
+ uprep-site/?lang=en#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Padova: non-EU living abroad\, main call closes
+DESCRIPTION:1 week left: Padova: Padua: call closes for programmes with lim
+ ited places\, non-EU living abroad
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Padova: non-EU living abroad\, main call closes
+DESCRIPTION:Tomorrow: Padova: Padua: call closes for programmes with limite
+ d places\, non-EU living abroad
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15799ef08c99d1856d06@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Bologna: Master's 2027/28: intake 2 closes (13:00)
+DESCRIPTION:Master's 2027/28: intake 2 closes (13:00) (09.03.2027)\n\nAll d
+ eadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bologna: Master's 2027/28: intake 2 closes (13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bologna: Master's 2027/28: intake 2 closes (13:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -851,23 +927,25 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e2b357ca4a616547db69@uniroad
+UID:2e040727cd96249486ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina: visa applicants\, 1st call closes
-DESCRIPTION:Messina: visa applicants\, 1st call closes (19.03.2027)\n\nAll 
- deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+SUMMARY:Messina: call 2 closes for applicants who need a visa
+DESCRIPTION:Messina: call 2 closes for applicants who need a visa (19.03.20
+ 27)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kal
+ endar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Messina: visa applicants\, 1st call closes
+DESCRIPTION:1 week left: Messina: call 2 closes for applicants who need a v
+ isa
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Messina: visa applicants\, 1st call closes
+DESCRIPTION:Tomorrow: Messina: call 2 closes for applicants who need a visa
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

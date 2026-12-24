@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:90b6bae9e57c14015f70@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Politecnico di Milano: Магистратура 2027/28: early bird
@@ -39,29 +39,58 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8a002e36b2adcf005cc5@uniroad
-DTSTAMP:20261223T000000Z
+UID:2362edc4c8c59633207a@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:Politecnico di Milano: Магистратура 2027/28: общий
-  набор
-DESCRIPTION:Магистратура 2027/28: общий набор (01.10.
- 2026 – 28.01.2027)\nЗаявка: https://www.polimi.it/en/prospective-s
- tudents/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/
- application\n\nТребования и документы: https://uniroad
- -uz.github.io/uprep-site/?lang=ru#uni-polimi/qabul
+SUMMARY:Politecnico di Milano: Магистратура 2027/28: архит
+ ектура и дизайн\, общий набор
+DESCRIPTION:Магистратура 2027/28: архитектура и д
+ изайн\, общий набор (01.10.2026 – 28.01.2027)\nЗаявк
+ а: https://www.polimi.it/en/prospective-students/how-to-apply/admission-t
+ o-laurea-magistrale/foreign-qualification/application\n\nТребован
+ ия и документы: https://uniroad-uz.github.io/uprep-site/?lang=
+ ru#uni-polimi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polimi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Осталась 1 неделя: Politecnico di Milano: Маг
- истратура 2027/28: общий набор
+ истратура 2027/28: архитектура и дизайн\, об
+ щий набор
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Завтра: Politecnico di Milano: Магистратура 2
- 027/28: общий набор
+ 027/28: архитектура и дизайн\, общий набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a0a162afd0c77eef9f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Politecnico di Milano: Магистратура 2027/28: инжен
+ ерия\, 2-й набор
+DESCRIPTION:Магистратура 2027/28: инженерия\, 2-й н
+ абор (12.01 – 25.02.2027)\nЗаявка: https://www.polimi.it/en/pr
+ ospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qua
+ lification/application\n\nТребования и документы: http
+ s://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnico di Milano: Маг
+ истратура 2027/28: инженерия\, 2-й набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnico di Milano: Магистратура 2
+ 027/28: инженерия\, 2-й набор
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

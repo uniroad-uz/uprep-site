@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:d8135a63825673316f55@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Elchixona: 2026/27: talaba vizasi uchun oxirgi kun
@@ -32,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dc81809b27342a7f4398@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:PoliMi: Magistratura qabul arizasi to'lovi: merit stipendiyasiga (P
@@ -60,7 +60,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fc0b258c2493337ac03d@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:PoliMi: Politecnico di Milano: magistratura early bird (stipendiya 
@@ -85,7 +85,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5eb3899f6275afeccce6@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:DiSCo: 2026/27: CAF'da ISEEUP\, permesso hujjatlari va enrollment
@@ -109,7 +109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b5df5790f08cc18763b4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:PoliMi: Merit stipendiyasi arizasi (2027/28\, ingliz tilidagi magis
@@ -134,7 +134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b383c4d9021cc7d1e02a@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Bicocca: Milano-Bicocca: erkin qabul dasturlari\, 1-chaqiriq tugayd
@@ -159,7 +159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c99ac04095eca26a175f@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Bolonya: Magistratura 2027/28: 1-oqim tugaydi (faqat non-EU\, Artif
@@ -184,7 +184,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bb23de426988cf1a6516@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Siena: Economics magistraturasi 2027/28: oldindan muddat
@@ -207,7 +207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:85280349c37baea20f62@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Ca' Foscari: Magistratura 2027/28: 1-raund tugaydi
@@ -229,7 +229,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:69d50455e8df97482324@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Pavia: 2-chaqiriq tugaydi
@@ -250,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cdf8a4441db7ec0bb011@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Tor Vergata: Global Governance (bakalavr) 2027/28: 2-raund tugaydi
@@ -272,32 +272,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6bbd48c587982dc60c16@uniroad
-DTSTAMP:20261223T000000Z
+UID:c42f88ddec69ce6fc7aa@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:PoliMi: Politecnico di Milano: magistratura umumiy chaqiriq tugaydi
-DESCRIPTION:Politecnico di Milano: magistratura umumiy chaqiriq tugaydi (28
- .01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#ka
- lendar
+SUMMARY:PoliMi: Politecnico di Milano: arxitektura va dizayn magistraturasi
+  chaqirig'i tugaydi
+DESCRIPTION:Politecnico di Milano: arxitektura va dizayn magistraturasi cha
+ qirig'i tugaydi (28.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.githu
+ b.io/uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: PoliMi: Politecnico di Milano: magistratura umum
- iy chaqiriq tugaydi
+DESCRIPTION:1 hafta qoldi: PoliMi: Politecnico di Milano: arxitektura va di
+ zayn magistraturasi chaqirig'i tugaydi
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: PoliMi: Politecnico di Milano: magistratura umumiy chaq
- iriq tugaydi
+DESCRIPTION:Ertaga: PoliMi: Politecnico di Milano: arxitektura va dizayn ma
+ gistraturasi chaqirig'i tugaydi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e5fb750495b508b368e1@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:PoliTo: Magistratura 2027/28: 1-chaqiriq tugaydi (soat 14:00)
@@ -320,7 +321,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:efe58838982801d35274@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:PoliTo: Matematik muhandislik magistraturasi: chet el diplomlilar u
@@ -345,7 +346,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5a213cfc16b097657d55@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:UniTo: Torino: magistratura 1-chaqiriq tugaydi
@@ -366,7 +367,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0df5419dd1253531abfd@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Pisa: ingliz tilidagi ko'p magistraturalar muddati
@@ -388,7 +389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2bc16395d981d3669ff@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Firenze: 2027/28: 1-oqim tugaydi
@@ -409,7 +410,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b00cb7a3582731f8f9f4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:DiSCo: Enrollment uchun oxirgi chegara\, undan keyin stipendiya yo'
@@ -434,7 +435,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:559e9a13b8ddfaa8b8c4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:L'Aquila: xalqaro talabalar chaqirig'i tugaydi (13:00)
@@ -456,8 +457,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:7a1cec495f96e1388675@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:PoliMi: Politecnico di Milano: muhandislik magistraturasi 2027/28\,
+  2-chaqiriq tugaydi
+DESCRIPTION:Politecnico di Milano: muhandislik magistraturasi 2027/28\, 2-c
+ haqiriq tugaydi (25.02.2027)\n\nBarcha muddatlar: https://uniroad-uz.githu
+ b.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: PoliMi: Politecnico di Milano: muhandislik magis
+ traturasi 2027/28\, 2-chaqiriq tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: PoliMi: Politecnico di Milano: muhandislik magistratura
+ si 2027/28\, 2-chaqiriq tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:60dc43b276b577b93d31@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Ca' Foscari: Foundation Year 2027/28: fevral oqimi tugaydi
@@ -479,8 +505,32 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:e78b8e139d783f9c7f2f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova 2027/28: joyi cheklanmagan dasturlar\, 2-chaqiriq tugaydi
+DESCRIPTION:Padova 2027/28: joyi cheklanmagan dasturlar\, 2-chaqiriq tugayd
+ i (01.03.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-sit
+ e/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Padova 2027/28: joyi cheklanmagan dasturlar\, 2-
+ chaqiriq tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Padova 2027/28: joyi cheklanmagan dasturlar\, 2-chaqiri
+ q tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:c07d9af08d1141182ec2@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Ca' Foscari: Bakalavr va magistratura 2027/28: 2-raund tugaydi
@@ -503,7 +553,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:715e45b68ca527d6a448@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:PoliMi: Merit stipendiyasi uchun ingliz tili sertifikatini yuklash
@@ -527,7 +577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:62d029816c56f992bae3@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Trento: International Management va italyan tilidagi magistraturala
@@ -551,32 +601,56 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c3980e5def426e114209@uniroad
-DTSTAMP:20261223T000000Z
+UID:17b4743f225c726dd39a@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: chet elda yashovchi non-EU\, asosiy chaqiriq tugaydi
-DESCRIPTION:Padova: chet elda yashovchi non-EU\, asosiy chaqiriq tugaydi (0
- 7.03.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#k
- alendar
+SUMMARY:Padova: joyi cheklangan dasturlar\, chet elda yashovchi non-EU uchu
+ n chaqiriq tugaydi
+DESCRIPTION:Padova: joyi cheklangan dasturlar\, chet elda yashovchi non-EU 
+ uchun chaqiriq tugaydi (07.03.2027)\n\nBarcha muddatlar: https://uniroad-u
+ z.github.io/uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Padova: chet elda yashovchi non-EU\, asosiy chaq
- iriq tugaydi
+DESCRIPTION:1 hafta qoldi: Padova: joyi cheklangan dasturlar\, chet elda ya
+ shovchi non-EU uchun chaqiriq tugaydi
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Padova: chet elda yashovchi non-EU\, asosiy chaqiriq tu
- gaydi
+DESCRIPTION:Ertaga: Padova: joyi cheklangan dasturlar\, chet elda yashovchi
+  non-EU uchun chaqiriq tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15799ef08c99d1856d06@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Bolonya: Magistratura 2027/28: 2-oqim tugaydi (soat 13:00)
+DESCRIPTION:Magistratura 2027/28: 2-oqim tugaydi (soat 13:00) (09.03.2027)\
+ n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Bolonya: Magistratura 2027/28: 2-oqim tugaydi (s
+ oat 13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Bolonya: Magistratura 2027/28: 2-oqim tugaydi (soat 13:
+ 00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b8fdafe3b26161fcfe7a@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Marche: 2027/28: 2-oqim tugaydi
@@ -597,7 +671,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:25a57247eab01b456c4c@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Palermo: Magistratura 2027/28: 1-chaqiriq tugaydi (non-EU)
@@ -619,29 +693,29 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e2b357ca4a616547db69@uniroad
-DTSTAMP:20261223T000000Z
+UID:2e040727cd96249486ff@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina: vizaga muhtojlar\, 1-chaqiriq tugaydi
-DESCRIPTION:Messina: vizaga muhtojlar\, 1-chaqiriq tugaydi (19.03.2027)\n\n
+SUMMARY:Messina: vizaga muhtojlar\, 2-chaqiriq tugaydi
+DESCRIPTION:Messina: vizaga muhtojlar\, 2-chaqiriq tugaydi (19.03.2027)\n\n
  Barcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Messina: vizaga muhtojlar\, 1-chaqiriq tugaydi
+DESCRIPTION:1 hafta qoldi: Messina: vizaga muhtojlar\, 2-chaqiriq tugaydi
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Messina: vizaga muhtojlar\, 1-chaqiriq tugaydi
+DESCRIPTION:Ertaga: Messina: vizaga muhtojlar\, 2-chaqiriq tugaydi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:32777105b8cb55948dd3@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Camerino: Pre-admission 2027/28 tugaydi (viza kerak bo'lgan non-EU)
@@ -665,7 +739,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3cf0ddc14ab97ec6df11@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:PoliTo: Magistratura 2027/28: 2-chaqiriq tugaydi (soat 14:00)
@@ -688,7 +762,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdc4eb51fc9eea30f234@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Tor Vergata: Global Governance (bakalavr) 2027/28: 3-raund tugaydi
@@ -711,7 +785,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c4047e74e69c5a0af565@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Firenze: 2027/28: 2-oqim tugaydi (non-EU uchun oxirgisi)
@@ -734,7 +808,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7fd246d3c50a5ba0cb9a@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:UniTo: Torino: bakalavr va 5–6 yillik erkin qabul dasturlari chaq
@@ -759,7 +833,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:94f30634bb8cfff7711f@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Sapienza: MoveIn oldindan saralash 2027/28 tugaydi (viza kerak bo'l
@@ -784,7 +858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f03d696fe771cc4f78e0@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:Viza: 2027/28: talaba vizasiga ariza berishning oxirgi kuni (bakala

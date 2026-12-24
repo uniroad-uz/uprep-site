@@ -9,32 +9,57 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:f1376f6df2d268c287ac@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: 2027/28: не из ЕС\, проживающие за гр
- аницей\, основной набор (многие программ
- ы)
-DESCRIPTION:2027/28: не из ЕС\, проживающие за гран
- ицей\, основной набор (многие программы) (
- 07.01 – 07.03.2027)\nЗаявка: https://apply.unipd.it/\n\nТребо
- вания и документы: https://uniroad-uz.github.io/uprep-site/
- ?lang=ru#uni-unipd/qabul
+UID:f5bce2a1422d517d3928@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova: 2027/28: программы без ограничения 
+ мест\, 2-й набор
+DESCRIPTION:2027/28: программы без ограничения ме
+ ст\, 2-й набор (01.12.2026 – 01.03.2027)\nЗаявка: https://
+ apply.unipd.it/\n\nТребования и документы: https://uni
+ road-uz.github.io/uprep-site/?lang=ru#uni-unipd/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipd/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Padova: 2027/28: не из Е
- С\, проживающие за границей\, основной на
- бор (многие программы)
+DESCRIPTION:Осталась 1 неделя: Padova: 2027/28: програ
+ ммы без ограничения мест\, 2-й набор
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Padova: 2027/28: не из ЕС\, прожива
- ющие за границей\, основной набор (многие
-  программы)
+DESCRIPTION:Завтра: Padova: 2027/28: программы без огр
+ аничения мест\, 2-й набор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b798bc67c3287a012a4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: 2027/28: программы с ограниченным ч
+ ислом мест\, non-EU\, живущие за рубежом
+DESCRIPTION:2027/28: программы с ограниченным чис
+ лом мест\, non-EU\, живущие за рубежом (07.01 – 0
+ 7.03.2027)\nЗаявка: https://apply.unipd.it/\n\nТребования 
+ и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#un
+ i-unipd/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipd/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Padova: 2027/28: програ
+ ммы с ограниченным числом мест\, non-EU\, жив
+ ущие за рубежом
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Padova: 2027/28: программы с огран
+ иченным числом мест\, non-EU\, живущие за руб
+ ежом
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

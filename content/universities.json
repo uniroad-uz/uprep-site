@@ -15,7 +15,11 @@
     "deadlines": [
       {
         "label": "Magistratura 2027/28: 1-oqim (faqat non-EU, Artificial Intelligence'dan tashqari)",
-        "date": "noyabr oxiri 2026 – 12.01.2027"
+        "date": "26.11.2026 – 12.01.2027"
+      },
+      {
+        "label": "Magistratura 2027/28: 2-oqim",
+        "date": "13.01 – 09.03.2027"
       },
       {
         "label": "Magistratura 2027/28: 3-oqim tugaydi",
@@ -75,6 +79,10 @@
       {
         "label": "Bolonya: Global Cultures (til talabi)",
         "url": "https://corsi.unibo.it/2cycle/GlobalCultures/language-certificate"
+      },
+      {
+        "label": "Bolonya: chet ellik talabalar uchun qat'iy kamaytirilgan to'lov",
+        "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/reduced-fixed-fee-for-citizens-of-particularly-poor-and-developing-countries-or-non-eu-non-oecd-countries"
       }
     ],
     "type": "Davlat",
@@ -834,10 +842,10 @@
       }
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
-    "tuition": "Yashash ruxsatnomasi bilan o'qiydigan talaba uchun kamida 700 € / yil; 157,04 € qat'iy qism + daromadga bog'liq qism (2026/27)",
-    "admUpdated": "23.12.2026",
-    "feeShort": "700 € dan",
-    "fy": 700,
+    "tuition": "2026/27, oilaning daromadi va mulki faqat chet elda bo'lsa, qat'iy kamaytirilgan to'lov: O'zbekiston, Qozog'iston va Tojikiston fuqarolariga bakalavrda 1 157,04 €, magistraturada 1 357,04 € yiliga (157,04 € birinchi qism bilan). Keyingi yillarda kredit yetmasa, 200 € ko'proq. ER.GO saytida ariza to'ldiriladi. Turkiya fuqarolariga bu to'lov berilmaydi: hujjat topshirilmasa, dasturning eng yuqori to'lovi olinadi.",
+    "admUpdated": "24.12.2026",
+    "feeShort": "1 157–1 357 €",
+    "fy": 1157,
     "req": "Ingliz tili B2",
     "reqNote": "Ko'p magistraturada IELTS 5.5 dan. Bakalavr diplomi va dasturning o'z talablari.",
     "qs": "123"
@@ -918,7 +926,7 @@
       },
       {
         "label": "Sapienza: 2027/28 talablari (PDF)",
-        "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/admission_requirements_movein_2027-2028.pdf"
+        "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/admission_requirements_movein_2027-2028_0.pdf"
       }
     ],
     "type": "Davlat",
@@ -1089,9 +1097,9 @@
         "level": "Magistratura",
         "name": "Control Engineering",
         "lang": "Ingliz",
-        "req": "2027/28 talabi hali e'lon qilinmagan, rasmiy hujjatda yangilanadi",
-        "gpa": "",
-        "test": ""
+        "req": "Muhandislik, informatika, matematika yoki fizika asoslari bor 3–4 yillik bakalavr",
+        "gpa": "75",
+        "test": "Hujjatlardan keyin texnik suhbat"
       },
       {
         "level": "Magistratura",
@@ -1430,14 +1438,14 @@
         "test": "Suhbat yoki onlayn saralash"
       }
     ],
-    "programmesNote": "Ro'yxat Sapienza'ning MoveIn 2027/28 talablar hujjatidan olingan (23.12.2026 da tekshirilgan). GPA 100 ballik shkalada. GPA ko'rsatilmagan dasturlarda universitet talabni hali e'lon qilmagan. Tibbiyot (Medicine and Surgery) alohida test orqali qabul qiladi.",
+    "programmesNote": "Ro'yxat Sapienza'ning MoveIn 2027/28 talablar hujjatidan olingan (24.12.2026 da tekshirilgan). GPA 100 ballik shkalada. GPA ko'rsatilmagan dasturlarda universitet talabni hali e'lon qilmagan. Tibbiyot (Medicine and Surgery) alohida test orqali qabul qiladi.",
     "applyUrl": "https://sapienza.gomovein.com/",
     "applyNote": "MoveIn'da ro'yxatdan o'tish",
     "enCount": 71,
     "feeShort": "456–856 €",
     "fy": 456,
     "tuition": "Davlatga qarab qat'iy to'lov: O'zbekiston va Tojikiston uchun 300 €, Qozog'iston va Turkiya uchun 700 € yiliga. Ustiga 140 € viloyat solig'i va 16 € gerb yig'imi qo'shiladi. Universitet 2027/28 uchun umumiy oraliqni 300–1 500 € deb ko'rsatgan.",
-    "admUpdated": "23.12.2026",
+    "admUpdated": "24.12.2026",
     "req": "Ingliz tili B2 (IELTS 5.5)",
     "reqNote": "Bakalavrga 12 yillik ta'lim yoki 11 yil + Foundation. ACSAI bakalavrida o'rtacha baho kamida 80/100 va SAT 960 yoki CEnT-S.",
     "qs": "111"
@@ -2184,13 +2192,17 @@
     "tests": "CEnT-S (ingliz tilidagi ko'p bakalavr dasturlari) yoki TOLC",
     "deadlines": [
       {
-        "label": "2027/28: chet elda yashovchi non-EU, asosiy chaqiriq (ko'p dasturlar)",
+        "label": "2027/28: joyi cheklanmagan dasturlar, 2-chaqiriq",
+        "date": "01.12.2026 – 01.03.2027"
+      },
+      {
+        "label": "2027/28: joyi cheklangan dasturlar, chet elda yashovchi non-EU",
         "date": "07.01 – 07.03.2027"
       }
     ],
     "fee": "60 € (ba'zi dasturlarda 55 €; faqat TOLC so'raydigan bakalavrda 35 € test to'lovi), qaytarilmaydi. Joyni qabul qilish uchun 208 € depozit",
     "tuition": "Chet elda yashovchi non-EU uchun hammasi kiritilgan qat'iy to'lov: taxminan 2 750 – 2 990 € / yil (dasturga qarab; ba'zi dasturlarda ko'proq)",
-    "deadlineNote": "15.09–15.11.2026 dagi 1-chaqiriq EU va Italiyada yashovchi non-EU talabalar uchun. Har dasturning aniq muddati apply.unipd.it'da.",
+    "deadlineNote": "1-chaqiriq (15.09–15.11.2026) tugagan. 01.04–01.06.2027 dagi 3-chaqiriq faqat EU va Italiyada yashovchi non-EU talabalar uchun. 2 tagacha dasturga ariza berish mumkin. Har dasturning aniq muddati apply.unipd.it'da.",
     "sources": [
       {
         "label": "Qabul ma'lumoti (rasmiy sahifa)",
@@ -2209,7 +2221,7 @@
         "url": "https://apply.unipd.it/courses/course/19-sustainable-agriculture"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "24.12.2026",
     "feeShort": "2 750–2 990 €",
     "fy": 2750,
     "req": "Ingliz tili B2",
@@ -2711,15 +2723,19 @@
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
-    "deadlineNote": "Bir semestrda 1 marta, 2 tagacha dasturga (1- va 2-tanlov) ariza berish mumkin. Stipendiyaga da'vogarlar ingliz tili sertifikatini 04.03.2027 gacha yuklashi kerak. Arxitektura va dizayn faqat sentyabrda qabul qiladi.",
+    "deadlineNote": "Muhandislikda 2-chaqiriq 25.02.2027 gacha (Architectural Engineering, Building Engineering for Sustainability va Management of Built Environment ham shunga kiradi). Bir vaqtda ikki xil sohaga topshirsangiz: 12.01 – 28.01.2027. Bir semestrda 1 marta, 2 tagacha dasturga (1- va 2-tanlov) ariza berish mumkin. Stipendiyaga da'vogarlar ingliz tili sertifikatini 04.03.2027 gacha yuklashi kerak. Arxitektura va dizayn faqat sentyabrda qabul qiladi.",
     "deadlines": [
       {
         "label": "Magistratura 2027/28: early bird (stipendiya uchun ham)",
         "date": "01.10 – 01.12.2026"
       },
       {
-        "label": "Magistratura 2027/28: umumiy chaqiriq",
+        "label": "Magistratura 2027/28: arxitektura va dizayn, umumiy chaqiriq",
         "date": "01.10.2026 – 28.01.2027"
+      },
+      {
+        "label": "Magistratura 2027/28: muhandislik, 2-chaqiriq",
+        "date": "12.01 – 25.02.2027"
       },
       {
         "label": "Natijalar",
@@ -2740,13 +2756,14 @@
         "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/application/list-of-documents-required-by-the-admissions-office"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "24.12.2026",
     "feeShort": "723–3 726 €",
     "fy": 723,
     "tuition": "2026/27: oila daromadiga (ISEEU parificato) qarab 723 – 3 726 € yiliga. Muhim: bakalavrni chet elda tugatib, magistraturaga stipendiyasiz kirgan non-EU talaba to'liq 3 726 € to'laydi. Viloyat solig'i, gerb yig'imi va sug'urta alohida.",
     "req": "IELTS 6.0",
     "reqNote": "Magistratura uchun. IELTS umumiy ball 6.0 yoki TOEFL iBT 78 (yangi shkalada 4.5). Turkiya diplomida GPA kamida 3 / 4. O'zbekiston, Qozog'iston va Tojikiston uchun alohida minimal GPA ko'rsatilmagan.",
-    "qs": "87"
+    "qs": "87",
+    "fee": "Magistratura: 01.12.2026 gacha 50 €, undan keyin 150 €"
   },
   {
     "id": "polito",
@@ -3101,7 +3118,7 @@
         "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/calls-for-application-regulations-and-ranking-lists"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "24.12.2026",
     "feeShort": "761–1 709 €",
     "fy": 761,
     "tuition": "2026/27, daromadi chet elda bo'lgan talabalar uchun: O'zbekiston va Tojikiston 761 €, Qozog'iston 1 397 €, Turkiya 1 709 € yiliga.",
@@ -3571,7 +3588,7 @@
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "english": "B2 (CEFR), sertifikat 3 yildan eski bo'lmasin",
-    "admUpdated": "23.12.2026",
+    "admUpdated": "24.12.2026",
     "feeShort": "346–1 340 €",
     "fy": 346,
     "tuition": "2026/27, hammasi bilan: O'zbekiston va Tojikiston 346 – 402 €, Qozog'iston va Turkiya 1 086 – 1 340 € yiliga (yo'nalishga qarab).",
@@ -3882,6 +3899,10 @@
       {
         "label": "Qabul ma'lumoti (rasmiy sahifa)",
         "url": "https://en.unito.it/studying-unito/international-degree-seeking-students/application-international-students"
+      },
+      {
+        "label": "Torino: chet ellik talabalar uchun to'lov",
+        "url": "https://en.unito.it/studying-unito/tuition-fees/tuition-fees-international-students"
       }
     ],
     "type": "Davlat",
@@ -4257,10 +4278,10 @@
       }
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
-    "tuition": "2026/27: yiliga 156 – 2 800 € (oila daromadiga qarab)",
-    "admUpdated": "26.11.2026",
-    "feeShort": "156–2 800 €",
-    "fy": 156,
+    "tuition": "2026/27, oilasi chet elda yashaydigan talabalar uchun davlatga qarab qat'iy to'lov (so'rov bilan beriladi): O'zbekiston va Tojikiston 500 €, Qozog'iston va Turkiya 700 € yiliga. Ustiga 156 € birinchi qism (viloyat solig'i va gerb yig'imi) qo'shiladi. Ba'zi dasturlarda qo'shimcha to'lov bor.",
+    "admUpdated": "24.12.2026",
+    "feeShort": "656–856 €",
+    "fy": 656,
     "req": "Ingliz tili B2",
     "reqNote": "Bakalavrga 12 yillik ta'lim yoki Foundation. Magistraturaga CV va motivatsion xat majburiy.",
     "qs": "397"
@@ -8255,11 +8276,11 @@
     "fee": "40 € (2 tagacha ariza, 2027/28)",
     "deadlines": [
       {
-        "label": "2027/28: vizaga muhtoj non-EU, 1-chaqiriq",
+        "label": "2027/28: vizaga muhtoj non-EU, 2-chaqiriq",
         "date": "02.02 – 19.03.2027"
       },
       {
-        "label": "2027/28: keyingi chaqiriq",
+        "label": "2027/28: vizaga muhtoj non-EU, 3-chaqiriq",
         "date": "08.04 – 08.05.2027"
       }
     ],
@@ -8299,7 +8320,7 @@
     ],
     "scholarship": "ERSU Messina: 2026/27 da 8 246 € gacha. Kontrakt yiliga 156–506 €.",
     "acceptance": "Universitet rasmiy qabul foizini e'lon qilmaydi. Natija hujjatlaringiz va dasturdagi joylar soniga bog'liq.",
-    "tip": "Early Bird 1-dekabrda ochiladi: DoV/CIMEA tayyor bo'lsa, birinchi bo'lib topshiring.",
+    "tip": "Vizaga muhtojlar uchun 2-chaqiriq 2-fevralda ochiladi: diplom, transcript va B2 sertifikatini shungacha tayyorlang, yuborilgan arizaga keyin hujjat qo'shib bo'lmaydi.",
     "video": "",
     "sources": [
       {
@@ -8537,8 +8558,8 @@
       }
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
-    "tuition": "Davlat guruhiga qarab: 156 € / 256 € / 356 € / 506 € yiliga (2025/26 dan)",
-    "admUpdated": "26.11.2026",
+    "tuition": "Davlat guruhiga qarab (2025/26 dan): O'zbekiston va Tojikiston 256 €, Qozog'iston va Turkiya 356 € yiliga. Umumiy oraliq 156 – 506 €.",
+    "admUpdated": "24.12.2026",
     "feeShort": "156–506 €",
     "fy": 156,
     "req": "Ingliz tili B2",

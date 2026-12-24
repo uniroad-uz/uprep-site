@@ -425,27 +425,27 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6bbd48c587982dc60c16@uniroad
+UID:c42f88ddec69ce6fc7aa@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:PoliMi: Politecnico di Milano: yüksek lisans genel ilanı sona eri
- yor
-DESCRIPTION:Politecnico di Milano: yüksek lisans genel ilanı sona eriyor 
- (28.01.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?la
- ng=tr#kalendar
+SUMMARY:PoliMi: Politecnico di Milano: mimarlık ve tasarım yüksek lisans
+  çağrısı sona eriyor
+DESCRIPTION:Politecnico di Milano: mimarlık ve tasarım yüksek lisans ça
+ ğrısı sona eriyor (28.01.2027)\n\nTüm tarihler: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=tr#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: PoliMi: Politecnico di Milano: yüksek lisans g
- enel ilanı sona eriyor
+DESCRIPTION:1 hafta kaldı: PoliMi: Politecnico di Milano: mimarlık ve tas
+ arım yüksek lisans çağrısı sona eriyor
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: PoliMi: Politecnico di Milano: yüksek lisans genel ila
- nı sona eriyor
+DESCRIPTION:Yarın: PoliMi: Politecnico di Milano: mimarlık ve tasarım y
+ üksek lisans çağrısı sona eriyor
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -660,6 +660,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:7a1cec495f96e1388675@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:PoliMi: Politecnico di Milano: mühendislik yüksek lisansı 2027/2
+ 8\, 2. çağrı sona eriyor
+DESCRIPTION:Politecnico di Milano: mühendislik yüksek lisansı 2027/28\, 
+ 2. çağrı sona eriyor (25.02.2027)\n\nTüm tarihler: https://uniroad-uz.
+ github.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: PoliMi: Politecnico di Milano: mühendislik yü
+ ksek lisansı 2027/28\, 2. çağrı sona eriyor
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: PoliMi: Politecnico di Milano: mühendislik yüksek lis
+ ansı 2027/28\, 2. çağrı sona eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:223aff607828ec10deed@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270225
@@ -704,6 +729,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Yarın: Ca' Foscari: Foundation Year 2027/28: şubat dönemi so
  na eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e78b8e139d783f9c7f2f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova 2027/28: kontenjan sınırı olmayan programlar\, 2. çağr
+ ı sona eriyor
+DESCRIPTION:Padova 2027/28: kontenjan sınırı olmayan programlar\, 2. ça
+ ğrı sona eriyor (01.03.2027)\n\nTüm tarihler: https://uniroad-uz.github
+ .io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Padova 2027/28: kontenjan sınırı olmayan pro
+ gramlar\, 2. çağrı sona eriyor
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Padova 2027/28: kontenjan sınırı olmayan programlar\
+ , 2. çağrı sona eriyor
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -805,26 +855,51 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c3980e5def426e114209@uniroad
+UID:17b4743f225c726dd39a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: yurt dışında yaşayan non-EU\, ana ilan sona eriyor
-DESCRIPTION:Padova: yurt dışında yaşayan non-EU\, ana ilan sona eriyor 
- (07.03.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?la
- ng=tr#kalendar
+SUMMARY:Padova: sınırlı kontenjanlı programlar\, yurt dışında yaşay
+ an non-EU için çağrı sona eriyor
+DESCRIPTION:Padova: sınırlı kontenjanlı programlar\, yurt dışında ya
+ şayan non-EU için çağrı sona eriyor (07.03.2027)\n\nTüm tarihler: ht
+ tps://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Padova: yurt dışında yaşayan non-EU\, ana i
- lan sona eriyor
+DESCRIPTION:1 hafta kaldı: Padova: sınırlı kontenjanlı programlar\, yu
+ rt dışında yaşayan non-EU için çağrı sona eriyor
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Padova: yurt dışında yaşayan non-EU\, ana ilan sona
-  eriyor
+DESCRIPTION:Yarın: Padova: sınırlı kontenjanlı programlar\, yurt dış
+ ında yaşayan non-EU için çağrı sona eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15799ef08c99d1856d06@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Bologna: Yüksek lisans 2027/28: 2. dönem sona eriyor (saat 13:00)
+DESCRIPTION:Yüksek lisans 2027/28: 2. dönem sona eriyor (saat 13:00) (09.
+ 03.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=t
+ r#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bologna: Yüksek lisans 2027/28: 2. dönem sona
+  eriyor (saat 13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bologna: Yüksek lisans 2027/28: 2. dönem sona eriyor 
+ (saat 13:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -874,25 +949,25 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e2b357ca4a616547db69@uniroad
+UID:2e040727cd96249486ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina: vizeye ihtiyacı olanlar\, 1. ilan sona eriyor
-DESCRIPTION:Messina: vizeye ihtiyacı olanlar\, 1. ilan sona eriyor (19.03.
- 2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#k
- alendar
+SUMMARY:Messina: vize gerekenler için 2. çağrı sona eriyor
+DESCRIPTION:Messina: vize gerekenler için 2. çağrı sona eriyor (19.03.2
+ 027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#ka
+ lendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Messina: vizeye ihtiyacı olanlar\, 1. ilan son
- a eriyor
+DESCRIPTION:1 hafta kaldı: Messina: vize gerekenler için 2. çağrı sona
+  eriyor
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Messina: vizeye ihtiyacı olanlar\, 1. ilan sona eriyor
+DESCRIPTION:Yarın: Messina: vize gerekenler için 2. çağrı sona eriyor
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

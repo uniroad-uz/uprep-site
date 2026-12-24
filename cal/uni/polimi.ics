@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:90b6bae9e57c14015f70@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Politecnico di Milano: Magistratura 2027/28: early bird (stipendiya
@@ -36,27 +36,55 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8a002e36b2adcf005cc5@uniroad
-DTSTAMP:20261223T000000Z
+UID:2362edc4c8c59633207a@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:Politecnico di Milano: Magistratura 2027/28: umumiy chaqiriq
-DESCRIPTION:Magistratura 2027/28: umumiy chaqiriq (01.10.2026 – 28.01.202
- 7)\nAriza: https://www.polimi.it/en/prospective-students/how-to-apply/admi
- ssion-to-laurea-magistrale/foreign-qualification/application\n\nTalablar v
- a hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-polimi/qabul
+SUMMARY:Politecnico di Milano: Magistratura 2027/28: arxitektura va dizayn\
+ , umumiy chaqiriq
+DESCRIPTION:Magistratura 2027/28: arxitektura va dizayn\, umumiy chaqiriq (
+ 01.10.2026 – 28.01.2027)\nAriza: https://www.polimi.it/en/prospective-st
+ udents/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/a
+ pplication\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/uprep-si
+ te/#uni-polimi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/#uni-polimi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Politecnico di Milano: Magistratura 2027/28: umu
- miy chaqiriq
+DESCRIPTION:1 hafta qoldi: Politecnico di Milano: Magistratura 2027/28: arx
+ itektura va dizayn\, umumiy chaqiriq
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Politecnico di Milano: Magistratura 2027/28: umumiy cha
- qiriq
+DESCRIPTION:Ertaga: Politecnico di Milano: Magistratura 2027/28: arxitektur
+ a va dizayn\, umumiy chaqiriq
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a0a162afd0c77eef9f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Politecnico di Milano: Magistratura 2027/28: muhandislik\, 2-chaqir
+ iq
+DESCRIPTION:Magistratura 2027/28: muhandislik\, 2-chaqiriq (12.01 – 25.02
+ .2027)\nAriza: https://www.polimi.it/en/prospective-students/how-to-apply/
+ admission-to-laurea-magistrale/foreign-qualification/application\n\nTalabl
+ ar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Politecnico di Milano: Magistratura 2027/28: muh
+ andislik\, 2-chaqiriq
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Politecnico di Milano: Magistratura 2027/28: muhandisli
+ k\, 2-chaqiriq
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

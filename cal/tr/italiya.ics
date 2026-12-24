@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:d8135a63825673316f55@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Konsolosluk: 2026/27: öğrenci vizesi için son gün
@@ -33,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fc0b258c2493337ac03d@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:PoliMi: Politecnico di Milano: yüksek lisans early bird (burs içi
@@ -58,7 +58,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dc81809b27342a7f4398@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:PoliMi: Yüksek lisans başvuru ücreti: başarı bursuna (Platinum
@@ -83,7 +83,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5eb3899f6275afeccce6@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:DiSCo: 2026/27: CAF'ta ISEEUP\, permesso belgeleri ve enrollment
@@ -107,7 +107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b5df5790f08cc18763b4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:PoliMi: Başarı bursu başvurusu (2027/28\, İngilizce yüksek lis
@@ -132,7 +132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b383c4d9021cc7d1e02a@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Bicocca: Milano-Bicocca: serbest kabul programları\, 1. ilan sona 
@@ -157,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c99ac04095eca26a175f@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Bologna: Yüksek lisans 2027/28: 1. dönem sona eriyor (yalnızca A
@@ -183,7 +183,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bb23de426988cf1a6516@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Siena: Economics yüksek lisansı 2027/28: erken son tarih
@@ -207,7 +207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:85280349c37baea20f62@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Ca' Foscari: Yüksek lisans 2027/28: 1. tur sona eriyor
@@ -229,7 +229,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:69d50455e8df97482324@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Pavia: 2. ilan sona eriyor
@@ -250,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cdf8a4441db7ec0bb011@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Tor Vergata: Global Governance (lisans) 2027/28: 2. tur sona eriyor
@@ -273,33 +273,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6bbd48c587982dc60c16@uniroad
-DTSTAMP:20261223T000000Z
+UID:c42f88ddec69ce6fc7aa@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:PoliMi: Politecnico di Milano: yüksek lisans genel ilanı sona eri
- yor
-DESCRIPTION:Politecnico di Milano: yüksek lisans genel ilanı sona eriyor 
- (28.01.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?la
- ng=tr#kalendar
+SUMMARY:PoliMi: Politecnico di Milano: mimarlık ve tasarım yüksek lisans
+  çağrısı sona eriyor
+DESCRIPTION:Politecnico di Milano: mimarlık ve tasarım yüksek lisans ça
+ ğrısı sona eriyor (28.01.2027)\n\nTüm tarihler: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=tr#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: PoliMi: Politecnico di Milano: yüksek lisans g
- enel ilanı sona eriyor
+DESCRIPTION:1 hafta kaldı: PoliMi: Politecnico di Milano: mimarlık ve tas
+ arım yüksek lisans çağrısı sona eriyor
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: PoliMi: Politecnico di Milano: yüksek lisans genel ila
- nı sona eriyor
+DESCRIPTION:Yarın: PoliMi: Politecnico di Milano: mimarlık ve tasarım y
+ üksek lisans çağrısı sona eriyor
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e5fb750495b508b368e1@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:PoliTo: Yüksek lisans 2027/28: 1. ilan sona eriyor (saat 14:00)
@@ -323,7 +323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:efe58838982801d35274@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:PoliTo: Matematik mühendisliği yüksek lisansı: yabancı diploma
@@ -349,7 +349,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5a213cfc16b097657d55@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:UniTo: Torino: yüksek lisans 1. ilanı sona eriyor
@@ -371,7 +371,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0df5419dd1253531abfd@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Pisa: birçok İngilizce yüksek lisans programının son tarihi
@@ -395,7 +395,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2bc16395d981d3669ff@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Floransa: 2027/28: 1. dönem sona eriyor
@@ -416,7 +416,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b00cb7a3582731f8f9f4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:DiSCo: Enrollment için son sınır\, sonrasında burs yok
@@ -440,7 +440,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:559e9a13b8ddfaa8b8c4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:L'Aquila: uluslararası öğrenci ilanı sona eriyor (13:00)
@@ -463,8 +463,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:7a1cec495f96e1388675@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:PoliMi: Politecnico di Milano: mühendislik yüksek lisansı 2027/2
+ 8\, 2. çağrı sona eriyor
+DESCRIPTION:Politecnico di Milano: mühendislik yüksek lisansı 2027/28\, 
+ 2. çağrı sona eriyor (25.02.2027)\n\nTüm tarihler: https://uniroad-uz.
+ github.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: PoliMi: Politecnico di Milano: mühendislik yü
+ ksek lisansı 2027/28\, 2. çağrı sona eriyor
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: PoliMi: Politecnico di Milano: mühendislik yüksek lis
+ ansı 2027/28\, 2. çağrı sona eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:60dc43b276b577b93d31@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Ca' Foscari: Foundation Year 2027/28: şubat dönemi sona eriyor
@@ -487,8 +512,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:e78b8e139d783f9c7f2f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova 2027/28: kontenjan sınırı olmayan programlar\, 2. çağr
+ ı sona eriyor
+DESCRIPTION:Padova 2027/28: kontenjan sınırı olmayan programlar\, 2. ça
+ ğrı sona eriyor (01.03.2027)\n\nTüm tarihler: https://uniroad-uz.github
+ .io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Padova 2027/28: kontenjan sınırı olmayan pro
+ gramlar\, 2. çağrı sona eriyor
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Padova 2027/28: kontenjan sınırı olmayan programlar\
+ , 2. çağrı sona eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:c07d9af08d1141182ec2@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Ca' Foscari: Lisans ve yüksek lisans 2027/28: 2. tur sona eriyor
@@ -512,7 +562,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:715e45b68ca527d6a448@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:PoliMi: Başarı bursu için İngilizce sertifikasını yükleme
@@ -536,7 +586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:62d029816c56f992bae3@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Trento: International Management ve İtalyanca yüksek lisanslar 20
@@ -560,32 +610,57 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c3980e5def426e114209@uniroad
-DTSTAMP:20261223T000000Z
+UID:17b4743f225c726dd39a@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: yurt dışında yaşayan non-EU\, ana ilan sona eriyor
-DESCRIPTION:Padova: yurt dışında yaşayan non-EU\, ana ilan sona eriyor 
- (07.03.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?la
- ng=tr#kalendar
+SUMMARY:Padova: sınırlı kontenjanlı programlar\, yurt dışında yaşay
+ an non-EU için çağrı sona eriyor
+DESCRIPTION:Padova: sınırlı kontenjanlı programlar\, yurt dışında ya
+ şayan non-EU için çağrı sona eriyor (07.03.2027)\n\nTüm tarihler: ht
+ tps://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Padova: yurt dışında yaşayan non-EU\, ana i
- lan sona eriyor
+DESCRIPTION:1 hafta kaldı: Padova: sınırlı kontenjanlı programlar\, yu
+ rt dışında yaşayan non-EU için çağrı sona eriyor
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Padova: yurt dışında yaşayan non-EU\, ana ilan sona
-  eriyor
+DESCRIPTION:Yarın: Padova: sınırlı kontenjanlı programlar\, yurt dış
+ ında yaşayan non-EU için çağrı sona eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15799ef08c99d1856d06@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Bologna: Yüksek lisans 2027/28: 2. dönem sona eriyor (saat 13:00)
+DESCRIPTION:Yüksek lisans 2027/28: 2. dönem sona eriyor (saat 13:00) (09.
+ 03.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=t
+ r#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bologna: Yüksek lisans 2027/28: 2. dönem sona
+  eriyor (saat 13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bologna: Yüksek lisans 2027/28: 2. dönem sona eriyor 
+ (saat 13:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b8fdafe3b26161fcfe7a@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Marche: 2027/28: 2. dönem sona eriyor
@@ -606,7 +681,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:25a57247eab01b456c4c@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Palermo: Yüksek lisans 2027/28: 1. ilan sona eriyor (non-EU)
@@ -629,31 +704,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e2b357ca4a616547db69@uniroad
-DTSTAMP:20261223T000000Z
+UID:2e040727cd96249486ff@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina: vizeye ihtiyacı olanlar\, 1. ilan sona eriyor
-DESCRIPTION:Messina: vizeye ihtiyacı olanlar\, 1. ilan sona eriyor (19.03.
- 2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#k
- alendar
+SUMMARY:Messina: vize gerekenler için 2. çağrı sona eriyor
+DESCRIPTION:Messina: vize gerekenler için 2. çağrı sona eriyor (19.03.2
+ 027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#ka
+ lendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Messina: vizeye ihtiyacı olanlar\, 1. ilan son
- a eriyor
+DESCRIPTION:1 hafta kaldı: Messina: vize gerekenler için 2. çağrı sona
+  eriyor
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Messina: vizeye ihtiyacı olanlar\, 1. ilan sona eriyor
+DESCRIPTION:Yarın: Messina: vize gerekenler için 2. çağrı sona eriyor
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:32777105b8cb55948dd3@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Camerino: Pre-admission 2027/28 sona eriyor (vizeye ihtiyacı olan 
@@ -678,7 +753,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3cf0ddc14ab97ec6df11@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:PoliTo: Yüksek lisans 2027/28: 2. ilan sona eriyor (saat 14:00)
@@ -702,7 +777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdc4eb51fc9eea30f234@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Tor Vergata: Global Governance (lisans) 2027/28: 3. tur sona eriyor
@@ -726,7 +801,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c4047e74e69c5a0af565@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Floransa: 2027/28: 2. dönem sona eriyor (non-EU için sonuncusu)
@@ -750,7 +825,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7fd246d3c50a5ba0cb9a@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:UniTo: Torino: lisans ve 5–6 yıllık serbest kabul programları 
@@ -775,7 +850,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:94f30634bb8cfff7711f@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Sapienza: MoveIn ön seçimi 2027/28 sona eriyor (vizeye ihtiyacı 
@@ -800,7 +875,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f03d696fe771cc4f78e0@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:Vize: 2027/28: öğrenci vizesi başvurusunun son günü (lisans ve

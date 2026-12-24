@@ -9,49 +9,52 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:0b122560ab9beabc1405@uniroad
-DTSTAMP:20261223T000000Z
+UID:7e0c9c7164af918a048b@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina (UniMe): 2027/28: vizeye ihtiyacı olan non-EU\, 1. ilan
-DESCRIPTION:2027/28: vizeye ihtiyacı olan non-EU\, 1. ilan (02.02 – 19.0
- 3.2027)\nBaşvuru: https://international.unime.it/study-us/application-and
- -admission\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-sit
- e/?lang=tr#uni-unime/qabul
+SUMMARY:Messina (UniMe): 2027/28: vize gereken non-EU\, 2. çağrı
+DESCRIPTION:2027/28: vize gereken non-EU\, 2. çağrı (02.02 – 19.03.202
+ 7)\nBaşvuru: https://international.unime.it/study-us/application-and-admi
+ ssion\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?la
+ ng=tr#uni-unime/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unime/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Messina (UniMe): 2027/28: vizeye ihtiyacı olan
-  non-EU\, 1. ilan
+DESCRIPTION:1 hafta kaldı: Messina (UniMe): 2027/28: vize gereken non-EU\,
+  2. çağrı
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Messina (UniMe): 2027/28: vizeye ihtiyacı olan non-EU\
- , 1. ilan
+DESCRIPTION:Yarın: Messina (UniMe): 2027/28: vize gereken non-EU\, 2. ça
+ ğrı
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:49aebc18f76c929442c1@uniroad
-DTSTAMP:20261223T000000Z
+UID:b1562dc7897ae85ae959@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:Messina (UniMe): 2027/28: sonraki ilan
-DESCRIPTION:2027/28: sonraki ilan (08.04 – 08.05.2027)\nBaşvuru: https:/
- /international.unime.it/study-us/application-and-admission\n\nŞartlar ve 
- belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unime/qabul
+SUMMARY:Messina (UniMe): 2027/28: vize gereken non-EU\, 3. çağrı
+DESCRIPTION:2027/28: vize gereken non-EU\, 3. çağrı (08.04 – 08.05.202
+ 7)\nBaşvuru: https://international.unime.it/study-us/application-and-admi
+ ssion\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?la
+ ng=tr#uni-unime/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unime/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Messina (UniMe): 2027/28: sonraki ilan
+DESCRIPTION:1 hafta kaldı: Messina (UniMe): 2027/28: vize gereken non-EU\,
+  3. çağrı
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Messina (UniMe): 2027/28: sonraki ilan
+DESCRIPTION:Yarın: Messina (UniMe): 2027/28: vize gereken non-EU\, 3. ça
+ ğrı
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

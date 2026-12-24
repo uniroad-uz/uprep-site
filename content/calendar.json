@@ -98,7 +98,7 @@
   },
   {
     "date": "28.01.2027",
-    "text": "Politecnico di Milano: magistratura umumiy chaqiriq tugaydi",
+    "text": "Politecnico di Milano: arxitektura va dizayn magistraturasi chaqirig'i tugaydi",
     "tag": "PoliMi",
     "ctry": "italiya",
     "uni": "polimi"
@@ -154,11 +154,25 @@
     "uni": "univaq"
   },
   {
+    "date": "25.02.2027",
+    "tag": "PoliMi",
+    "text": "Politecnico di Milano: muhandislik magistraturasi 2027/28, 2-chaqiriq tugaydi",
+    "ctry": "italiya",
+    "uni": "polimi"
+  },
+  {
     "date": "26.02.2027",
     "tag": "Ca' Foscari",
     "text": "Foundation Year 2027/28: fevral oqimi tugaydi",
     "ctry": "italiya",
     "uni": "unive"
+  },
+  {
+    "date": "01.03.2027",
+    "tag": "Padova",
+    "text": "Padova 2027/28: joyi cheklanmagan dasturlar, 2-chaqiriq tugaydi",
+    "ctry": "italiya",
+    "uni": "unipd"
   },
   {
     "date": "04.03.2027 gacha",
@@ -184,10 +198,17 @@
   },
   {
     "date": "07.03.2027",
-    "text": "Padova: chet elda yashovchi non-EU, asosiy chaqiriq tugaydi",
+    "text": "Padova: joyi cheklangan dasturlar, chet elda yashovchi non-EU uchun chaqiriq tugaydi",
     "tag": "Padova",
     "ctry": "italiya",
     "uni": "unipd"
+  },
+  {
+    "date": "09.03.2027",
+    "tag": "Bolonya",
+    "text": "Magistratura 2027/28: 2-oqim tugaydi (soat 13:00)",
+    "ctry": "italiya",
+    "uni": "unibo"
   },
   {
     "date": "12.03.2027",
@@ -205,7 +226,7 @@
   },
   {
     "date": "19.03.2027",
-    "text": "Messina: vizaga muhtojlar, 1-chaqiriq tugaydi",
+    "text": "Messina: vizaga muhtojlar, 2-chaqiriq tugaydi",
     "tag": "Messina",
     "ctry": "italiya",
     "uni": "unime"

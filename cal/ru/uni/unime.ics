@@ -10,54 +10,56 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:0b122560ab9beabc1405@uniroad
-DTSTAMP:20261223T000000Z
+UID:7e0c9c7164af918a048b@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina (UniMe): 2027/28: не из ЕС\, нуждающиеся 
- в визе\, 1-й набор
-DESCRIPTION:2027/28: не из ЕС\, нуждающиеся в визе\, 
- 1-й набор (02.02 – 19.03.2027)\nЗаявка: https://internationa
- l.unime.it/study-us/application-and-admission\n\nТребования и 
- документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-u
- nime/qabul
+SUMMARY:Messina (UniMe): 2027/28: non-EU\, которым нужна виз
+ а\, 2-й набор
+DESCRIPTION:2027/28: non-EU\, которым нужна виза\, 2-й н
+ абор (02.02 – 19.03.2027)\nЗаявка: https://international.unime
+ .it/study-us/application-and-admission\n\nТребования и доку
+ менты: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unime/qab
+ ul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unime/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Messina (UniMe): 2027/28: не
-  из ЕС\, нуждающиеся в визе\, 1-й набор
+DESCRIPTION:Осталась 1 неделя: Messina (UniMe): 2027/28: non-
+ EU\, которым нужна виза\, 2-й набор
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Messina (UniMe): 2027/28: не из ЕС\, нуж
- дающиеся в визе\, 1-й набор
+DESCRIPTION:Завтра: Messina (UniMe): 2027/28: non-EU\, которым
+  нужна виза\, 2-й набор
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:49aebc18f76c929442c1@uniroad
-DTSTAMP:20261223T000000Z
+UID:b1562dc7897ae85ae959@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:Messina (UniMe): 2027/28: следующий набор
-DESCRIPTION:2027/28: следующий набор (08.04 – 08.05.2027)\n
- Заявка: https://international.unime.it/study-us/application-and-admi
- ssion\n\nТребования и документы: https://uniroad-uz.gi
- thub.io/uprep-site/?lang=ru#uni-unime/qabul
+SUMMARY:Messina (UniMe): 2027/28: non-EU\, которым нужна виз
+ а\, 3-й набор
+DESCRIPTION:2027/28: non-EU\, которым нужна виза\, 3-й н
+ абор (08.04 – 08.05.2027)\nЗаявка: https://international.unime
+ .it/study-us/application-and-admission\n\nТребования и доку
+ менты: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unime/qab
+ ul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unime/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Messina (UniMe): 2027/28: сл
- едующий набор
+DESCRIPTION:Осталась 1 неделя: Messina (UniMe): 2027/28: non-
+ EU\, которым нужна виза\, 3-й набор
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Messina (UniMe): 2027/28: следующий на
- бор
+DESCRIPTION:Завтра: Messina (UniMe): 2027/28: non-EU\, которым
+  нужна виза\, 3-й набор
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

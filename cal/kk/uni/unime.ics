@@ -9,53 +9,54 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:0b122560ab9beabc1405@uniroad
-DTSTAMP:20261223T000000Z
+UID:7e0c9c7164af918a048b@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina (UniMe): 2027/28: визасы қажет non-EU\, 1-хаб
- арландыру
-DESCRIPTION:2027/28: визасы қажет non-EU\, 1-хабарланд
- ыру (02.02 – 19.03.2027)\nӨтінім: https://international.unime.i
- t/study-us/application-and-admission\n\nТалаптар мен құжат
- тар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unime/qabul
+SUMMARY:Messina (UniMe): 2027/28: виза қажет non-EU\, 2-қабыл
+ дау
+DESCRIPTION:2027/28: виза қажет non-EU\, 2-қабылдау (02.02
+  – 19.03.2027)\nӨтінім: https://international.unime.it/study-us/ap
+ plication-and-admission\n\nТалаптар мен құжаттар: https
+ ://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unime/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unime/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Messina (UniMe): 2027/28: визасы 
- қажет non-EU\, 1-хабарландыру
+DESCRIPTION:1 апта қалды: Messina (UniMe): 2027/28: виза қа
+ жет non-EU\, 2-қабылдау
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Messina (UniMe): 2027/28: визасы қажет n
- on-EU\, 1-хабарландыру
+DESCRIPTION:Ертең: Messina (UniMe): 2027/28: виза қажет non-E
+ U\, 2-қабылдау
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:49aebc18f76c929442c1@uniroad
-DTSTAMP:20261223T000000Z
+UID:b1562dc7897ae85ae959@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:Messina (UniMe): 2027/28: келесі хабарландыру
-DESCRIPTION:2027/28: келесі хабарландыру (08.04 – 08.05
- .2027)\nӨтінім: https://international.unime.it/study-us/application-
- and-admission\n\nТалаптар мен құжаттар: https://uniroad
- -uz.github.io/uprep-site/?lang=kk#uni-unime/qabul
+SUMMARY:Messina (UniMe): 2027/28: виза қажет non-EU\, 3-қабыл
+ дау
+DESCRIPTION:2027/28: виза қажет non-EU\, 3-қабылдау (08.04
+  – 08.05.2027)\nӨтінім: https://international.unime.it/study-us/ap
+ plication-and-admission\n\nТалаптар мен құжаттар: https
+ ://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unime/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unime/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Messina (UniMe): 2027/28: келесі 
- хабарландыру
+DESCRIPTION:1 апта қалды: Messina (UniMe): 2027/28: виза қа
+ жет non-EU\, 3-қабылдау
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Messina (UniMe): 2027/28: келесі хабарл
- андыру
+DESCRIPTION:Ертең: Messina (UniMe): 2027/28: виза қажет non-E
+ U\, 3-қабылдау
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

@@ -9,28 +9,54 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:f1376f6df2d268c287ac@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: 2027/28: non-EU-и муқими хориҷ\, даъвати
-  асосӣ (бисёр барномаҳо)
-DESCRIPTION:2027/28: non-EU-и муқими хориҷ\, даъвати а
- сосӣ (бисёр барномаҳо) (07.01 – 07.03.2027)\nАриз
- а: https://apply.unipd.it/\n\nТалабот ва ҳуҷҷатҳо: https
- ://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipd/qabul
+UID:f5bce2a1422d517d3928@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova: 2027/28: барномаҳои бе маҳдудияти ҷ
+ ой\, даъвати 2
+DESCRIPTION:2027/28: барномаҳои бе маҳдудияти ҷой\
+ , даъвати 2 (01.12.2026 – 01.03.2027)\nАриза: https://apply.
+ unipd.it/\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.gith
+ ub.io/uprep-site/?lang=tg#uni-unipd/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipd/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Padova: 2027/28: non-EU-и муқими 
- хориҷ\, даъвати асосӣ (бисёр барномаҳо)
+DESCRIPTION:1 ҳафта монд: Padova: 2027/28: барномаҳои б
+ е маҳдудияти ҷой\, даъвати 2
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Padova: 2027/28: non-EU-и муқими хориҷ\
- , даъвати асосӣ (бисёр барномаҳо)
+DESCRIPTION:Фардо: Padova: 2027/28: барномаҳои бе маҳд
+ удияти ҷой\, даъвати 2
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b798bc67c3287a012a4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Padova: 2027/28: барномаҳои дорои ҷойи маҳд
+ уд\, non-EU-и муқими хориҷа
+DESCRIPTION:2027/28: барномаҳои дорои ҷойи маҳдуд\
+ , non-EU-и муқими хориҷа (07.01 – 07.03.2027)\nАриза: 
+ https://apply.unipd.it/\n\nТалабот ва ҳуҷҷатҳо: https://u
+ niroad-uz.github.io/uprep-site/?lang=tg#uni-unipd/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unipd/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Padova: 2027/28: барномаҳои д
+ орои ҷойи маҳдуд\, non-EU-и муқими хориҷа
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Padova: 2027/28: барномаҳои дорои ҷ
+ ойи маҳдуд\, non-EU-и муқими хориҷа
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

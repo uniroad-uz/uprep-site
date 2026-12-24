@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:90b6bae9e57c14015f70@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Politecnico di Milano: Магистратура 2027/28: early bird
@@ -37,29 +37,58 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8a002e36b2adcf005cc5@uniroad
-DTSTAMP:20261223T000000Z
+UID:2362edc4c8c59633207a@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:Politecnico di Milano: Магистратура 2027/28: жалпы
-  хабарландыру
-DESCRIPTION:Магистратура 2027/28: жалпы хабарланд
- ыру (01.10.2026 – 28.01.2027)\nӨтінім: https://www.polimi.it/en
- /prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-
- qualification/application\n\nТалаптар мен құжаттар: htt
- ps://uniroad-uz.github.io/uprep-site/?lang=kk#uni-polimi/qabul
+SUMMARY:Politecnico di Milano: Магистратура 2027/28: сәуле
+ т және дизайн\, жалпы қабылдау
+DESCRIPTION:Магистратура 2027/28: сәулет және диз
+ айн\, жалпы қабылдау (01.10.2026 – 28.01.2027)\nӨтін
+ ім: https://www.polimi.it/en/prospective-students/how-to-apply/admission
+ -to-laurea-magistrale/foreign-qualification/application\n\nТалапта
+ р мен құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=
+ kk#uni-polimi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-polimi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 апта қалды: Politecnico di Milano: Магистра
- тура 2027/28: жалпы хабарландыру
+ тура 2027/28: сәулет және дизайн\, жалпы қабы
+ лдау
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: Politecnico di Milano: Магистратура 202
- 7/28: жалпы хабарландыру
+ 7/28: сәулет және дизайн\, жалпы қабылдау
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a0a162afd0c77eef9f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Politecnico di Milano: Магистратура 2027/28: инжен
+ ерия\, 2-қабылдау
+DESCRIPTION:Магистратура 2027/28: инженерия\, 2-қаб
+ ылдау (12.01 – 25.02.2027)\nӨтінім: https://www.polimi.it/en/
+ prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-q
+ ualification/application\n\nТалаптар мен құжаттар: http
+ s://uniroad-uz.github.io/uprep-site/?lang=kk#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Politecnico di Milano: Магистра
+ тура 2027/28: инженерия\, 2-қабылдау
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Politecnico di Milano: Магистратура 202
+ 7/28: инженерия\, 2-қабылдау
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

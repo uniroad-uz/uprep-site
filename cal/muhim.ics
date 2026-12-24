@@ -423,26 +423,27 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6bbd48c587982dc60c16@uniroad
+UID:c42f88ddec69ce6fc7aa@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:PoliMi: Politecnico di Milano: magistratura umumiy chaqiriq tugaydi
-DESCRIPTION:Politecnico di Milano: magistratura umumiy chaqiriq tugaydi (28
- .01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#ka
- lendar
+SUMMARY:PoliMi: Politecnico di Milano: arxitektura va dizayn magistraturasi
+  chaqirig'i tugaydi
+DESCRIPTION:Politecnico di Milano: arxitektura va dizayn magistraturasi cha
+ qirig'i tugaydi (28.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.githu
+ b.io/uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: PoliMi: Politecnico di Milano: magistratura umum
- iy chaqiriq tugaydi
+DESCRIPTION:1 hafta qoldi: PoliMi: Politecnico di Milano: arxitektura va di
+ zayn magistraturasi chaqirig'i tugaydi
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: PoliMi: Politecnico di Milano: magistratura umumiy chaq
- iriq tugaydi
+DESCRIPTION:Ertaga: PoliMi: Politecnico di Milano: arxitektura va dizayn ma
+ gistraturasi chaqirig'i tugaydi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -654,6 +655,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:7a1cec495f96e1388675@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:PoliMi: Politecnico di Milano: muhandislik magistraturasi 2027/28\,
+  2-chaqiriq tugaydi
+DESCRIPTION:Politecnico di Milano: muhandislik magistraturasi 2027/28\, 2-c
+ haqiriq tugaydi (25.02.2027)\n\nBarcha muddatlar: https://uniroad-uz.githu
+ b.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: PoliMi: Politecnico di Milano: muhandislik magis
+ traturasi 2027/28\, 2-chaqiriq tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: PoliMi: Politecnico di Milano: muhandislik magistratura
+ si 2027/28\, 2-chaqiriq tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:223aff607828ec10deed@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270225
@@ -697,6 +723,30 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Ca' Foscari: Foundation Year 2027/28: fevral oqimi tuga
  ydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e78b8e139d783f9c7f2f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Padova 2027/28: joyi cheklanmagan dasturlar\, 2-chaqiriq tugaydi
+DESCRIPTION:Padova 2027/28: joyi cheklanmagan dasturlar\, 2-chaqiriq tugayd
+ i (01.03.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-sit
+ e/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Padova 2027/28: joyi cheklanmagan dasturlar\, 2-
+ chaqiriq tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Padova 2027/28: joyi cheklanmagan dasturlar\, 2-chaqiri
+ q tugaydi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -798,26 +848,50 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c3980e5def426e114209@uniroad
+UID:17b4743f225c726dd39a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:Padova: chet elda yashovchi non-EU\, asosiy chaqiriq tugaydi
-DESCRIPTION:Padova: chet elda yashovchi non-EU\, asosiy chaqiriq tugaydi (0
- 7.03.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#k
- alendar
+SUMMARY:Padova: joyi cheklangan dasturlar\, chet elda yashovchi non-EU uchu
+ n chaqiriq tugaydi
+DESCRIPTION:Padova: joyi cheklangan dasturlar\, chet elda yashovchi non-EU 
+ uchun chaqiriq tugaydi (07.03.2027)\n\nBarcha muddatlar: https://uniroad-u
+ z.github.io/uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Padova: chet elda yashovchi non-EU\, asosiy chaq
- iriq tugaydi
+DESCRIPTION:1 hafta qoldi: Padova: joyi cheklangan dasturlar\, chet elda ya
+ shovchi non-EU uchun chaqiriq tugaydi
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Padova: chet elda yashovchi non-EU\, asosiy chaqiriq tu
- gaydi
+DESCRIPTION:Ertaga: Padova: joyi cheklangan dasturlar\, chet elda yashovchi
+  non-EU uchun chaqiriq tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15799ef08c99d1856d06@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Bolonya: Magistratura 2027/28: 2-oqim tugaydi (soat 13:00)
+DESCRIPTION:Magistratura 2027/28: 2-oqim tugaydi (soat 13:00) (09.03.2027)\
+ n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Bolonya: Magistratura 2027/28: 2-oqim tugaydi (s
+ oat 13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Bolonya: Magistratura 2027/28: 2-oqim tugaydi (soat 13:
+ 00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -866,23 +940,23 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e2b357ca4a616547db69@uniroad
+UID:2e040727cd96249486ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina: vizaga muhtojlar\, 1-chaqiriq tugaydi
-DESCRIPTION:Messina: vizaga muhtojlar\, 1-chaqiriq tugaydi (19.03.2027)\n\n
+SUMMARY:Messina: vizaga muhtojlar\, 2-chaqiriq tugaydi
+DESCRIPTION:Messina: vizaga muhtojlar\, 2-chaqiriq tugaydi (19.03.2027)\n\n
  Barcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Messina: vizaga muhtojlar\, 1-chaqiriq tugaydi
+DESCRIPTION:1 hafta qoldi: Messina: vizaga muhtojlar\, 2-chaqiriq tugaydi
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Messina: vizaga muhtojlar\, 1-chaqiriq tugaydi
+DESCRIPTION:Ertaga: Messina: vizaga muhtojlar\, 2-chaqiriq tugaydi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
