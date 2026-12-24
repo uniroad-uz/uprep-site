@@ -302,15 +302,20 @@ def build(pages):
     out += "</section>"
     out += chapter("lugat", "Lug'at", "Italiya jarayonida uchraydigan atamalar.") + table(["Atama", "Ma'nosi"], [[f"<b>{e(x['term'])}</b>", e(x["def"])] for x in load("guide")["glossary"]]) + "</section>"
 
+    return frame(out, pages, "Chet elda o'qish: to'liq qo'llanma", "Italiya, Germaniya, Vengriya, Buyuk Britaniya va Turkiya. Yo'l tanlashdan chet eldagi birinchi haftalargacha.",
+                 "1-bobda umumiy tartib va davlatlar solishtirilgan. Keyin faqat o'zingiz tanlagan davlat bobini boshidan oxirigacha o'qing: qadamlar vaqt tartibida.")
+
+
+def frame(out, pages, title, sub, how, where="har bobning oxirida rasmiy manbalar bor"):
     toc = "".join(f'<li><a href="#{i}"><span>{e(t)}</span><span class="pn">{pages.get(i, "")}</span></a></li>' for i, t in CHAPTERS)
     with open(os.path.join(ROOT, "media", "favicon.svg"), encoding="utf-8") as f:
         mark = f.read()
     date = TODAY.strftime("%d.%m.%Y")
-    return f"""<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><title>Uniroad: chet elda o'qish bo'yicha to'liq qo'llanma</title><style>{CSS}</style></head><body>
-<section class="cover"><div class="mark">{mark}<b>Uniroad</b></div><h1>Chet elda o'qish: to'liq qo'llanma</h1><p>Italiya, Germaniya, Vengriya, Buyuk Britaniya va Turkiya. Yo'l tanlashdan chet eldagi birinchi haftalargacha.</p><p class="d">{date} holati</p></section>
+    return f"""<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><title>Uniroad: {e(title)}</title><style>{CSS}</style></head><body>
+<section class="cover"><div class="mark">{mark}<b>Uniroad</b></div><h1>{e(title)}</h1><p>{e(sub)}</p><p class="d">{date} holati</p></section>
 <section class="toc"><h1>Mundarija</h1><ol>{toc}</ol>
-<div class="note"><p><b>Qanday foydalaniladi.</b> 1-bobda umumiy tartib va davlatlar solishtirilgan. Keyin faqat o'zingiz tanlagan davlat bobini boshidan oxirigacha o'qing: qadamlar vaqt tartibida.</p>
-<p><b>Ma'lumot qayerdan.</b> Matn Uniroad saytining tekshirilgan ma'lumotidan olingan, har bobning oxirida rasmiy manbalar bor. Bu kafolat emas: qabul va viza qarorini universitet va elchixona chiqaradi. Narx va muddat har yili o'zgaradi, topshirishdan oldin rasmiy sahifani oching. Jadvalda 2027 sanasi ko'rinmasa, universitet uni hali e'lon qilmagan yoki rasmiy sahifadan topilmagan.</p></div></section>
+<div class="note"><p><b>Qanday foydalaniladi.</b> {e(how)}</p>
+<p><b>Ma'lumot qayerdan.</b> Matn Uniroad saytining tekshirilgan ma'lumotidan olingan, {e(where)}. Bu kafolat emas: qabul va viza qarorini universitet va elchixona chiqaradi. Narx va muddat har yili o'zgaradi, topshirishdan oldin rasmiy sahifani oching. Jadvalda 2027 sanasi ko'rinmasa, universitet uni hali e'lon qilmagan yoki rasmiy sahifadan topilmagan.</p></div></section>
 {out}</body></html>"""
 
 
@@ -345,33 +350,38 @@ footerTemplate:'<div style="width:100%;padding:0 16mm;font:8pt sans-serif;color:
 """
 
 
-def render(pages):
-    src = os.path.join(OUT, "qollanma.html")
+def render(pages, make, pdf):
+    src = pdf[:-4] + ".html"
     with open(src, "w", encoding="utf-8") as f:
-        f.write(build(pages))
-    subprocess.run(["node", "-e", PRINT, src, PDF], check=True)
-    return subprocess.run(["pdftotext", "-layout", PDF, "-"], check=True, capture_output=True, text=True).stdout.split("\f")
+        f.write(make(pages))
+    subprocess.run(["node", "-e", PRINT, src, pdf], check=True)
+    os.remove(src)
+    return subprocess.run(["pdftotext", "-layout", pdf, "-"], check=True, capture_output=True, text=True).stdout.split("\f")
 
 
-if __name__ == "__main__":
+def find(text):
+    """a chapter starts on the page whose first line is its title"""
+    got = {}
+    for cid, title in CHAPTERS:
+        for n, page in enumerate(text, 1):
+            first = " ".join(page.split())
+            if n > 2 and first.replace("’", "'").startswith(title):
+                got.setdefault(cid, n)
+    missing = [c for c, _ in CHAPTERS if c not in got]
+    if missing:
+        raise SystemExit(f"chapter page not found: {missing}")
+    return got
+
+
+def publish(make, pdf):
     os.makedirs(OUT, exist_ok=True)
-
-    def find(text):
-        """a chapter starts on the page whose first line is its title"""
-        got = {}
-        for cid, title in CHAPTERS:
-            for n, page in enumerate(text, 1):
-                first = " ".join(page.split())
-                if n > 2 and first.replace("’", "'").startswith(title):
-                    got.setdefault(cid, n)
-        missing = [c for c, _ in CHAPTERS if c not in got]
-        if missing:
-            raise SystemExit(f"chapter page not found: {missing}")
-        return got
-
-    pages = find(render({}))
-    text = render(pages)
+    pages = find(render({}, make, pdf))
+    text = render(pages, make, pdf)
     if find(text) != pages:
         raise SystemExit("page numbers moved between the two passes")
     left = [x for x in ("{{", "None", "undefined") if any(x in p for p in text)]
-    print(PDF, len([p for p in text if p.strip()]), "bet", "| boblar:", pages, "| shubhali matn:", left or "yo'q")
+    print(pdf, len([p for p in text if p.strip()]), "bet", "| boblar:", pages, "| shubhali matn:", left or "yo'q")
+
+
+if __name__ == "__main__":
+    publish(build, PDF)
