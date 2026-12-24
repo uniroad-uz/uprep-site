@@ -1888,9 +1888,7 @@
 "2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq. Second class: shu ikki darajadan biri.": "2:1 and 2:2: grade levels of a British degree, 2:1 is higher. Second class: either of these two.",
 "Narxi bor, arzonidan": "With a price, cheapest first",
 "Muddati yaqinidan": "Nearest deadline first",
-"Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Hozircha Buyuk Britaniya va Germaniyaning asosiy dasturlari: qolgan davlatlarda narx universitet sahifasida.": "Tuition for one year, sorted by the euro rate. For now only the main programmes of the UK and Germany: for the other countries the price is on the university page.",
 "Germaniyada 0 € o'qish puli yo'q degani: semestr to'lovi alohida.": "In Germany 0 € means there is no tuition fee: the semester contribution is separate.",
-"Oxirgi kuni hali kelmagan dasturlar. Hozircha Buyuk Britaniya va Germaniyaning asosiy dasturlari: qolgan davlatlarda muddat universitet sahifasida.": "Programmes whose deadline has not passed yet. For now only the main programmes of the UK and Germany: for the other countries the deadline is on the university page.",
 "Germaniya sanalari Yevropa Ittifoqidan tashqaridagi fuqarolar uchun.": "The dates for Germany are for citizens of countries outside the European Union.",
 "bahorda boshlash uchun": "to start in spring",
 "Bahorda boshlash uchun": "To start in spring",
@@ -1909,7 +1907,16 @@
 "Diplom bahosi nemis shkalasida: 1,0 eng yaxshi, 4,0 eng past o'tish bahosi. 5 ballik tizimdagi o'rtacha 4,0 taxminan 2,5 ga teng.": "Degree grade on the German scale: 1.0 is the best, 4.0 the lowest pass. An average of 4.0 on a 5-point scale is about 2.5.",
 "Muddat avgust yoki sentabrda bo'lsa ham, ertaroq topshiring: viza uchun vaqt kerak.": "Even if the deadline is in August or September, apply earlier: the visa takes time.",
 "«Ko'rsatilmagan»: universitet sahifasidan aniq javob topmadik, dastur sahifasidan yoki universitetning o'zidan so'rang.": "“Not stated”: we found no clear answer on the university page, look at the programme page or ask the university itself.",
-"Yetishmayotgan talablar (til yoki diplom bahosi) dastur sahifasida.": "The missing requirements (language or degree grade) are on the programme page."
+"Yetishmayotgan talablar (til yoki diplom bahosi) dastur sahifasida.": "The missing requirements (language or degree grade) are on the programme page.",
+"Narxi topilmadi": "Fee not found",
+"Rasmiy narx jadvali": "Official fee table",
+"Rasmiy ro'yxat va narx": "Official list and fees",
+"Narx bir o'quv yili uchun, Yevropa Ittifoqidan tashqaridagi talabaga.": "Fee for one academic year, for a student from outside the EU.",
+"Narx bir o'quv yili uchun, xorijlik talabaga.": "Fee for one academic year, for an international student.",
+"Rasmiy sahifada jadval qaysi yilniki ekani yozilmagan.": "The official page does not say which year the table is for.",
+"«Narxi topilmadi»: rasmiy sahifalarda aniq narx yo'q, universitetdan so'rang.": "“Fee not found”: there is no exact fee on the official pages, ask the university.",
+"Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Britaniya va Germaniyaning asosiy dasturlari, Vengriya va Turkiyaning deyarli hamma dasturlari. Italiyada narx oila daromadiga bog'liq: universitet sahifasida.": "Tuition for one year, sorted by the euro rate. The main courses of the UK and Germany, almost all courses of Hungary and Turkey. In Italy the fee depends on family income: see the university page.",
+"Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Vengriyaning 9 ta universiteti. Qolganlarida muddat universitet sahifasida.": "Courses whose deadline has not passed yet: the main courses of the UK and Germany, 9 universities in Hungary. For the others the deadline is on the university page."
 },
 "p": [
 [
@@ -2875,6 +2882,18 @@
 [
 "^Ingliz tilidagi (\\d+) ta dastur bor\\. Ro'yxat to'liq kursda\\.$",
 "$1 programmes in English. The list is in the full course."
+],
+[
+"^Narx bir o'quv yili uchun, Yevropa Ittifoqidan tashqaridagi talabaga: (\\d{4}/\\d\\d) jadvali\\.$",
+"Fee for one academic year, for a student from outside the EU, table for $1."
+],
+[
+"^Narx bir o'quv yili uchun, xorijlik talabaga: (\\d{4}/\\d\\d) jadvali\\.$",
+"Fee for one academic year, for an international student, table for $1."
+],
+[
+"^≈ belgisi: Yevropa Markaziy bankining (\\d\\d\\.\\d\\d\\.\\d{4}) kursi bo'yicha evroda\\.$",
+"The ≈ sign: in euros at the European Central Bank rate of $1."
 ]
 ]
 }

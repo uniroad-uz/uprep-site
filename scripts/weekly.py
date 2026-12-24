@@ -215,9 +215,39 @@ def de_progs():
     return bad, old
 
 
+def ht_progs():
+    """content/htprog.json (Hungary, Turkey): well formed, the same courses as the lists, no fee below the "from" price of the university; dates that have passed"""
+    bad, old, C = [], [], json.loads(Path("content/htprog.json").read_text())["unis"]
+    G = {u["id"]: u for f in ("hungary", "turkey") for u in unis(f)}
+    rate = {**json.loads(Path("content/site.json").read_text())["rates"], "EUR": 1}
+    if set(C) != set(G):
+        bad.append(f"htprog.json: universitetlar mos emas: {sorted(set(C) ^ set(G))}")
+    for i, x in C.items():
+        u, names = G.get(i) or {}, {"b": [], "m": []}
+        for r in x["p"]:
+            # level|name|yearly fee[ currency]|page|last day
+            if not re.fullmatch(r"[bmc]\|[^|]{2,140}(\|(\d{2,8}( [A-Z]{3})?)?(\|(https://[^|\s]+)?(\|\d\d\.\d\d\.\d{4})?)?)?", r):
+                bad.append(f"htprog.json: {i} qator noto'g'ri: {r[:60]}")
+                continue
+            p = r.split("|") + [""] * 4
+            names["m" if p[0] == "m" else "b"].append(p[1])
+            if p[2] and i in {k for k in G if G[k].get("sh") is not None}:
+                v, cur = (p[2].split() + [x["cur"]])[:2]
+                if int(v) / rate[cur] < u["fy"] * 0.5:
+                    bad.append(f"htprog.json: {i} {p[1]} narxi universitetning eng past narxidan ancha arzon: {p[2]}")
+            if p[4] and date(int(p[4][6:]), int(p[4][3:5]), int(p[4][:2])) < date.today():
+                old.append(f"{i}: {p[1]} {p[4]}")
+        for k, key in (("b", "enb"), ("m", "enm")):
+            if sorted(names[k]) != sorted((u.get(key) or {}).get("list") or []):
+                bad.append(f"htprog.json: {i} {key} ro'yxati mos emas: {sorted(set(names[k]) ^ set((u.get(key) or {}).get('list') or []))[:4]}")
+        if x.get("dl") and date(int(x["dl"][6:]), int(x["dl"][3:5]), int(x["dl"][:2])) < date.today():
+            old.append(f"{i}: hamma dasturlar {x['dl']}")
+    return bad, old
+
+
 def finish():
     bad = []
-    names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem not in ("photos", "courses", "deprog"))
+    names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem not in ("photos", "courses", "deprog", "htprog"))
     for p in Path("content").rglob("*.json"):
         try:
             json.loads(p.read_text())
@@ -235,16 +265,18 @@ def finish():
             out, code = i18n(lang, "build")
             if code:
                 bad.append(f"{lang}: build ishlamadi: {out[-200:]}")
-            for n in ("photos", "courses", "deprog"):
+            for n in ("photos", "courses", "deprog", "htprog"):
                 Path(f"content/{lang}/{n}.json").unlink(missing_ok=True)
         r = subprocess.run([sys.executable, "scripts/build_ics.py"], capture_output=True, text=True)
         print(r.stdout.strip()[-120:])
         if r.returncode:
             bad.append("build_ics ishlamadi: " + r.stderr[-200:])
-    dbad, dold = de_progs()
-    bad += grant_dates() + match_numbers() + uni_counts() + fee_examples() + uni_facts() + uk_courses() + dbad
+    (dbad, dold), (hbad, hold) = de_progs(), ht_progs()
+    bad += grant_dates() + match_numbers() + uni_counts() + fee_examples() + uni_facts() + uk_courses() + dbad + hbad
     if dold:
         print(f"deprog.json: {len(dold)} ta muddat o'tgan, yangi sanani tekshiring: " + "; ".join(dold[:12]))
+    if hold:
+        print(f"htprog.json: {len(hold)} ta muddat o'tgan, yangi sanani tekshiring: " + "; ".join(hold[:12]))
     if "noindex" not in Path("index.html").read_text():
         bad.append("index.html da noindex yo'q")
     print("\n".join("XATO " + b for b in bad) if bad else "HAMMASI JOYIDA")

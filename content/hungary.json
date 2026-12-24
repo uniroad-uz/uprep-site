@@ -661,18 +661,19 @@
       "web": "https://semmelweis.hu",
       "founded": "1769",
       "focus": "Tibbiyot, stomatologiya, farmatsiya, sog'liqni saqlash",
-      "fee": "Tibbiyot va stomatologiya: semestriga 9 340 €. Hamshiralik, optometriya, dietologiya, akusherlik: semestriga 3 800–4 350 € (2027/28 dastur sahifalari).",
+      "fee": "2027/28, semestriga: umumiy tibbiyot va stomatologiya 9 340 €, farmatsevtika 5 820 €, hamshiralik, fizioterapiya va boshqa bakalavrlar 3 800–4 640 €, magistratura 3 600–12 000 €.",
       "deadline": "Sentyabr 2027: tibbiyot va stomatologiya 31.05.2027 gacha; sog'liqni saqlash fanlari 31.07.2027 gacha.",
       "apply": "Universitetning onlayn ariza tizimi (apply.semmelweis.hu). Ariza (qabul) to'lovi: tibbiyot va stomatologiya 250 €, boshqa dasturlar 340–475 €.",
       "src": [
         "https://semmelweis.hu/admission/programs/medicine/",
-        "https://semmelweis.hu/admission/programs/nursing/"
+        "https://semmelweis.hu/admission/programs/nursing/",
+        "https://semmelweis.hu/admission/programs/"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
-      "feeShort": "3 800–9 340 €/semestr",
-      "fy": 7600,
+      "feeShort": "3 600–12 000 €/semestr",
+      "fy": 7200,
       "due": [
         {
           "date": "31.05.2027",
@@ -696,31 +697,33 @@
       },
       "qs": "-",
       "enb": {
-        "n": 8,
+        "n": 11,
         "list": [
           "Conductive Education",
+          "Dentistry",
           "Dietetics",
+          "General Medicine",
           "Health Care Management with Health Tourism",
           "Midwifery",
           "Nursing",
           "Optometry",
+          "Pharmaceutical Sciences",
           "Physiotherapy",
           "Public Health Supervisor"
         ],
-        "note": "Tibbiyot, stomatologiya va farmatsevtika alohida: ular 5–6 yillik yaxlit dastur.",
-        "src": "https://semmelweis.hu/english/education/english-language-program/"
+        "note": "Umumiy tibbiyot, stomatologiya va farmatsevtika 5–6 yillik yaxlit dastur, qolganlari bakalavr.",
+        "src": "https://semmelweis.hu/admission/programs/"
       },
       "enm": {
-        "n": 4,
-        "min": true,
+        "n": 5,
         "list": [
+          "Clinical Translational Medicine",
           "Nursing",
           "Physiotherapy",
           "Psychobiology",
           "Systemic Psychology"
         ],
-        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
-        "src": "https://semmelweis.hu/english/education/english-language-program/"
+        "src": "https://semmelweis.hu/admission/programs/"
       },
       "til": {
         "v": "IELTS 5.5 yoki TOEFL 50",
@@ -743,12 +746,13 @@
       "founded": "1635",
       "focus": "Stipendium Hungaricum'da keng tanlov: informatika, tabiiy va ijtimoiy fanlar",
       "fee": "Semestriga 1 990–8 000 €, ko'p dasturlarda 2 500–4 190 €.",
-      "deadline": "Sentyabr 2027: ko'p dasturlar 31.05.2027 gacha; ayrimlari ertaroq (15.01, 31.03 yoki 30.04.2027), bir nechtasi 08.06.2027 gacha.",
+      "deadline": "Sentyabr 2027: ko'p dasturlar 31.05.2027 gacha; ayrimlari ertaroq (sun'iy intellekt va Data Science 15.03, informatika bakalavri 30.04), psixologiya va pedagogika 08.06.2027 gacha.",
       "apply": "DreamApply portali (apply.elte.hu). Ariza to'lovi dasturga qarab 50–180 €, ko'pincha 100 €; erta topshirganlarga chegirma bor.",
       "src": [
-        "https://apply.elte.hu/courses"
+        "https://apply.elte.hu/courses",
+        "https://www.elte.hu/en/find-degree-program"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "1 990–8 000 €/semestr",
@@ -768,14 +772,82 @@
       },
       "qs": "595",
       "enb": {
-        "v": "Bor",
-        "note": "Universitet barcha darajalarda jami 100 dan ortiq inglizcha dastur borligini yozadi, bakalavr va magistraturani ajratmagan.",
-        "src": "https://apply.elte.hu/institutions/institution/4-eotvos-lorand-university"
+        "n": 15,
+        "list": [
+          "Applied Economics",
+          "Chemistry",
+          "Computer Science",
+          "Early Childhood Education",
+          "English and American Studies",
+          "Hungarian",
+          "International Relations",
+          "Kindergarten Education",
+          "Mechanical Engineering",
+          "Music Culture",
+          "Neo-Latin Languages and Cultures Specialized in Romanian Studies",
+          "Pedagogy",
+          "Psychology",
+          "Sociology",
+          "Special Needs Education"
+        ],
+        "note": "Ro'yxat universitetning o'z saytidan: 2027/28 uchun qabul e'lon qilingan inglizcha dasturlar.",
+        "src": "https://www.elte.hu/en/find-degree-program"
       },
       "enm": {
-        "v": "Bor",
-        "note": "Universitet barcha darajalarda jami 100 dan ortiq inglizcha dastur borligini yozadi, bakalavr va magistraturani ajratmagan.",
-        "src": "https://apply.elte.hu/institutions/institution/4-eotvos-lorand-university"
+        "n": 49,
+        "list": [
+          "American Studies",
+          "Applied Mathematics",
+          "Artificial Intelligence",
+          "Assyriology",
+          "Astronomy",
+          "Biology",
+          "Buddhist Studies",
+          "Cartography",
+          "Central European Studies",
+          "Chemistry",
+          "Communication and Media Studies",
+          "Community and Civil Development Studies",
+          "Computational and Cognitive Neuroscience",
+          "Computational Social and Behavioral Science",
+          "Computer Science for Autonomous Systems",
+          "Cultural Anthropology",
+          "Cultural Heritage Studies",
+          "Cultural Mediation",
+          "Data Science",
+          "Economic Analysis",
+          "Educational Science",
+          "Emotion Artificial Intelligence (EMAI4EU)",
+          "English Studies",
+          "Environmental Science",
+          "Ethnic and Minority Policy",
+          "European and International Business Law (LL.M.)",
+          "European Human Rights (LL.M.)",
+          "Film Studies",
+          "Geography",
+          "Geoinformatics",
+          "Geology",
+          "Health Policy, Planning and Financing",
+          "Human Resource Counselling",
+          "Indology",
+          "Instruction of English as a Foreign Language",
+          "International Relations",
+          "Law, Politics and Economics",
+          "Logic and Philosophy of Science",
+          "Mathematics",
+          "Mechanical Engineering",
+          "Meteorology",
+          "Philosophy",
+          "Physics",
+          "Psychology",
+          "Romanian Language, Literature and Culture",
+          "Semiotics",
+          "Social Integration",
+          "Social Policy",
+          "Survey Statistics and Data Analytics"
+        ],
+        "note": "Ro'yxat universitetning o'z saytidan: 2027/28 uchun qabul e'lon qilingan inglizcha dasturlar.",
+        "src": "https://www.elte.hu/en/find-degree-program"
       },
       "_m": {
         "i": {
@@ -800,7 +872,7 @@
       "web": "https://www.bme.hu",
       "founded": "1782",
       "focus": "Muhandislik, arxitektura, informatika",
-      "fee": "2026/27: Yevropa Ittifoqidan tashqaridagilar uchun ko'p dasturlarda semestriga 3 200–5 000 €. 2027/28 narxlari hali e'lon qilinmagan.",
+      "fee": "2026/27, Yevropa Ittifoqidan tashqaridagilar uchun semestriga: bakalavr 3 200–3 500 €, magistratura 3 500–4 000 €, moliya va menejment magistraturasi 2 200 €. 2027/28 narxlari hali e'lon qilinmagan.",
       "deadline": "2027/28 muddati hali e'lon qilinmagan (22.12.2026). Oldingi yil: 1.04–15.05.2026.",
       "apply": "e-admission.bme.hu portali orqali; ariza to'lovi 150 €. Bakalavr uchun kirish imtihoni bor.",
       "src": [
@@ -808,11 +880,11 @@
         "https://xplore.bme.hu/tuition-fees/",
         "https://www.bme.hu/en/application_and_admission"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
-      "feeShort": "3 200–5 000 €/semestr",
-      "fy": 6400,
+      "feeShort": "2 200–4 000 €/semestr",
+      "fy": 4400,
       "dueNote": "Hali e'lon qilinmagan",
       "req": "IELTS 5.5 + kirish imtihoni",
       "reqNote": "Muhandislik bakalavriga onlayn imtihon bor: matematika va fizika (kimyo muhandisligida kimyo yoki fizika).",
@@ -826,32 +898,52 @@
       },
       "qs": "751–760",
       "enb": {
-        "n": 5,
-        "min": true,
-        "list": [
-          "Chemical Engineering",
-          "Civil Engineering",
-          "Computer Engineering",
-          "Electrical Engineering",
-          "Mechanical Engineering"
-        ],
-        "note": "Universitetning 2022/23 rasmiy katalogi bo'yicha: yangisini topmadik, hozirgi ro'yxatni universitetdan so'rang.",
-        "src": "https://www.bme.hu/sites/default/files/csatolmanyok/Bulletin%202022-2023_full.pdf"
-      },
-      "enm": {
-        "n": 7,
-        "min": true,
+        "n": 11,
         "list": [
           "Architecture",
           "Chemical Engineering",
-          "Computer Engineering",
-          "Construction Information Technology Engineering",
+          "Civil Engineering",
+          "Computer Science Engineering",
           "Electrical Engineering",
-          "Environmental Engineering",
-          "Mechanical Engineering Modelling"
+          "Engineering Management",
+          "Mathematics",
+          "Mechanical Engineering",
+          "Physicist-Engineer",
+          "Physics",
+          "Vehicle Engineering"
         ],
-        "note": "Universitetning 2022/23 rasmiy katalogi bo'yicha: yangisini topmadik, hozirgi ro'yxatni universitetdan so'rang.",
-        "src": "https://www.bme.hu/sites/default/files/csatolmanyok/Bulletin%202022-2023_full.pdf"
+        "note": "Ro'yxat 2026/27 rasmiy narx jadvalidan. 2027/28 da qaysi dasturlar ochilishini universitet saytidan tekshiring.",
+        "src": "https://xplore.bme.hu/tuition-fees/"
+      },
+      "enm": {
+        "n": 23,
+        "list": [
+          "Applied Mathematics",
+          "Architecture",
+          "Autonomous Vehicle Control Engineering",
+          "Chemical Engineering",
+          "Computer Science Engineering",
+          "Construction Information Technology Engineering",
+          "Design and Development Engineering for a Circular Economy",
+          "Electrical Engineering",
+          "Engineering Management",
+          "Finance",
+          "Infrastructure Engineering",
+          "Land Surveying and Geographical Information Systems Engineering",
+          "Logistics Engineering",
+          "Management and Leadership",
+          "Mathematics",
+          "Mechanical Engineering Modelling",
+          "Medical Physics",
+          "Physics",
+          "Regional and Environmental Economic Studies",
+          "Semiconductor Engineering",
+          "Structural Engineering",
+          "Transportation Engineering",
+          "Vehicle Engineering"
+        ],
+        "note": "Ro'yxat 2026/27 rasmiy narx jadvalidan. 2027/28 da qaysi dasturlar ochilishini universitet saytidan tekshiring.",
+        "src": "https://xplore.bme.hu/tuition-fees/"
       },
       "_m": {
         "i": {
@@ -883,7 +975,7 @@
         "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
         "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "6 600–12 000 €/yil",
@@ -909,30 +1001,54 @@
         "v": "Ko'pchiligi",
         "list": [
           "Applied Economics",
-          "Business Informatics",
           "Business and Management",
+          "Business Informatics",
           "Communication and Media Science",
           "Data Science in Business",
           "International Business",
           "International Relations",
-          "Philosophy, Politics, Economy (PPE)"
+          "Philosophy, Politics, Economics (PPE)"
         ],
         "note": "Universitetda 8 ta bakalavr bor, 80 foizdan ortig'ini ingliz tilida o'qish mumkin. Tilini dastur sahifasidan tekshiring.",
-        "src": "https://www.uni-corvinus.hu/post/landing-page/programmes/?lang=en"
+        "src": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en"
       },
       "enm": {
         "v": "Ko'pchiligi",
         "list": [
+          "Advanced Supply Chain Management",
+          "Agile Entrepreneurship",
+          "Artificial Intelligence in Business",
+          "Business Informatics",
+          "Climate Policy and Regional Development",
+          "Communication and Media Studies",
+          "Design, Business, Society",
+          "Digital Innovation",
           "Economic Analysis",
+          "Economic Behavior Analysis",
           "Finance",
+          "Global Development Policy",
+          "Health Economic Evaluation",
+          "Innovation and Entrepreneurship",
+          "Intellectual Property Management",
+          "International Accounting and Auditing",
+          "International Economy and Business",
+          "International MBA",
           "International Relations",
-          "Management and Leadership with CEMS",
+          "International Sport Business",
+          "Management",
+          "Management and Leadership",
           "Marketing",
+          "Marketing Strategy and Innovation",
+          "Political Economy",
           "Public Governance",
-          "Social Data Science"
+          "Public Policy and Management",
+          "Social Data Science",
+          "Strategic Project Management",
+          "Sustainability Management and Entrepreneurship",
+          "Wicked Social Problems"
         ],
-        "note": "Magistraturaning taxminan 90 foizini ingliz tilida o'qish mumkin. Ro'yxatda bir qismi, tilini dastur sahifasidan tekshiring.",
-        "src": "https://www.uni-corvinus.hu/post/landing-page/programmes/?lang=en"
+        "note": "Magistraturaning taxminan 90 foizini ingliz tilida o'qish mumkin. Tilini dastur sahifasidan tekshiring.",
+        "src": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en"
       },
       "_m": {
         "i": {
@@ -953,18 +1069,18 @@
       "web": "https://unideb.hu",
       "founded": "1912",
       "focus": "Tibbiyot, muhandislik, qishloq xo'jaligi va boshqa ko'p yo'nalishlar",
-      "fee": "2027/28: tibbiyot va stomatologiya yiliga 19 500 USD; boshqa ingliz tilidagi dasturlar yiliga taxminan 4 500–8 000 USD.",
+      "fee": "2027/28, yiliga: tibbiyot va stomatologiya 19 500 USD, farmatsevtika 8 000 USD, boshqa bakalavrlar 6 000–10 000 USD, magistratura 5 500–10 000 USD.",
       "deadline": "Sentyabr 2027: barcha dasturlar 15.05.2027 gacha (fevral 2027 qabuli: 1.11.2026).",
       "apply": "Universitetning onlayn arizasi (edu.unideb.hu). Ariza to'lovi 150 USD, kirish imtihoni 350 USD.",
       "src": [
         "https://edu.unideb.hu/p/application-and-admission",
         "https://edu.unideb.hu/p/tuition-fee-application-entrance-fee"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
-      "feeShort": "4 500–19 500 $/yil",
-      "fy": 4210,
+      "feeShort": "5 500–19 500 $/yil",
+      "fy": 5145,
       "due": [
         {
           "date": "15.05.2027",
@@ -982,26 +1098,91 @@
       "enb": {
         "n": 36,
         "list": [
+          "Agricultural Engineering",
+          "Biochemical Engineering",
+          "Biology",
+          "Biotechnology",
+          "Business Administration and Management",
+          "Business Informatics",
+          "Chemical Engineering",
+          "Chemistry",
+          "Civil Engineering",
+          "Classical Performing Arts (Music)",
+          "Commerce and Marketing",
           "Communication and Media Studies",
+          "Computer Science",
+          "Computer Science Engineering",
+          "Contemporary Music",
+          "Dentistry",
+          "Earth Sciences",
+          "Electrical Engineering",
+          "Engineering Management",
           "English and American Studies",
-          "Health Care and Disease Prevention (Public Health)",
-          "Nursing and Patient Care (Physiotherapy)",
+          "Environmental Engineering",
+          "Food Engineering",
+          "Kindergarten Education",
+          "Mathematics",
+          "Mechanical Engineering",
+          "Mechatronics Engineering",
+          "Medicine",
+          "Musical Creative Art and Musicology",
+          "Nursing",
+          "Pharmacy",
+          "Physics",
+          "Physiotherapy",
+          "Precision Agricultural Engineering",
           "Psychology",
-          "Romance Philology and Cultures (French Studies)"
+          "Public Health",
+          "Vehicle Engineering"
         ],
-        "note": "Yana 3 ta yaxlit tibbiyot dasturi bor. Soni universitetning rasmiy hisobotidan, ro'yxatda bir qismi.",
-        "src": "https://edu.unideb.hu/p/facts-and-figures"
+        "note": "Shu jumladan 3 ta yaxlit dastur: tibbiyot, stomatologiya va farmatsevtika. Ro'yxat 2027/28 rasmiy narx jadvalidan.",
+        "src": "https://edu.unideb.hu/p/tuition-fee-application-entrance-fee"
       },
       "enm": {
-        "n": 42,
+        "n": 39,
         "list": [
+          "Agricultural Environmental Management Engineering",
+          "Agricultural Water Management Engineering",
           "American Studies",
+          "Animal Husbandry Engineering",
+          "Applied Mathematics",
+          "Artificial Intelligence",
+          "Biology",
+          "Business Informatics",
+          "Chemical Engineering",
+          "Chemistry",
+          "Classical Musical Performance",
+          "Computer Science",
+          "Computer Science Engineering",
+          "Crop Production Engineering",
+          "Data Science",
+          "Electrical Engineering",
+          "Engineering Management",
           "English Studies",
+          "Environmental Engineering",
+          "Environmental Sciences",
+          "European and International Business Law (LL.M.)",
+          "Food Safety and Quality Engineering",
+          "Geography",
+          "Geoinformatics",
+          "Hydrobiology and Water Quality Management",
           "Instruction of English as a Foreign Language",
-          "Public Health"
+          "International Economy and Business",
+          "Mechanical Engineering",
+          "Mechatronical Engineering",
+          "Molecular Biology",
+          "Pharmaceutical Research and Development Manager",
+          "Physics",
+          "Plant Protection",
+          "Public Health",
+          "Social Work and Social Economics",
+          "Social Work in Health Care",
+          "Sports Engineering",
+          "Urban Systems Engineering",
+          "Vehicle Engineering"
         ],
-        "note": "Soni universitetning rasmiy hisobotidan, ro'yxatda bir qismi.",
-        "src": "https://edu.unideb.hu/p/facts-and-figures"
+        "note": "Ro'yxat 2027/28 rasmiy narx jadvalidan.",
+        "src": "https://edu.unideb.hu/p/tuition-fee-application-entrance-fee"
       },
       "_m": {
         "i": {
@@ -1026,17 +1207,18 @@
       "web": "https://u-szeged.hu",
       "founded": "1872",
       "focus": "Tibbiyot, farmatsiya, tabiiy fanlar, informatika",
-      "fee": "Ko'p dasturlarda semestriga 1 800–3 500 €. Umumiy tibbiyot semestriga 7 900 €, stomatologiya 8 000 €, farmatsiya 5 420 €.",
+      "fee": "2025/26 rasmiy jadvali, semestriga: bakalavr 1 800–3 500 €, magistratura 1 600–4 100 €. Umumiy tibbiyot 7 900 €, stomatologiya 8 000 €, farmatsiya 5 420 €.",
       "deadline": "Sentyabr 2027: dasturga qarab 15.03–30.06.2027; ko'pi 30.04 yoki 15.06.2027 gacha. Tibbiyot, stomatologiya, farmatsiya: 01.06.2027.",
       "apply": "DreamApply portali (apply.u-szeged.hu). Ariza to'lovi har bir dastur uchun 79 €; tibbiyot yo'nalishlarida ariza va imtihon birga 300 €.",
       "src": [
-        "https://apply.u-szeged.hu/courses"
+        "https://apply.u-szeged.hu/courses",
+        "https://u-szeged.hu/tuition-fees-2025"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
-      "feeShort": "1 800–8 000 €/semestr",
-      "fy": 3600,
+      "feeShort": "1 600–8 000 €/semestr",
+      "fy": 3200,
       "due": [
         {
           "date": "30.04.2027",
@@ -1052,29 +1234,55 @@
       },
       "qs": "633",
       "enb": {
-        "n": 5,
+        "n": 14,
         "min": true,
         "list": [
+          "Agricultural Engineering",
+          "Biochemical Engineering",
           "Business Administration and Management",
           "Communication and Media Studies",
           "Computer Science",
+          "Dental Medicine",
           "English and American Studies",
-          "Psychology"
+          "General Medicine",
+          "Music and Performing Arts",
+          "Nursing",
+          "Pharmacy",
+          "Physiotherapy",
+          "Psychology",
+          "Tourism and Catering"
         ],
-        "note": "Ariza portalida barcha darajalarda jami 119 ta dastur bor. Ro'yxatda bir qismi.",
-        "src": "https://u-szeged.hu/english/study-programmes"
+        "note": "Ro'yxat 2025/26 rasmiy narx jadvalidan, yangisini topmadik. Computer Science 2025/26 da faqat hamkor tashkilotlar orqali edi: 2027/28 da o'zingiz topshira olasizmi, so'rang.",
+        "src": "https://u-szeged.hu/tuition-fees-2025"
       },
       "enm": {
-        "n": 4,
+        "n": 21,
         "min": true,
         "list": [
+          "American Studies",
+          "Applied Mathematics",
+          "Biology",
+          "Chemistry",
+          "Classical Musical Instrumental Performance",
+          "Classical Singing",
+          "Comparative Intellectual Property Law (LL.M.)",
+          "Computer Science",
           "Educational Assessment",
           "Educational Sciences",
           "English Studies",
-          "Instruction of English as a Foreign Language"
+          "Food Engineering",
+          "Geography",
+          "Geoinformatics",
+          "Human Resource Counselling",
+          "Instruction of English as a Foreign Language",
+          "International and European Trade and Investment Law (LL.M.)",
+          "International Economy and Business",
+          "International Relations",
+          "Philosophy",
+          "Study of Religions"
         ],
-        "note": "Ariza portalida barcha darajalarda jami 119 ta dastur bor. Ro'yxatda bir qismi.",
-        "src": "https://u-szeged.hu/english/study-programmes"
+        "note": "Ro'yxat 2025/26 rasmiy narx jadvalidan, yangisini topmadik.",
+        "src": "https://u-szeged.hu/tuition-fees-2025"
       },
       "_m": {
         "i": {
@@ -1099,17 +1307,18 @@
       "web": "https://pte.hu",
       "founded": "1367",
       "focus": "Tibbiyot, stomatologiya, biznes, muhandislik",
-      "fee": "Ko'p dasturlarda semestriga 1 500–4 500 € yoki yiliga 4 800–9 000 €; muhandislik semestriga 3 400–4 000 USD. Umumiy tibbiyot yiliga 16 750 USD, stomatologiya yiliga 17 350 USD, farmatsiya yiliga 8 400 €.",
+      "fee": "Ko'p dasturlarda semestriga 2 000–5 500 €, muhandislik va arxitekturada 3 400–4 000 USD. Umumiy tibbiyot yiliga 16 750 USD, stomatologiya yiliga 17 350 USD, farmatsiya yiliga 8 400 €.",
       "deadline": "2027/28: ko'p dasturlar 15.06.2027 gacha; boshqalari 15.05–20.06.2027; tibbiyot, stomatologiya va farmatsiya 30.06.2027 gacha.",
       "apply": "DreamApply portali (apply.pte.hu). Ariza to'lovi dasturga qarab 100–200 € yoki 150–200 USD.",
       "src": [
-        "https://apply.pte.hu/courses"
+        "https://apply.pte.hu/courses",
+        "https://international.pte.hu/admission/fees"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
-      "feeShort": "1 500–4 500 €/semestr",
-      "fy": 3000,
+      "feeShort": "2 000–5 500 €/semestr",
+      "fy": 4000,
       "due": [
         {
           "date": "15.06.2027",
@@ -1125,52 +1334,103 @@
       },
       "qs": "791–800",
       "enb": {
-        "n": 18,
-        "min": true,
+        "n": 39,
         "list": [
           "Archaeology",
+          "Architectural Engineering",
+          "Architecture",
+          "Biology",
+          "Biotechnology",
           "Business Administration and Management",
+          "Ceramics Design",
           "Chemistry",
-          "Communication and Media Science",
-          "Designer Making (Ceramics Design)",
+          "Choir Conducting",
+          "Civil Engineering",
+          "Classical Instrumental Music Performance",
+          "Classical Singing",
+          "Communication and Media Studies",
+          "Computer Science",
+          "Computer Science Engineering",
+          "Dentistry",
           "Dietetics",
           "Earth Sciences",
           "Electronic Music and Media Art",
           "English and American Studies",
+          "Fashion and Textiles Design",
+          "General Medicine",
           "Geography",
+          "Graphic Design",
           "International Relations",
           "Liberal Arts",
+          "Mechanical Engineering",
           "Nursing",
-          "Orchestral and Choral Conducting",
+          "Painting",
           "Pedagogy",
+          "Pharmacy",
           "Physics",
+          "Physiotherapy",
+          "Pre-school Teaching",
           "Psychology",
-          "Social Work"
+          "Romology",
+          "Sculpture",
+          "Social Work",
+          "Sports Coaching"
         ],
-        "note": "Universitet barcha darajalarda 80 dan ortiq inglizcha dastur borligini yozadi. Ro'yxatda bir qismi.",
-        "src": "https://international.pte.hu/sites/international.pte.hu/files/2026-02/Program%20Guide%202026-2027%20web.pdf"
+        "note": "Ro'yxat universitetning rasmiy narx jadvalidan.",
+        "src": "https://international.pte.hu/admission/fees"
       },
       "enm": {
-        "n": 14,
-        "min": true,
+        "n": 46,
         "list": [
           "Adult Education (Andragogy)",
           "Aesthetics",
           "American Studies",
           "Archaeology",
+          "Architectural Engineering",
           "Balkan Studies",
+          "Biology",
+          "Biomedical Engineering",
+          "Biotechnology",
           "Business Development",
           "Ceramics Design",
+          "Chemistry",
+          "Choir Conducting",
+          "Classical Instrumental Music Performance",
+          "Classical Singing (Opera)",
+          "Clinical Laboratory Science",
+          "Complex Rehabilitation",
+          "Computer Science Engineering",
+          "Cultural Heritage Studies",
+          "Earth Sciences",
           "English Studies",
+          "Environmental Education and Sustainability",
+          "Geography",
+          "Geoinformatics",
+          "Healthcare Management",
           "History",
+          "Human Ecology",
+          "Human Kinesiology",
+          "Human Resource Counselling",
           "Instruction of English as a Foreign Language",
+          "Interior and Spatial Design",
           "International Relations",
           "Management and Leadership",
+          "Nursing",
+          "Nutritional Sciences",
+          "Physics",
+          "Physiotherapy",
+          "Psychology",
+          "Recreation",
+          "Social Policy",
           "Social Work",
+          "Sociology (Data Analytics)",
+          "Sports Coaching",
+          "Sports Management",
+          "Structural Engineering",
           "Tourism Management"
         ],
-        "note": "Universitet barcha darajalarda 80 dan ortiq inglizcha dastur borligini yozadi. Ro'yxatda bir qismi.",
-        "src": "https://international.pte.hu/sites/international.pte.hu/files/2026-02/Program%20Guide%202026-2027%20web.pdf"
+        "note": "Ro'yxat universitetning rasmiy narx jadvalidan.",
+        "src": "https://international.pte.hu/admission/fees"
       },
       "_m": {
         "i": {
@@ -1200,7 +1460,7 @@
       "src": [
         "https://apply.uni-mate.hu/courses"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "1 500–3 300 €/semestr",
@@ -1221,8 +1481,8 @@
       "enb": {
         "n": 12,
         "list": [
-          "Agricultural Engineering",
           "Agricultural and Business Digitalization",
+          "Agricultural Engineering",
           "Biochemical Engineering",
           "Business Administration and Management",
           "Environmental Engineering",
@@ -1242,11 +1502,32 @@
           "Agricultural Biotechnology",
           "Agricultural Economist",
           "Agricultural Water Management Engineering",
+          "Animal Husbandry Engineering",
+          "Animal Nutrition and Feed Safety Engineering",
           "Aquaculture",
+          "Biosystems Engineering",
+          "Business Development",
+          "Crop Production Engineering",
+          "Danube AgriFood Master (joint degree)",
+          "Ecotoxicology",
+          "Engineering Management",
+          "Environmental Engineering",
+          "Finance",
+          "Food Safety and Quality Engineering",
+          "Food Science and Technology Engineering",
+          "Horticultural Engineering",
+          "Landscape Architecture and Garden Design",
+          "Management and Leadership",
+          "Mechanical Engineering",
+          "Photography",
+          "Plant Protection",
+          "Rural Development Engineering",
+          "Supply Chain Management",
+          "Tourism Management",
           "Urban Systems Engineering",
-          "Viticulture and Oenology Engineering"
+          "Viticulture and Oenology Engineering",
+          "Wildlife Management Engineering"
         ],
-        "note": "Ro'yxatda bir qismi.",
         "src": "https://en.uni-mate.hu/bsc-and-msc-programmes-in-english"
       },
       "_m": {
@@ -1273,18 +1554,18 @@
       "web": "https://uni-obuda.hu",
       "founded": "2010",
       "focus": "Muhandislik, informatika",
-      "fee": "Semestriga 1 900–4 000 € (dastur va fuqarolikka qarab).",
+      "fee": "Yevropa iqtisodiy hududidan tashqaridagilar uchun semestriga: bakalavr 2 700–3 200 €, magistratura 2 500–3 600 €.",
       "deadline": "Sentyabr 2027: 30.04.2027 gacha.",
       "apply": "Universitetning xalqaro ariza tizimi (mobility.uni-obuda.hu); ariza to'lovi 150 €, qaytarilmaydi.",
       "src": [
         "https://uni-obuda.hu/how-to-apply/",
         "https://uni-obuda.hu/tuition-fees/"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
-      "feeShort": "1 900–4 000 €/semestr",
-      "fy": 3800,
+      "feeShort": "2 500–3 600 €/semestr",
+      "fy": 5000,
       "due": [
         {
           "date": "30.04.2027",
@@ -1311,7 +1592,7 @@
           "Industrial Design Engineering",
           "Mechatronical Engineering"
         ],
-        "src": "https://uni-obuda.hu/wp-content/uploads/2025/11/Information_sheet_ObudaUni.pdf"
+        "src": "https://uni-obuda.hu/tuition-fees/"
       },
       "enm": {
         "n": 15,
@@ -1330,7 +1611,7 @@
           "Mechatronical Engineering"
         ],
         "note": "Ro'yxatda bir qismi.",
-        "src": "https://uni-obuda.hu/graduate-programs/"
+        "src": "https://uni-obuda.hu/tuition-fees/"
       },
       "_m": {
         "i": {
@@ -1354,13 +1635,14 @@
       "web": "https://sze.hu",
       "founded": "1968",
       "focus": "Avtomobilsozlik va muhandislik, biznes",
-      "fee": "Portalda ko'rsatilgan narx (2026/27): yiliga 3 400–7 000 €, ko'pchiligi yiliga 5 200 €.",
+      "fee": "Dastur sahifalarida: bakalavr yiliga 3 400–5 200 €, magistratura yiliga 4 000–7 000 € (yarmi har semestrda).",
       "deadline": "2027/28 qabuli portalda hali ochilmagan (22.12.2026).",
       "apply": "DreamApply portali (apply.sze.hu). Ariza to'lovi 100 €.",
       "src": [
-        "https://apply.sze.hu/courses"
+        "https://apply.sze.hu/courses",
+        "https://admissions.sze.hu/-study"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "3 400–7 000 €/yil",
@@ -1374,42 +1656,64 @@
       },
       "qs": "1001–1200",
       "enb": {
-        "n": 17,
+        "n": 16,
         "list": [
           "Agricultural Engineering",
+          "Agricultural Water Management and Environmental Technology Engineering",
           "Business Administration and Management",
+          "Business Informatics",
           "Civil Engineering",
-          "Computer Science",
+          "Electrical Engineering",
           "Food Engineering",
           "International Business Economics",
           "International Relations",
           "Logistics Engineering",
+          "Mechanical Engineering",
           "Nursing and Patient Care",
-          "Tourism and Hospitality",
+          "Recreation Management and Health Promotion",
+          "Sociology",
+          "Tourism and Catering",
           "Vehicle Engineering"
         ],
-        "note": "Ro'yxatda bir qismi.",
-        "src": "https://apply.sze.hu/courses"
+        "note": "Ro'yxat universitetning qabul saytidan.",
+        "src": "https://admissions.sze.hu/-study"
       },
       "enm": {
-        "n": 34,
+        "n": 30,
         "list": [
           "Architecture",
+          "Business Informatics",
+          "Classical Musical Instrument Performance (Cello)",
+          "Classical Musical Instrument Performance (Clarinet)",
+          "Classical Musical Instrument Performance (Flute)",
+          "Classical Musical Instrument Performance (Oboe)",
+          "Classical Musical Instrument Performance (Piano)",
+          "Classical Musical Instrument Performance (Trumpet)",
+          "Classical Musical Instrument Performance (Violin)",
+          "Computer Science",
           "Computer Science Engineering",
+          "Conducting (Orchestra)",
+          "Conducting (Wind Band)",
+          "Design",
           "Electrical Engineering",
+          "ESG Expert",
           "Health Care Management",
           "Health Psychology",
-          "Infrastructure Civil Engineering",
-          "International Business and Economics",
+          "Human Resource Counselling",
+          "International Economics and Business",
           "Marketing",
           "Mechanical Engineering",
+          "Modern Technologies and Cybersecurity Law",
           "Motorsport Engineering",
+          "Nutritional Sciences",
+          "Orchestral Music Performance",
+          "Regional and Environmental Economic Studies",
           "Supply Chain Management",
           "Tourism Management",
           "Vehicle Engineering"
         ],
-        "note": "Ro'yxatda bir qismi.",
-        "src": "https://apply.sze.hu/courses"
+        "note": "Ro'yxat universitetning qabul saytidan.",
+        "src": "https://admissions.sze.hu/-study"
       },
       "_m": {
         "i": {
@@ -1431,17 +1735,18 @@
       "web": "https://www.uni-miskolc.hu",
       "founded": "1735",
       "focus": "Muhandislik, materialshunoslik, iqtisodiyot",
-      "fee": "Portalda ko'rsatilgan narx (2026/27): semestriga 1 200–3 500 €.",
+      "fee": "Dastur sahifalarida, semestriga: bakalavr 2 400–3 000 €, magistratura 2 500–3 500 €, qisqa mutaxassislik kurslari 1 800–2 000 €.",
       "deadline": "2027/28 qabuli portalda deyarli ochilmagan (22.12.2026): hozircha bitta dastur 31.03.2027 muddati bilan.",
       "apply": "DreamApply portali (apply.uni-miskolc.hu). Ariza to'lovi 150 €, qaytarilmaydi.",
       "src": [
-        "https://apply.uni-miskolc.hu/courses"
+        "https://apply.uni-miskolc.hu/courses",
+        "https://www.uni-miskolc.hu/wp-content/uploads/2026/09/Programme-Guide.pdf"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
-      "feeShort": "1 200–3 500 €/semestr",
-      "fy": 2400,
+      "feeShort": "1 800–3 500 €/semestr",
+      "fy": 3600,
       "dueNote": "Hali e'lon qilinmagan",
       "req": "Ingliz tili B2",
       "reqNote": "Hujjatlar mos kelsa, onlayn og'zaki kirish imtihoni bo'ladi. Avval ingliz tilida o'qigan bo'lsangiz, sertifikat o'rniga shu haqdagi rasmiy hujjat qabul qilinadi. Aniq IELTS bali dastur sahifasida ko'rsatiladi.",
@@ -1452,11 +1757,13 @@
       },
       "qs": "1401+",
       "enb": {
-        "n": 9,
+        "n": 11,
         "list": [
           "Business Administration and Management",
           "Chemical Engineering",
           "Computer Science Engineering",
+          "English and American Studies",
+          "International Business Economics",
           "International Relations",
           "Logistics Engineering",
           "Materials Engineering",
@@ -1467,27 +1774,29 @@
         "src": "https://www.uni-miskolc.hu/wp-content/uploads/2026/09/Programme-Guide.pdf"
       },
       "enm": {
-        "n": 18,
+        "n": 19,
         "list": [
-          "Business Administration and Management",
           "Central European Studies",
+          "Chemical Engineering",
           "Computer Science Engineering",
           "Cultural Anthropology",
+          "Dangerous Goods Logistics Engineering (postgraduate course)",
           "Earth Sciences Engineering",
-          "English and American Studies",
           "Environmental Science Engineering",
           "European and International Business Law",
           "Hydrogeological Engineering",
           "International Relations",
-          "International Welding Engineering",
+          "International Welding Engineering (postgraduate course)",
           "Logistics Engineering",
           "Materials Engineering",
+          "MBA",
           "Mechanical Engineering",
           "Metallurgical Engineering",
           "Petroleum Engineering",
           "Petroleum Geoengineering",
           "Space Engineering"
         ],
+        "note": "Ikkitasi (postgraduate course) magistratura emas: diplomdan keyingi qisqa mutaxassislik kursi.",
         "src": "https://www.uni-miskolc.hu/wp-content/uploads/2026/09/Programme-Guide.pdf"
       },
       "_m": {
@@ -1512,14 +1821,15 @@
       "web": "https://www.uni-pannon.hu",
       "founded": "1949",
       "focus": "Kimyo muhandisligi, informatika, iqtisodiyot",
-      "fee": "Axborot texnologiyalari: bakalavr yiliga 4 200 €, magistratura yiliga 4 800 €. Gumanitar fanlar: bakalavr semestriga 1 500 €, magistratura semestriga 2 000 €.",
+      "fee": "Yiliga: biznes bakalavri 4 000 €, magistraturasi 4 500 €; informatika bakalavri 4 200 €, magistraturasi 4 800 €; ingliz filologiyasi bakalavri 3 000 €, magistraturasi 4 000 €.",
       "deadline": "Sentyabr semestri: IT fakulteti 1.02–30.04 oralig'ida, gumanitar fakultet aprel oxirigacha (sahifalarda yil ko'rsatilmagan, har yilgi tartib).",
       "apply": "Har bir fakultet o'zi qabul qiladi. Ariza to'lovi 150 €, qaytarilmaydi.",
       "src": [
         "https://mik.uni-pannon.hu/en/for-admissions/application-procedure",
-        "https://htk.uni-pannon.hu/en/for-international-applicants/application-for-admissions"
+        "https://htk.uni-pannon.hu/en/for-international-applicants/application-for-admissions",
+        "https://www.gtk.uni-pannon.hu/en/for-international-applicants/"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "3 000–4 800 €/yil",
@@ -1534,12 +1844,13 @@
       },
       "qs": "1001–1200",
       "enb": {
-        "n": 5,
+        "n": 6,
         "min": true,
         "list": [
           "Business Administration and Management",
           "Computer Science",
           "Data Science in Business",
+          "English and American Studies",
           "International Business Economics",
           "Tourism and Catering"
         ],
@@ -1547,10 +1858,12 @@
         "src": "https://www.gtk.uni-pannon.hu/en/for-international-applicants/"
       },
       "enm": {
-        "n": 4,
+        "n": 6,
         "min": true,
         "list": [
           "Computer Science Engineering",
+          "English Studies",
+          "Instruction of English as a Foreign Language",
           "Management and Leadership",
           "Marketing",
           "Tourism Management"
@@ -1647,7 +1960,7 @@
       "src": [
         "https://apply.uni-bge.hu/courses"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "3 000–3 300 €/semestr",
@@ -1707,16 +2020,17 @@
       "carrier": "Fond yoki xususiy",
       "web": "https://www.metropolitan.hu",
       "focus": "Biznes, kommunikatsiya, san'at va dizayn",
-      "fee": "Semestriga 3 500–8 200 €, ko'p dasturlarda 3 500–4 990 €.",
+      "fee": "2026/27, Yevropa Ittifoqidan tashqaridagilar uchun semestriga: biznes 3 500–3 800 €, kommunikatsiya va xalqaro munosabatlar 3 900 €, dizayn va san'at 4 990 €, MBA 4 100 €.",
       "deadline": "Sentyabr 2027: 31.03.2027 gacha.",
       "apply": "DreamApply portali (apply.metropolitan.hu). Ariza to'lovi 150 €, qaytarilmaydi; qabul qilinsa majburiy depozit 750 €.",
       "src": [
-        "https://apply.metropolitan.hu/courses"
+        "https://apply.metropolitan.hu/courses",
+        "https://metropolitan.hu/en/tuition-fees"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
-      "feeShort": "3 500–8 200 €/semestr",
+      "feeShort": "3 500–4 990 €/semestr",
       "fy": 7000,
       "due": [
         {
@@ -1733,30 +2047,46 @@
       },
       "qs": "-",
       "enb": {
-        "n": 4,
-        "min": true,
+        "n": 16,
         "list": [
+          "Animation",
           "Business Administration and Management",
+          "Commerce and Marketing",
           "Communication and Media Studies",
+          "Design Culture",
+          "Environmental Design",
+          "Film and Media Studies",
+          "Finance and Accounting",
+          "Graphic Design",
+          "Human Resource Management",
+          "International Business Economics",
           "International Relations",
-          "Tourism and Catering"
+          "Media Design",
+          "Photography",
+          "Tourism and Catering",
+          "Visual Representation"
         ],
-        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "note": "Ro'yxat 2026/27 rasmiy narx jadvalidan. Turkiya fuqarolari Yevropa Ittifoqi narxini to'laydi, bu semestriga 500–1 000 € arzonroq.",
         "src": "https://metropolitan.hu/en/tuition-fees"
       },
       "enm": {
-        "n": 7,
-        "min": true,
+        "n": 13,
         "list": [
+          "Animation",
+          "Art and Design Management",
           "Business Development",
           "Communication and Media Studies",
+          "Fashion and Textile Design",
+          "Graphic Design",
+          "Human Resource Counselling",
           "International Economy and Business",
-          "MBA",
           "Management and Leadership",
           "Marketing",
+          "MBA",
+          "Media Design",
           "Tourism Management"
         ],
-        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "note": "Ro'yxat 2026/27 rasmiy narx jadvalidan. Turkiya fuqarolari Yevropa Ittifoqi narxini to'laydi, bu semestriga 500–1 000 € arzonroq.",
         "src": "https://metropolitan.hu/en/tuition-fees"
       },
       "_m": {
@@ -1780,17 +2110,17 @@
       "carrier": "Fond yoki xususiy",
       "web": "https://www.nje.hu",
       "focus": "Informatika, logistika, biznes, turizm",
-      "fee": "Ingliz tilidagi bakalavr (masalan, Computer Science Engineering, Business Administration): semestriga 3 000 €.",
+      "fee": "Semestriga: bakalavr 3 000 €, magistratura 2 750–3 600 €.",
       "deadline": "Ariza portali (apply.nje.hu) 22.12.2026 da vaqtincha ishlamadi: muddatni portal ochilganda tekshiring.",
       "apply": "DreamApply portali (apply.nje.hu).",
       "src": [
         "https://nje.hu/en/study-programmes/in-english/computer-science-engineering-bsc"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
-      "feeShort": "3 000 €/semestr",
-      "fy": 6000,
+      "feeShort": "2 750–3 600 €/semestr",
+      "fy": 5500,
       "dueNote": "Hali e'lon qilinmagan",
       "req": "Ingliz tili B2",
       "reqNote": "Bakalavrga B2 darajasi, MBA dasturiga IELTS 6.0 kerak.",
@@ -1844,17 +2174,18 @@
       "carrier": "Fond yoki xususiy",
       "web": "https://uni-sopron.hu",
       "focus": "Yog'ochsozlik muhandisligi, iqtisodiyot, pedagogika",
-      "fee": "Bakalavr (masalan, International Business Economics) semestriga 1 850 USD; magistratura ko'pincha semestriga 2 750 USD.",
+      "fee": "Semestriga: biznes bakalavri 1 850 USD, yog'ochsozlik muhandisligi 3 000 USD, magistratura 2 500–3 000 USD.",
       "deadline": "Sentyabr qabuli: 1-martdan, Yevropadan tashqari davlatlar uchun 30-maygacha (sahifada yil ko'rsatilmagan).",
       "apply": "Universitetning onlayn arizasi (international.uni-sopron.hu). Ariza to'lovi 150 USD, qaytarilmaydi.",
       "src": [
         "https://international.uni-sopron.hu/application-step-by-step",
-        "https://international.uni-sopron.hu/msc-in-international-economy-and-business"
+        "https://international.uni-sopron.hu/msc-in-international-economy-and-business",
+        "https://international.uni-sopron.hu/tuition-fees"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
-      "feeShort": "1 850–2 750 $/semestr",
+      "feeShort": "1 850–3 000 $/semestr",
       "fy": 3461,
       "dueNote": "30-maygacha",
       "req": "Ingliz tili B2",
@@ -1872,11 +2203,10 @@
           "International Business Economics",
           "Timber Industry Engineering"
         ],
-        "src": "https://international.uni-sopron.hu/programmes-1"
+        "src": "https://international.uni-sopron.hu/tuition-fees"
       },
       "enm": {
         "n": 6,
-        "min": true,
         "list": [
           "Educational Science",
           "Environmental Engineering",
@@ -1885,8 +2215,7 @@
           "Nature Conservation Engineering",
           "Timber Industry Engineering"
         ],
-        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
-        "src": "https://international.uni-sopron.hu/programmes-1"
+        "src": "https://international.uni-sopron.hu/tuition-fees"
       },
       "_m": {
         "i": {
@@ -1915,7 +2244,7 @@
       "src": [
         "https://apply.uni-eszterhazy.hu/courses"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "2 500–5 200 €/semestr",
@@ -1983,17 +2312,17 @@
       "carrier": "Cherkov",
       "web": "https://www.kre.hu",
       "focus": "Psixologiya, huquq, gumanitar fanlar, ilohiyot",
-      "fee": "Semestriga taxminan 1 200–5 100 € (masalan, psixologiya BA 3 600 €, psixologiya MA 5 100 €).",
+      "fee": "Semestriga: ingliz filologiyasi 1 200–1 300 €, xalqaro munosabatlar 2 750 €, xalqaro biznes huquqi 3 300 €, psixologiya bakalavri 3 600 €.",
       "deadline": "2027/28 (o'z hisobidan): 01.02.2027 – 30.04.2027.",
       "apply": "Universitetning ingliz tilidagi sahifasi orqali; ariza to'lovi har bir dastur uchun 50 €.",
       "src": [
         "https://english.kre.hu/index.php/admission-degree-programmes/psychology-ba.html.html",
         "https://english.kre.hu/index.php/admission-degree-programmes/psychology-ma.html"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
-      "feeShort": "1 200–5 100 €/semestr",
+      "feeShort": "1 200–3 600 €/semestr",
       "fy": 2400,
       "due": [
         {
@@ -2011,23 +2340,22 @@
       "qs": "-",
       "enb": {
         "n": 2,
-        "min": true,
         "list": [
           "English and American Studies",
           "Psychology"
         ],
-        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
         "src": "https://english.kre.hu/index.php/admission-degree-programmes/study-programmes-in-foreign-languages.html"
       },
       "enm": {
-        "n": 3,
-        "min": true,
+        "n": 5,
         "list": [
           "English Studies",
-          "International Relations",
-          "Psychology"
+          "European and International Business Law (LL.M.)",
+          "International Relations in European and Global Transformations",
+          "International Relations with a Focus on East Asia",
+          "Teacher of English Language and Culture"
         ],
-        "note": "Bu rasmiy sahifalarda topganlarimiz: to'liq ro'yxatni universitet saytidan ko'ring.",
+        "note": "Psixologiya magistraturasi 2027/28 da ochilmaydi.",
         "src": "https://english.kre.hu/index.php/admission-degree-programmes/study-programmes-in-foreign-languages.html"
       },
       "_m": {
@@ -2051,17 +2379,18 @@
       "carrier": "Cherkov",
       "web": "https://ppke.hu",
       "focus": "Informatika, bionika, gumanitar fanlar, huquq",
-      "fee": "Semestriga 975 000–1 700 000 Ft (dasturga qarab).",
+      "fee": "Semestriga: bakalavr 800 000–1 300 000 Ft, magistratura 975 000–1 700 000 Ft.",
       "deadline": "2027/28: 10.03.2027 yoki 31.03.2027 gacha (dasturga qarab).",
       "apply": "DreamApply portali (apply.ppke.hu). Ariza to'lovi ayrim dasturlarda 200 €.",
       "src": [
-        "https://apply.ppke.hu/courses"
+        "https://apply.ppke.hu/courses",
+        "https://btk.ppke.hu/en/tuition-fees-2"
       ],
-      "checked": "22.12.2026",
+      "checked": "24.12.2026",
       "sh": true,
       "en": true,
-      "feeShort": "975 000–1 700 000 Ft/semestr",
-      "fy": 5320,
+      "feeShort": "800 000–1 700 000 Ft/semestr",
+      "fy": 4365,
       "due": [
         {
           "date": "10.03.2027",
@@ -2091,16 +2420,19 @@
         "src": "https://ppke.hu/en/bachelor-s-programs"
       },
       "enm": {
-        "n": 9,
+        "n": 12,
         "min": true,
         "list": [
           "Archaeology",
+          "Artificial Intelligence Engineering",
           "Bioinformatics",
+          "Computer Science Engineering",
           "English Studies",
           "History",
           "Info-bionics Engineering",
           "Instruction of English as a Foreign Language",
           "International Relations",
+          "Medical Biotechnology",
           "Political Science",
           "Quantum Engineering"
         ],

@@ -1894,9 +1894,7 @@
 "2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq. Second class: shu ikki darajadan biri.": "2:1 ва 2:2: дараҷаҳои баҳои дипломи Британия, 2:1 баландтар аст. Second class: яке аз ин ду дараҷа.",
 "Narxi bor, arzonidan": "Бо нарх, аввал арзонҳо",
 "Muddati yaqinidan": "Аз мӯҳлати наздиктарин",
-"Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Hozircha Buyuk Britaniya va Germaniyaning asosiy dasturlari: qolgan davlatlarda narx universitet sahifasida.": "Маблағи як соли таҳсил, аз рӯи қурби евро мураттаб шудааст. Ҳоло танҳо барномаҳои асосии Британияи Кабир ва Олмон: барои кишварҳои дигар нарх дар саҳифаи донишгоҳ аст.",
 "Germaniyada 0 € o'qish puli yo'q degani: semestr to'lovi alohida.": "Дар Олмон 0 € маънои онро дорад, ки маблағи таҳсил нест: пардохти семестр алоҳида аст.",
-"Oxirgi kuni hali kelmagan dasturlar. Hozircha Buyuk Britaniya va Germaniyaning asosiy dasturlari: qolgan davlatlarda muddat universitet sahifasida.": "Барномаҳое, ки рӯзи охиринашон ҳанӯз нарасидааст. Ҳоло танҳо барномаҳои асосии Британияи Кабир ва Олмон: барои кишварҳои дигар мӯҳлат дар саҳифаи донишгоҳ аст.",
 "Germaniya sanalari Yevropa Ittifoqidan tashqaridagi fuqarolar uchun.": "Санаҳои Олмон барои шаҳрвандони кишварҳои берун аз Иттиҳоди Аврупо мебошанд.",
 "bahorda boshlash uchun": "барои оғоз дар баҳор",
 "Bahorda boshlash uchun": "Барои оғоз дар баҳор",
@@ -1915,7 +1913,16 @@
 "Diplom bahosi nemis shkalasida: 1,0 eng yaxshi, 4,0 eng past o'tish bahosi. 5 ballik tizimdagi o'rtacha 4,0 taxminan 2,5 ga teng.": "Баҳои диплом аз рӯи ҷадвали олмонӣ: 1,0 беҳтарин, 4,0 пасттарин баҳои гузариш. Миёнаи 4,0 дар низоми 5-балла тақрибан ба 2,5 баробар аст.",
 "Muddat avgust yoki sentabrda bo'lsa ham, ertaroq topshiring: viza uchun vaqt kerak.": "Ҳатто агар мӯҳлат дар август ё сентябр бошад, барвақттар супоред: барои раводид вақт лозим аст.",
 "«Ko'rsatilmagan»: universitet sahifasidan aniq javob topmadik, dastur sahifasidan yoki universitetning o'zidan so'rang.": "«Нишон дода нашудааст»: дар саҳифаи донишгоҳ ҷавоби дақиқ наёфтем, ба саҳифаи барнома нигоҳ кунед ё аз худи донишгоҳ пурсед.",
-"Yetishmayotgan talablar (til yoki diplom bahosi) dastur sahifasida.": "Талаботи нишондоданашуда (забон ё баҳои диплом) дар саҳифаи барнома."
+"Yetishmayotgan talablar (til yoki diplom bahosi) dastur sahifasida.": "Талаботи нишондоданашуда (забон ё баҳои диплом) дар саҳифаи барнома.",
+"Narxi topilmadi": "Нархаш ёфт нашуд",
+"Rasmiy narx jadvali": "Ҷадвали расмии нархҳо",
+"Rasmiy ro'yxat va narx": "Рӯйхати расмӣ ва нарх",
+"Narx bir o'quv yili uchun, Yevropa Ittifoqidan tashqaridagi talabaga.": "Нарх барои як соли таҳсил, барои донишҷӯи берун аз Иттиҳоди Аврупо.",
+"Narx bir o'quv yili uchun, xorijlik talabaga.": "Нарх барои як соли таҳсил, барои донишҷӯи хориҷӣ.",
+"Rasmiy sahifada jadval qaysi yilniki ekani yozilmagan.": "Дар саҳифаи расмӣ навишта нашудааст, ки ҷадвал барои кадом сол аст.",
+"«Narxi topilmadi»: rasmiy sahifalarda aniq narx yo'q, universitetdan so'rang.": "«Нархаш ёфт нашуд»: дар саҳифаҳои расмӣ нархи дақиқ нест, аз донишгоҳ пурсед.",
+"Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Britaniya va Germaniyaning asosiy dasturlari, Vengriya va Turkiyaning deyarli hamma dasturlari. Italiyada narx oila daromadiga bog'liq: universitet sahifasida.": "Маблағи таҳсил барои як сол, аз рӯи қурби евро. Барномаҳои асосии Британия ва Олмон, қариб ҳамаи барномаҳои Маҷористон ва Туркия. Дар Италия нарх ба даромади оила вобаста аст: дар саҳифаи донишгоҳ.",
+"Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Vengriyaning 9 ta universiteti. Qolganlarida muddat universitet sahifasida.": "Барномаҳое, ки мӯҳлаташон ҳанӯз нагузаштааст: барномаҳои асосии Британия ва Олмон, 9 донишгоҳи Маҷористон. Барои дигарон мӯҳлат дар саҳифаи донишгоҳ."
 },
 "p": [
 [
@@ -2877,6 +2884,18 @@
 [
 "^Ingliz tilidagi (\\d+) ta dastur bor\\. Ro'yxat to'liq kursda\\.$",
 "$1 барномаи англисӣ ҳаст. Рӯйхат дар курси пурра."
+],
+[
+"^Narx bir o'quv yili uchun, Yevropa Ittifoqidan tashqaridagi talabaga: (\\d{4}/\\d\\d) jadvali\\.$",
+"Нарх барои як соли таҳсил, барои донишҷӯи берун аз Иттиҳоди Аврупо, ҷадвали $1."
+],
+[
+"^Narx bir o'quv yili uchun, xorijlik talabaga: (\\d{4}/\\d\\d) jadvali\\.$",
+"Нарх барои як соли таҳсил, барои донишҷӯи хориҷӣ, ҷадвали $1."
+],
+[
+"^≈ belgisi: Yevropa Markaziy bankining (\\d\\d\\.\\d\\d\\.\\d{4}) kursi bo'yicha evroda\\.$",
+"Аломати ≈: бо евро аз рӯи қурби Бонки марказии Аврупо дар $1."
 ]
 ]
 }

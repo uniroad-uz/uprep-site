@@ -1894,9 +1894,7 @@
 "2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq. Second class: shu ikki darajadan biri.": "2:1 және 2:2: британдық дипломның баға деңгейлері, 2:1 жоғарырақ. Second class: осы екі деңгейдің бірі.",
 "Narxi bor, arzonidan": "Бағасы бар, арзанынан",
 "Muddati yaqinidan": "Мерзімі жақынынан",
-"Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Hozircha Buyuk Britaniya va Germaniyaning asosiy dasturlari: qolgan davlatlarda narx universitet sahifasida.": "Бір жылдық оқу ақысы, еуро бағамымен реттелген. Әзірге Ұлыбритания мен Германияның негізгі бағдарламалары ғана: қалған елдерде баға университет бетінде.",
 "Germaniyada 0 € o'qish puli yo'q degani: semestr to'lovi alohida.": "Германияда 0 € оқу ақысы жоқ дегенді білдіреді: семестрлік жарна бөлек төленеді.",
-"Oxirgi kuni hali kelmagan dasturlar. Hozircha Buyuk Britaniya va Germaniyaning asosiy dasturlari: qolgan davlatlarda muddat universitet sahifasida.": "Соңғы күні әлі келмеген бағдарламалар. Әзірге Ұлыбритания мен Германияның негізгі бағдарламалары ғана: қалған елдерде мерзім университет бетінде.",
 "Germaniya sanalari Yevropa Ittifoqidan tashqaridagi fuqarolar uchun.": "Германия күндері Еуропалық одақтан тыс елдердің азаматтарына арналған.",
 "bahorda boshlash uchun": "көктемде бастау үшін",
 "Bahorda boshlash uchun": "Көктемде бастау үшін",
@@ -1915,7 +1913,16 @@
 "Diplom bahosi nemis shkalasida: 1,0 eng yaxshi, 4,0 eng past o'tish bahosi. 5 ballik tizimdagi o'rtacha 4,0 taxminan 2,5 ga teng.": "Диплом бағасы неміс шкаласымен: 1,0 ең жақсы, 4,0 ең төмен өту бағасы. 5 балдық жүйедегі орташа 4,0 шамамен 2,5-ке тең.",
 "Muddat avgust yoki sentabrda bo'lsa ham, ertaroq topshiring: viza uchun vaqt kerak.": "Мерзім тамызда не қыркүйекте болса да, ертерек тапсырыңыз: визаға уақыт керек.",
 "«Ko'rsatilmagan»: universitet sahifasidan aniq javob topmadik, dastur sahifasidan yoki universitetning o'zidan so'rang.": "«Көрсетілмеген»: университет бетінен нақты жауап таппадық, бағдарлама бетінен қараңыз не университеттің өзінен сұраңыз.",
-"Yetishmayotgan talablar (til yoki diplom bahosi) dastur sahifasida.": "Жетіспейтін талаптар (тіл не диплом бағасы) бағдарлама бетінде."
+"Yetishmayotgan talablar (til yoki diplom bahosi) dastur sahifasida.": "Жетіспейтін талаптар (тіл не диплом бағасы) бағдарлама бетінде.",
+"Narxi topilmadi": "Бағасы табылмады",
+"Rasmiy narx jadvali": "Ресми баға кестесі",
+"Rasmiy ro'yxat va narx": "Ресми тізім және баға",
+"Narx bir o'quv yili uchun, Yevropa Ittifoqidan tashqaridagi talabaga.": "Баға бір оқу жылына, Еуропалық одақтан тыс студентке.",
+"Narx bir o'quv yili uchun, xorijlik talabaga.": "Баға бір оқу жылына, шетелдік студентке.",
+"Rasmiy sahifada jadval qaysi yilniki ekani yozilmagan.": "Ресми бетте кесте қай жылдікі екені жазылмаған.",
+"«Narxi topilmadi»: rasmiy sahifalarda aniq narx yo'q, universitetdan so'rang.": "«Бағасы табылмады»: ресми беттерде нақты баға жоқ, университеттен сұраңыз.",
+"Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Britaniya va Germaniyaning asosiy dasturlari, Vengriya va Turkiyaning deyarli hamma dasturlari. Italiyada narx oila daromadiga bog'liq: universitet sahifasida.": "Бір жылдық оқу ақысы, еуро бағамы бойынша реттелген. Ұлыбритания мен Германияның негізгі бағдарламалары, Мажарстан мен Түркияның барлық дерлік бағдарламасы. Италияда баға отбасы табысына байланысты: университет бетінде.",
+"Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Vengriyaning 9 ta universiteti. Qolganlarida muddat universitet sahifasida.": "Мерзімі әлі өтпеген бағдарламалар: Ұлыбритания мен Германияның негізгі бағдарламалары, Мажарстанның 9 университеті. Қалғандарының мерзімі университет бетінде."
 },
 "p": [
 [
@@ -2877,6 +2884,18 @@
 [
 "^Ingliz tilidagi (\\d+) ta dastur bor\\. Ro'yxat to'liq kursda\\.$",
 "Ағылшын тілінде $1 бағдарлама бар. Тізім толық курста."
+],
+[
+"^Narx bir o'quv yili uchun, Yevropa Ittifoqidan tashqaridagi talabaga: (\\d{4}/\\d\\d) jadvali\\.$",
+"Баға бір оқу жылына, Еуропалық одақтан тыс студентке, $1 кестесі."
+],
+[
+"^Narx bir o'quv yili uchun, xorijlik talabaga: (\\d{4}/\\d\\d) jadvali\\.$",
+"Баға бір оқу жылына, шетелдік студентке, $1 кестесі."
+],
+[
+"^≈ belgisi: Yevropa Markaziy bankining (\\d\\d\\.\\d\\d\\.\\d{4}) kursi bo'yicha evroda\\.$",
+"≈ белгісі: Еуропалық орталық банктің $1 күнгі бағамы бойынша еуромен."
 ]
 ]
 }
