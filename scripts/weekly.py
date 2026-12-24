@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 os.chdir(ROOT)
 FILES = {"germaniya": "germany", "vengriya": "hungary", "buyuk-britaniya": "uk", "turkiya": "turkey", "italiya": "universities"}
+PAGES = dict(FILES, italiya="italy")
 LANGS = ("ru", "en", "kk", "tg", "tr")
 DAY = re.compile(r"^(\d{1,2})\.(\d{1,2})\.(\d{4})")
 TODAY = datetime.now(timezone(timedelta(hours=5))).date()
@@ -68,6 +69,28 @@ def listing(n, countries):
         print(f"{c} | {u['id']} | tekshirilgan {d:%d.%m.%Y}")
         for x in urls(u):
             print("   ", x)
+    print("\n== DAVLAT SAHIFASI: OGOHLANTIRISH VA NARX MISOLLARI (hali to'g'rimi?)")
+    for c in countries:
+        x = json.loads(Path(f"content/{PAGES[c]}.json").read_text())
+        if x.get("notice"):
+            print(f"{c} | {PAGES[c]}.json notice | {x['notice']} {(x.get('noticeLink') or {}).get('url', '')}")
+            print("    eskirgan bo'lsa matnini yangilang; kerak bo'lmasa notice va noticeLink ni olib tashlang")
+        for r in x.get("rules", []):
+            if r.get("fees"):
+                print(f"{c} | {PAGES[c]}.json rules {r['code']} | " + ", ".join(f"{f['uni']} {f['v']}" for f in r["fees"]))
+
+
+def fee_examples():
+    """country page fee examples (rules[].fees) must repeat the tuition text of the same university"""
+    out, U = [], {u["id"]: u for u in unis("universities")}
+    num = lambda t: [int(re.sub(r"\D", "", x)) for x in re.findall(r"\d{1,3}(?:[ \u00a0\u202f]\d{3})+|\d+", t)]
+    for r in json.loads(Path("content/italy.json").read_text())["rules"]:
+        for f in r.get("fees", []):
+            have = num(str((U.get(f["uni"]) or {}).get("tuition")))
+            for n in num(f["v"]):
+                if n not in have and n - 156 not in have:  # 156 = regional tax 140 + stamp duty 16, listed apart by Sapienza
+                    out.append(f"italy.json rules {r['code']}: {f['uni']} {f['v']} universitet kontrakt matnida yo'q (ikkalasi birga yangilanadi)")
+    return out
 
 
 def i18n(lang, *args):
@@ -147,7 +170,7 @@ def finish():
         print(r.stdout.strip()[-120:])
         if r.returncode:
             bad.append("build_ics ishlamadi: " + r.stderr[-200:])
-    bad += grant_dates() + match_numbers() + uni_counts()
+    bad += grant_dates() + match_numbers() + uni_counts() + fee_examples()
     if "noindex" not in Path("index.html").read_text():
         bad.append("index.html da noindex yo'q")
     print("\n".join("XATO " + b for b in bad) if bad else "HAMMASI JOYIDA")
