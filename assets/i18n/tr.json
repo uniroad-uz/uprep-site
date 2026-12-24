@@ -1072,7 +1072,6 @@
 "Buyuk Britaniya bo'limlari": "Birleşik Krallık bölümleri",
 "15 000 € gacha": "15 000 €'ya kadar",
 "3 000 € gacha": "3 000 €'ya kadar",
-"5 davlatdagi 159 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "5 ülkede 159 başlıca üniversite: kabul şartları, tarihler, bölümler ve ücretler",
 "4 ta savol, natija darhol chiqadi": "4 soru, sonuç hemen çıkar",
 "A'zo": "Üye",
 "Aniq summani rasmiy saytda hisoblang. Stipendiya g'olibi to'lamaydi.": "Kesin tutarı resmî sitede hesaplayın. Burs kazanan ödemez.",
@@ -1087,7 +1086,6 @@
 "Bajarilgan qadamlar": "Tamamlanan adımlar",
 "Barcha davlatlar": "Tüm ülkeler",
 "Bilib oling": "Bilmekte fayda var",
-"Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Aynı sorularla beş ülke yan yana. Her rakam resmî kaynaktan alındı.",
 "Bor": "Var",
 "Bosh sahifaga qaytish": "Ana sayfaya dön",
 "Boshqa davlatlar uchun qoida": "Diğer ülkeler için kural",
@@ -1097,11 +1095,6 @@
 "Bu universitet talabini hali tekshirib kiritmadik. Rasmiy ariza sahifasiga qarang.": "Bu üniversitenin şartını henüz kontrol etmedik. Resmî başvuru sayfasına bakın.",
 "Bunday universitet topilmadi. Boshqa nom yozing yoki «Tozalash»ni bosing.": "Böyle bir üniversite bulunamadı. Başka bir ad yazın veya «Temizle»ye basın.",
 "Buyuk Britaniya universitetlari": "Birleşik Krallık üniversiteleri",
-"Niderlandiya": "Hollanda",
-"Niderlandiyada o'qish": "Hollanda'da okumak",
-"Niderlandiyaga 8 qadam": "Hollanda'ya 8 adım",
-"Niderlandiya universitetlari": "Hollanda üniversiteleri",
-"Niderlandiyadagi stipendiyalar": "Hollanda'daki burslar",
 "Buyuk Britaniyada o'qish": "Birleşik Krallık'ta okumak",
 "Buyuk Britaniyadagi stipendiyalar": "Birleşik Krallık'taki burslar",
 "Buyuk Britaniyaga 8 qadam": "Birleşik Krallık'a 8 adım",
@@ -1276,7 +1269,6 @@
 "Boshqa davlat": "Başka bir ülke",
 "Attestat yoki diplom berilgan davlat": "Diplomanın verildiği ülke",
 "Davlatni tanlasangiz, unga tegishli kirish qoidasi birinchi chiqadi, viza qatori esa belgilab ko'rsatiladi.": "Ülkeyi seçerseniz ona ait kabul kuralı ilk sırada çıkar, vize satırı da işaretlenir.",
-"Germaniya, Vengriya, Buyuk Britaniya va Niderlandiya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "Almanya, Macaristan, Birleşik Krallık ve Hollanda sayfalarında bu ülkeye ait kural ilk sırada çıkar, vize satırı işaretlenir.",
 "Qoidalarni O'zbekiston, Qozog'iston, Tojikiston va Turkiya uchun tekshirganmiz. Boshqa davlat uchun talabni universitet va elchixonaning rasmiy sahifasidan so'rang.": "Kuralları Özbekistan, Kazakistan, Tacikistan ve Türkiye için kontrol ettik. Başka bir ülke için şartları üniversitenin ve elçiliğin resmî sayfasından öğrenin.",
 "Italiya bo'limida Qozog'iston uchun viza va hujjatlar qismi qozoqcha versiyada.": "İtalya bölümünde Kazakistan için vize ve belgeler Kazakça sürümde yer alır.",
 "Italiya bo'limida Tojikiston uchun viza va hujjatlar qismi tojikcha versiyada.": "İtalya bölümünde Tacikistan için vize ve belgeler Tacikçe sürümde yer alır.",
@@ -1462,8 +1454,9 @@
 "Dastur": "Program",
 "Kurs sahifasida": "Bölüm sayfasında",
 "Topmadik": "Bulamadık",
-"Studielink orqali, keyin universitetning o'z portalida": "Studielink üzerinden, ardından üniversitenin kendi portalında",
-"Dastur 2 yillik bo'lsa, ikkinchi yil": "Program 2 yıllıksa ikinci yıl"
+"4 davlatdagi 130 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "4 ülkede 130 başlıca üniversite: kabul şartları, tarihler, bölümler ve ücretler",
+"Bir xil savollar bo'yicha to'rtta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Aynı sorularla dört ülke yan yana. Her rakam resmî kaynaktan alındı.",
+"Germaniya, Vengriya va Buyuk Britaniya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "Almanya, Macaristan ve Birleşik Krallık sayfalarında bu ülkeye ait kural ilk sırada çıkar, vize satırı işaretlenir."
 },
 "p": [
 [
@@ -1615,8 +1608,8 @@
 "Birleşik Krallık ücretleri filtrede avroya çevrilmiştir: 1 £ = $1 € (Avrupa Merkez Bankası, $2)."
 ],
 [
-"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
-"5 ülkedeki $1 başlıca üniversite tek listede."
+"^4 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"4 ülkedeki $1 başlıca üniversite tek listede."
 ],
 [
 "^(.+), rejangizga qayting$",

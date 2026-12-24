@@ -161,7 +161,7 @@ def page(lang, path, title, desc, body, crumbs, app_hash, ld=None, site=None):
     crumb_html = " › ".join(f'<a href="{home}{p}">{e(n)}</a>' if i < len(crumbs) - 1 else f"<span>{e(n)}</span>" for i, (n, p) in enumerate(crumbs))
     alts = "\n".join(f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{e(url_of(l, path))}">' for l in LANGS) + f'\n<link rel="alternate" hreflang="x-default" href="{e(url_of("uz", path))}">'
     langs = " · ".join(f'<a href="{up}{"" if l == "uz" else l + "/"}{path}" hreflang="{l}"{" aria-current=\"page\"" if l == lang else ""}>{LANG_NAME[l]}</a>' for l in LANGS)
-    nav = "".join(f'<a href="{home}{p}">{e(T(lang, n))}</a>' for n, p in [("Italiya", "italiya/"), ("Germaniya", "germaniya/"), ("Vengriya", "vengriya/"), ("Buyuk Britaniya", "buyuk-britaniya/"), ("Niderlandiya", "niderlandiya/"), ("Universitetlar", "universitetlar/"), ("Qo'llanma", "qollanma/")])
+    nav = "".join(f'<a href="{home}{p}">{e(T(lang, n))}</a>' for n, p in [("Italiya", "italiya/"), ("Germaniya", "germaniya/"), ("Vengriya", "vengriya/"), ("Buyuk Britaniya", "buyuk-britaniya/"), ("Universitetlar", "universitetlar/"), ("Qo'llanma", "qollanma/")])
     doc = f"""<!doctype html>
 <html lang="{HTML_LANG[lang]}">
 <head>
@@ -389,7 +389,6 @@ def main():
         country_page(lang, site, "germany", "germaniya/", "Germaniya")
         country_page(lang, site, "hungary", "vengriya/", "Vengriya")
         country_page(lang, site, "uk", "buyuk-britaniya/", "Buyuk Britaniya")
-        country_page(lang, site, "netherlands", "niderlandiya/", "Niderlandiya")
         uni_pages(lang, site)
         guide_page(lang, site)
         parents_page(lang, site)
@@ -399,7 +398,7 @@ def main():
           f"<url><loc>{BASE}</loc><lastmod>{TODAY.isoformat()}</lastmod><priority>1.0</priority></url>"]
     for p in sorted(PAGES):
         alt = "".join(f'<xhtml:link rel="alternate" hreflang="{HTML_LANG[l]}" href="{url_of(l, p)}"/>' for l in LANGS if l in PAGES[p])
-        pr = "0.9" if p in ("italiya/", "germaniya/", "vengriya/", "buyuk-britaniya/", "niderlandiya/", "universitetlar/") else "0.6" if p.startswith("uni/") else "0.8"
+        pr = "0.9" if p in ("italiya/", "germaniya/", "vengriya/", "buyuk-britaniya/", "universitetlar/") else "0.6" if p.startswith("uni/") else "0.8"
         for l in LANGS:
             if l in PAGES[p]:
                 sm.append(f"<url><loc>{url_of(l, p)}</loc><lastmod>{TODAY.isoformat()}</lastmod><priority>{pr}</priority>{alt}</url>")

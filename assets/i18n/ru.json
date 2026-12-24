@@ -1069,7 +1069,6 @@
 "Buyuk Britaniya bo'limlari": "Разделы: Великобритания",
 "15 000 € gacha": "до 15 000 €",
 "3 000 € gacha": "до 3 000 €",
-"5 davlatdagi 159 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "159 основных университетов в 5 странах: условия приёма, сроки, направления и цены",
 "4 ta savol, natija darhol chiqadi": "4 вопроса, результат сразу",
 "A'zo": "Член",
 "Aniq summani rasmiy saytda hisoblang. Stipendiya g'olibi to'lamaydi.": "Точную сумму рассчитайте на официальном сайте. Получатель стипендии не платит.",
@@ -1084,7 +1083,6 @@
 "Bajarilgan qadamlar": "Выполненные шаги",
 "Barcha davlatlar": "Все страны",
 "Bilib oling": "Полезно знать",
-"Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Пять стран рядом по одним и тем же вопросам. Каждая цифра взята из официального источника.",
 "Bor": "Есть",
 "Bosh sahifaga qaytish": "Вернуться на главную",
 "Boshqa davlatlar uchun qoida": "Правило для других стран",
@@ -1094,11 +1092,6 @@
 "Bu universitet talabini hali tekshirib kiritmadik. Rasmiy ariza sahifasiga qarang.": "Требование этого университета мы ещё не проверили. Смотрите официальную страницу подачи.",
 "Bunday universitet topilmadi. Boshqa nom yozing yoki «Tozalash»ni bosing.": "Такого университета нет. Введите другое название или нажмите «Сбросить».",
 "Buyuk Britaniya universitetlari": "Университеты Великобритании",
-"Niderlandiya": "Нидерланды",
-"Niderlandiyada o'qish": "Учёба в Нидерландах",
-"Niderlandiyaga 8 qadam": "8 шагов в Нидерланды",
-"Niderlandiya universitetlari": "Университеты Нидерландов",
-"Niderlandiyadagi stipendiyalar": "Стипендии в Нидерландах",
 "Buyuk Britaniyada o'qish": "Учёба в Великобритании",
 "Buyuk Britaniyadagi stipendiyalar": "Стипендии в Великобритании",
 "Buyuk Britaniyaga 8 qadam": "8 шагов в Великобританию",
@@ -1273,7 +1266,6 @@
 "Boshqa davlat": "Другая страна",
 "Attestat yoki diplom berilgan davlat": "Страна аттестата или диплома",
 "Davlatni tanlasangiz, unga tegishli kirish qoidasi birinchi chiqadi, viza qatori esa belgilab ko'rsatiladi.": "Выберите страну: её правило поступления будет первым, а строка про визу будет выделена.",
-"Germaniya, Vengriya, Buyuk Britaniya va Niderlandiya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "На страницах Германии, Венгрии, Великобритании и Нидерландов правило для этой страны стоит первым, а строка про визу выделена.",
 "Qoidalarni O'zbekiston, Qozog'iston, Tojikiston va Turkiya uchun tekshirganmiz. Boshqa davlat uchun talabni universitet va elchixonaning rasmiy sahifasidan so'rang.": "Мы проверили правила для Узбекистана, Казахстана, Таджикистана и Турции. Для другой страны уточните требования на официальных страницах университета и посольства.",
 "Italiya bo'limida Qozog'iston uchun viza va hujjatlar qismi qozoqcha versiyada.": "В разделе «Италия» виза и документы для Казахстана описаны в казахской версии.",
 "Italiya bo'limida Tojikiston uchun viza va hujjatlar qismi tojikcha versiyada.": "В разделе «Италия» виза и документы для Таджикистана описаны в таджикской версии.",
@@ -1459,8 +1451,9 @@
 "Dastur": "Программа",
 "Kurs sahifasida": "На странице курса",
 "Topmadik": "Не нашли",
-"Studielink orqali, keyin universitetning o'z portalida": "Через Studielink, затем на портале университета",
-"Dastur 2 yillik bo'lsa, ikkinchi yil": "Второй год, если программа 2 года"
+"4 davlatdagi 130 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "130 основных университетов в 4 странах: условия приёма, сроки, направления и цены",
+"Bir xil savollar bo'yicha to'rtta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Четыре страны рядом по одним и тем же вопросам. Каждая цифра взята из официального источника.",
+"Germaniya, Vengriya va Buyuk Britaniya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "На страницах Германии, Венгрии и Великобритании правило для этой страны стоит первым, а строка про визу выделена."
 },
 "p": [
 [
@@ -1612,8 +1605,8 @@
 "Цены Великобритании в фильтре пересчитаны в евро: 1 £ = $1 € (Европейский центральный банк, $2)."
 ],
 [
-"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
-"$1 основных университетов из 5 стран в одном списке."
+"^4 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"$1 основных университетов из 4 стран в одном списке."
 ],
 [
 "^(.+), rejangizga qayting$",

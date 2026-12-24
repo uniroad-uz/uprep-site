@@ -1073,7 +1073,6 @@
 "Buyuk Britaniya bo'limlari": "Ұлыбритания бөлімдері",
 "15 000 € gacha": "15 000 €-ға дейін",
 "3 000 € gacha": "3 000 €-ға дейін",
-"5 davlatdagi 159 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "5 елдегі 159 негізгі университет: қабылдау шарттары, мерзімдер, бағыттар және бағалар",
 "4 ta savol, natija darhol chiqadi": "4 сұрақ, нәтиже бірден шығады",
 "A'zo": "Мүше",
 "Aniq summani rasmiy saytda hisoblang. Stipendiya g'olibi to'lamaydi.": "Нақты соманы ресми сайтта есептеңіз. Стипендия иегері төлемейді.",
@@ -1088,7 +1087,6 @@
 "Bajarilgan qadamlar": "Орындалған қадамдар",
 "Barcha davlatlar": "Барлық елдер",
 "Bilib oling": "Біліп алыңыз",
-"Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Бірдей сұрақтар бойынша бес ел қатар. Әр сан ресми дереккөзден алынған.",
 "Bor": "Бар",
 "Bosh sahifaga qaytish": "Басты бетке оралу",
 "Boshqa davlatlar uchun qoida": "Басқа елдерге арналған ереже",
@@ -1098,11 +1096,6 @@
 "Bu universitet talabini hali tekshirib kiritmadik. Rasmiy ariza sahifasiga qarang.": "Бұл университеттің талабын әлі тексеріп енгізген жоқпыз. Ресми өтінім бетін қараңыз.",
 "Bunday universitet topilmadi. Boshqa nom yozing yoki «Tozalash»ni bosing.": "Мұндай университет табылмады. Басқа атау жазыңыз немесе «Тазалау» түймесін басыңыз.",
 "Buyuk Britaniya universitetlari": "Ұлыбритания университеттері",
-"Niderlandiya": "Нидерланд",
-"Niderlandiyada o'qish": "Нидерландта оқу",
-"Niderlandiyaga 8 qadam": "Нидерландқа 8 қадам",
-"Niderlandiya universitetlari": "Нидерланд университеттері",
-"Niderlandiyadagi stipendiyalar": "Нидерландтағы стипендиялар",
 "Buyuk Britaniyada o'qish": "Ұлыбританияда оқу",
 "Buyuk Britaniyadagi stipendiyalar": "Ұлыбританиядағы стипендиялар",
 "Buyuk Britaniyaga 8 qadam": "Ұлыбританияға 8 қадам",
@@ -1277,7 +1270,6 @@
 "Boshqa davlat": "Басқа ел",
 "Attestat yoki diplom berilgan davlat": "Аттестат берілген ел",
 "Davlatni tanlasangiz, unga tegishli kirish qoidasi birinchi chiqadi, viza qatori esa belgilab ko'rsatiladi.": "Елді таңдасаңыз, соған қатысты түсу ережесі бірінші шығады, ал виза жолы белгіленіп көрсетіледі.",
-"Germaniya, Vengriya, Buyuk Britaniya va Niderlandiya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "Германия, Венгрия, Ұлыбритания және Нидерланд беттерінде осы елге қатысты ереже бірінші шығады, виза жолы белгіленіп көрсетіледі.",
 "Qoidalarni O'zbekiston, Qozog'iston, Tojikiston va Turkiya uchun tekshirganmiz. Boshqa davlat uchun talabni universitet va elchixonaning rasmiy sahifasidan so'rang.": "Ережелерді Өзбекстан, Қазақстан, Тәжікстан және Түркия үшін тексердік. Басқа ел үшін талапты университет пен елшіліктің ресми бетінен нақтылаңыз.",
 "Italiya bo'limida Qozog'iston uchun viza va hujjatlar qismi qozoqcha versiyada.": "Италия бөлімінде Қазақстанға арналған виза мен құжаттар қазақша нұсқада берілген.",
 "Italiya bo'limida Tojikiston uchun viza va hujjatlar qismi tojikcha versiyada.": "Италия бөлімінде Тәжікстанға арналған виза мен құжаттар тәжікше нұсқада берілген.",
@@ -1463,8 +1455,9 @@
 "Dastur": "Бағдарлама",
 "Kurs sahifasida": "Курс бетінде",
 "Topmadik": "Таппадық",
-"Studielink orqali, keyin universitetning o'z portalida": "Studielink арқылы, кейін университеттің өз порталында",
-"Dastur 2 yillik bo'lsa, ikkinchi yil": "Бағдарлама 2 жылдық болса, екінші жыл"
+"4 davlatdagi 130 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "4 елдегі 130 негізгі университет: қабылдау шарттары, мерзімдер, бағыттар және бағалар",
+"Bir xil savollar bo'yicha to'rtta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Бірдей сұрақтар бойынша төрт ел қатар. Әр сан ресми дереккөзден алынған.",
+"Germaniya, Vengriya va Buyuk Britaniya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "Германия, Венгрия және Ұлыбритания беттерінде осы елге қатысты ереже бірінші шығады, виза жолы белгіленіп көрсетіледі."
 },
 "p": [
 [
@@ -1616,8 +1609,8 @@
 "Британия бағалары сүзгіде еуроға айналдырылған: 1 £ = $1 € (Еуропа Орталық банкі, $2)."
 ],
 [
-"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
-"5 елдегі $1 негізгі университет бір тізімде."
+"^4 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"4 елдегі $1 негізгі университет бір тізімде."
 ],
 [
 "^(.+), rejangizga qayting$",

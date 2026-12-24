@@ -1067,7 +1067,6 @@
 "Buyuk Britaniya bo'limlari": "United Kingdom sections",
 "15 000 € gacha": "up to 15 000 €",
 "3 000 € gacha": "up to 3 000 €",
-"5 davlatdagi 159 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "159 key universities in 5 countries: entry requirements, deadlines, programmes and fees",
 "4 ta savol, natija darhol chiqadi": "4 questions, instant result",
 "A'zo": "Member",
 "Aniq summani rasmiy saytda hisoblang. Stipendiya g'olibi to'lamaydi.": "Work out the exact amount on the official website. Scholarship winners do not pay.",
@@ -1082,7 +1081,6 @@
 "Bajarilgan qadamlar": "Steps done",
 "Barcha davlatlar": "All countries",
 "Bilib oling": "Good to know",
-"Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Five countries side by side on the same questions. Every figure comes from an official source.",
 "Bor": "Yes",
 "Bosh sahifaga qaytish": "Back to home",
 "Boshqa davlatlar uchun qoida": "The rule for other countries",
@@ -1092,11 +1090,6 @@
 "Bu universitet talabini hali tekshirib kiritmadik. Rasmiy ariza sahifasiga qarang.": "We have not checked this university's requirement yet. See the official application page.",
 "Bunday universitet topilmadi. Boshqa nom yozing yoki «Tozalash»ni bosing.": "No such university found. Try another name or press “Clear”.",
 "Buyuk Britaniya universitetlari": "Universities in the United Kingdom",
-"Niderlandiya": "Netherlands",
-"Niderlandiyada o'qish": "Study in the Netherlands",
-"Niderlandiyaga 8 qadam": "8 steps to the Netherlands",
-"Niderlandiya universitetlari": "Universities in the Netherlands",
-"Niderlandiyadagi stipendiyalar": "Scholarships in the Netherlands",
 "Buyuk Britaniyada o'qish": "Study in the United Kingdom",
 "Buyuk Britaniyadagi stipendiyalar": "Scholarships in the United Kingdom",
 "Buyuk Britaniyaga 8 qadam": "8 steps to the United Kingdom",
@@ -1271,7 +1264,6 @@
 "Boshqa davlat": "Another country",
 "Attestat yoki diplom berilgan davlat": "Country of your certificate",
 "Davlatni tanlasangiz, unga tegishli kirish qoidasi birinchi chiqadi, viza qatori esa belgilab ko'rsatiladi.": "Choose a country: its entry rule will come first and its visa line will be highlighted.",
-"Germaniya, Vengriya, Buyuk Britaniya va Niderlandiya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "On the Germany, Hungary, UK and Netherlands pages the rule for this country comes first and its visa line is highlighted.",
 "Qoidalarni O'zbekiston, Qozog'iston, Tojikiston va Turkiya uchun tekshirganmiz. Boshqa davlat uchun talabni universitet va elchixonaning rasmiy sahifasidan so'rang.": "We have checked the rules for Uzbekistan, Kazakhstan, Tajikistan and Turkey. For another country, check the official pages of the university and the embassy.",
 "Italiya bo'limida Qozog'iston uchun viza va hujjatlar qismi qozoqcha versiyada.": "In the Italy section, visa and documents for Kazakhstan are covered in the Kazakh version.",
 "Italiya bo'limida Tojikiston uchun viza va hujjatlar qismi tojikcha versiyada.": "In the Italy section, visa and documents for Tajikistan are covered in the Tajik version.",
@@ -1457,8 +1449,9 @@
 "Dastur": "Programme",
 "Kurs sahifasida": "On the course page",
 "Topmadik": "Not found",
-"Studielink orqali, keyin universitetning o'z portalida": "Through Studielink, then on the university's own portal",
-"Dastur 2 yillik bo'lsa, ikkinchi yil": "The second year, if the programme takes 2 years"
+"4 davlatdagi 130 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "130 key universities in 4 countries: entry requirements, deadlines, programmes and fees",
+"Bir xil savollar bo'yicha to'rtta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Four countries side by side on the same questions. Every figure comes from an official source.",
+"Germaniya, Vengriya va Buyuk Britaniya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "On the Germany, Hungary and UK pages the rule for this country comes first and its visa line is highlighted."
 },
 "p": [
 [
@@ -1610,8 +1603,8 @@
 "For the filter, UK fees are converted to euros: £1 = €$1 (European Central Bank, $2)."
 ],
 [
-"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
-"$1 key universities in 5 countries, in one list."
+"^4 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"$1 key universities in 4 countries, in one list."
 ],
 [
 "^(.+), rejangizga qayting$",

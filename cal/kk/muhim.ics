@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Uniroad · Негізгі мерзімдер
 X-WR-CALDESC:Италия\, Германия\, Венгрия\, Ұлыбр
- итания\, Нидерланд: виза\, стипендия және 
- өтінім мерзімдері. Uniroad.
+ итания: виза\, стипендия және өтінім мерз
+ імдері. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
@@ -174,31 +174,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:77e18984e4c9f94ff077@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:TU/e Scholarship for Excellence (23:59): магистратурағ
- а өтінім аяқталады
-DESCRIPTION:TU/e Scholarship for Excellence (23:59): магистратур
- аға өтінім аяқталады (01.01.2027)\n\nБарлық мер
- зімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: TU/e Scholarship for Excellence (23:59):
-  магистратураға өтінім аяқталады
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: TU/e Scholarship for Excellence (23:59): магис
- тратураға өтінім аяқталады
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ff0aec4cacaed22fadf6@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270106
@@ -334,60 +309,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: Ca' Foscari: Магистратура 2027/28: 1-р
  аунд аяқталады
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:886751ee123e687cf9ba@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Studielink: Орны шектеулі (numerus fixus) бағдар
- ламаларға өтінім аяқталады (23:59\, Нидерла
- нд уақыты)
-DESCRIPTION:Орны шектеулі (numerus fixus) бағдарлама
- ларға өтінім аяқталады (23:59\, Нидерланд у
- ақыты) (15.01.2027)\n\nБарлық мерзімдер: https://uniro
- ad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Studielink: Орны шектеулі (n
- umerus fixus) бағдарламаларға өтінім аяқталад
- ы (23:59\, Нидерланд уақыты)
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: Studielink: Орны шектеулі (numerus fixu
- s) бағдарламаларға өтінім аяқталады (23:59\,
-  Нидерланд уақыты)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:30130cadb784a7d062ff@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:UvA: Amsterdam Merit Scholarship: магистратураға өт
- інім аяқталады
-DESCRIPTION:Amsterdam Merit Scholarship: магистратураға өт
- інім аяқталады (15.01.2027)\n\nБарлық мерзімде
- р: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: UvA: Amsterdam Merit Scholarship: маг
- истратураға өтінім аяқталады
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: UvA: Amsterdam Merit Scholarship: магистра
- тураға өтінім аяқталады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -632,56 +553,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a23c521d9f01f6826f30@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:Radboud Scholarship (23:59): магистратураға өтін
- ім аяқталады
-DESCRIPTION:Radboud Scholarship (23:59): магистратураға өт
- інім аяқталады (31.01.2027)\n\nБарлық мерзімде
- р: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Radboud Scholarship (23:59): магис
- тратураға өтінім аяқталады
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: Radboud Scholarship (23:59): магистратур
- аға өтінім аяқталады
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:092af18f249d2b026212@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:Groningen: NL Scholarship (5 000 €): магистратураға
-  өтінім аяқталады
-DESCRIPTION:NL Scholarship (5 000 €): магистратураға өті
- нім аяқталады (01.02.2027)\n\nБарлық мерзімдер:
-  https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Groningen: NL Scholarship (5 000 €): 
- магистратураға өтінім аяқталады
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: Groningen: NL Scholarship (5 000 €): магист
- ратураға өтінім аяқталады
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:0df5419dd1253531abfd@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -703,56 +574,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: Pisa: ағылшын тіліндегі көп ма
  гистратураның мерзімі
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:4af00a0f1a572c759a2f@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:Utrecht: NL Scholarship\, LEGITS (23:59): магистратура
- ға өтінім аяқталады
-DESCRIPTION:NL Scholarship\, LEGITS (23:59): магистратураға 
- өтінім аяқталады (01.02.2027)\n\nБарлық мерзім
- дер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Utrecht: NL Scholarship\, LEGITS (23:59)
- : магистратураға өтінім аяқталады
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: Utrecht: NL Scholarship\, LEGITS (23:59): маги
- стратураға өтінім аяқталады
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c77b7dd84b9e49e1dd8a@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:VU Amsterdam: VU Fellowship (23:59): магистратураға 
- өтінім аяқталады
-DESCRIPTION:VU Fellowship (23:59): магистратураға өтіні
- м аяқталады (01.02.2027)\n\nБарлық мерзімдер: htt
- ps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: VU Amsterdam: VU Fellowship (23:59): м
- агистратураға өтінім аяқталады
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: VU Amsterdam: VU Fellowship (23:59): магистр
- атураға өтінім аяқталады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -802,31 +623,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: DiSCo: Enrollment-тің соңғы шегі\, од
  ан кейін стипендия жоқ
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:92cdfac94c84d8ad14d9@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-SUMMARY:Radboud Scholarship: құжаттар толық болуы кер
- ек соңғы күн (23:59)
-DESCRIPTION:Radboud Scholarship: құжаттар толық болуы к
- ерек соңғы күн (23:59) (14.02.2027)\n\nБарлық мерзі
- мдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Radboud Scholarship: құжаттар т
- олық болуы керек соңғы күн (23:59)
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: Radboud Scholarship: құжаттар толық б
- олуы керек соңғы күн (23:59)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1187,88 +983,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:55685590b46fc8450f8c@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270401
-DTEND;VALUE=DATE:20270402
-SUMMARY:Studielink: Көптеген зерттеу университет
- терінде Еуропадан тыс студенттер үшін ө
- тінім аяқталады
-DESCRIPTION:Көптеген зерттеу университеттері
- нде Еуропадан тыс студенттер үшін өтіні
- м аяқталады (01.04.2027)\n\nБарлық мерзімдер: htt
- ps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Studielink: Көптеген зертт
- еу университеттерінде Еуропадан тыс сту
- денттер үшін өтінім аяқталады
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: Studielink: Көптеген зерттеу уни
- верситеттерінде Еуропадан тыс студентт
- ер үшін өтінім аяқталады
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1f092dbdbbcc81c668e1@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270401
-DTEND;VALUE=DATE:20270402
-SUMMARY:Tilburg University Waiver (50%): магистратураға өт
- інім аяқталады
-DESCRIPTION:Tilburg University Waiver (50%): магистратураға 
- өтінім аяқталады (01.04.2027)\n\nБарлық мерзім
- дер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Tilburg University Waiver (50%): маг
- истратураға өтінім аяқталады
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: Tilburg University Waiver (50%): магистрат
- ураға өтінім аяқталады
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:33d73684f20ab9d96ff3@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270401
-DTEND;VALUE=DATE:20270402
-SUMMARY:Twente: University of Twente Scholarship: магистратура
- ға өтінім қабылдау аяқталады (16:00)
-DESCRIPTION:University of Twente Scholarship: магистратураға 
- өтінім қабылдау аяқталады (16:00) (01.04.2027)\n\n
- Барлық мерзімдер: https://uniroad-uz.github.io/uprep-site/?
- lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Twente: University of Twente Scholarship
- : магистратураға өтінім қабылдау аяқтал
- ады (16:00)
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: Twente: University of Twente Scholarship: маги
- стратураға өтінім қабылдау аяқталады (16:
- 00)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fdc4eb51fc9eea30f234@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270406
@@ -1319,31 +1033,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:24b8d8f18e535a943438@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270416
-SUMMARY:Studielink: Numerus fixus: орын нөмірлері жариял
- анады\, жауапқа 2 апта
-DESCRIPTION:Numerus fixus: орын нөмірлері жарияланад
- ы\, жауапқа 2 апта (15.04.2027)\n\nБарлық мерзімд
- ер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Studielink: Numerus fixus: орын нө
- мірлері жарияланады\, жауапқа 2 апта
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: Studielink: Numerus fixus: орын нөмірле
- рі жарияланады\, жауапқа 2 апта
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:7fd246d3c50a5ba0cb9a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270415
@@ -1373,56 +1062,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:91f3e2e947d4aee9ae08@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
-SUMMARY:Hanze Scholarship: магистратураға өтінім аяқ
- талады
-DESCRIPTION:Hanze Scholarship: магистратураға өтінім а
- яқталады (30.04.2027)\n\nБарлық мерзімдер: https://
- uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Hanze Scholarship: магистрату
- раға өтінім аяқталады
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: Hanze Scholarship: магистратураға ө
- тінім аяқталады
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:34fbe26215d6b7c58bd6@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
-SUMMARY:NHL Stenden: NL Scholarship (5 000 €): бакалавриатқа
-  өтінім аяқталады
-DESCRIPTION:NL Scholarship (5 000 €): бакалавриатқа өтін
- ім аяқталады (30.04.2027)\n\nБарлық мерзімдер: h
- ttps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: NHL Stenden: NL Scholarship (5 000 €):
-  бакалавриатқа өтінім аяқталады
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: NHL Stenden: NL Scholarship (5 000 €): бакал
- авриатқа өтінім аяқталады
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:94f30634bb8cfff7711f@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270430
@@ -1444,85 +1083,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: Sapienza: MoveIn алдын ала іріктеуі
   2027/28 аяқталады (визасы қажеттер)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ace22f9dd30638ec8d93@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
-SUMMARY:Saxion Talent Scholarship: өтінім қабылдау аяқта
- лады
-DESCRIPTION:Saxion Talent Scholarship: өтінім қабылдау аяқ
- талады (30.04.2027)\n\nБарлық мерзімдер: https://unir
- oad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Saxion Talent Scholarship: өтінім 
- қабылдау аяқталады
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: Saxion Talent Scholarship: өтінім қабыл
- дау аяқталады
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:32119c3c7950ee3d6a08@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
-SUMMARY:HU\, HZ: NL Scholarship (5 000 €): бакалавриатқа ө
- тінім аяқталады
-DESCRIPTION:NL Scholarship (5 000 €): бакалавриатқа өтін
- ім аяқталады (01.05.2027)\n\nБарлық мерзімдер: h
- ttps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: HU\, HZ: NL Scholarship (5 000 €): б
- акалавриатқа өтінім аяқталады
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: HU\, HZ: NL Scholarship (5 000 €): бакалав
- риатқа өтінім аяқталады
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:77add615457adec187eb@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
-SUMMARY:Studielink: Басқа көптеген бағдарламалар
- ға өтінім аяқталады: күнді университет б
- етінен тексеріңіз
-DESCRIPTION:Басқа көптеген бағдарламаларға өт
- інім аяқталады: күнді университет бетін
- ен тексеріңіз (01.05.2027)\n\nБарлық мерзімдер:
-  https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Studielink: Басқа көптеген 
- бағдарламаларға өтінім аяқталады: күнді
-  университет бетінен тексеріңіз
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ертең: Studielink: Басқа көптеген бағда
- рламаларға өтінім аяқталады: күнді унив
- ерситет бетінен тексеріңіз
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

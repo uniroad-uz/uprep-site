@@ -231,56 +231,5 @@
       }
     ],
     "ph": 20000
-  },
-  "niderlandiya": {
-    "checked": "23.12.2026",
-    "live": [
-      {
-        "v": 1167.64,
-        "t": "Viza me'yori",
-        "n": "IND me'yori, 2027-yil. Rasmiy Study in NL sayti amalda oyiga 1 000–1 500 € ketadi, deydi."
-      },
-      {
-        "v": 1500,
-        "t": "Yuqorisi",
-        "n": "Rasmiy Study in NL sayti: oyiga o'rtacha 1 000–1 500 €, shundan ijara 450–1 000 €."
-      }
-    ],
-    "year": [],
-    "once": [
-      {
-        "k": "visa",
-        "v": 254,
-        "t": "Viza va yashash ruxsati (MVV)",
-        "n": "254 € 2026-yilgi yig'im. 1.01.2027 dan 3,6% oshadi, yangi rasmiy raqam chiqqach yangilaymiz."
-      }
-    ],
-    "apply": {
-      "each": 100,
-      "edit": true,
-      "n": "Universitetlarda odatda 75–100 €."
-    },
-    "funds": [
-      {
-        "v": 14011.68,
-        "n": "12 oy uchun, 2027-yil. Kontrakt bunga kirmaydi, u alohida to'lanadi."
-      }
-    ],
-    "out": "tibbiy sug'urta (majburiy), tarjima, chipta, uy garovi",
-    "sources": [
-      {
-        "label": "IND: yig'imlar",
-        "url": "https://ind.nl/en/fees-costs-of-an-application"
-      },
-      {
-        "label": "IND: daromad me'yorlari",
-        "url": "https://ind.nl/en/income-requirements-study"
-      },
-      {
-        "label": "Study in NL: kundalik xarajatlar",
-        "url": "https://www.studyinnl.org/finances/daily-student-expenses-and-cost-of-living-in-the-netherlands"
-      }
-    ],
-    "ph": 15000
   }
 }

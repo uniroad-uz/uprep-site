@@ -220,61 +220,6 @@
   }
  },
  {
-  "id": "niderlandiya",
-  "name": "Niderlandiya",
-  "code": "NL",
-  "status": "open",
-  "blurb": "Ingliz tilida bakalavr 3–4 yil, magistratura 1–2 yil",
-  "facts": {
-   "fee": {
-    "v": "9 320 € dan",
-    "n": "Yiliga, hogeschool'larda. Tadqiqot universitetlarida taxminan 12 650 € dan.",
-    "src": "#niderlandiya/universitetlar"
-   },
-   "funds": {
-    "v": "14 011,68 €",
-    "n": "12 oy yashash uchun (2027), kontraktdan tashqari.",
-    "src": "https://ind.nl/en/income-requirements-study"
-   },
-   "tongue": {
-    "v": "Ingliz",
-    "n": "IELTS ko'p joyda 6.0–6.5. Niderland tili shart emas.",
-    "src": "#niderlandiya/yol/nl3"
-   },
-   "after": {
-    "v": "Hogeschool'ga topshirsa bo'ladi",
-    "n": "O'zbekiston va Tojikiston attestati alohida baholanadi. Tadqiqot universitetiga 11 yillik attestat odatda yetmaydi.",
-    "src": "#niderlandiya/yol/nl1"
-   },
-   "work": {
-    "v": "Haftasiga 16 soat",
-    "n": "Yoki iyun, iyul va avgustda to'liq kun. Ish ruxsatini ish beruvchi oladi.",
-    "src": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education"
-   },
-   "stay": {
-    "v": "1 yil",
-    "n": "Orientation year ruxsati: erkin ishlash va ish qidirish.",
-    "src": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year"
-   },
-   "grant": {
-    "v": "NL Scholarship",
-    "n": "5 000 €, bir marta. Kattaroq stipendiyalar magistratura uchun.",
-    "src": "#niderlandiya/stipendiya"
-   },
-   "due": {
-    "v": "1.04 yoki 1.05.2027",
-    "n": "Universitetga qarab. O'rni cheklangan dasturlar 15.01.2027.",
-    "src": "https://www.studyinnl.org/plan-your-stay/how-to-apply"
-   }
-  },
-  "cover": {
-   "img": "media/ctry-niderlandiya",
-   "by": "Massimo Catarinella",
-   "lic": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:KeizersgrachtReguliersgrachtAmsterdam.jpg"
-  }
- },
- {
   "id": "fr",
   "name": "Fransiya",
   "code": "FR",
