@@ -1600,9 +1600,6 @@
 "Kirish imtihoni": "Giriş sınavı",
 "Imtihon: farqi yo'q": "Sınav: fark etmez",
 "Imtihonsiz (Italiya)": "Sınavsız (İtalya)",
-"Bu davlat uchun dasturlar ro'yxati yo'q.": "Bu ülke için program listesi yok.",
-"Buyuk Britaniya universitetlarining kurslari ro'yxati bizda yo'q: ularni universitetning o'z saytidan qidiring.": "Birleşik Krallık üniversitelerinin ders listeleri bizde yok: üniversitenin kendi sitesinde arayın.",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Kaynaklar: İtalya için Universitaly 2026/27 veri tabanı, diğer ülkeler için üniversitelerin kendi sayfaları. Bazı üniversitelerin listesi tam değildir, programlar her yıl değişir: başvurmadan önce resmî sayfayı açın.",
 "Shu universitet so'ragan hujjatlar": "Bu üniversitenin istediği belgeler",
 "Saqlandi": "Kaydedildi",
 "Dastur, muddat va hujjatlar": "Program, son tarih ve belgeler",
@@ -1864,7 +1861,6 @@
 "Rasmiy qabul sahifasi": "Resmî kabul sayfası",
 "Rasmiy ro'yxat": "Resmî liste",
 "Kurslar": "Kurslar",
-"Buyuk Britaniyada barcha kurslar ingliz tilida. Kurslar ro'yxatini hozircha kiritmadik: uni universitet saytidan ko'ring.": "Birleşik Krallık'ta tüm programlar İngilizcedir. Program listesini henüz eklemedik: üniversitenin sitesine bakın.",
 "Ingliz tilidagi dasturlar ro'yxatini topmadik: universitet saytidan tekshiring.": "İngilizce programların listesini bulamadık: üniversitenin sitesinden kontrol edin.",
 "Qatorni bosing: izoh va rasmiy manba ochiladi.": "Satıra dokunun: açıklama ve resmî kaynak açılır.",
 "Hali tekshirib kiritmadik": "Henüz kontrol edip eklemedik",
@@ -1872,9 +1868,33 @@
 "Shu davlatdagi boshqa universitetlar": "Bu ülkedeki diğer üniversiteler",
 "Nima tayyor, nima qoldi: belgilab boring": "Neyin hazır, neyin eksik olduğunu işaretleyin",
 "Viza, birinchi hafta va ishlash": "Vize, ilk hafta ve çalışma",
-"Oila daromadi va mulkiga qarab beriladi. Kontraktdan ham ozod bo'lasiz.": "Aile gelirine ve mal varlığına göre verilir. Öğrenim ücretinden de muaf olursunuz."
+"Oila daromadi va mulkiga qarab beriladi. Kontraktdan ham ozod bo'lasiz.": "Aile gelirine ve mal varlığına göre verilir. Öğrenim ücretinden de muaf olursunuz.",
+"Hammasi ingliz tilida": "Hepsi İngilizce",
+"Foundation yili bor": "Foundation yılı var",
+"Amaliyot yili bor": "Staj yılı var",
+"Kurslar ro'yxati yuklanmadi. Sahifani yangilang yoki universitet saytidan ko'ring.": "Kurs listesi yüklenmedi. Sayfayı yenileyin veya üniversitenin sitesine bakın.",
+"Bakalavr: Britaniyaning Discover Uni davlat bazasi (HESA/Jisc), 2026-yil oktabr, to'liq kunlik kurslar. Bir kursning variantlarini bitta qatorga yig'dik.": "Lisans: Birleşik Krallık'ın resmî Discover Uni veri tabanı (HESA/Jisc), Ekim 2026, tam zamanlı kurslar. Bir kursun seçeneklerini tek satırda topladık.",
+"Magistratura: ro'yxat to'liq emas. Universitetning rasmiy sahifalarida topgan kurslarimizni yozdik, hammasi uning saytida.": "Yüksek lisans: liste eksik. Üniversitenin resmî sayfalarında bulduğumuz kursları yazdık, tamamı kendi sitesinde.",
+"Magistratura: universitetning o'z saytidagi kurslar ro'yxati, 2026-yil dekabr.": "Yüksek lisans: üniversitenin kendi sitesindeki kurs listesi, Aralık 2026.",
+"Kurs chet ellik talabalarga ochiqmi va qabul boshlanganmi, kurs sahifasida tekshiring.": "Kursun yabancı öğrencilere açık olup olmadığını ve başvuruların başlayıp başlamadığını kurs sayfasından kontrol edin.",
+"Bakalavr kurslari sahifasi": "Lisans kursları sayfası",
+"Magistratura kurslari sahifasi": "Yüksek lisans kursları sayfası",
+"Litsenziya: CC BY 4.0": "Lisans koşulu: CC BY 4.0",
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Kaynaklar: İtalya için Universitaly 2026/27 veri tabanı, Birleşik Krallık lisans kursları için resmî Discover Uni veri tabanı (HESA/Jisc, CC BY 4.0, Ekim 2026), diğerleri için üniversitelerin kendi sayfaları. Bazı üniversitelerde liste eksik, programlar her yıl değişir: başvurmadan önce resmî sayfayı açın."
 },
 "p": [
+[
+"^Foundation yili bor \\((\\d+)\\)$",
+"Foundation yılı var ($1)"
+],
+[
+"^Kamida (\\d+) ta kurs$",
+"En az $1 kurs"
+],
+[
+"^(\\d+) ta kurs$",
+"$1 kurs"
+],
 [
 "^(\\d+) ta davlat, (\\d+) ta universitet\\. Har bir universitet sahifasida rasmiy manba va tekshirilgan sana bor\\.$",
 "$1 ülke, $2 üniversite. Her üniversite sayfasında resmî kaynak ve kontrol tarihi var."
@@ -1904,8 +1924,8 @@
 "$2 üniversitede $1 program"
 ],
 [
-"^4 davlatdagi (\\d+) ta ingliz tilidagi dastur\\. O'zbekcha yozsangiz ham bo'ladi: «tibbiyot», «kompyuter», «huquq»\\.$",
-"4 ülkede İngilizce $1 program. Türkçe de arayabilirsiniz: «tıp», «bilgisayar», «hukuk»."
+"^5 davlatdagi ([\\d ]+) ta ingliz tilidagi dastur\\. O'zbekcha yozsangiz ham bo'ladi: «tibbiyot», «kompyuter», «huquq»\\.$",
+"5 ülkede İngilizce $1 program. Türkçe de arayabilirsiniz: «tıp», «bilgisayar», «hukuk»."
 ],
 [
 "^(\\d+) ta universitet ko'rsatilmadi: dasturlar ro'yxatida siz tanlagan yo'nalish ingliz tilida yo'q\\.$",
@@ -1964,7 +1984,7 @@
 "$1 burs"
 ],
 [
-"^5 davlatdagi (\\d+) ta stipendiya va chegirma bitta ro'yxatda\\. O'zingizga mosini tanlang\\.$",
+"^5 davlatdagi ([\\d ]+) ta stipendiya va chegirma bitta ro'yxatda\\. O'zingizga mosini tanlang\\.$",
 "5 ülkeden $1 burs ve indirim tek listede. Size uygun olanı seçin."
 ],
 [
@@ -1976,7 +1996,7 @@
 "Filtredeki ücretler avroya çevrildi: $1 (Avrupa Merkez Bankası, $2)."
 ],
 [
-"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"^5 davlatdagi ([\\d ]+) ta asosiy universitet bitta ro'yxatda\\.$",
 "5 ülkedeki $1 başlıca üniversite tek listede."
 ],
 [

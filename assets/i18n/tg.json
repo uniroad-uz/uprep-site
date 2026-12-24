@@ -1602,9 +1602,6 @@
 "Kirish imtihoni": "Имтиҳони қабул",
 "Imtihon: farqi yo'q": "Имтиҳон: фарқ надорад",
 "Imtihonsiz (Italiya)": "Бе имтиҳон (Италия)",
-"Bu davlat uchun dasturlar ro'yxati yo'q.": "Барои ин кишвар рӯйхати барномаҳо нест.",
-"Buyuk Britaniya universitetlarining kurslari ro'yxati bizda yo'q: ularni universitetning o'z saytidan qidiring.": "Рӯйхати курсҳои донишгоҳҳои Британияи Кабир дар мо нест: онҳоро дар сомонаи худи донишгоҳ ҷӯед.",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Манбаъҳо: барои Италия базаи Universitaly 2026/27, барои кишварҳои дигар саҳифаҳои худи донишгоҳҳо. Рӯйхати баъзе донишгоҳҳо пурра нест, барномаҳо ҳар сол тағйир меёбанд: пеш аз супоридан саҳифаи расмиро кушоед.",
 "Shu universitet so'ragan hujjatlar": "Ҳуҷҷатҳое, ки ин донишгоҳ мепурсад",
 "Saqlandi": "Нигоҳ дошта шуд",
 "Dastur, muddat va hujjatlar": "Барнома, мӯҳлат ва ҳуҷҷатҳо",
@@ -1866,7 +1863,6 @@
 "Rasmiy qabul sahifasi": "Саҳифаи расмии қабул",
 "Rasmiy ro'yxat": "Рӯйхати расмӣ",
 "Kurslar": "Курсҳо",
-"Buyuk Britaniyada barcha kurslar ingliz tilida. Kurslar ro'yxatini hozircha kiritmadik: uni universitet saytidan ko'ring.": "Дар Британияи Кабир ҳамаи курсҳо ба забони англисӣ. Рӯйхати курсҳоро ҳоло ворид накардаем: онро дар сайти донишгоҳ бинед.",
 "Ingliz tilidagi dasturlar ro'yxatini topmadik: universitet saytidan tekshiring.": "Рӯйхати барномаҳои англисиро наёфтем: дар сайти донишгоҳ санҷед.",
 "Qatorni bosing: izoh va rasmiy manba ochiladi.": "Сатрро пахш кунед: шарҳ ва манбаи расмӣ кушода мешавад.",
 "Hali tekshirib kiritmadik": "Ҳоло насанҷида, ворид накардаем",
@@ -1874,9 +1870,33 @@
 "Shu davlatdagi boshqa universitetlar": "Донишгоҳҳои дигари ин кишвар",
 "Nima tayyor, nima qoldi: belgilab boring": "Чӣ тайёр, чӣ мондааст: қайд кунед",
 "Viza, birinchi hafta va ishlash": "Раводид, ҳафтаи аввал ва кор",
-"Oila daromadi va mulkiga qarab beriladi. Kontraktdan ham ozod bo'lasiz.": "Вобаста ба даромад ва амволи оила дода мешавад. Аз маблағи таҳсил ҳам озод мешавед."
+"Oila daromadi va mulkiga qarab beriladi. Kontraktdan ham ozod bo'lasiz.": "Вобаста ба даромад ва амволи оила дода мешавад. Аз маблағи таҳсил ҳам озод мешавед.",
+"Hammasi ingliz tilida": "Ҳама бо забони англисӣ",
+"Foundation yili bor": "Соли Foundation ҳаст",
+"Amaliyot yili bor": "Соли таҷрибаомӯзӣ ҳаст",
+"Kurslar ro'yxati yuklanmadi. Sahifani yangilang yoki universitet saytidan ko'ring.": "Рӯйхати курсҳо бор нашуд. Саҳифаро нав кунед ё дар сомонаи донишгоҳ бинед.",
+"Bakalavr: Britaniyaning Discover Uni davlat bazasi (HESA/Jisc), 2026-yil oktabr, to'liq kunlik kurslar. Bir kursning variantlarini bitta qatorga yig'dik.": "Бакалавр: пойгоҳи давлатии Британия Discover Uni (HESA/Jisc), октябри соли 2026, курсҳои рӯзона. Вариантҳои як курсро дар як сатр ҷамъ кардем.",
+"Magistratura: ro'yxat to'liq emas. Universitetning rasmiy sahifalarida topgan kurslarimizni yozdik, hammasi uning saytida.": "Магистратура: рӯйхат пурра нест. Курсҳоеро навиштем, ки дар саҳифаҳои расмии донишгоҳ ёфтем; ҳамааш дар сомонаи он аст.",
+"Magistratura: universitetning o'z saytidagi kurslar ro'yxati, 2026-yil dekabr.": "Магистратура: рӯйхати курсҳо аз сомонаи худи донишгоҳ, декабри соли 2026.",
+"Kurs chet ellik talabalarga ochiqmi va qabul boshlanganmi, kurs sahifasida tekshiring.": "Курс барои донишҷӯёни хориҷӣ кушода аст ё не ва қабул оғоз шудааст ё не, дар саҳифаи курс санҷед.",
+"Bakalavr kurslari sahifasi": "Саҳифаи курсҳои бакалавр",
+"Magistratura kurslari sahifasi": "Саҳифаи курсҳои магистратура",
+"Litsenziya: CC BY 4.0": "Литсензия: CC BY 4.0",
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Манбаъҳо: барои Италия пойгоҳи Universitaly 2026/27, барои курсҳои бакалаври Британия пойгоҳи давлатии Discover Uni (HESA/Jisc, CC BY 4.0, октябри соли 2026), барои дигарон саҳифаҳои худи донишгоҳҳо. Дар баъзе донишгоҳҳо рӯйхат пурра нест, барномаҳо ҳар сол тағйир меёбанд: пеш аз супоридан саҳифаи расмиро кушоед."
 },
 "p": [
+[
+"^Foundation yili bor \\((\\d+)\\)$",
+"Соли Foundation ҳаст ($1)"
+],
+[
+"^Kamida (\\d+) ta kurs$",
+"На камтар аз $1 курс"
+],
+[
+"^(\\d+) ta kurs$",
+"$1 курс"
+],
 [
 "^(\\d+) ta davlat, (\\d+) ta universitet\\. Har bir universitet sahifasida rasmiy manba va tekshirilgan sana bor\\.$",
 "$1 кишвар, $2 донишгоҳ. Дар саҳифаи ҳар донишгоҳ манбаи расмӣ ва санаи санҷиш ҳаст."
@@ -1906,8 +1926,8 @@
 "$1 барнома дар $2 донишгоҳ"
 ],
 [
-"^4 davlatdagi (\\d+) ta ingliz tilidagi dastur\\. O'zbekcha yozsangiz ham bo'ladi: «tibbiyot», «kompyuter», «huquq»\\.$",
-"$1 барномаи англисӣ дар 4 кишвар. Ба тоҷикӣ низ навиштан мумкин: «тиб», «компютер», «ҳуқуқ»."
+"^5 davlatdagi ([\\d ]+) ta ingliz tilidagi dastur\\. O'zbekcha yozsangiz ham bo'ladi: «tibbiyot», «kompyuter», «huquq»\\.$",
+"$1 барномаи англисӣ дар 5 кишвар. Ба тоҷикӣ низ навиштан мумкин: «тиб», «компютер», «ҳуқуқ»."
 ],
 [
 "^(\\d+) ta universitet ko'rsatilmadi: dasturlar ro'yxatida siz tanlagan yo'nalish ingliz tilida yo'q\\.$",
@@ -1966,7 +1986,7 @@
 "$1 стипендия"
 ],
 [
-"^5 davlatdagi (\\d+) ta stipendiya va chegirma bitta ro'yxatda\\. O'zingizga mosini tanlang\\.$",
+"^5 davlatdagi ([\\d ]+) ta stipendiya va chegirma bitta ro'yxatda\\. O'zingizga mosini tanlang\\.$",
 "$1 стипендия ва тахфиф аз 5 кишвар дар як рӯйхат. Мувофиқи худро интихоб кунед."
 ],
 [
@@ -1978,7 +1998,7 @@
 "Нархҳо дар филтр ба евро гардонда шуданд: $1 (Бонки марказии Аврупо, $2)."
 ],
 [
-"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"^5 davlatdagi ([\\d ]+) ta asosiy universitet bitta ro'yxatda\\.$",
 "$1 донишгоҳи асосии 5 давлат дар як рӯйхат."
 ],
 [

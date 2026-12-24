@@ -2341,13 +2341,16 @@ main > .row{margin-top:28px}
 .uy > section > .btn{width:100%;margin-top:16px}
 .u12 .cf-v em{display:block;font:400 14.5px/1.4 var(--body);color:var(--muted)}.u12 .cf-v b + em,.u12 .cf-t + em{margin-top:6px}
 .cf-t{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:16px;line-height:1.45;color:var(--ink-2)}.u12 .todo .cf-t{color:var(--muted)}
-.u12 .cf-s{align-items:start;grid-template-columns:minmax(0,4fr) minmax(0,7fr) 22px;padding:14px 0}.u12 .cf-k{padding-top:1px}.u12 .cf-n{display:block}.u12 .cf-b{padding-bottom:20px}
+.u12 .cf-s{align-items:start;grid-template-columns:minmax(0,4fr) minmax(0,7fr) 22px;padding:14px 0}.u12 .cf-k{padding-top:1px;min-width:0;hyphens:auto;overflow-wrap:break-word}.u12 .cf-n{display:block}.u12 .cf-b{padding-bottom:20px}
 .u12-i + .u12-i{margin-top:14px}.u12-i h3{margin:0 0 2px!important}.u12-i > b{font-weight:900}
 .u12 .agenda{margin-top:14px}
 .progs.two{grid-template-columns:minmax(0,1fr);margin-top:4px;border-radius:0;background:none;box-shadow:none;border-top:1px solid var(--line)}.progs.two .prog{border:0;border-bottom:1px solid var(--line)}
 .progs.two summary{min-height:56px;padding:12px 0}.progs.two .prog summary b,.pn b{font-size:16px;line-height:1.35;overflow-wrap:anywhere}.progs.two .prog[open] summary,.progs.two .prog summary:hover{background:none}.progs.two .prog summary:hover b{text-decoration:underline;text-underline-offset:3px}
 .progs.two .prog .facts{margin:0 0 8px}.progs.two .prog-link{margin:0 0 10px}
 .pn{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 0}.pn b{flex:1;font-weight:700}
+/* UK courses: the name, then the awards and what else the course offers on one quiet line */
+.pn.uk{display:block;padding:12px 0}.pn.uk small{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;margin-top:3px;font-size:14px;line-height:1.45;color:var(--muted)}.aw{font-weight:700;color:var(--ink-2)}.u-tags .aw{font-size:13px;align-self:center}
+.filters > .fi-f{min-width:0}@media (min-width:720px){ .filters > .fi-f{width:300px} }.pg-wait{min-height:560px}.pg-src{display:flex;flex-wrap:wrap;gap:4px 20px;margin:8px 0 0}.pg-src .src{margin:0;min-height:44px}
 .sec > div > .note{display:grid;gap:4px;margin:10px 0 0;font-size:15px;line-height:1.5;color:var(--muted)}.sec > div > .note[hidden]{display:none}
 .fold-body h3{margin:18px 0 8px;font:800 17px/1.35 var(--display)}.fold-body h3 small{margin-left:8px;font:400 15px var(--body);color:var(--muted)}
 .uv-e{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;margin-top:20px}.uv-e p{margin:0}.uv-e .btn{margin-left:auto;min-height:44px;height:auto}

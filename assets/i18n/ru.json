@@ -1598,9 +1598,6 @@
 "Kirish imtihoni": "Вступительный экзамен",
 "Imtihon: farqi yo'q": "Экзамен: не важно",
 "Imtihonsiz (Italiya)": "Без экзамена (Италия)",
-"Bu davlat uchun dasturlar ro'yxati yo'q.": "Для этой страны списка программ нет.",
-"Buyuk Britaniya universitetlarining kurslari ro'yxati bizda yo'q: ularni universitetning o'z saytidan qidiring.": "Списка курсов британских университетов у нас нет: ищите их на сайте самого университета.",
-"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, qolgan davlatlar uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Источники: для Италии база Universitaly 2026/27, для остальных стран страницы самих университетов. У некоторых университетов список неполный, программы меняются каждый год: перед подачей откройте официальную страницу.",
 "Shu universitet so'ragan hujjatlar": "Документы, которые просит этот университет",
 "Saqlandi": "Сохранено",
 "Dastur, muddat va hujjatlar": "Программа, срок и документы",
@@ -1862,7 +1859,6 @@
 "Rasmiy qabul sahifasi": "Официальная страница приёма",
 "Rasmiy ro'yxat": "Официальный список",
 "Kurslar": "Курсы",
-"Buyuk Britaniyada barcha kurslar ingliz tilida. Kurslar ro'yxatini hozircha kiritmadik: uni universitet saytidan ko'ring.": "В Великобритании все курсы на английском. Список курсов мы пока не внесли: смотрите его на сайте университета.",
 "Ingliz tilidagi dasturlar ro'yxatini topmadik: universitet saytidan tekshiring.": "Список программ на английском мы не нашли: проверьте на сайте университета.",
 "Qatorni bosing: izoh va rasmiy manba ochiladi.": "Нажмите на строку: откроются пояснение и официальный источник.",
 "Hali tekshirib kiritmadik": "Пока не проверили и не внесли",
@@ -1870,9 +1866,33 @@
 "Shu davlatdagi boshqa universitetlar": "Другие университеты этой страны",
 "Nima tayyor, nima qoldi: belgilab boring": "Отмечайте, что готово, а что осталось",
 "Viza, birinchi hafta va ishlash": "Виза, первая неделя и работа",
-"Oila daromadi va mulkiga qarab beriladi. Kontraktdan ham ozod bo'lasiz.": "Дают в зависимости от дохода и имущества семьи. От платы за обучение тоже освобождают."
+"Oila daromadi va mulkiga qarab beriladi. Kontraktdan ham ozod bo'lasiz.": "Дают в зависимости от дохода и имущества семьи. От платы за обучение тоже освобождают.",
+"Hammasi ingliz tilida": "Все на английском",
+"Foundation yili bor": "Есть год Foundation",
+"Amaliyot yili bor": "Есть год практики",
+"Kurslar ro'yxati yuklanmadi. Sahifani yangilang yoki universitet saytidan ko'ring.": "Список курсов не загрузился. Обновите страницу или посмотрите на сайте университета.",
+"Bakalavr: Britaniyaning Discover Uni davlat bazasi (HESA/Jisc), 2026-yil oktabr, to'liq kunlik kurslar. Bir kursning variantlarini bitta qatorga yig'dik.": "Бакалавриат: государственная база Великобритании Discover Uni (HESA/Jisc), октябрь 2026 года, очные курсы. Варианты одного курса мы собрали в одну строку.",
+"Magistratura: ro'yxat to'liq emas. Universitetning rasmiy sahifalarida topgan kurslarimizni yozdik, hammasi uning saytida.": "Магистратура: список неполный. Мы записали курсы, которые нашли на официальных страницах университета; все курсы есть на его сайте.",
+"Magistratura: universitetning o'z saytidagi kurslar ro'yxati, 2026-yil dekabr.": "Магистратура: список курсов с сайта университета, декабрь 2026 года.",
+"Kurs chet ellik talabalarga ochiqmi va qabul boshlanganmi, kurs sahifasida tekshiring.": "Открыт ли курс для иностранных студентов и начался ли приём, проверьте на странице курса.",
+"Bakalavr kurslari sahifasi": "Страница курсов бакалавриата",
+"Magistratura kurslari sahifasi": "Страница курсов магистратуры",
+"Litsenziya: CC BY 4.0": "Лицензия: CC BY 4.0",
+"Manbalar: Italiya uchun Universitaly 2026/27 bazasi, Britaniya bakalavr kurslari uchun Discover Uni davlat bazasi (HESA/Jisc, CC BY 4.0, 2026-yil oktabr), qolganlari uchun universitetlarning o'z sahifalari. Ba'zi universitetlarda ro'yxat to'liq emas, dasturlar har yili o'zgaradi: topshirishdan oldin rasmiy sahifani oching.": "Источники: для Италии база Universitaly 2026/27, для бакалавриата в Великобритании государственная база Discover Uni (HESA/Jisc, CC BY 4.0, октябрь 2026 года), для остальных страницы самих университетов. У некоторых университетов список неполный, программы меняются каждый год: перед подачей откройте официальную страницу."
 },
 "p": [
+[
+"^Foundation yili bor \\((\\d+)\\)$",
+"Есть год Foundation ($1)"
+],
+[
+"^Kamida (\\d+) ta kurs$",
+"Не меньше $1 {1|курса|курсов|курсов}"
+],
+[
+"^(\\d+) ta kurs$",
+"$1 {1|курс|курса|курсов}"
+],
 [
 "^(\\d+) ta davlat, (\\d+) ta universitet\\. Har bir universitet sahifasida rasmiy manba va tekshirilgan sana bor\\.$",
 "Стран: $1, университетов: $2. На странице каждого университета есть официальный источник и дата проверки."
@@ -1902,8 +1922,8 @@
 "программ: $1, университетов: $2"
 ],
 [
-"^4 davlatdagi (\\d+) ta ingliz tilidagi dastur\\. O'zbekcha yozsangiz ham bo'ladi: «tibbiyot», «kompyuter», «huquq»\\.$",
-"$1 программ на английском в 4 странах. Можно искать и по-русски: «медицина», «компьютер», «право»."
+"^5 davlatdagi ([\\d ]+) ta ingliz tilidagi dastur\\. O'zbekcha yozsangiz ham bo'ladi: «tibbiyot», «kompyuter», «huquq»\\.$",
+"$1 программ на английском в 5 странах. Можно искать и по-русски: «медицина», «компьютер», «право»."
 ],
 [
 "^(\\d+) ta universitet ko'rsatilmadi: dasturlar ro'yxatida siz tanlagan yo'nalish ingliz tilida yo'q\\.$",
@@ -1962,7 +1982,7 @@
 "$1 {1|стипендия|стипендии|стипендий}"
 ],
 [
-"^5 davlatdagi (\\d+) ta stipendiya va chegirma bitta ro'yxatda\\. O'zingizga mosini tanlang\\.$",
+"^5 davlatdagi ([\\d ]+) ta stipendiya va chegirma bitta ro'yxatda\\. O'zingizga mosini tanlang\\.$",
 "$1 {1|стипендия и скидка|стипендии и скидки|стипендий и скидок} из 5 стран в одном списке. Выберите подходящую."
 ],
 [
@@ -1974,7 +1994,7 @@
 "Цены в фильтре пересчитаны в евро: $1 (Европейский центральный банк, $2)."
 ],
 [
-"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"^5 davlatdagi ([\\d ]+) ta asosiy universitet bitta ro'yxatda\\.$",
 "$1 основных университетов из 5 стран в одном списке."
 ],
 [

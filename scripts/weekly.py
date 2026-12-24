@@ -177,9 +177,23 @@ def uni_facts():
     return out
 
 
+def uk_courses():
+    """uk.json "cn" (courses shown on the pages: bachelor, master, 1 = the master list is partial) must equal content/courses.json"""
+    out, C = [], json.loads(Path("content/courses.json").read_text())["unis"]
+    for u in unis("uk"):
+        x = C.get(u["id"])
+        want = x and [len(x["b"]), len(x["m"])] + ([1] if x.get("mp") else [])
+        if u.get("cn") != want:
+            out.append(f"uk.json: {u['id']} cn={u.get('cn')}, courses.json da {want}")
+        for r in (x or {}).get("b", []) + (x or {}).get("m", []):
+            if not re.fullmatch(r"[^|]{2,140}(\|[A-Za-z()/ ]*(\|f?p?)?)?", r):
+                out.append(f"courses.json: {u['id']} qator noto'g'ri: {r[:60]}")
+    return out
+
+
 def finish():
     bad = []
-    names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem != "photos")
+    names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem not in ("photos", "courses"))
     for p in Path("content").rglob("*.json"):
         try:
             json.loads(p.read_text())
@@ -197,12 +211,13 @@ def finish():
             out, code = i18n(lang, "build")
             if code:
                 bad.append(f"{lang}: build ishlamadi: {out[-200:]}")
-            Path(f"content/{lang}/photos.json").unlink(missing_ok=True)
+            for n in ("photos", "courses"):
+                Path(f"content/{lang}/{n}.json").unlink(missing_ok=True)
         r = subprocess.run([sys.executable, "scripts/build_ics.py"], capture_output=True, text=True)
         print(r.stdout.strip()[-120:])
         if r.returncode:
             bad.append("build_ics ishlamadi: " + r.stderr[-200:])
-    bad += grant_dates() + match_numbers() + uni_counts() + fee_examples() + uni_facts()
+    bad += grant_dates() + match_numbers() + uni_counts() + fee_examples() + uni_facts() + uk_courses()
     if "noindex" not in Path("index.html").read_text():
         bad.append("index.html da noindex yo'q")
     print("\n".join("XATO " + b for b in bad) if bad else "HAMMASI JOYIDA")
