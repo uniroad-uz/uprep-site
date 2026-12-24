@@ -1,0 +1,243 @@
+{
+"_": "level|name|tuition per semester, EUR (* = the whole programme)|lowest German grade|English|official page|deadline for a start in autumn 2027, applicants from outside the EU (~ = the date of last year)|deadline for a start in spring",
+"checked": "24.12.2026",
+"unis": {
+"freiburg": [
+"b|Liberal Arts and Sciences|1500||B2|https://uni-freiburg.de/en/studies/degree-programmes/degree-programme/391/|15.07.2027",
+"m|Embedded Systems Engineering|1500||C1|https://uni-freiburg.de/en/studies/degree-programmes/degree-programme/399/|15.05.2027|15.12",
+"m|Microsystems Engineering|1500||C1|https://uni-freiburg.de/en/studies/degree-programmes/degree-programme/270/|31.05.2027",
+"m|Mathematics in Data and Technology|1500||B2|https://uni-freiburg.de/en/studies/degree-programmes/degree-programme/776/|15.07.2027",
+"m|Sustainable Systems Engineering|1500||B2|https://uni-freiburg.de/en/studies/degree-programmes/degree-programme/686/|15.05.2027",
+"m|Economics (MEP)|1500||C1|https://uni-freiburg.de/en/studies/degree-programmes/degree-programme/368/|15.05.2027",
+"m|Neuroscience|1500||B2|https://uni-freiburg.de/en/studies/degree-programmes/degree-programme/685/|31.03.2027"
+],
+"heidelberg": [
+"m|Data and Computer Science|1500|||https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master|15.03.2027|15.09",
+"m|Scientific Computing|1500||IELTS 6.5|https://mastersc.iwr.uni-heidelberg.de/application-admission/how-to-apply|31.07.2027",
+"m|Economics|1500|||https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-master|30.09.2027",
+"m|Biomedical Engineering|1500|||https://www.uni-heidelberg.de/en/study/all-subjects/biomedical-engineering/biomedical-engineering-master|15.03.2027",
+"m|Molecular Biosciences|1500|||https://www.uni-heidelberg.de/en/study/all-subjects/molecular-biosciences/molecular-biosciences-master|15.03.2027",
+"m|Physics|1500|||https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-master|30.09.2027|31.03"
+],
+"kit": [
+"b|Mechanical Engineering (International)|1500||IELTS 6.5|https://www.sle.kit.edu/english/vorstudium/bachelor-mechanical-engineering-international.php|30.04.2027",
+"m|Computer Science|1500||B2|https://www.sle.kit.edu/english/vorstudium/master-computer-science.php|15.06.2027|15.01",
+"m|Electrical Engineering and Information Technology|1500||B2|https://www.sle.kit.edu/english/vorstudium/master-electrical-engineering-information-technology.php|15.07.2027|15.01",
+"m|Industrial Engineering and Management|1500||B2|https://www.sle.kit.edu/english/vorstudium/master-industrial-engineering-management.php|15.07.2027|15.01"
+],
+"mannheim": [
+"m|Mannheim Master in Management|1500|2.5||https://www.uni-mannheim.de/en/academics/before-your-studies/programs/mannheim-master-in-management/|15.05.2027",
+"m|Master in Data Science|1500|||https://www.uni-mannheim.de/en/academics/before-your-studies/programs/mannheim-master-in-data-science/|15.05.2027|15.11",
+"m|Business Informatics|1500|||https://www.uni-mannheim.de/en/academics/before-your-studies/programs/masters-program-in-business-informatics/|15.05.2027|15.11",
+"m|Economics|1500|2.5||https://www.uni-mannheim.de/en/academics/before-your-studies/programs/masters-program-in-economics/|15.05.2027",
+"m|Master of Comparative Business Law|8500*|||https://www.uni-mannheim.de/en/academics/before-your-studies/programs/master-of-comparative-business-law/|31.05.2027"
+],
+"stuttgart": [
+"b|Mechanical and Process Engineering Sciences|1500||C1|https://www.uni-stuttgart.de/en/study/bachelor-programs/mechanical-and-process-engineering-sciences-b.sc./|15.03.2027",
+"m|Computer Science|1500|||https://www.uni-stuttgart.de/en/study/study-programs/Computer-Science-M.Sc./|15.07.2027|15.01",
+"m|Electrical Engineering|1500||C1|https://www.uni-stuttgart.de/en/study/study-programs/Electrical-Engineering-M.Sc./|15.01.2027",
+"m|Computational Mechanics of Materials and Structures (COMMAS)|1500||IELTS 6.5|https://www.uni-stuttgart.de/en/study/study-programs/Computational-Mechanics-of-Materials-and-Structures-COMMAS-M.Sc./|15.02.2027",
+"m|Water Resources Engineering and Management (WAREM)|1500|||https://www.uni-stuttgart.de/en/study/master-programs/water-resources-engineering-and-management-warem-m.sc./|15.01.2027"
+],
+"tuebingen": [
+"m|Machine Learning|1500|2.0|IELTS 7.0|https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/machine-learning-master/|30.04.2027",
+"m|Bioinformatics|1500|2.5|IELTS 6.5|https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/bioinformatics-master/|15.07.2027|15.01",
+"m|Economics|1500|||https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/economics-master/|15.07.2027",
+"m|European Economics|1500|||https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/european-economics-master/|15.05.2027"
+],
+"fau": [
+"b|International Business Studies (IBS)|1000|||https://www.fau.eu/degree-program/international-business-studies-ibs-b-sc/|15.07.2027",
+"b|Autonomy Technologies|1000||B2|https://www.fau.eu/degree-program/autonomy-technologies-b-sc/|15.07.2027",
+"b|Clean Energy Processes|1000||IELTS 5.5|https://www.fau.eu/degree-program/clean-energy-processes-b-sc/",
+"m|Artificial Intelligence (AI)|4000|||https://www.fau.eu/degree-program/artificial-intelligence-ai-m-sc/|31.05.2027",
+"m|Data Science|4000|2.5|B2|https://www.fau.eu/degree-program/data-science-m-sc/|31.05.2027|30.11",
+"m|Medical Engineering||2.5|IELTS 5.5|https://www.fau.eu/degree-program/medical-engineering-m-sc/|31.05.2027|15.01",
+"m|Management|2000|||https://www.fau.eu/degree-program/management-m-sc/|31.05.2027",
+"m|Economics|2000|2.49|IELTS 6.5|https://www.fau.eu/degree-program/economics-m-sc/|31.05.2027"
+],
+"tum": [
+"b|Aerospace|3400|||https://www.tum.de/en/studies/degree-programs/detail/aerospace-bachelor-of-science-bsc|15.07.2027",
+"b|Management and Technology (Heilbronn)||||https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-tum-bwl-bachelor-of-science-bsc|15.07.2027",
+"b|Geodesy and Earth Observation|3400|||https://www.tum.de/en/studies/degree-programs/detail/geodesy-and-earth-observation-bachelor-of-science-bsc|15.07.2027",
+"m|Informatics|6800||IELTS 6.5|https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc|31.05.2027|30.11",
+"m|Data Engineering and Analytics|6800||IELTS 6.5|https://www.tum.de/en/studies/degree-programs/detail/data-engineering-and-analytics-master-of-science-msc|31.05.2027|30.11",
+"m|Mathematics in Data Science|6800||IELTS 6.5|https://www.tum.de/en/studies/degree-programs/detail/mathematics-in-data-science-master-of-science-msc|31.05.2027|30.11",
+"m|Robotics, Cognition, Intelligence|6800||IELTS 6.5|https://www.tum.de/en/studies/degree-programs/detail/robotics-cognition-intelligence-master-of-science-msc|31.05.2027|30.11",
+"m|Aerospace Engineering|6800||IELTS 6.5|https://www.tum.de/en/studies/degree-programs/detail/aerospace-master-of-science-msc|31.05.2027|30.11",
+"m|Power Engineering|6800||IELTS 6.5|https://www.tum.de/en/studies/degree-programs/detail/power-engineering-master-of-science-msc|31.05.2027"
+],
+"lmu": [
+"m|Statistics and Data Science|0||B2|https://www.stat.lmu.de/en/studies/interested-master/|15.05.2027",
+"m|Economics|0||IELTS 6.5|https://www.econ.lmu.de/en/study/master-in-economics/master-of-science-in-economics/application/|30.04.2027",
+"m|Quantitative Economics|0||IELTS 7.0|https://www.econ.lmu.de/en/study/master-in-economics/master-of-science-in-research-mqe/application/|15.03.2027"
+],
+"wuerzburg": [
+"m|Management International|||B2|https://www.wiwi.uni-wuerzburg.de/en/study/master/application/|15.07.2027|15.01",
+"m|International Economic Policy||2.5|IELTS 6.5|https://www.wiwi.uni-wuerzburg.de/studium/master/international-economic-policy/|15.07.2027|15.01"
+],
+"fu-berlin": [
+"b|North American Studies|0||C1|https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/nordamerikastudien_mono/index.html",
+"m|Data Science|0||C1|https://www.fu-berlin.de/en/studium/studienangebot/master/data-science/index.html",
+"m|Bioinformatics|0||B2|https://www.fu-berlin.de/en/studium/studienangebot/master/bioinformatik/index.html",
+"m|Computational Sciences|0||B1|https://www.fu-berlin.de/en/studium/studienangebot/master/computational_sciences/index.html"
+],
+"hu-berlin": [
+"m|Economics|0||C1|https://www.wiwi.hu-berlin.de/en/study/bewerbung",
+"m|Business Administration|0||C1|https://www.wiwi.hu-berlin.de/en/study/bewerbung"
+],
+"tu-berlin": [
+"m|Computer Science|0||IELTS 6.5|https://www.tu.berlin/en/studying/study-programs/all-programs-offered/study-course/computer-science-informatik-m-sc|31.08.2027|28.02",
+"m|Computational Neuroscience|0|||https://www.tu.berlin/en/studierendensekretariat/dates-deadlines-for-application-and-enrollment-at-tu-berlin|15.03.2027"
+],
+"potsdam": [
+"m|Computer Science|0||C1|https://www.uni-potsdam.de/en/studium/what-to-study/master/computer-science|~01.06.2026",
+"m|Cognitive Systems: Language, Learning and Reasoning|0||C1|https://www.uni-potsdam.de/en/studium/what-to-study/master/cognitive-systems",
+"m|Bioinformatics|0||B2|https://www.uni-potsdam.de/en/studium/what-to-study/master/bioinformatics"
+],
+"bremen": [
+"b|Marine Geosciences|0||B2|https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/marine-geosciences-bachelor|15.07.2027|15.01",
+"b|Natural Sciences for Sustainability|0||B2|https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/natural-sciences-for-sustainability-bachelor|15.07.2027",
+"m|Artificial Intelligence and Intelligent Systems|0|||https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/artificial-intelligence-and-intelligent-systems-master|15.03.2027",
+"m|Space Engineering|0|||https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/space-engineering-master|30.04.2027|15.10",
+"m|Industrial Mathematics and Data Analysis|0|||https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/industrial-mathematics-and-data-analysis-master|30.04.2027|15.10",
+"m|Management Information Systems (MIS)|0|||https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/management-information-systems-master|31.05.2027",
+"m|The Economics of Global Challenges|0|||https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/the-economics-of-global-challenges-master|31.05.2027"
+],
+"hamburg": [
+"m|Data Science and Artificial Intelligence|0||IELTS 7.0|https://www.inf.uni-hamburg.de/studies/master/dsai.html|31.03.2027"
+],
+"tu-darmstadt": [
+"m|Computer Science|0||C1|https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/studiengang_334656.en.jsp|15.07.2027|22.01.2027",
+"m|Aerospace Engineering|0||C1|https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/studiengang_277056.en.jsp|15.07.2027|22.01.2027",
+"m|Materials Science|0||C1|https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/studiengang_183552.en.jsp|15.07.2027|22.01.2027",
+"m|Logistics and Supply Chain Management|0||C1|https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/studiengang_255424.en.jsp|15.07.2027|22.01.2027",
+"m|Entrepreneurship and Innovation Management|0||C1|https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/studiengang_255360.en.jsp|15.07.2027|22.01.2027"
+],
+"frankfurt": [
+"m|Money, Macro and Finance|0||IELTS 7.0|https://www.wiwi.uni-frankfurt.de/en/study/study-programs/master/master-in-money-macro-and-finance/admission-and-requirements|15.05.2027",
+"m|Management Science|0||IELTS 7.0|https://www.wiwi.uni-frankfurt.de/en/study/study-programs/master/master-in-management-science/faq"
+],
+"tu-braunschweig": [
+"m|Data Science|0|||https://www.tu-braunschweig.de/en/degree-programmes/data-science-master|15.03.2027|15.09",
+"m|Computational Sciences in Engineering|0||IELTS 6.5|https://www.tu-braunschweig.de/cse/apply|15.03.2027"
+],
+"goettingen": [
+"m|Applied Computer Sciences|0||C1|https://www.uni-goettingen.de/en/619514.html||15.10",
+"m|Development Economics|0|||https://www.uni-goettingen.de/en/191112.html|15.11.2026",
+"m|International Economics|0|||https://www.uni-goettingen.de/en/37899.html|15.05.2027|15.11"
+],
+"hannover": [
+"m|Computer Science|0||C1|https://www.uni-hannover.de/en/studium/studienangebot/info/studiengang/detail/computer-science-1|31.05.2027|30.11",
+"m|Quantum Engineering|0||C1|https://www.uni-hannover.de/en/studium/studienangebot/info/studiengang/detail/quantum-engineering/|31.05.2027|30.11",
+"m|Navigation and Field Robotics|0||C1|https://www.uni-hannover.de/en/studium/studienangebot/info/studiengang/detail/geodesy-and-geoinformatics-specialisation-in-navigation-and-field-robotics|31.05.2027|30.11"
+],
+"rwth": [
+"m|Data Science|0||IELTS 6.0|https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~pzpc/data-science-m-sc/?lidx=1|01.03.2027",
+"m|Electrical Engineering, Information Technology and Computer Engineering|0||IELTS 6.0|https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bhgmrb/elektrotechnik-informationstechnik-und-/?lidx=1|01.03.2027",
+"m|Software Systems Engineering|0|||https://sc.informatik.rwth-aachen.de/en/studium/master/sse/application-for-admission/|01.03.2027",
+"m|Sustainable Management|30000*||IELTS 6.0|https://www.business-school.rwth-aachen.de/en/master/sustainability-management/|01.06.2027"
+],
+"bonn": [
+"m|Computer Science|0||IELTS 7.0|https://www.uni-bonn.de/en/studying/degree-programs/degree-programs-a-z/computer-science-msc|01.05.2027|01.11",
+"m|Artificial Intelligence|0||IELTS 7.0|https://www.uni-bonn.de/en/studying/degree-programs/degree-programs-a-z/artificial-intelligence-msc|01.05.2027",
+"m|Economics|0||B2|https://www.uni-bonn.de/en/studying/degree-programs/degree-programs-a-z/economics-msc",
+"m|Mobile Robotics|0||B2|https://www.uni-bonn.de/en/studying/degree-programs/degree-programs-a-z/mobile-robotics-msc",
+"m|Agricultural and Food Economics|0||B2|https://www.uni-bonn.de/en/studying/degree-programs/degree-programs-a-z/agricultural-and-food-economics-msc"
+],
+"koeln": [
+"m|Economics|0||IELTS 5.5|https://wiso.uni-koeln.de/en/studies/application/master/master-economics|15.06.2027",
+"m|Business Analytics & Econometrics|0||IELTS 5.5|https://wiso.uni-koeln.de/en/studies/application/master/master-business-analytics-and-econometrics|15.06.2027"
+],
+"muenster": [
+"m|Information Systems|0||C1|https://www.wi.uni-muenster.de/prospective-students/our-courses-study/master-science-information-systems/application-and-admission|15.07.2027|15.01",
+"m|Economics|0||IELTS 7.0|https://www.wiwi.uni-muenster.de/fakultaet/en/study/master/economics/applicationadmission|~31.05.2026"
+],
+"mainz": [
+"m|International Economics and Public Policy|0||C1|https://www.studium.uni-mainz.de/en/choosing-your-degree-program/courses-offered/miepp_msc/|15.05.2027"
+],
+"tu-dresden": [
+"m|Computational Modeling and Simulation|0||B2|https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=29461&set_language=en|31.05.2027",
+"m|Public and International Economics|0||B2|https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?set_language=en&autoid=113|31.05.2027",
+"m|Transportation Economics|0|||https://tu-dresden.de/bu/verkehr/studium/vor-dem-studium/studienangebot/tec/application?set_language=en|31.05.2027",
+"m|Advanced Computational and Civil Engineering Structural Studies|0|||https://tu-dresden.de/bu/internationales/studienangebote?set_language=en|31.05.2027",
+"m|Hydro Science and Engineering|0|||https://tu-dresden.de/bu/internationales/studienangebote?set_language=en|31.05.2027"
+],
+"leipzig": [
+"b|American Studies|0||B2|https://www.uni-leipzig.de/en/studying/prospective-students/courses-of-study/degree-programme/course/show/american-studies-ba|15.07.2027",
+"b|International Physics Studies Program (Honours)|0||B2|https://www.uni-leipzig.de/en/studying/prospective-students/courses-of-study/degree-programme/course/show/international-physics-studies-programme-bsc|01.09.2027",
+"m|Economics|0||B2|https://www.uni-leipzig.de/en/studying/prospective-students/courses-of-study/degree-programme/course/show/economics-msc-1|31.05.2027",
+"m|Quantitative Economics for Sustainability|0||B2|https://www.uni-leipzig.de/en/studying/prospective-students/courses-of-study/degree-programme/course/show/quantitative-economics-for-sustainability-msc|31.05.2027"
+],
+"magdeburg": [
+"b|Bilingual Computer Science|0||B2|https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Study+Programmes+in+English/Bilinguale+Informatik+_+Bilingual+Computer+Science-p-138664.html|15.07.2027",
+"b|Engineering Science|0||B2|https://www.ovgu.de/unimagdeburg/en/engineering_science_bachelor-path-46492,48816,48822.html|15.07.2027",
+"b|International Business and Economics|0||B2|https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Study+Programmes+in+English/International+Business+and+Economics.html|15.07.2027",
+"m|Data and Knowledge Engineering|0|2.3|C1|https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Study+Programmes+in+English/Data+and+Knowledge+Engineering.html|15.05.2027|26.11",
+"m|Digital Engineering|0|2.5|C1|https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Study+Programmes+in+English/Digital+Engineering.html|15.05.2027|26.11",
+"m|Financial Economics|0|2.9|C1|https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Study+Programmes+in+English/Financial+Economics.html|15.07.2027"
+],
+"kiel": [
+"m|Electrical and Information Engineering|0|||https://www.uni-kiel.de/en/tf/study/msc-eie|03.03.2027",
+"m|Materials Science and Engineering|0||B2|https://www.uni-kiel.de/en/tf/study/ma-materials-science-and-engineering/en-kielmat-international|15.02.2027",
+"m|Economics|0|2.5|IELTS 6.5|https://www.uni-kiel.de/en/wiso/studying/master/economics|31.05.2027|30.11"
+],
+"jena": [
+"m|Economics|0|2.5|IELTS 6.0|https://www.uni-jena.de/en/6635/m-sc-economics|31.05.2027",
+"m|Chemistry of Materials|0|||https://www.uni-jena.de/unijenamedia/15265/bewerbungstermine-en.pdf|31.05.2027"
+],
+"th-deg": [
+"b|Artificial Intelligence|500||B2|https://www.th-deg.de/ki-b-en|15.06.2027"
+],
+"hochschule-rhein-waal": [
+"b|International Business and Management|0||B2|https://www.hochschule-rhein-waal.de/en/international-business-and-management-ba|15.07.2027",
+"b|Engineering|0|||https://www.hochschule-rhein-waal.de/en/engineering-bsc|15.07.2027",
+"b|Bioengineering|0||B2|https://www.hochschule-rhein-waal.de/en/bioengineering-bsc|15.07.2027",
+"b|Infotronic Systems Engineering|0||B2|https://www.hochschule-rhein-waal.de/en/infotronic-systems-engineering-bsc|15.07.2027",
+"m|Information Engineering and Computer Science|0|2.3|B2|https://www.hochschule-rhein-waal.de/en/information-engineering-and-computer-science-msc|15.07.2027|15.01",
+"m|Economics and Finance|0||B2|https://www.hochschule-rhein-waal.de/en/economics-and-finance-msc|15.07.2027|15.01",
+"m|Usability Engineering|0|2.0|C1|https://www.hochschule-rhein-waal.de/en/usability-engineering-msc|15.07.2027|15.01"
+],
+"hs-anhalt": [
+"m|Molecular Biotechnology|||IELTS 7.0|https://www.hs-anhalt.de/en/degree-programs/mob.html|15.07.2027|15.01"
+],
+"htw-berlin": [
+"b|International Business|0|||https://international-business.htw-berlin.de/bachelor/for-applicants/application/|30.06.2027|31.12",
+"m|International Business|0||IELTS 7.0|https://international-business.htw-berlin.de/master/for-applicants/application/||15.06",
+"m|International and Development Economics|0|||https://mide.htw-berlin.de/applying||30.09"
+],
+"hwr-berlin": [
+"b|International Business Management|0||B2|https://www.hwr-berlin.de/en/study/degree-programme/detail/7-international-business-management|15.07.2027|15.01",
+"m|Berlin Full-Time MBA|||C1|https://www.hwr-berlin.de/en/study/degree-programme/detail/65-berlin-mba"
+],
+"fh-aachen": [
+"b|Global Business and Economics|0||B2|https://www.fh-aachen.de/en/studies/degree-programmes/global-business-and-economics-bsc/application-and-admission|15.07.2027"
+],
+"frankfurt-university": [
+"m|Information Technology|0|||https://www.frankfurt-university.de/en/start/information-technology-meng|15.04.2027|15.10",
+"m|Electrical Engineering - Renewable Energy|0|||https://www.frankfurt-university.de/en/start/electrical-engineering-renewable-energy-meng|15.04.2027|15.10",
+"m|High Integrity Systems|0|||https://www.frankfurt-university.de/en/start/high-integrity-systems-msc|15.04.2027"
+],
+"th-koeln": [
+"b|International Business|0||IELTS 6.0|https://www.th-koeln.de/en/academics/international-business-bachelor--how-to-apply_5823.php|~15.06.2026",
+"m|Renewable Energy Management|0||IELTS 6.0|https://www.th-koeln.de/en/academics/renewable-energy-management-masters-program---how-to-apply_9501.php|~31.03.2026"
+],
+"h-da-2": [
+"b|Animation and Game|0||B2|https://h-da.de/en/studies/study-programmes/study-programmes/architecture-media-and-design/animation-and-game",
+"m|Electrical Engineering and Information Technology - International|0||IELTS 6.5|https://mse.h-da.de/admission/overview|31.03.2027"
+],
+"bochum": [
+"m|Computational Engineering|0|2.5|IELTS 6.0|https://www.compeng.ruhr-uni-bochum.de/ce/admission/admission.html.en|15.05.2027",
+"m|Subsurface Engineering|0|2.5|IELTS 6.0|https://www.subsurf.ruhr-uni-bochum.de/sfe/admission/admission.html.en|15.05.2027"
+],
+"duisburg-essen": [
+"m|Management and Technology of Water and Wastewater (ISE)|0||B2|https://www.uni-due.de/en/studying/study-courses.php?id=190|31.07.2027"
+],
+"saarland": [
+"b|Cybersecurity|0||B2|https://www.uni-saarland.de/en/study/programmes/bachelor/cybersecurity-english.html|15.07.2027",
+"m|Computer Science|0||C1|https://www.uni-saarland.de/en/study/programmes/master/informatics.html|15.05.2027|15.11",
+"m|Data Science and Artificial Intelligence|0||C1|https://www.uni-saarland.de/en/study/programmes/master/data-science.html|15.05.2027|15.11",
+"m|Cybersecurity|0||C1|https://www.uni-saarland.de/en/study/programmes/master/cybersecurity.html|15.05.2027|15.11",
+"m|Quantum Engineering|0|2.5|B2|https://www.uni-saarland.de/en/study/programmes/master/quantum-engineering.html|01.09.2027|01.03"
+]
+}
+}

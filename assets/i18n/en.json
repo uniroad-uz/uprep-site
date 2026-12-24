@@ -1882,14 +1882,52 @@
 "Narxi, yiliga": "Fee per year",
 "Kirish bahosi": "Grades",
 "Ko'rsatilmagan": "Not stated",
-"Narxi bor kurslar, arzonidan": "With fees, cheapest first",
 "2:2 + 2 yil ish tajribasi": "2:2 + 2 years of work experience",
 "Narx: 2027/28 o'quv yili, chet ellik talaba uchun. Kurs nomini bossangiz, rasmiy sahifasi ochiladi.": "Fee: 2027/28 academic year, for an international student. Tap the course name to open its official page.",
 "AAB, BBC: Britaniya maktab imtihonlarining (A-level) baholari, UCAS: shu baholardan yig'iladigan ball. Attestat bilan odatda avval foundation yili kerak.": "AAB, BBC: grades in British school exams (A-levels). UCAS: points added up from those grades. With a school certificate you usually need a foundation year first.",
 "2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq. Second class: shu ikki darajadan biri.": "2:1 and 2:2: grade levels of a British degree, 2:1 is higher. Second class: either of these two.",
-"Narxi 2027/28 uchun tekshirilgan kurslar. Hozircha faqat Buyuk Britaniyaning asosiy kurslari: qolgan davlatlarda narx universitet sahifasida.": "Courses whose 2027/28 fee we have checked. So far only the main UK courses: for the other countries see the fee on the university page."
+"Narxi bor, arzonidan": "With a price, cheapest first",
+"Muddati yaqinidan": "Nearest deadline first",
+"Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Hozircha Buyuk Britaniya va Germaniyaning asosiy dasturlari: qolgan davlatlarda narx universitet sahifasida.": "Tuition for one year, sorted by the euro rate. For now only the main programmes of the UK and Germany: for the other countries the price is on the university page.",
+"Germaniyada 0 € o'qish puli yo'q degani: semestr to'lovi alohida.": "In Germany 0 € means there is no tuition fee: the semester contribution is separate.",
+"Oxirgi kuni hali kelmagan dasturlar. Hozircha Buyuk Britaniya va Germaniyaning asosiy dasturlari: qolgan davlatlarda muddat universitet sahifasida.": "Programmes whose deadline has not passed yet. For now only the main programmes of the UK and Germany: for the other countries the deadline is on the university page.",
+"Germaniya sanalari Yevropa Ittifoqidan tashqaridagi fuqarolar uchun.": "The dates for Germany are for citizens of countries outside the European Union.",
+"bahorda boshlash uchun": "to start in spring",
+"Bahorda boshlash uchun": "To start in spring",
+"Oxirgi kun": "Deadline",
+"E'lon qilinmagan": "Not announced yet",
+"Qabul yopilgan": "Closed",
+"Narxi, semestriga": "Fee per semester",
+"butun dastur uchun": "for the whole programme",
+"Diplom bahosi": "Degree grade",
+"yoki yaxshiroq": "or better",
+"Asosiy dasturlar: muddat, narx va talab": "Main programmes: deadline, fee and requirements",
+"Hamma ingliz tilidagi dasturlar": "All programmes taught in English",
+"Muddat: 2027-yil kuzida boshlanadigan o'qish uchun, Yevropa Ittifoqidan tashqaridagi fuqarolarga. Dastur nomini bossangiz, rasmiy sahifasi ochiladi: topshirishdan oldin sanani o'sha yerda tekshiring.": "Deadline: for studies starting in autumn 2027, for citizens of countries outside the European Union. Click the name of a programme to open its official page: check the date there before you apply.",
+"Narx: faqat o'qish puli. Semestr to'lovi alohida.": "Fee: tuition only. The semester contribution is separate.",
+"B2 IELTS bo'yicha 5.5–6.5, C1 esa 7.0–8.0 ga to'g'ri keladi. Aniq ball dastur sahifasida.": "B2 is about IELTS 5.5–6.5 and C1 about 7.0–8.0. The exact score is on the programme page.",
+"Diplom bahosi nemis shkalasida: 1,0 eng yaxshi, 4,0 eng past o'tish bahosi. 5 ballik tizimdagi o'rtacha 4,0 taxminan 2,5 ga teng.": "Degree grade on the German scale: 1.0 is the best, 4.0 the lowest pass. An average of 4.0 on a 5-point scale is about 2.5.",
+"Muddat avgust yoki sentabrda bo'lsa ham, ertaroq topshiring: viza uchun vaqt kerak.": "Even if the deadline is in August or September, apply earlier: the visa takes time.",
+"«Ko'rsatilmagan»: universitet sahifasidan aniq javob topmadik, dastur sahifasidan yoki universitetning o'zidan so'rang.": "“Not stated”: we found no clear answer on the university page, look at the programme page or ask the university itself.",
+"Yetishmayotgan talablar (til yoki diplom bahosi) dastur sahifasida.": "The missing requirements (language or degree grade) are on the programme page."
 },
 "p": [
+[
+"^(\\d),(\\d\\d?)$",
+"$1.$2"
+],
+[
+"^Tugagan: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Closed on $1"
+],
+[
+"^O'tgan yili: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Last year: $1"
+],
+[
+"^Bahorda boshlash uchun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"To start in spring: $1"
+],
 [
 "^Oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
 "Last day: $1"

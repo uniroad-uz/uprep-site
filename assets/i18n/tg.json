@@ -1888,14 +1888,48 @@
 "Narxi, yiliga": "Нарх дар як сол",
 "Kirish bahosi": "Баҳои қабул",
 "Ko'rsatilmagan": "Нишон дода нашудааст",
-"Narxi bor kurslar, arzonidan": "Курсҳои нархдор, аввал арзон",
 "2:2 + 2 yil ish tajribasi": "2:2 + 2 соли таҷрибаи корӣ",
 "Narx: 2027/28 o'quv yili, chet ellik talaba uchun. Kurs nomini bossangiz, rasmiy sahifasi ochiladi.": "Нарх: соли таҳсили 2027/28, барои донишҷӯи хориҷӣ. Номи курсро пахш кунед, саҳифаи расмиаш кушода мешавад.",
 "AAB, BBC: Britaniya maktab imtihonlarining (A-level) baholari, UCAS: shu baholardan yig'iladigan ball. Attestat bilan odatda avval foundation yili kerak.": "AAB, BBC: баҳоҳои имтиҳонҳои мактаби Британия (A-level), UCAS: балле, ки аз ин баҳоҳо ҷамъ мешавад. Бо аттестат одатан аввал соли foundation лозим аст.",
 "2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq. Second class: shu ikki darajadan biri.": "2:1 ва 2:2: дараҷаҳои баҳои дипломи Британия, 2:1 баландтар аст. Second class: яке аз ин ду дараҷа.",
-"Narxi 2027/28 uchun tekshirilgan kurslar. Hozircha faqat Buyuk Britaniyaning asosiy kurslari: qolgan davlatlarda narx universitet sahifasida.": "Курсҳое, ки нархашон барои 2027/28 санҷида шудааст. Ҳоло танҳо курсҳои асосии Британияи Кабир: барои дигар кишварҳо нарх дар саҳифаи донишгоҳ аст."
+"Narxi bor, arzonidan": "Бо нарх, аввал арзонҳо",
+"Muddati yaqinidan": "Аз мӯҳлати наздиктарин",
+"Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Hozircha Buyuk Britaniya va Germaniyaning asosiy dasturlari: qolgan davlatlarda narx universitet sahifasida.": "Маблағи як соли таҳсил, аз рӯи қурби евро мураттаб шудааст. Ҳоло танҳо барномаҳои асосии Британияи Кабир ва Олмон: барои кишварҳои дигар нарх дар саҳифаи донишгоҳ аст.",
+"Germaniyada 0 € o'qish puli yo'q degani: semestr to'lovi alohida.": "Дар Олмон 0 € маънои онро дорад, ки маблағи таҳсил нест: пардохти семестр алоҳида аст.",
+"Oxirgi kuni hali kelmagan dasturlar. Hozircha Buyuk Britaniya va Germaniyaning asosiy dasturlari: qolgan davlatlarda muddat universitet sahifasida.": "Барномаҳое, ки рӯзи охиринашон ҳанӯз нарасидааст. Ҳоло танҳо барномаҳои асосии Британияи Кабир ва Олмон: барои кишварҳои дигар мӯҳлат дар саҳифаи донишгоҳ аст.",
+"Germaniya sanalari Yevropa Ittifoqidan tashqaridagi fuqarolar uchun.": "Санаҳои Олмон барои шаҳрвандони кишварҳои берун аз Иттиҳоди Аврупо мебошанд.",
+"bahorda boshlash uchun": "барои оғоз дар баҳор",
+"Bahorda boshlash uchun": "Барои оғоз дар баҳор",
+"Oxirgi kun": "Рӯзи охирин",
+"E'lon qilinmagan": "Ҳанӯз эълон нашудааст",
+"Qabul yopilgan": "Қабул баста шудааст",
+"Narxi, semestriga": "Нарх барои семестр",
+"butun dastur uchun": "барои тамоми барнома",
+"Diplom bahosi": "Баҳои диплом",
+"yoki yaxshiroq": "ё беҳтар",
+"Asosiy dasturlar: muddat, narx va talab": "Барномаҳои асосӣ: мӯҳлат, нарх ва талабот",
+"Hamma ingliz tilidagi dasturlar": "Ҳамаи барномаҳо бо забони англисӣ",
+"Muddat: 2027-yil kuzida boshlanadigan o'qish uchun, Yevropa Ittifoqidan tashqaridagi fuqarolarga. Dastur nomini bossangiz, rasmiy sahifasi ochiladi: topshirishdan oldin sanani o'sha yerda tekshiring.": "Мӯҳлат: барои таҳсиле, ки тирамоҳи соли 2027 оғоз мешавад, барои шаҳрвандони кишварҳои берун аз Иттиҳоди Аврупо. Номи барномаро пахш кунед, саҳифаи расмии он кушода мешавад: пеш аз супоридан санаро дар ҳамон ҷо санҷед.",
+"Narx: faqat o'qish puli. Semestr to'lovi alohida.": "Нарх: танҳо маблағи таҳсил. Пардохти семестр алоҳида.",
+"B2 IELTS bo'yicha 5.5–6.5, C1 esa 7.0–8.0 ga to'g'ri keladi. Aniq ball dastur sahifasida.": "B2 аз рӯи IELTS ба 5.5–6.5 ва C1 ба 7.0–8.0 мувофиқ аст. Холи дақиқ дар саҳифаи барнома.",
+"Diplom bahosi nemis shkalasida: 1,0 eng yaxshi, 4,0 eng past o'tish bahosi. 5 ballik tizimdagi o'rtacha 4,0 taxminan 2,5 ga teng.": "Баҳои диплом аз рӯи ҷадвали олмонӣ: 1,0 беҳтарин, 4,0 пасттарин баҳои гузариш. Миёнаи 4,0 дар низоми 5-балла тақрибан ба 2,5 баробар аст.",
+"Muddat avgust yoki sentabrda bo'lsa ham, ertaroq topshiring: viza uchun vaqt kerak.": "Ҳатто агар мӯҳлат дар август ё сентябр бошад, барвақттар супоред: барои раводид вақт лозим аст.",
+"«Ko'rsatilmagan»: universitet sahifasidan aniq javob topmadik, dastur sahifasidan yoki universitetning o'zidan so'rang.": "«Нишон дода нашудааст»: дар саҳифаи донишгоҳ ҷавоби дақиқ наёфтем, ба саҳифаи барнома нигоҳ кунед ё аз худи донишгоҳ пурсед.",
+"Yetishmayotgan talablar (til yoki diplom bahosi) dastur sahifasida.": "Талаботи нишондоданашуда (забон ё баҳои диплом) дар саҳифаи барнома."
 },
 "p": [
+[
+"^Tugagan: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Анҷом ёфт: $1"
+],
+[
+"^O'tgan yili: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Соли гузашта: $1"
+],
+[
+"^Bahorda boshlash uchun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Барои оғоз дар баҳор: $1"
+],
 [
 "^Oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
 "Рӯзи охирин: $1"

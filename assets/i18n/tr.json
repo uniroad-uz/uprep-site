@@ -1886,14 +1886,48 @@
 "Narxi, yiliga": "Yıllık ücret",
 "Kirish bahosi": "Kabul notu",
 "Ko'rsatilmagan": "Belirtilmemiş",
-"Narxi bor kurslar, arzonidan": "Ücreti belli, en ucuzdan",
 "2:2 + 2 yil ish tajribasi": "2:2 + 2 yıl iş deneyimi",
 "Narx: 2027/28 o'quv yili, chet ellik talaba uchun. Kurs nomini bossangiz, rasmiy sahifasi ochiladi.": "Ücret: 2027/28 öğretim yılı, uluslararası öğrenci için. Bölüm adına dokunun, resmî sayfası açılır.",
 "AAB, BBC: Britaniya maktab imtihonlarining (A-level) baholari, UCAS: shu baholardan yig'iladigan ball. Attestat bilan odatda avval foundation yili kerak.": "AAB, BBC: İngiliz okul sınavlarının (A-level) notları, UCAS: bu notlardan toplanan puan. Lise diplomasıyla genellikle önce foundation yılı gerekir.",
 "2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq. Second class: shu ikki darajadan biri.": "2:1 ve 2:2: İngiliz diplomasının not dereceleri, 2:1 daha yüksektir. Second class: bu iki dereceden biri.",
-"Narxi 2027/28 uchun tekshirilgan kurslar. Hozircha faqat Buyuk Britaniyaning asosiy kurslari: qolgan davlatlarda narx universitet sahifasida.": "2027/28 ücreti kontrol edilmiş bölümler. Şimdilik yalnız Birleşik Krallık'ın başlıca bölümleri: diğer ülkelerde ücret üniversite sayfasındadır."
+"Narxi bor, arzonidan": "Ücreti belli, en ucuzdan",
+"Muddati yaqinidan": "En yakın tarihten",
+"Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Hozircha Buyuk Britaniya va Germaniyaning asosiy dasturlari: qolgan davlatlarda narx universitet sahifasida.": "Bir yıllık öğrenim ücreti, euro kuruna göre sıralı. Şimdilik yalnızca Birleşik Krallık ve Almanya'nın ana programları: diğer ülkelerde ücret üniversite sayfasında.",
+"Germaniyada 0 € o'qish puli yo'q degani: semestr to'lovi alohida.": "Almanya'da 0 € öğrenim ücreti yok demektir: dönem katkı payı ayrıdır.",
+"Oxirgi kuni hali kelmagan dasturlar. Hozircha Buyuk Britaniya va Germaniyaning asosiy dasturlari: qolgan davlatlarda muddat universitet sahifasida.": "Son başvuru günü henüz gelmemiş programlar. Şimdilik yalnızca Birleşik Krallık ve Almanya'nın ana programları: diğer ülkelerde tarih üniversite sayfasında.",
+"Germaniya sanalari Yevropa Ittifoqidan tashqaridagi fuqarolar uchun.": "Almanya tarihleri Avrupa Birliği dışındaki ülkelerin vatandaşları içindir.",
+"bahorda boshlash uchun": "baharda başlamak için",
+"Bahorda boshlash uchun": "Baharda başlamak için",
+"Oxirgi kun": "Son gün",
+"E'lon qilinmagan": "Henüz açıklanmadı",
+"Qabul yopilgan": "Başvuru kapandı",
+"Narxi, semestriga": "Dönemlik ücret",
+"butun dastur uchun": "programın tamamı için",
+"Diplom bahosi": "Diploma notu",
+"yoki yaxshiroq": "veya daha iyi",
+"Asosiy dasturlar: muddat, narx va talab": "Ana programlar: tarih, ücret ve koşullar",
+"Hamma ingliz tilidagi dasturlar": "İngilizce programların tamamı",
+"Muddat: 2027-yil kuzida boshlanadigan o'qish uchun, Yevropa Ittifoqidan tashqaridagi fuqarolarga. Dastur nomini bossangiz, rasmiy sahifasi ochiladi: topshirishdan oldin sanani o'sha yerda tekshiring.": "Tarih: 2027 güzünde başlayan eğitim için, Avrupa Birliği dışındaki ülkelerin vatandaşlarına. Program adına tıklarsanız resmi sayfası açılır: başvurmadan önce tarihi oradan kontrol edin.",
+"Narx: faqat o'qish puli. Semestr to'lovi alohida.": "Ücret: yalnızca öğrenim ücreti. Dönem katkı payı ayrıdır.",
+"B2 IELTS bo'yicha 5.5–6.5, C1 esa 7.0–8.0 ga to'g'ri keladi. Aniq ball dastur sahifasida.": "B2 IELTS'te 5.5–6.5'e, C1 ise 7.0–8.0'a karşılık gelir. Kesin puan program sayfasında.",
+"Diplom bahosi nemis shkalasida: 1,0 eng yaxshi, 4,0 eng past o'tish bahosi. 5 ballik tizimdagi o'rtacha 4,0 taxminan 2,5 ga teng.": "Diploma notu Alman ölçeğine göredir: 1,0 en iyi, 4,0 en düşük geçer nottur. 5'lik sistemde 4,0 ortalama yaklaşık 2,5'e denktir.",
+"Muddat avgust yoki sentabrda bo'lsa ham, ertaroq topshiring: viza uchun vaqt kerak.": "Son tarih ağustos veya eylülde olsa bile erken başvurun: vize zaman alır.",
+"«Ko'rsatilmagan»: universitet sahifasidan aniq javob topmadik, dastur sahifasidan yoki universitetning o'zidan so'rang.": "«Belirtilmemiş»: üniversite sayfasında net bir yanıt bulamadık, program sayfasına bakın veya üniversiteye sorun.",
+"Yetishmayotgan talablar (til yoki diplom bahosi) dastur sahifasida.": "Eksik koşullar (dil veya diploma notu) program sayfasında."
 },
 "p": [
+[
+"^Tugagan: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Kapandı: $1"
+],
+[
+"^O'tgan yili: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Geçen yıl: $1"
+],
+[
+"^Bahorda boshlash uchun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Baharda başlamak için: $1"
+],
 [
 "^Oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
 "Son gün: $1"

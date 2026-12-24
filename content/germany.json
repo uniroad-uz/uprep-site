@@ -983,11 +983,12 @@
         "src": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/"
       },
       "enm": {
-        "n": 9,
+        "n": 10,
         "min": true,
         "list": [
           "Business Informatics",
           "Economics",
+          "Mannheim Master in Management",
           "Master in Data Science",
           "Master in Finance, Accounting and Taxation",
           "Master in Operations and Supply Chain Management",

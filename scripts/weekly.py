@@ -195,9 +195,29 @@ def uk_courses():
     return out
 
 
+def de_progs():
+    """content/deprog.json: every row well formed and its course in the list of that university; dates that have passed"""
+    bad, old, C = [], [], json.loads(Path("content/deprog.json").read_text())["unis"]
+    G = {u["id"]: u for u in unis("germany")}
+    today = date.today()
+    for i, rows in C.items():
+        for r in rows:
+            # level|name|tuition per semester (* = whole course)|lowest German grade|English|page|deadline autumn (~ = last year)|deadline spring
+            if not re.fullmatch(r"[bm]\|[^|]{2,140}\|(\d{1,5}\*?)?\|([1-4]\.\d{1,2})?\|(IELTS [4-9]\.[05]|A2|B1|B2|C1)?\|https://[^|\s]+(\|(~?\d\d\.\d\d\.\d{4})?(\|\d\d\.\d\d(\.\d{4})?)?)?", r):
+                bad.append(f"deprog.json: {i} qator noto'g'ri: {r[:60]}")
+                continue
+            p = r.split("|") + ["", ""]
+            if p[1] not in ((G.get(i) or {}).get("enb" if p[0] == "b" else "enm") or {}).get("list", []):
+                bad.append(f"deprog.json: {i} ro'yxatda yo'q dastur: {p[1]}")
+            for d in p[6:8]:
+                if re.fullmatch(r"\d\d\.\d\d\.\d{4}", d) and date(int(d[6:]), int(d[3:5]), int(d[:2])) < today:
+                    old.append(f"{i}: {p[1]} {d}")
+    return bad, old
+
+
 def finish():
     bad = []
-    names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem not in ("photos", "courses"))
+    names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem not in ("photos", "courses", "deprog"))
     for p in Path("content").rglob("*.json"):
         try:
             json.loads(p.read_text())
@@ -215,13 +235,16 @@ def finish():
             out, code = i18n(lang, "build")
             if code:
                 bad.append(f"{lang}: build ishlamadi: {out[-200:]}")
-            for n in ("photos", "courses"):
+            for n in ("photos", "courses", "deprog"):
                 Path(f"content/{lang}/{n}.json").unlink(missing_ok=True)
         r = subprocess.run([sys.executable, "scripts/build_ics.py"], capture_output=True, text=True)
         print(r.stdout.strip()[-120:])
         if r.returncode:
             bad.append("build_ics ishlamadi: " + r.stderr[-200:])
-    bad += grant_dates() + match_numbers() + uni_counts() + fee_examples() + uni_facts() + uk_courses()
+    dbad, dold = de_progs()
+    bad += grant_dates() + match_numbers() + uni_counts() + fee_examples() + uni_facts() + uk_courses() + dbad
+    if dold:
+        print(f"deprog.json: {len(dold)} ta muddat o'tgan, yangi sanani tekshiring: " + "; ".join(dold[:12]))
     if "noindex" not in Path("index.html").read_text():
         bad.append("index.html da noindex yo'q")
     print("\n".join("XATO " + b for b in bad) if bad else "HAMMASI JOYIDA")
