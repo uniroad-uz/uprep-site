@@ -568,10 +568,24 @@ content:
     fields:
       - { name: title, label: Sarlavha, type: string }
       - { name: lead, label: "Qisqa kirish matni (sarlavha ostida)", type: text }
-      - { name: name, label: "Ismingiz (bo'sh bo'lsa, shaxsiy karta chiqmaydi)", type: string }
-      - { name: role, label: "Kimsiz (masalan: Uniroad asoschisi, Sapienza talabasi)", type: string }
-      - { name: photo, label: "Rasmingiz (kvadrat rasm yaxshi chiqadi)", type: image }
-      - { name: bio, label: "O'zingiz haqingizda (bo'sh qator = yangi xatboshi)", type: text }
+      - name: team
+        label: "Jamoa va konsultantlar (Biz haqimizda va Konsultatsiya sahifalarida chiqadi)"
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "Ism", type: string }
+          - { name: role, label: "Lavozimi (masalan: Italiya bo'yicha konsultant)", type: string }
+          - { name: photo, label: "Rasm (kvadrat rasm yaxshi chiqadi)", type: image }
+          - { name: about, label: "Tajribasi, 1-2 gap (faqat haqiqiy)", type: text }
+          - { name: langs, label: "Qaysi tillarda gaplashadi", type: string }
+          - { name: telegram, label: "Telegram (ixtiyoriy)", type: string }
+      - name: consult
+        label: "Konsultatsiya shartlari (bo'sh narx: «Keyinroq e'lon qilinadi»)"
+        type: object
+        fields:
+          - { name: price, label: "Narxi (masalan: Bepul yoki 29 €)", type: string }
+          - { name: length, label: "Davomiyligi (masalan: 1 soat)", type: string }
+          - { name: reply, label: "Javob muddati (masalan: 24 soat ichida)", type: string }
       - name: story
         label: "Bizning yo'limiz (yillar bo'yicha)"
         type: object

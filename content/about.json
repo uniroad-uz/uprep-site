@@ -1,26 +1,27 @@
 {
   "title": "Biz haqimizda",
   "lead": "Uniroad Italiya, Germaniya, Vengriya, Buyuk Britaniya va Turkiyada o'qimoqchi bo'lganlarga yo'l ko'rsatadi: universitet tanlashdan chet eldagi birinchi kungacha, sodda tilda va faqat rasmiy manbalar asosida.",
-  "name": "",
-  "role": "",
-  "photo": "",
-  "bio": "",
+  "team": [],
+  "consult": {
+    "price": "",
+    "length": "",
+    "reply": ""
+  },
   "story": [],
   "stats": [],
   "services": [
     "Daraja, yo'nalish va universitet tanlashda maslahat",
     "Universitetga ariza va hujjatlarni tayyorlash",
-    "DoV yoki CIMEA orqali diplomni tan oldirish",
-    "Universitaly'da pre-enrollment",
+    "Diplomni tan oldirish: apostil, tarjima, Italiyada DoV yoki CIMEA",
     "Talaba vizasi uchun hujjatlar",
-    "Viloyat stipendiyasi (DSU) va oila hujjatlari",
-    "Italiyaga kelgandan keyingi ishlar: permesso, codice fiscale, full enrollment"
+    "Stipendiyaga ariza va oila hujjatlari",
+    "Yetib borgandan keyingi ishlar: universitetga yozilish, yashash ruxsati, bank"
   ],
   "principles": [
     { "t": "Faqat rasmiy manbalar", "d": "Har bir sana, summa va talab universitet, elchixona yoki vazirlik sahifasidan olinadi va manbasi ko'rsatiladi." },
     { "t": "Halol gapiramiz", "d": "Qabul va vizaga kafolat bermaymiz: qarorni universitet va elchixona chiqaradi. Biz har bir qadamni to'g'ri va o'z vaqtida qilishingizga yordam beramiz." },
-    { "t": "O'zbek tilida, sodda", "d": "Murakkab atamalarni oddiy tilda tushuntiramiz, telefonda o'qishga qulay qilib." },
-    { "t": "Oxirigacha yoningizda", "d": "Ariza bilan tugamaydi: viza, stipendiya va Italiyadagi birinchi haftalarda ham savollaringizga javob beramiz." }
+    { "t": "Sodda tilda", "d": "Murakkab atamalarni oddiy so'z bilan tushuntiramiz. Sayt 6 tilda va telefonda ham qulay o'qiladi." },
+    { "t": "Oxirigacha yoningizda", "d": "Ariza bilan tugamaydi: viza, stipendiya va yangi davlatdagi birinchi haftalarda ham savollaringizga javob beramiz." }
   ],
   "gallery": [],
   "video": "",
