@@ -94,4 +94,94 @@ DESCRIPTION:Завтра: Politecnico di Milano: Магистратура 2
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:00990980c475d09621f2@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Politecnico di Milano: Бакалавриат Design 2027/28 (на 
+ английском): последний день записи на те
+ ст TOLD
+DESCRIPTION:Бакалавриат Design 2027/28 (на английско
+ м): последний день записи на тест TOLD (11.05.20
+ 27)\nЗаявка: https://www.polimi.it/en/prospective-students/how-to-ap
+ ply/admission-to-laurea-magistrale/foreign-qualification/application\n\nТ
+ ребования и документы: https://uniroad-uz.github.io/upr
+ ep-site/?lang=ru#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnico di Milano: Бак
+ алавриат Design 2027/28 (на английском): послед
+ ний день записи на тест TOLD
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnico di Milano: Бакалавриат Des
+ ign 2027/28 (на английском): последний день за
+ писи на тест TOLD
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85d296dd0aff0314ac70@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Politecnico di Milano: Инженерный бакалавриат 
+ 2027/28: внести результат CEnT-S или TOLC-I (11:59)
+DESCRIPTION:Инженерный бакалавриат 2027/28: внест
+ и результат CEnT-S или TOLC-I (11:59) (03.06.2027)\nЗаяв
+ ка: https://www.polimi.it/en/prospective-students/how-to-apply/admission
+ -to-laurea-magistrale/foreign-qualification/application\n\nТребова
+ ния и документы: https://uniroad-uz.github.io/uprep-site/?lan
+ g=ru#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnico di Milano: Инж
+ енерный бакалавриат 2027/28: внести результ
+ ат CEnT-S или TOLC-I (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnico di Milano: Инженерный ба
+ калавриат 2027/28: внести результат CEnT-S или 
+ TOLC-I (11:59)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2116718e352669bfc775@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Politecnico di Milano: Инженерный бакалавриат 
+ 2027/28: выбрать до 5 программ (11:59)
+DESCRIPTION:Инженерный бакалавриат 2027/28: выбра
+ ть до 5 программ (11:59) (17.06.2027)\nЗаявка: https://w
+ ww.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magi
+ strale/foreign-qualification/application\n\nТребования и док
+ ументы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polimi/
+ qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Politecnico di Milano: Инж
+ енерный бакалавриат 2027/28: выбрать до 5 пр
+ ограмм (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Politecnico di Milano: Инженерный ба
+ калавриат 2027/28: выбрать до 5 программ (11:59)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

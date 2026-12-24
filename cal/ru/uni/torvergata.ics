@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:9f3abcdd97140e05fa01@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: 2-
@@ -35,8 +35,66 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:36dd458ac380dcee27ec@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Tor Vergata: Mechatronics Engineering (магистратура) 20
+ 27/28: 2-е окно (для тех\, кому нужна виза)
+DESCRIPTION:Mechatronics Engineering (магистратура) 2027/28: 2-
+ е окно (для тех\, кому нужна виза) (11.01 – 25.0
+ 1.2027)\nЗаявка: https://web.uniroma2.it/en/percorso/admissions\n\n
+ Требования и документы: https://uniroad-uz.github.io/u
+ prep-site/?lang=ru#uni-torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Tor Vergata: Mechatronics Engi
+ neering (магистратура) 2027/28: 2-е окно (для тех\,
+  кому нужна виза)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Tor Vergata: Mechatronics Engineering (магис
+ тратура) 2027/28: 2-е окно (для тех\, кому нужн
+ а виза)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc7c17ee9c2450788ed1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Tor Vergata: Mechatronics Engineering (магистратура) 20
+ 27/28: 3-е окно (для тех\, кому нужна виза)
+DESCRIPTION:Mechatronics Engineering (магистратура) 2027/28: 3-
+ е окно (для тех\, кому нужна виза) (08.02 – 22.0
+ 2.2027)\nЗаявка: https://web.uniroma2.it/en/percorso/admissions\n\n
+ Требования и документы: https://uniroad-uz.github.io/u
+ prep-site/?lang=ru#uni-torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Tor Vergata: Mechatronics Engi
+ neering (магистратура) 2027/28: 3-е окно (для тех\,
+  кому нужна виза)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Tor Vergata: Mechatronics Engineering (магис
+ тратура) 2027/28: 3-е окно (для тех\, кому нужн
+ а виза)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:a05af3c087c541b84ac9@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: 3-

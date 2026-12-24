@@ -156,7 +156,10 @@
       "amount": "8 248 € gacha (PoliMi, UniMi, Bicocca)",
       "isee": 26887.93,
       "ispe": 58452.06,
-      "minNote": "PoliMi, Paviya va Bergamo oila daromadini viza summasidan (10 179,85 €) kam deb qabul qilmaydi"
+      "minNote": "PoliMi, Paviya va Bergamo oila daromadini viza summasidan (10 179,85 €) kam deb qabul qilmaydi",
+      "by": {
+        "milano": "8 248 € gacha"
+      }
     },
     {
       "id": "erdis",
@@ -294,7 +297,10 @@
       "own": true,
       "amount": "Padova: 8 246 € gacha",
       "isee": 26306.25,
-      "ispe": 43125.94
+      "ispe": 43125.94,
+      "by": {
+        "padova": "8 246 € gacha"
+      }
     }
   ],
   "uniScholarships": [

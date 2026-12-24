@@ -1313,6 +1313,60 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:3fcdf571b3363a80a78c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:PoliMi: Politecnico di Milano: бакалавриат Design (на 
+ английском)\, заканчивается запись на те
+ ст TOLD
+DESCRIPTION:Politecnico di Milano: бакалавриат Design (на ан
+ глийском)\, заканчивается запись на тест 
+ TOLD (11.05.2027)\n\nВсе сроки: https://uniroad-uz.github.io/uprep
+ -site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliMi: Politecnico di Milano:
+  бакалавриат Design (на английском)\, заканч
+ ивается запись на тест TOLD
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliMi: Politecnico di Milano: бакалаври
+ ат Design (на английском)\, заканчивается за
+ пись на тест TOLD
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d295ddb353584f81da0c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:PoliTo: Бакалавриат 2027/28: последний день
+  для теста CEnT-S
+DESCRIPTION:Бакалавриат 2027/28: последний день д
+ ля теста CEnT-S (13.05.2027)\n\nВсе сроки: https://uniroad-
+ uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliTo: Бакалавриат
+  2027/28: последний день для теста CEnT-S
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliTo: Бакалавриат 2027/28: посл
+ едний день для теста CEnT-S
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:4b28b0b658262c1ec12d@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270526
@@ -1338,6 +1392,63 @@ ACTION:DISPLAY
 DESCRIPTION:Завтра: Nottingham Trent: Стипендия для ин
  остранных студентов (до 50% стоимости обу
  чения): последний день
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:47fc749e90c195f705bc@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:PoliTo: Бакалавриат 2027/28: последний день
+  для теста TOLC-I (для тех\, кому нужна виза)
+DESCRIPTION:Бакалавриат 2027/28: последний день д
+ ля теста TOLC-I (для тех\, кому нужна виза) (31.
+ 05.2027)\n\nВсе сроки: https://uniroad-uz.github.io/uprep-site/?la
+ ng=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliTo: Бакалавриат
+  2027/28: последний день для теста TOLC-I (для т
+ ех\, кому нужна виза)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliTo: Бакалавриат 2027/28: посл
+ едний день для теста TOLC-I (для тех\, кому н
+ ужна виза)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f0f0731563a00533bb50@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:PoliMi: Politecnico di Milano: инженерный бакалав
+ риат 2027/28\, внести результат CEnT-S или TOLC-I (1
+ 1:59)
+DESCRIPTION:Politecnico di Milano: инженерный бакалаври
+ ат 2027/28\, внести результат CEnT-S или TOLC-I (11:59
+ ) (03.06.2027)\n\nВсе сроки: https://uniroad-uz.github.io/uprep-si
+ te/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: PoliMi: Politecnico di Milano:
+  инженерный бакалавриат 2027/28\, внести рез
+ ультат CEnT-S или TOLC-I (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: PoliMi: Politecnico di Milano: инженерны
+ й бакалавриат 2027/28\, внести результат CEnT-S
+  или TOLC-I (11:59)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

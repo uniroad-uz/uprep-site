@@ -91,4 +91,93 @@ DESCRIPTION:Фардо: Politecnico di Milano: Магистратура 202
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:00990980c475d09621f2@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Politecnico di Milano: Бакалавриати дизайн 2027/2
+ 8 (ба англисӣ): рӯзи охирини сабти ном ба т
+ ести TOLD
+DESCRIPTION:Бакалавриати дизайн 2027/28 (ба англи
+ сӣ): рӯзи охирини сабти ном ба тести TOLD (11.
+ 05.2027)\nАриза: https://www.polimi.it/en/prospective-students/how-to
+ -apply/admission-to-laurea-magistrale/foreign-qualification/application\n\
+ nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-
+ site/?lang=tg#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Politecnico di Milano: Бакалавр
+ иати дизайн 2027/28 (ба англисӣ): рӯзи охирин
+ и сабти ном ба тести TOLD
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Politecnico di Milano: Бакалавриати д
+ изайн 2027/28 (ба англисӣ): рӯзи охирини сабт
+ и ном ба тести TOLD
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85d296dd0aff0314ac70@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Politecnico di Milano: Бакалавриати муҳандисӣ 
+ 2027/28: ворид кардани натиҷаи CEnT-S ё TOLC-I (11:59)
+DESCRIPTION:Бакалавриати муҳандисӣ 2027/28: ворид
+  кардани натиҷаи CEnT-S ё TOLC-I (11:59) (03.06.2027)\nАр
+ иза: https://www.polimi.it/en/prospective-students/how-to-apply/admissi
+ on-to-laurea-magistrale/foreign-qualification/application\n\nТалабо
+ т ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg
+ #uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Politecnico di Milano: Бакалавр
+ иати муҳандисӣ 2027/28: ворид кардани натиҷ
+ аи CEnT-S ё TOLC-I (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Politecnico di Milano: Бакалавриати м
+ уҳандисӣ 2027/28: ворид кардани натиҷаи CEnT-S 
+ ё TOLC-I (11:59)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2116718e352669bfc775@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Politecnico di Milano: Бакалавриати муҳандисӣ 
+ 2027/28: интихоби то 5 барнома (11:59)
+DESCRIPTION:Бакалавриати муҳандисӣ 2027/28: интих
+ оби то 5 барнома (11:59) (17.06.2027)\nАриза: https://www
+ .polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magist
+ rale/foreign-qualification/application\n\nТалабот ва ҳуҷҷат
+ ҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Politecnico di Milano: Бакалавр
+ иати муҳандисӣ 2027/28: интихоби то 5 барном
+ а (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Politecnico di Milano: Бакалавриати м
+ уҳандисӣ 2027/28: интихоби то 5 барнома (11:59)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

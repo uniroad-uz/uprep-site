@@ -1231,7 +1231,7 @@
       "category": "Texnika universiteti",
       "carrier": "Davlat",
       "web": "https://www.tum.de",
-      "fee": "Xorijliklar uchun bakalavr semestriga 2 000 yoki 3 000 €. 2027/28 dan yangi kelganlarga 2 300 yoki 3 400 €.",
+      "fee": "2027/28 qishki semestridan yangi kelgan xorijliklar uchun bakalavr semestriga 2 300 yoki 3 400 € (dasturga qarab). 2026/27 da kirganlarga 2 000 yoki 3 000 €.",
       "short": "TUM",
       "founded": "1868",
       "ua": true,
@@ -1241,8 +1241,8 @@
       "semfee": "Semestr to'lovi (2026 yozi): Myunxen, Garching, Vaynshtefan va Xaylbronnda 97 €, Shtraubingda 82 €.",
       "src": "https://www.tum.de/en/studies/fees/tuition",
       "checked": "24.12.2026",
-      "feeShort": "2 000–3 000 €/semestr",
-      "fy": 4000,
+      "feeShort": "2 300–3 400 €/semestr",
+      "fy": 4600,
       "dueNote": "Dasturga qarab",
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
@@ -1343,12 +1343,11 @@
       },
       "semsrc": "https://www.tum.de/en/studies/fees",
       "pg": {
-        "sum": "4 000–6 000 €/semestr",
-        "fee": "Dasturga qarab semestriga 4 000 yoki 6 000 €. 2027/28 dan yangi kelganlarga 4 600 yoki 6 800 €.",
+        "sum": "9 200–13 600 €",
+        "fee": "Yiliga. 2027/28 qishki semestridan yangi kelgan xorijliklar uchun semestriga 4 600 yoki 6 800 € (dasturga qarab). 2026/27 da kirganlarga 4 000 yoki 6 000 €.",
         "src": [
           "https://www.tum.de/en/studies/fees/tuition"
-        ],
-        "fy": 8000
+        ]
       },
       "sch": {
         "v": "Kontraktdan ozod qilish",
@@ -1363,7 +1362,8 @@
             "k": "cut"
           }
         ]
-      }
+      },
+      "applyUrl": "https://www.tum.de/en/studies/application"
     },
     {
       "id": "lmu",
@@ -2473,6 +2473,11 @@
         ],
         "note": "Ro'yxatga pullik magistratura dasturlari ham kiradi.",
         "src": "https://studieninteressierte.uni-koeln.de/range_of_courses/index_eng.html"
+      },
+      "exam": {
+        "v": "TestAS",
+        "n": "Yevropa Ittifoqidan tashqaridagilardan deyarli barcha bakalavr dasturlarida so'raladi.",
+        "src": "https://uni-koeln.de/en/studying-teaching/international/study-in-cologne/international-applications/application-for-bachelor-studies-state-examination/application-procedure-for-non-eu-citizens"
       }
     },
     {

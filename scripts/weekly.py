@@ -145,6 +145,38 @@ def uni_counts():
     return out
 
 
+def uni_facts():
+    """short values of the university pages: fee per country (by), application fee (afs), deadline level (lv), living cost (live)"""
+    out, C = [], json.loads(Path("content/countries.json").read_text())
+    def nums(t):
+        return {float(x.replace("\u00a0", "").replace(" ", "").replace(",", ".")) for x in re.findall(r"\d+(?:[ \u00a0]\d{3})*(?:,\d+)?", str(t))}
+    for u in unis("universities"):
+        text = nums([u.get(k) for k in ("tuition", "fee", "feeNote", "tuitionNote")])
+        for c, v in (u.get("by") or {}).items():
+            for x in nums(v):
+                # the page adds the regional tax and the stamp (156 EUR) when the text gives them apart
+                if not any(abs(x - t) < 1 or abs(x - 156 - t) < 1 for t in text):
+                    out.append(f"universities/{u['id']}: by.{c} dagi {x:g} kontrakt matnida yo'q")
+        for x in nums(json.dumps(u.get("afs") or "", ensure_ascii=False)):
+            if x not in nums(u.get("fee")):
+                out.append(f"universities/{u['id']}: afs dagi {x:g} ariza to'lovi matnida yo'q")
+    for n in ("universities", "germany", "hungary", "uk", "turkey"):
+        for u in unis(n):
+            for x in u.get("deadlines") or []:
+                t = x.get("label", "").lower()
+                ba, ma = "bakalavr" in t, "magistr" in t
+                if x.get("lv") == "ma" and ba and not ma or x.get("lv") == "ba" and ma and not ba:
+                    out.append(f"{n}/{u['id']}: lv={x['lv']}, matnda esa: {x['label'][:60]}")
+    K = json.loads(Path("content/cost.json").read_text())
+    for c in C if isinstance(C, list) else C["countries"]:
+        want = {round(x["v"]) for x in K[c["id"]]["live"] if isinstance(x.get("v"), (int, float))} | nums(json.dumps(K[c["id"]]["live"], ensure_ascii=False))
+        for k in ("v", "lon"):
+            for x in nums((c["facts"].get("live") or {}).get(k, "")):
+                if not any(abs(x - w) < 1 for w in want):
+                    out.append(f"countries.json: {c['id']} live.{k} = {x:g} cost.json da yo'q")
+    return out
+
+
 def finish():
     bad = []
     names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem != "photos")
@@ -170,7 +202,7 @@ def finish():
         print(r.stdout.strip()[-120:])
         if r.returncode:
             bad.append("build_ics ishlamadi: " + r.stderr[-200:])
-    bad += grant_dates() + match_numbers() + uni_counts() + fee_examples()
+    bad += grant_dates() + match_numbers() + uni_counts() + fee_examples() + uni_facts()
     if "noindex" not in Path("index.html").read_text():
         bad.append("index.html da noindex yo'q")
     print("\n".join("XATO " + b for b in bad) if bad else "HAMMASI JOYIDA")

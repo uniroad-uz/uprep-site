@@ -1302,6 +1302,60 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:3fcdf571b3363a80a78c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:PoliMi: Politecnico di Milano: бакалавриати дизай
+ н (ба англисӣ)\, сабти ном ба тести TOLD ба о
+ хир мерасад
+DESCRIPTION:Politecnico di Milano: бакалавриати дизайн (
+ ба англисӣ)\, сабти ном ба тести TOLD ба охи
+ р мерасад (11.05.2027)\n\nҲамаи мӯҳлатҳо: https://uni
+ road-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliMi: Politecnico di Milano: бака
+ лавриати дизайн (ба англисӣ)\, сабти ном б
+ а тести TOLD ба охир мерасад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliMi: Politecnico di Milano: бакалавриа
+ ти дизайн (ба англисӣ)\, сабти ном ба тест
+ и TOLD ба охир мерасад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d295ddb353584f81da0c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:PoliTo: Бакалавриат 2027/28: рӯзи охирини т
+ ести CEnT-S
+DESCRIPTION:Бакалавриат 2027/28: рӯзи охирини тес
+ ти CEnT-S (13.05.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-u
+ z.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliTo: Бакалавриат 2027/28: 
+ рӯзи охирини тести CEnT-S
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliTo: Бакалавриат 2027/28: рӯзи о
+ хирини тести CEnT-S
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:4b28b0b658262c1ec12d@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270526
@@ -1326,6 +1380,64 @@ ACTION:DISPLAY
 DESCRIPTION:Фардо: Nottingham Trent: Идрорпулии донишҷ
  ӯёни хориҷӣ (то 50% пули таҳсил): рӯзи охир
  ин
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:47fc749e90c195f705bc@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:PoliTo: Бакалавриат 2027/28: рӯзи охирини т
+ ести TOLC-I (барои онҳое\, ки раводид лозим д
+ оранд)
+DESCRIPTION:Бакалавриат 2027/28: рӯзи охирини тес
+ ти TOLC-I (барои онҳое\, ки раводид лозим дор
+ анд) (31.05.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.gi
+ thub.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliTo: Бакалавриат 2027/28: 
+ рӯзи охирини тести TOLC-I (барои онҳое\, ки р
+ аводид лозим доранд)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliTo: Бакалавриат 2027/28: рӯзи о
+ хирини тести TOLC-I (барои онҳое\, ки раводи
+ д лозим доранд)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f0f0731563a00533bb50@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:PoliMi: Politecnico di Milano: бакалавриати муҳан
+ дисӣ 2027/28\, ворид кардани натиҷаи CEnT-S ё TOLC
+ -I (11:59)
+DESCRIPTION:Politecnico di Milano: бакалавриати муҳанди
+ сӣ 2027/28\, ворид кардани натиҷаи CEnT-S ё TOLC-I (
+ 11:59) (03.06.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: PoliMi: Politecnico di Milano: бака
+ лавриати муҳандисӣ 2027/28\, ворид кардани н
+ атиҷаи CEnT-S ё TOLC-I (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: PoliMi: Politecnico di Milano: бакалавриа
+ ти муҳандисӣ 2027/28\, ворид кардани натиҷаи
+  CEnT-S ё TOLC-I (11:59)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

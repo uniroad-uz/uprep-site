@@ -15,23 +15,28 @@
     "deadlines": [
       {
         "label": "Magistratura 2027/28: 1-oqim (faqat non-EU, Artificial Intelligence'dan tashqari)",
-        "date": "26.11.2026 – 12.01.2027"
+        "date": "26.11.2026 – 12.01.2027",
+        "lv": "ma"
       },
       {
         "label": "Magistratura 2027/28: 2-oqim",
-        "date": "13.01 – 09.03.2027"
+        "date": "13.01 – 09.03.2027",
+        "lv": "ma"
       },
       {
         "label": "Magistratura 2027/28: 3-oqim tugaydi",
-        "date": "08.04.2027"
+        "date": "08.04.2027",
+        "lv": "ma"
       },
       {
         "label": "Magistratura 2027/28: 4-oqim tugaydi",
-        "date": "18.05.2027"
+        "date": "18.05.2027",
+        "lv": "ma"
       },
       {
         "label": "Magistratura 2027/28: 5-oqim tugaydi",
-        "date": "01.07.2027"
+        "date": "01.07.2027",
+        "lv": "ma"
       },
       {
         "label": "2026/27 (o'tgan yil, mo'ljal uchun)",
@@ -846,6 +851,20 @@
     "admUpdated": "24.12.2026",
     "feeShort": "1 157–1 357 €",
     "fy": 1157,
+    "by": {
+      "UZ": [
+        "1 157 €",
+        "1 357 €"
+      ],
+      "KZ": [
+        "1 157 €",
+        "1 357 €"
+      ],
+      "TJ": [
+        "1 157 €",
+        "1 357 €"
+      ]
+    },
     "req": "Ingliz tili B2",
     "reqNote": "Ko'p magistraturada IELTS 5.5 dan. Bakalavr diplomi va dasturning o'z talablari.",
     "qs": "123",
@@ -873,6 +892,7 @@
     "infoUrl": "https://www.uniroma1.it/en/admissions",
     "programmesUrl": "https://corsidilaurea.uniroma1.it/en",
     "fee": "Har bir ariza 30 €, yiliga 2 tagacha ariza",
+    "afs": "30 €",
     "deadlines": [
       {
         "label": "MoveIn oldindan saralash 2027/28 (viza kerak bo'lganlar)",
@@ -1454,6 +1474,12 @@
     "enCount": 71,
     "feeShort": "456–856 €",
     "fy": 456,
+    "by": {
+      "UZ": "456 €",
+      "KZ": "856 €",
+      "TJ": "456 €",
+      "TR": "856 €"
+    },
     "tuition": "Davlatga qarab qat'iy to'lov: O'zbekiston va Tojikiston uchun 300 €, Qozog'iston va Turkiya uchun 700 € yiliga. Ustiga 140 € viloyat solig'i va 16 € gerb yig'imi qo'shiladi. Universitet 2027/28 uchun umumiy oraliqni 300–1 500 € deb ko'rsatgan.",
     "admUpdated": "24.12.2026",
     "req": "Ingliz tili B2 (IELTS 5.5)",
@@ -2221,6 +2247,7 @@
       }
     ],
     "fee": "60 € (ba'zi dasturlarda 55 €; faqat TOLC so'raydigan bakalavrda 35 € test to'lovi), qaytarilmaydi. Joyni qabul qilish uchun 208 € depozit",
+    "afs": "60 €",
     "tuition": "Chet elda yashovchi non-EU uchun hammasi kiritilgan qat'iy to'lov: taxminan 2 750 – 2 990 € / yil (dasturga qarab; ba'zi dasturlarda ko'proq)",
     "deadlineNote": "1-chaqiriq (15.09–15.11.2026) tugagan. 01.04–01.06.2027 dagi 3-chaqiriq faqat EU va Italiyada yashovchi non-EU talabalar uchun. 2 tagacha dasturga ariza berish mumkin. Har dasturning aniq muddati apply.unipd.it'da.",
     "sources": [
@@ -2755,23 +2782,42 @@
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
-    "deadlineNote": "Muhandislikda 2-chaqiriq 25.02.2027 gacha (Architectural Engineering, Building Engineering for Sustainability va Management of Built Environment ham shunga kiradi). Bir vaqtda ikki xil sohaga topshirsangiz: 12.01 – 28.01.2027. Bir semestrda 1 marta, 2 tagacha dasturga (1- va 2-tanlov) ariza berish mumkin. Stipendiyaga da'vogarlar ingliz tili sertifikatini 04.03.2027 gacha yuklashi kerak. Arxitektura va dizayn faqat sentyabrda qabul qiladi.",
+    "deadlineNote": "Muhandislikda 2-chaqiriq 25.02.2027 gacha (Architectural Engineering, Building Engineering for Sustainability va Management of Built Environment ham shunga kiradi). Bir vaqtda ikki xil sohaga topshirsangiz: 12.01 – 28.01.2027. Bir semestrda 1 marta, 2 tagacha dasturga (1- va 2-tanlov) ariza berish mumkin. Stipendiyaga da'vogarlar ingliz tili sertifikatini 04.03.2027 gacha yuklashi kerak. Arxitektura va dizayn faqat sentyabrda qabul qiladi. Bakalavrda avval kirish testi topshiriladi: muhandislikda TOL, TOLC-I, CEnT-S yoki SAT, dizaynda TOLD. Viza kerak bo'lgan chet elliklar ham shu tartibda topshiradi.",
     "deadlines": [
       {
         "label": "Magistratura 2027/28: early bird (stipendiya uchun ham)",
-        "date": "01.10 – 01.12.2026"
+        "date": "01.10 – 01.12.2026",
+        "lv": "ma"
       },
       {
         "label": "Magistratura 2027/28: arxitektura va dizayn, umumiy chaqiriq",
-        "date": "01.10.2026 – 28.01.2027"
+        "date": "01.10.2026 – 28.01.2027",
+        "lv": "ma"
       },
       {
         "label": "Magistratura 2027/28: muhandislik, 2-chaqiriq",
-        "date": "12.01 – 25.02.2027"
+        "date": "12.01 – 25.02.2027",
+        "lv": "ma"
+      },
+      {
+        "date": "11.05.2027",
+        "label": "Dizayn bakalavri 2027/28 (ingliz tilida): TOLD testiga yozilishning oxirgi kuni",
+        "lv": "ba"
+      },
+      {
+        "date": "03.06.2027",
+        "label": "Muhandislik bakalavri 2027/28: CEnT-S yoki TOLC-I natijasini kiritish (11:59)",
+        "lv": "ba"
+      },
+      {
+        "date": "17.06.2027",
+        "label": "Muhandislik bakalavri 2027/28: 5 tagacha dastur tanlash (11:59)",
+        "lv": "ba"
       },
       {
         "label": "Natijalar",
-        "date": "may oxiri 2027"
+        "date": "may oxiri 2027",
+        "info": true
       }
     ],
     "sources": [
@@ -2791,11 +2837,33 @@
     "admUpdated": "24.12.2026",
     "feeShort": "723–3 726 €",
     "fy": 723,
+    "by": {
+      "UZ": [
+        "723–3 726 €",
+        "3 726 €"
+      ],
+      "KZ": [
+        "723–3 726 €",
+        "3 726 €"
+      ],
+      "TJ": [
+        "723–3 726 €",
+        "3 726 €"
+      ],
+      "TR": [
+        "723–3 726 €",
+        "3 726 €"
+      ]
+    },
     "tuition": "2026/27: oila daromadiga (ISEEU parificato) qarab 723 – 3 726 € yiliga. Muhim: bakalavrni chet elda tugatib, magistraturaga stipendiyasiz kirgan non-EU talaba to'liq 3 726 € to'laydi. Viloyat solig'i, gerb yig'imi va sug'urta alohida.",
     "req": "IELTS 6.0",
     "reqNote": "Magistratura uchun. IELTS umumiy ball 6.0 yoki TOEFL iBT 78 (yangi shkalada 4.5). Turkiya diplomida GPA kamida 3 / 4. O'zbekiston, Qozog'iston va Tojikiston uchun alohida minimal GPA ko'rsatilmagan.",
     "qs": "87",
-    "fee": "Magistratura: 01.12.2026 gacha 50 €, undan keyin 150 €",
+    "fee": "Magistratura: 01.12.2026 gacha 50 €, undan keyin 150 €. Bakalavr: TOL testi 35 €",
+    "afs": [
+      "TOL testi 35 €",
+      "50–150 €"
+    ],
     "_m": {
       "i": {
         "m": [
@@ -2805,7 +2873,8 @@
       "g": {
         "TR": 75
       }
-    }
+    },
+    "applyBa": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/students-with-a-foreign-degree"
   },
   {
     "id": "polito",
@@ -3128,16 +3197,32 @@
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
-    "fee": "50 € (qaytarilmaydi)",
-    "deadlineNote": "Yiliga faqat bitta chaqiriqqa ariza berish mumkin: 1-chaqiriqda rad etilgan nomzod 2-chaqiriqqa topshira olmaydi. Muddat soat 14:00 da (Italiya vaqti) tugaydi. Ariza to'lovi 50 €. Bakalavr uchun 2027/28 dan CISIA kirish testlari qo'llanadi.",
+    "fee": "Magistratura: 50 € (qaytarilmaydi). Bakalavr: Apply@PoliTo'da ro'yxatdan o'tish bepul, kirish testi alohida to'lanadi",
+    "afs": [
+      "Bepul, test pullik",
+      "50 €"
+    ],
+    "deadlineNote": "Yiliga faqat bitta chaqiriqqa ariza berish mumkin: 1-chaqiriqda rad etilgan nomzod 2-chaqiriqqa topshira olmaydi. Muddat soat 14:00 da (Italiya vaqti) tugaydi. Magistratura arizasi 50 €. Bakalavr uchun 2027/28 dan CISIA kirish testlari qo'llanadi. Faqat universitetda yuzma-yuz topshirilgan test hisobga olinadi. Bakalavr uchun Apply@PoliTo arizasining sanasi hali e'lon qilinmagan.",
     "deadlines": [
       {
         "label": "Magistratura 2027/28: 1-chaqiriq",
-        "date": "18.12.2026 – 28.01.2027"
+        "date": "18.12.2026 – 28.01.2027",
+        "lv": "ma"
       },
       {
         "label": "Magistratura 2027/28: 2-chaqiriq",
-        "date": "01.03 – 31.03.2027"
+        "date": "01.03 – 31.03.2027",
+        "lv": "ma"
+      },
+      {
+        "date": "13.05.2027",
+        "label": "Bakalavr 2027/28: CEnT-S testining oxirgi kuni",
+        "lv": "ba"
+      },
+      {
+        "date": "31.05.2027",
+        "label": "Bakalavr 2027/28: TOLC-I testining oxirgi kuni (viza kerak bo'lganlar)",
+        "lv": "ba"
       },
       {
         "label": "1-chaqiriq natijalari",
@@ -3163,6 +3248,12 @@
     "admUpdated": "24.12.2026",
     "feeShort": "761–1 709 €",
     "fy": 761,
+    "by": {
+      "UZ": "761 €",
+      "KZ": "1 397 €",
+      "TJ": "761 €",
+      "TR": "1 709 €"
+    },
     "tuition": "2026/27, daromadi chet elda bo'lgan talabalar uchun: O'zbekiston va Tojikiston 761 €, Qozog'iston 1 397 €, Turkiya 1 709 € yiliga.",
     "req": "Ingliz tili B2",
     "reqNote": "Magistratura uchun. Italyan tilidagi yoki aralash dasturlarda italyan tili B2 ham kerak. O'zbekiston, Qozog'iston va Turkiya bakalavr diplomlari davlatlar jadvalida bor.",
@@ -3176,7 +3267,8 @@
           5.5
         ]
       }
-    }
+    },
+    "applyBa": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification"
   },
   {
     "id": "unimi",
@@ -3191,6 +3283,10 @@
     "infoUrl": "https://www.unimi.it/en/international/coming-abroad/enrol-programme/international-enrolment-degree-programmes",
     "programmesUrl": "https://www.unimi.it/en/study",
     "fee": "Magistratura arizasi 30 €",
+    "afs": [
+      "",
+      "30 €"
+    ],
     "deadlines": [
       {
         "label": "Non-EU, chet elda yashovchilar, 2026/27 (o'tgan yil)",
@@ -3643,6 +3739,12 @@
     "admUpdated": "24.12.2026",
     "feeShort": "346–1 340 €",
     "fy": 346,
+    "by": {
+      "UZ": "346–402 €",
+      "KZ": "1 086–1 340 €",
+      "TJ": "346–402 €",
+      "TR": "1 086–1 340 €"
+    },
     "tuition": "2026/27, hammasi bilan: O'zbekiston va Tojikiston 346 – 402 €, Qozog'iston va Turkiya 1 086 – 1 340 € yiliga (yo'nalishga qarab).",
     "req": "Ingliz tili B2",
     "reqNote": "Sertifikat 3 yildan eski bo'lmasin (TOEFL 2 yil).",
@@ -3845,6 +3947,10 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "Magistratura: 30 € (3 tagacha dastur). Bakalavr: ariza to'lovi yo'q (kirish testi bor)",
+    "afs": [
+      "Yo'q",
+      "30 €"
+    ],
     "deadlineNote": "Qabul qilingach, chet el diplomi va chet elda yashovchilar 150 € qaytarilmaydigan depozit to'laydi. Bicocca International Scholarship ham bor.",
     "deadlines": [
       {
@@ -3908,14 +4014,17 @@
     "infoUrl": "https://en.unito.it/studying-unito/international-degree-seeking-students",
     "programmesUrl": "https://en.unito.it/studying-unito/international-degree-seeking-students",
     "fee": "70 € (qaytarilmaydi, 2 tagacha dastur)",
+    "afs": "70 €",
     "deadlines": [
       {
         "label": "2027/28: magistratura, 1-chaqiriq",
-        "date": "25.11.2026 – 29.01.2027"
+        "date": "25.11.2026 – 29.01.2027",
+        "lv": "ma"
       },
       {
         "label": "2027/28: bakalavr va 5–6 yillik erkin qabul dasturlari",
-        "date": "19.02 – 15.04.2027"
+        "date": "19.02 – 15.04.2027",
+        "lv": "ba"
       },
       {
         "label": "Universitaly pre-enrollment (viza)",
@@ -4356,6 +4465,12 @@
     "admUpdated": "24.12.2026",
     "feeShort": "656–856 €",
     "fy": 656,
+    "by": {
+      "UZ": "656 €",
+      "KZ": "856 €",
+      "TJ": "656 €",
+      "TR": "856 €"
+    },
     "req": "Ingliz tili B2",
     "reqNote": "Bakalavrga 12 yillik ta'lim yoki Foundation. Magistraturaga CV va motivatsion xat majburiy.",
     "qs": "397",
@@ -4638,21 +4753,28 @@
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
-    "fee": "30 € (har bir ariza uchun, 2 tagacha)",
+    "fee": "Ingliz tilidagi magistratura: 30 € (har bir ariza uchun, 2 tagacha)",
+    "afs": [
+      "",
+      "30 €"
+    ],
     "tuition": "2026/27: yiliga 446 – 2 900 € (talabaning davlatiga qarab)",
     "deadlineNote": "Muddat dasturga qarab farq qiladi. Darslar sentyabr o'rtasida boshlanadi.",
     "deadlines": [
       {
         "label": "Ingliz tilidagi magistratura 2027/28 (ko'p dasturlar)",
-        "date": "01.02.2027"
+        "date": "01.02.2027",
+        "lv": "ma"
       },
       {
         "label": "Natijalar (Computer Science)",
-        "date": "01.03.2027"
+        "date": "01.03.2027",
+        "info": true
       },
       {
         "label": "Economics magistraturasi (chet el diplomi)",
-        "date": "30.04.2027"
+        "date": "30.04.2027",
+        "lv": "ma"
       }
     ],
     "sources": [
@@ -4684,6 +4806,10 @@
           5.5
         ]
       }
+    },
+    "applyBa": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/bachelors-and-single-cycle-masters-degree-courses-no-eu-citizenship/",
+    "dn": {
+      "ba": "Bakalavr uchun 2027/28 sanalari hali e'lon qilinmagan: 2026/27 da erkin qabul dasturlariga yozilish 08.07 – 31.12.2026 edi."
     }
   },
   {
@@ -4885,6 +5011,7 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "20 € (Admission Document arizasi)",
+    "afs": "20 €",
     "deadlineNote": "Chet elda yashovchi non-EU nomzodlar faqat 1- va 2-oqimga topshiradi; 3-oqim (iyun – avgust) ular uchun yopiq. Natijalar mart va may o'rtalarida kutiladi. Italyan tilidagi dasturlar uchun italyan tili testi bor.",
     "sources": [
       {
@@ -4917,6 +5044,12 @@
     ],
     "feeShort": "939–1 467 €",
     "fy": 939,
+    "by": {
+      "UZ": "939 €",
+      "KZ": "1 467 €",
+      "TJ": "939 €",
+      "TR": "1 467 €"
+    },
     "tuition": "2026/27: O'zbekiston va Tojikiston 939 €, Qozog'iston va Turkiya 1 467,30 € yiliga.",
     "req": "Ingliz tili B2 (IELTS 5.5)",
     "reqNote": "Ingliz tilidagi Software: Science and Technology misolida. Boshqa dasturlarda talab farq qilishi mumkin.",
@@ -4948,19 +5081,23 @@
     "deadlines": [
       {
         "label": "Economics (magistratura) 2027/28: oldindan muddat",
-        "date": "13.01.2027"
+        "date": "13.01.2027",
+        "lv": "ma"
       },
       {
         "label": "Economics (magistratura) 2027/28: ariza muddati",
-        "date": "05.05.2027"
+        "date": "05.05.2027",
+        "lv": "ma"
       },
       {
         "label": "Magistratura, non-EU viza, 2026/27 (o'tgan yil)",
-        "date": "06.05.2026"
+        "date": "06.05.2026",
+        "lv": "ma"
       },
       {
         "label": "Economics and Management (BA), 2026/27 (o'tgan yil)",
-        "date": "18.03 – 04.05.2026"
+        "date": "18.03 – 04.05.2026",
+        "lv": "ba"
       }
     ],
     "deadlineNote": "2027/28 qabuli 2026-yil noyabrda ochiladi, sanalar hali yakunlanmagan. Siena International Excellence Scholarships bor.",
@@ -5223,6 +5360,12 @@
     "admUpdated": "23.12.2026",
     "feeShort": "500–1 134 €",
     "fy": 500,
+    "by": {
+      "UZ": "500 €",
+      "KZ": "767–918 €",
+      "TJ": "500 €",
+      "TR": "949–1 134 €"
+    },
     "tuition": "2026/27: to'lov davlat koeffitsiyenti bo'yicha hisoblanadi, eng kami 500 €. Bizning hisobimizda O'zbekiston va Tojikiston 500 €, Qozog'iston 767 – 918 €, Turkiya 949 – 1 134 € (birinchi kurs, yo'nalishga qarab). Viloyat solig'i va gerb yig'imi alohida.",
     "req": "Ingliz tili B2",
     "reqNote": "Ingliz tilidagi barcha dasturlar uchun. Foundation kursiga B1 yetarli.",
@@ -5519,6 +5662,7 @@
     "tuition": "Ro'yxatdan o'tish solig'i 156 €; qolgan to'lov daromadga (ISEE) qarab",
     "tests": "Bakalavr: TOLC yoki fakultet testi (saralovchi emas); magistratura: test yoki hujjatlar bahosi",
     "fee": "35 € (har bir chaqiriq uchun oldindan)",
+    "afs": "35 €",
     "deadlineNote": "5-chaqiriq (01–08.09.2027) chet elda yashovchi non-EU talabalarga ochiq emas. Italyan tilidagi dasturlar uchun CISIA italyan tili testi (35 €, kamida 54/72).",
     "deadlines": [
       {
@@ -5889,19 +6033,23 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "30 € (2026/27)",
+    "afs": "30 €",
     "deadlineNote": "Muddatlar qat'iy, soat 12:00 da (Italiya vaqti) tugaydi. Ingliz tilidagi boshqa magistraturalarning 2027/28 chaqiriqlari dastur sahifalarida birin-ketin chiqmoqda. Har dasturda non-EU uchun joy cheklangan. Ariza to'lovi 30 €.",
     "deadlines": [
       {
         "label": "International Management (magistratura, ingliz tilida) 2027/28",
-        "date": "22.12.2026 – 04.03.2027"
+        "date": "22.12.2026 – 04.03.2027",
+        "lv": "ma"
       },
       {
         "label": "Italyan tilidagi magistraturalar 2027/28",
-        "date": "04.03.2027"
+        "date": "04.03.2027",
+        "lv": "ma"
       },
       {
         "label": "Italyan tilidagi bakalavr 2027/28",
-        "date": "22.03.2027"
+        "date": "22.03.2027",
+        "lv": "ba"
       }
     ],
     "sources": [
@@ -5925,6 +6073,24 @@
     "admUpdated": "23.12.2026",
     "feeShort": "1 000–4 000 €",
     "fy": 1000,
+    "by": {
+      "UZ": [
+        "1 000 €",
+        "1 500 €"
+      ],
+      "KZ": [
+        "2 500 €",
+        "4 000 €"
+      ],
+      "TJ": [
+        "1 000 €",
+        "1 500 €"
+      ],
+      "TR": [
+        "2 500 €",
+        "4 000 €"
+      ]
+    },
     "tuition": "2027/28 dan, davlatning daromad guruhiga qarab (bakalavr / magistratura): O'zbekiston va Tojikiston 1 000 / 1 500 €, Qozog'iston va Turkiya 2 500 / 4 000 €. Guruh 01.07.2027 holatiga ko'ra belgilanadi. Qabul bali 90 va undan yuqori bo'lsa yoki stipendiya olinsa, to'lov yo'q.",
     "req": "Ingliz tili B2",
     "reqNote": "Magistratura uchun. O'qish ingliz tilida bo'lgani haqidagi ma'lumotnoma (MOI) hamma dasturda ham qabul qilinmaydi. Italyan tilidagi dasturlarga italyan tili B2.",
@@ -6233,6 +6399,7 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "30 € (bir martalik, 2026/27)",
+    "afs": "30 €",
     "deadlineNote": "O'zbekiston, Qozog'iston, Tojikiston va Turkiya fuqarolari 1-guruhga kiradi, sanalar shu guruh uchun. Bir o'quv yilida faqat bitta raundda bitta ariza beriladi, to'lovi 30 €. Bakalavr 1- va (ingliz tilidagilar) 4-raundda ochiq emas.",
     "sources": [
       {
@@ -6260,11 +6427,13 @@
     "deadlines": [
       {
         "label": "Magistratura 2027/28: 1-raund",
-        "date": "17.12.2026 – 14.01.2027"
+        "date": "17.12.2026 – 14.01.2027",
+        "lv": "ma"
       },
       {
         "label": "Foundation Year 2027/28: fevral oqimi",
-        "date": "12.02 – 26.02.2027"
+        "date": "12.02 – 26.02.2027",
+        "lv": "fy"
       },
       {
         "label": "Bakalavr va magistratura 2027/28: 2-raund",
@@ -6272,7 +6441,8 @@
       },
       {
         "label": "Foundation Year 2027/28: mart oqimi",
-        "date": "12.03 – 26.03.2027"
+        "date": "12.03 – 26.03.2027",
+        "lv": "fy"
       },
       {
         "label": "Bakalavr (ayrim dasturlar) va magistratura 2027/28: 3-raund",
@@ -6280,11 +6450,21 @@
       },
       {
         "label": "Magistratura 2027/28: 4-raund (ayrim dasturlardan tashqari)",
-        "date": "29.04 – 20.05.2027"
+        "date": "29.04 – 20.05.2027",
+        "lv": "ma"
       }
     ],
     "feeShort": "1 300–2 300 €",
     "fy": 1300,
+    "by": {
+      "UZ": "1 300 €",
+      "KZ": "1 300 €",
+      "TJ": "1 300 €",
+      "TR": [
+        "2 100 €",
+        "2 300 €"
+      ]
+    },
     "tuition": "2027/28: O'zbekiston, Qozog'iston va Tojikiston fuqarolari 1 300 €, Turkiya fuqarolari 2 100 € (bakalavr) yoki 2 300 € (magistratura) yiliga. Digital Management (8 934 €) va Hospitality Innovation (7 123 €) kabi dasturlar qimmatroq.",
     "req": "Ingliz tili B2",
     "reqNote": "Ingliz tilidagi dasturlar uchun. Ba'zi bakalavr dasturlarida kirish testi (CEnT-S yoki Selexi) bor.",
@@ -6460,12 +6640,14 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "Oldindan qabul to'lovi 50 € (ro'yxatdan o'tsangiz, o'qish to'lovidan ayiriladi) + 20 € tasdiqlash to'lovi",
+    "afs": "50 € + 20 €",
     "tuition": "2026/27: xalqaro magistratura uchun non-EU talabalarga qat'iy 1 000 € / yil",
     "deadlineNote": "2027/28 chaqirig'i hali e'lon qilinmagan; o'tgan yil tartibi bo'yicha mart oxirigacha kutiladi.",
     "deadlines": [
       {
         "label": "Xalqaro magistratura chaqirig'i, 2026/27 (o'tgan yil)",
-        "date": "31.03.2026"
+        "date": "31.03.2026",
+        "lv": "ma"
       },
       {
         "label": "Universitaly pre-enrollment, 2026/27 (o'tgan yil)",
@@ -6716,6 +6898,7 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "40 € (3 tagacha dastur, 2026/27)",
+    "afs": "40 €",
     "tuition": "Italiyadan tashqarida yashovchi talaba uchun 600 € / yil + gerb yig'imi va viloyat solig'i (bir dastur sahifasi bo'yicha)",
     "deadlineNote": "2027/28 raundlari hali e'lon qilinmagan; o'tgan yil tartibi bo'yicha dekabr–yanvar va fevral–aprel kutiladi.",
     "deadlines": [
@@ -7015,6 +7198,7 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "30 € (2 tagacha ariza)",
+    "afs": "30 €",
     "deadlineNote": "UniGeApply viza kerak bo'lganlar uchun 14.12.2026 da ochildi, aniq tugash sanasini rasmiy sahifadan tekshiring. Ariza to'lovi 30 €, 2 tagacha ariza. Ba'zi magistraturalar (masalan Management) vizaga muhtoj talabadan o'z universitetida maksimal balning kamida 80% ini talab qiladi.",
     "deadlines": [
       {
@@ -7229,17 +7413,20 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "30 € (har chaqiriqda 3 tagacha ariza, 2026/27)",
+    "afs": "30 €",
     "tuition": "0 – 2 000 € / yil, oila daromadiga qarab (ingliz tilidagi magistratura misolida)",
     "english": "FCE yoki CAE, IELTS 5.5+, TOEFL 69+ (dasturga qarab)",
     "deadlineNote": "2027/28 qabul tartibi bir necha haftada e'lon qilinadi. Joylar cheklangan, erta topshiring.",
     "deadlines": [
       {
         "label": "Magistratura, non-EU viza, 2026/27 (o'tgan yil)",
-        "date": "15.01 – 06.04.2026"
+        "date": "15.01 – 06.04.2026",
+        "lv": "ma"
       },
       {
         "label": "Bakalavr, 2026/27 (o'tgan yil)",
-        "date": "24.02 – 24.04.2026"
+        "date": "24.02 – 24.04.2026",
+        "lv": "ba"
       }
     ],
     "applyUrl": "https://apply.unipr.it/",
@@ -7844,14 +8031,26 @@
     "deadlines": [
       {
         "label": "Global Governance (bakalavr) 2027/28: 2-raund",
-        "date": "11.12.2026 – 21.01.2027"
+        "date": "11.12.2026 – 21.01.2027",
+        "lv": "ba"
       },
       {
         "label": "Global Governance (bakalavr) 2027/28: 3-raund",
-        "date": "26.01 – 06.04.2027"
+        "date": "26.01 – 06.04.2027",
+        "lv": "ba"
+      },
+      {
+        "date": "11.01 – 25.01.2027",
+        "label": "Mechatronics Engineering (magistratura) 2027/28: 2-oyna (viza kerak bo'lganlar)",
+        "lv": "ma"
+      },
+      {
+        "date": "08.02 – 22.02.2027",
+        "label": "Mechatronics Engineering (magistratura) 2027/28: 3-oyna (viza kerak bo'lganlar)",
+        "lv": "ma"
       }
     ],
-    "deadlineNote": "Sanalar Global Governance (bakalavr) uchun: 204 joy, shundan 75 tasi viza kerak bo'lgan non-EU talabalarga. 4-raund chet elda yashovchilarga ochiq emas. Saralash to'lovi 100 €. Boshqa dasturlarning chaqiriqlari alohida chiqadi.",
+    "deadlineNote": "Global Governance (bakalavr): 204 joy, shundan 75 tasi viza kerak bo'lgan non-EU talabalarga. 4-raund chet elda yashovchilarga ochiq emas. Saralash to'lovi 100 €. Mechatronics Engineering (magistratura): viza kerak bo'lganlarga 60 joy, ariza to'lovi 30 €. Boshqa dasturlarning chaqiriqlari alohida chiqadi.",
     "levels": [
       {
         "name": "Foundation",
@@ -8441,7 +8640,8 @@
     "deadlines": [
       {
         "label": "Magistratura 2027/28: 1-chaqiriq (non-EU)",
-        "date": "15.01 – 15.03.2027"
+        "date": "15.01 – 15.03.2027",
+        "lv": "ma"
       }
     ],
     "sources": [
@@ -8473,6 +8673,9 @@
           5.5
         ]
       }
+    },
+    "dn": {
+      "ba": "Bakalavr uchun 2027/28 sanalari hali e'lon qilinmagan."
     }
   },
   {
@@ -8488,6 +8691,7 @@
     "infoUrl": "https://international.unime.it/",
     "programmesUrl": "https://international.unime.it/",
     "fee": "40 € (2 tagacha ariza, 2027/28)",
+    "afs": "40 €",
     "deadlines": [
       {
         "label": "2027/28: vizaga muhtoj non-EU, 2-chaqiriq",
@@ -8776,6 +8980,12 @@
     "admUpdated": "24.12.2026",
     "feeShort": "156–506 €",
     "fy": 156,
+    "by": {
+      "UZ": "256 €",
+      "KZ": "356 €",
+      "TJ": "256 €",
+      "TR": "356 €"
+    },
     "req": "Ingliz tili B2",
     "reqNote": "Bakalavrga 12 yillik ta'lim yoki Foundation.",
     "qs": "761–770",
@@ -8920,11 +9130,13 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "10 € (har bir dastur uchun); qabul qilinsa 75 € tasdiqlash to'lovi",
+    "afs": "10 €",
     "deadlineNote": "10 ta to'liq ingliz tilidagi magistratura. 2027/28 chaqirig'i hali e'lon qilinmagan; o'tgan yil fevral–mart oralig'ida edi. Universitetning o'z stipendiyalari bor (yiliga 150 € umumiy to'lov bilan).",
     "deadlines": [
       {
         "label": "Ingliz tilidagi magistratura, non-EU, 2026/27 (o'tgan yil)",
-        "date": "10.02 – 17.03.2026"
+        "date": "10.02 – 17.03.2026",
+        "lv": "ma"
       },
       {
         "label": "Universitaly pre-enrollment, 2026/27 (o'tgan yil)",
@@ -9156,7 +9368,8 @@
     "deadlines": [
       {
         "label": "Magistratura oldindan baholash, 2026/27 (o'tgan yil)",
-        "date": "05.07.2026"
+        "date": "05.07.2026",
+        "lv": "ma"
       },
       {
         "label": "Universitaly pre-enrollment, 2026/27 (o'tgan yil)",
@@ -9381,6 +9594,7 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "Har bir ariza 10 €, ko'pi bilan 2 ta ariza",
+    "afs": "10 €",
     "deadlineNote": "Sanalar o'zgarishi mumkin. Keyingi oqimlar faqat EU talabalar yoki tibbiyot (IMAT) uchun.",
     "deadlines": [
       {
@@ -9417,6 +9631,11 @@
     "admUpdated": "23.12.2026",
     "feeShort": "156 € yoki ISEE bo'yicha",
     "fy": 156,
+    "by": {
+      "UZ": "156 €",
+      "KZ": "156 €",
+      "TJ": "156 €"
+    },
     "tuition": "O'zbekiston, Qozog'iston va Tojikiston (OECD'ga kirmaydi) fuqarolari birinchi kursda faqat 156 € to'laydi. Yetarli kredit yig'ilsa, keyingi yillarda ham shunday qoladi. Turkiya OECD a'zosi: daromadga (ISEE parificato) qarab yoki eng yuqori summa.",
     "req": "Dasturga qarab",
     "reqNote": "Rasmiy qabul sahifasida har dasturning til talabi alohida hujjatda berilgan, uni topshirishdan oldin oching.",
@@ -9738,6 +9957,7 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "20 € (qaytarilmaydi)",
+    "afs": "20 €",
     "tuition": "2026/27: OECD'ga kirmaydigan non-EU davlatlar fuqarolari 556 €, ro'yxatdagi rivojlanayotgan davlatlar 456 €, OECD davlatlari (Turkiya) 956 € yiliga.",
     "english": "Sertifikat shart: IELTS, TOEFL yoki Cambridge (MOI qabul qilinmaydi)",
     "deadlineNote": "Baholash 3–4 hafta oladi, ariza to'lovi 20 € va qaytarilmaydi. Pre-admission yakuniy qabul degani emas.",
@@ -9768,6 +9988,12 @@
     "admUpdated": "23.12.2026",
     "feeShort": "456–956 €",
     "fy": 456,
+    "by": {
+      "UZ": "456–556 €",
+      "KZ": "456–556 €",
+      "TJ": "456–556 €",
+      "TR": "956 €"
+    },
     "req": "IELTS, TOEFL yoki Cambridge",
     "reqNote": "Ingliz tilidagi dasturlar uchun sertifikat yuklash shart. MOI ma'lumotnomasi qabul qilinmaydi. Italyan tilidagi dasturlarga italyan tili B2.",
     "qs": "-"
@@ -9915,6 +10141,7 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "10 € (PagoPA orqali)",
+    "afs": "10 €",
     "deadlineNote": "2027/28 chaqirig'i taxminan 2027-yil yanvarda chiqadi. 2026/27 da chet ellik magistratura talabalariga 132 ta stipendiya berilgan: o'qish to'lovi, bepul yotoqxona va ovqat hamda 3 600 € nafaqa.",
     "deadlines": [
       {
@@ -10062,13 +10289,15 @@
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "15 € (oldindan qabul)",
+    "afs": "15 €",
     "tuition": "Xalqaro talabalar uchun taxminan 1 000 € / yildan (davlatga qarab)",
     "english": "B2 sertifikati",
     "deadlineNote": "2027/28 arizalari 2027-yil yanvarda ochiladi. Odatda fevral–iyun oralig'ida, har dasturning o'z muddati bor.",
     "deadlines": [
       {
         "label": "Magistratura, 2026/27 (o'tgan yil)",
-        "date": "30.06.2026"
+        "date": "30.06.2026",
+        "lv": "ma"
       }
     ],
     "applyUrl": "https://www.unicas.it/international-unicas/international-office/international-welcome-service/prospective-international-students-unicas/pre-admission-admission-enrollment/",

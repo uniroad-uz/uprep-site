@@ -430,5 +430,33 @@
     "tag": "TR-YÖS",
     "text": "2027/2 imtihon kuni",
     "ctry": "turkiya"
+  },
+  {
+    "date": "11.05.2027",
+    "text": "Politecnico di Milano: dizayn bakalavri (ingliz tilida), TOLD testiga yozilish tugaydi",
+    "tag": "PoliMi",
+    "ctry": "italiya",
+    "uni": "polimi"
+  },
+  {
+    "date": "03.06.2027",
+    "text": "Politecnico di Milano: muhandislik bakalavri 2027/28, CEnT-S yoki TOLC-I natijasini kiritish (11:59)",
+    "tag": "PoliMi",
+    "ctry": "italiya",
+    "uni": "polimi"
+  },
+  {
+    "date": "13.05.2027",
+    "text": "Bakalavr 2027/28: CEnT-S testining oxirgi kuni",
+    "tag": "PoliTo",
+    "ctry": "italiya",
+    "uni": "polito"
+  },
+  {
+    "date": "31.05.2027",
+    "text": "Bakalavr 2027/28: TOLC-I testining oxirgi kuni (viza kerak bo'lganlar)",
+    "tag": "PoliTo",
+    "ctry": "italiya",
+    "uni": "polito"
   }
 ]

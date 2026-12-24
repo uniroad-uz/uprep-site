@@ -88,4 +88,85 @@ DESCRIPTION:Ertaga: Politecnico di Milano: Magistratura 2027/28: muhandisli
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:00990980c475d09621f2@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Politecnico di Milano: Dizayn bakalavri 2027/28 (ingliz tilida): TO
+ LD testiga yozilishning oxirgi kuni
+DESCRIPTION:Dizayn bakalavri 2027/28 (ingliz tilida): TOLD testiga yozilish
+ ning oxirgi kuni (11.05.2027)\nAriza: https://www.polimi.it/en/prospective
+ -students/how-to-apply/admission-to-laurea-magistrale/foreign-qualificatio
+ n/application\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/uprep
+ -site/#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Politecnico di Milano: Dizayn bakalavri 2027/28 
+ (ingliz tilida): TOLD testiga yozilishning oxirgi kuni
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Politecnico di Milano: Dizayn bakalavri 2027/28 (ingliz
+  tilida): TOLD testiga yozilishning oxirgi kuni
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85d296dd0aff0314ac70@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Politecnico di Milano: Muhandislik bakalavri 2027/28: CEnT-S yoki T
+ OLC-I natijasini kiritish (11:59)
+DESCRIPTION:Muhandislik bakalavri 2027/28: CEnT-S yoki TOLC-I natijasini ki
+ ritish (11:59) (03.06.2027)\nAriza: https://www.polimi.it/en/prospective-s
+ tudents/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/
+ application\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/uprep-s
+ ite/#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Politecnico di Milano: Muhandislik bakalavri 202
+ 7/28: CEnT-S yoki TOLC-I natijasini kiritish (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Politecnico di Milano: Muhandislik bakalavri 2027/28: C
+ EnT-S yoki TOLC-I natijasini kiritish (11:59)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2116718e352669bfc775@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Politecnico di Milano: Muhandislik bakalavri 2027/28: 5 tagacha das
+ tur tanlash (11:59)
+DESCRIPTION:Muhandislik bakalavri 2027/28: 5 tagacha dastur tanlash (11:59)
+  (17.06.2027)\nAriza: https://www.polimi.it/en/prospective-students/how-to
+ -apply/admission-to-laurea-magistrale/foreign-qualification/application\n\
+ nTalablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-polim
+ i/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Politecnico di Milano: Muhandislik bakalavri 202
+ 7/28: 5 tagacha dastur tanlash (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Politecnico di Milano: Muhandislik bakalavri 2027/28: 5
+  tagacha dastur tanlash (11:59)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

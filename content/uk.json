@@ -3561,8 +3561,8 @@
    "src": "https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle"
   },
   "sch": {
-   "v": "GREAT, Chevening",
-   "n": "Asosan magistratura uchun. Chevening to'liq, GREAT kontraktning bir qismini qoplaydi.",
+   "v": "Chevening",
+   "n": "Asosan magistratura uchun. Chevening to'liq qoplaydi: O'zbekiston, Qozog'iston, Tojikiston va Turkiya fuqarolariga. GREAT kontraktning bir qismini qoplaydi, 2027-yilda bu davlatlardan faqat Turkiya fuqarolariga.",
    "src": "#buyuk-britaniya/stipendiya",
    "dl": "Universitetga qarab"
   },
@@ -3570,6 +3570,9 @@
    "v": "£1 203, Londonda £1 570",
    "n": "Viza me'yori. Ko'p stipendiya faqat kontraktni kamaytiradi: yashash puli o'zingizdan. Chevening kabi to'liq stipendiyalar yashash pulini ham beradi.",
    "src": "https://www.gov.uk/student-visa/money"
+  },
+  "apply": {
+   "src": "https://www.ucas.com/applying/applying-university"
   }
  }
 }

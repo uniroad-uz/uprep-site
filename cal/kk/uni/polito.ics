@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:da9af2547e207d156474@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Politecnico di Torino: Магистратура 2027/28: 1-хаба
@@ -39,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c1af07a2289025270ca7@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Politecnico di Torino: Магистратура 2027/28: 2-хаба
@@ -67,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d66cda020ad2435104b5@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Politecnico di Torino: 1-хабарландыру нәтижеле
@@ -93,8 +93,66 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:3b7c6ea0ba360009bb31@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Politecnico di Torino: Бакалавриат 2027/28: CEnT-S те
+ стінің соңғы күні
+DESCRIPTION:Бакалавриат 2027/28: CEnT-S тестінің соң
+ ғы күні (13.05.2027)\nӨтінім: https://www.polito.it/en/educati
+ on/applying-studying-graduating/admissions-and-enrolment/master-s-degree-p
+ rogrammes/applicants-with-a-non-italian-qualification\n\nТалаптар 
+ мен құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#
+ uni-polito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Politecnico di Torino: Бакалавр
+ иат 2027/28: CEnT-S тестінің соңғы күні
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Politecnico di Torino: Бакалавриат 2027/
+ 28: CEnT-S тестінің соңғы күні
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b0f4725c529aa234906@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Politecnico di Torino: Бакалавриат 2027/28: TOLC-I те
+ стінің соңғы күні (визасы қажеттер)
+DESCRIPTION:Бакалавриат 2027/28: TOLC-I тестінің соң
+ ғы күні (визасы қажеттер) (31.05.2027)\nӨтінім: 
+ https://www.polito.it/en/education/applying-studying-graduating/admissions
+ -and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qu
+ alification\n\nТалаптар мен құжаттар: https://uniroad-u
+ z.github.io/uprep-site/?lang=kk#uni-polito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Politecnico di Torino: Бакалавр
+ иат 2027/28: TOLC-I тестінің соңғы күні (визасы 
+ қажеттер)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Politecnico di Torino: Бакалавриат 2027/
+ 28: TOLC-I тестінің соңғы күні (визасы қажетт
+ ер)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:f2a30b697f50b11a6645@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Politecnico di Torino: 2-хабарландыру нәтижеле

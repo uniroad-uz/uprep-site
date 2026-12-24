@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:9f3abcdd97140e05fa01@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: д
@@ -35,8 +35,68 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:36dd458ac380dcee27ec@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Tor Vergata: Mechatronics Engineering (магистратура) 20
+ 27/28: равзанаи 2 (барои онҳое\, ки раводид л
+ озим доранд)
+DESCRIPTION:Mechatronics Engineering (магистратура) 2027/28: р
+ авзанаи 2 (барои онҳое\, ки раводид лозим 
+ доранд) (11.01 – 25.01.2027)\nАриза: https://web.uniroma2.it/
+ en/percorso/admissions\n\nТалабот ва ҳуҷҷатҳо: https://un
+ iroad-uz.github.io/uprep-site/?lang=tg#uni-torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Tor Vergata: Mechatronics Engineering (
+ магистратура) 2027/28: равзанаи 2 (барои онҳо
+ е\, ки раводид лозим доранд)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Tor Vergata: Mechatronics Engineering (магист
+ ратура) 2027/28: равзанаи 2 (барои онҳое\, ки р
+ аводид лозим доранд)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc7c17ee9c2450788ed1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Tor Vergata: Mechatronics Engineering (магистратура) 20
+ 27/28: равзанаи 3 (барои онҳое\, ки раводид л
+ озим доранд)
+DESCRIPTION:Mechatronics Engineering (магистратура) 2027/28: р
+ авзанаи 3 (барои онҳое\, ки раводид лозим 
+ доранд) (08.02 – 22.02.2027)\nАриза: https://web.uniroma2.it/
+ en/percorso/admissions\n\nТалабот ва ҳуҷҷатҳо: https://un
+ iroad-uz.github.io/uprep-site/?lang=tg#uni-torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Tor Vergata: Mechatronics Engineering (
+ магистратура) 2027/28: равзанаи 3 (барои онҳо
+ е\, ки раводид лозим доранд)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Tor Vergata: Mechatronics Engineering (магист
+ ратура) 2027/28: равзанаи 3 (барои онҳое\, ки р
+ аводид лозим доранд)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:a05af3c087c541b84ac9@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Tor Vergata: Global Governance (бакалавриат) 2027/28: д

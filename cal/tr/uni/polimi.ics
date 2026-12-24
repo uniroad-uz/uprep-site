@@ -89,4 +89,85 @@ DESCRIPTION:Yarın: Politecnico di Milano: Yüksek lisans 2027/28: mühendi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:00990980c475d09621f2@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Politecnico di Milano: Tasarım lisansı 2027/28 (İngilizce): TOLD
+  sınavına kayıt için son gün
+DESCRIPTION:Tasarım lisansı 2027/28 (İngilizce): TOLD sınavına kayıt 
+ için son gün (11.05.2027)\nBaşvuru: https://www.polimi.it/en/prospectiv
+ e-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualificati
+ on/application\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep
+ -site/?lang=tr#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Politecnico di Milano: Tasarım lisansı 2027/2
+ 8 (İngilizce): TOLD sınavına kayıt için son gün
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Politecnico di Milano: Tasarım lisansı 2027/28 (İngi
+ lizce): TOLD sınavına kayıt için son gün
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85d296dd0aff0314ac70@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Politecnico di Milano: Mühendislik lisansı 2027/28: CEnT-S veya T
+ OLC-I sonucunu girme (11:59)
+DESCRIPTION:Mühendislik lisansı 2027/28: CEnT-S veya TOLC-I sonucunu girm
+ e (11:59) (03.06.2027)\nBaşvuru: https://www.polimi.it/en/prospective-stu
+ dents/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/ap
+ plication\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site
+ /?lang=tr#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Politecnico di Milano: Mühendislik lisansı 20
+ 27/28: CEnT-S veya TOLC-I sonucunu girme (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Politecnico di Milano: Mühendislik lisansı 2027/28: C
+ EnT-S veya TOLC-I sonucunu girme (11:59)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2116718e352669bfc775@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Politecnico di Milano: Mühendislik lisansı 2027/28: en fazla 5 pr
+ ogram seçme (11:59)
+DESCRIPTION:Mühendislik lisansı 2027/28: en fazla 5 program seçme (11:59
+ ) (17.06.2027)\nBaşvuru: https://www.polimi.it/en/prospective-students/ho
+ w-to-apply/admission-to-laurea-magistrale/foreign-qualification/applicatio
+ n\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=t
+ r#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Politecnico di Milano: Mühendislik lisansı 20
+ 27/28: en fazla 5 program seçme (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Politecnico di Milano: Mühendislik lisansı 2027/28: e
+ n fazla 5 program seçme (11:59)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

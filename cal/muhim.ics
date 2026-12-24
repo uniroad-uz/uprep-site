@@ -1171,6 +1171,53 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:3fcdf571b3363a80a78c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:PoliMi: Politecnico di Milano: dizayn bakalavri (ingliz tilida)\, T
+ OLD testiga yozilish tugaydi
+DESCRIPTION:Politecnico di Milano: dizayn bakalavri (ingliz tilida)\, TOLD 
+ testiga yozilish tugaydi (11.05.2027)\n\nBarcha muddatlar: https://uniroad
+ -uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: PoliMi: Politecnico di Milano: dizayn bakalavri 
+ (ingliz tilida)\, TOLD testiga yozilish tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: PoliMi: Politecnico di Milano: dizayn bakalavri (ingliz
+  tilida)\, TOLD testiga yozilish tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d295ddb353584f81da0c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:PoliTo: Bakalavr 2027/28: CEnT-S testining oxirgi kuni
+DESCRIPTION:Bakalavr 2027/28: CEnT-S testining oxirgi kuni (13.05.2027)\n\n
+ Barcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: PoliTo: Bakalavr 2027/28: CEnT-S testining oxirg
+ i kuni
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: PoliTo: Bakalavr 2027/28: CEnT-S testining oxirgi kuni
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:4b28b0b658262c1ec12d@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270526
@@ -1192,6 +1239,56 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Nottingham Trent: Chet ellik talabalar stipendiyasi (ko
  ntraktning 50% igacha): oxirgi kun
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:47fc749e90c195f705bc@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:PoliTo: Bakalavr 2027/28: TOLC-I testining oxirgi kuni (viza kerak 
+ bo'lganlar)
+DESCRIPTION:Bakalavr 2027/28: TOLC-I testining oxirgi kuni (viza kerak bo'l
+ ganlar) (31.05.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/upr
+ ep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: PoliTo: Bakalavr 2027/28: TOLC-I testining oxirg
+ i kuni (viza kerak bo'lganlar)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: PoliTo: Bakalavr 2027/28: TOLC-I testining oxirgi kuni 
+ (viza kerak bo'lganlar)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f0f0731563a00533bb50@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:PoliMi: Politecnico di Milano: muhandislik bakalavri 2027/28\, CEnT
+ -S yoki TOLC-I natijasini kiritish (11:59)
+DESCRIPTION:Politecnico di Milano: muhandislik bakalavri 2027/28\, CEnT-S y
+ oki TOLC-I natijasini kiritish (11:59) (03.06.2027)\n\nBarcha muddatlar: h
+ ttps://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: PoliMi: Politecnico di Milano: muhandislik bakal
+ avri 2027/28\, CEnT-S yoki TOLC-I natijasini kiritish (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: PoliMi: Politecnico di Milano: muhandislik bakalavri 20
+ 27/28\, CEnT-S yoki TOLC-I natijasini kiritish (11:59)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

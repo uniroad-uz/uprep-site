@@ -874,6 +874,104 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:3fcdf571b3363a80a78c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:PoliMi: Politecnico di Milano: Design bachelor's (in English)\, TOL
+ D test registration closes
+DESCRIPTION:Politecnico di Milano: Design bachelor's (in English)\, TOLD te
+ st registration closes (11.05.2027)\n\nAll deadlines: https://uniroad-uz.g
+ ithub.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliMi: Politecnico di Milano: Design bachelor's (
+ in English)\, TOLD test registration closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliMi: Politecnico di Milano: Design bachelor's (in 
+ English)\, TOLD test registration closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d295ddb353584f81da0c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:PoliTo: Bachelor's 2027/28: last day for the CEnT-S test
+DESCRIPTION:Bachelor's 2027/28: last day for the CEnT-S test (13.05.2027)\n
+ \nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliTo: Bachelor's 2027/28: last day for the CEnT-
+ S test
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliTo: Bachelor's 2027/28: last day for the CEnT-S t
+ est
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:47fc749e90c195f705bc@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:PoliTo: Bachelor's 2027/28: last day for the TOLC-I test (applicant
+ s who need a visa)
+DESCRIPTION:Bachelor's 2027/28: last day for the TOLC-I test (applicants wh
+ o need a visa) (31.05.2027)\n\nAll deadlines: https://uniroad-uz.github.io
+ /uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliTo: Bachelor's 2027/28: last day for the TOLC-
+ I test (applicants who need a visa)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliTo: Bachelor's 2027/28: last day for the TOLC-I t
+ est (applicants who need a visa)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f0f0731563a00533bb50@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:PoliMi: Politecnico di Milano: engineering bachelor's 2027/28\, rec
+ ord your CEnT-S or TOLC-I result (11:59)
+DESCRIPTION:Politecnico di Milano: engineering bachelor's 2027/28\, record 
+ your CEnT-S or TOLC-I result (11:59) (03.06.2027)\n\nAll deadlines: https:
+ //uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: PoliMi: Politecnico di Milano: engineering bachelo
+ r's 2027/28\, record your CEnT-S or TOLC-I result (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: PoliMi: Politecnico di Milano: engineering bachelor's
+  2027/28\, record your CEnT-S or TOLC-I result (11:59)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:f03d696fe771cc4f78e0@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271031

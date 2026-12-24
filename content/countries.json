@@ -45,6 +45,10 @@
     "v": "Universitetga qarab",
     "n": "2027/28 uchun ko'pi yanvar–aprel oylarida.",
     "src": "#kalendar"
+   },
+   "live": {
+    "v": "848 €",
+    "n": "Viza me'yori"
    }
   },
   "cover": {
@@ -101,6 +105,10 @@
     "v": "15.01 va 15.07.2027",
     "n": "Ko'p universitetlarda: yozgi va qishki semestr uchun.",
     "src": "#germaniya/universitetlar"
+   },
+   "live": {
+    "v": "992 €",
+    "n": "Viza me'yori"
    }
   },
   "cover": {
@@ -157,6 +165,10 @@
     "v": "15.01.2027",
     "n": "Stipendium Hungaricum arizasi, 14:00 (Markaziy Yevropa vaqti).",
     "src": "#vengriya/yol/hu4"
+   },
+   "live": {
+    "v": "500–600 €",
+    "n": "Yevropa Komissiyasi hisobi"
    }
   },
   "cover": {
@@ -205,7 +217,7 @@
     "src": "https://www.gov.uk/graduate-visa"
    },
    "grant": {
-    "v": "GREAT, Chevening",
+    "v": "Chevening",
     "n": "Asosan magistratura uchun. Universitetlarning o'z chegirmalari ham bor.",
     "src": "#buyuk-britaniya/stipendiya"
    },
@@ -213,6 +225,11 @@
     "v": "13.01.2027",
     "n": "UCAS arizasi, 18:00 (Britaniya vaqti).",
     "src": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+   },
+   "live": {
+    "v": "£1 203",
+    "lon": "£1 570",
+    "n": "Viza me'yori"
    }
   },
   "cover": {
@@ -269,6 +286,10 @@
     "v": "Ko'pincha may–iyul",
     "n": "2026-yil holati. Davlat stipendiyasi arizasi: 10.01–20.02.2027.",
     "src": "#turkiya/universitetlar"
+   },
+   "live": {
+    "v": "12 000–18 000 TL",
+    "n": "Universitet yotoqxonasida, Anqara misolida (METU, 2026)"
    }
   },
   "cover": {

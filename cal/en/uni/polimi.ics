@@ -88,4 +88,85 @@ DESCRIPTION:Tomorrow: Politecnico di Milano: Master's 2027/28: engineering\
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:00990980c475d09621f2@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Politecnico di Milano: Design bachelor's 2027/28 (in English): last
+  day to register for the TOLD test
+DESCRIPTION:Design bachelor's 2027/28 (in English): last day to register fo
+ r the TOLD test (11.05.2027)\nApply: https://www.polimi.it/en/prospective-
+ students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification
+ /application\n\nRequirements and documents: https://uniroad-uz.github.io/u
+ prep-site/?lang=en#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Politecnico di Milano: Design bachelor's 2027/28 (
+ in English): last day to register for the TOLD test
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Politecnico di Milano: Design bachelor's 2027/28 (in 
+ English): last day to register for the TOLD test
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85d296dd0aff0314ac70@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Politecnico di Milano: Engineering bachelor's 2027/28: record your 
+ CEnT-S or TOLC-I result (11:59)
+DESCRIPTION:Engineering bachelor's 2027/28: record your CEnT-S or TOLC-I re
+ sult (11:59) (03.06.2027)\nApply: https://www.polimi.it/en/prospective-stu
+ dents/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/ap
+ plication\n\nRequirements and documents: https://uniroad-uz.github.io/upre
+ p-site/?lang=en#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Politecnico di Milano: Engineering bachelor's 2027
+ /28: record your CEnT-S or TOLC-I result (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Politecnico di Milano: Engineering bachelor's 2027/28
+ : record your CEnT-S or TOLC-I result (11:59)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2116718e352669bfc775@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Politecnico di Milano: Engineering bachelor's 2027/28: choose up to
+  5 programmes (11:59)
+DESCRIPTION:Engineering bachelor's 2027/28: choose up to 5 programmes (11:5
+ 9) (17.06.2027)\nApply: https://www.polimi.it/en/prospective-students/how-
+ to-apply/admission-to-laurea-magistrale/foreign-qualification/application\
+ n\nRequirements and documents: https://uniroad-uz.github.io/uprep-site/?la
+ ng=en#uni-polimi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polimi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Politecnico di Milano: Engineering bachelor's 2027
+ /28: choose up to 5 programmes (11:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Politecnico di Milano: Engineering bachelor's 2027/28
+ : choose up to 5 programmes (11:59)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

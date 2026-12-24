@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:da9af2547e207d156474@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Politecnico di Torino: Master's 2027/28: call 1
@@ -34,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c1af07a2289025270ca7@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Politecnico di Torino: Master's 2027/28: call 2
@@ -58,7 +58,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d66cda020ad2435104b5@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Politecnico di Torino: Call 1 results
@@ -81,8 +81,62 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:3b7c6ea0ba360009bb31@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Politecnico di Torino: Bachelor's 2027/28: last day for the CEnT-S 
+ test
+DESCRIPTION:Bachelor's 2027/28: last day for the CEnT-S test (13.05.2027)\n
+ Apply: https://www.polito.it/en/education/applying-studying-graduating/adm
+ issions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-ita
+ lian-qualification\n\nRequirements and documents: https://uniroad-uz.githu
+ b.io/uprep-site/?lang=en#uni-polito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Politecnico di Torino: Bachelor's 2027/28: last da
+ y for the CEnT-S test
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Politecnico di Torino: Bachelor's 2027/28: last day f
+ or the CEnT-S test
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b0f4725c529aa234906@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Politecnico di Torino: Bachelor's 2027/28: last day for the TOLC-I 
+ test (applicants who need a visa)
+DESCRIPTION:Bachelor's 2027/28: last day for the TOLC-I test (applicants wh
+ o need a visa) (31.05.2027)\nApply: https://www.polito.it/en/education/app
+ lying-studying-graduating/admissions-and-enrolment/master-s-degree-program
+ mes/applicants-with-a-non-italian-qualification\n\nRequirements and docume
+ nts: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polito/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-polito/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Politecnico di Torino: Bachelor's 2027/28: last da
+ y for the TOLC-I test (applicants who need a visa)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Politecnico di Torino: Bachelor's 2027/28: last day f
+ or the TOLC-I test (applicants who need a visa)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:f2a30b697f50b11a6645@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Politecnico di Torino: Call 2 results
