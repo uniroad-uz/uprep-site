@@ -5,8 +5,9 @@
 
     ->  dist/qollanma/uniroad-1-Italiya.pdf ... uniroad-5-Turkiya.pdf
 
-The site's own data (content/) plus scripts/qollanma_extra.py: visa by country of residence, papers,
-refusal, renewal, the time after graduation, costs and what could not be found.
+The site's own data (content/): steps, scholarships, universities and content/viza.json (visa by country
+of residence, papers, refusal, renewal, the time after graduation, what could not be found).
+scripts/qollanma_extra.py adds the cost table.
 """
 import os
 import subprocess
@@ -14,9 +15,10 @@ import sys
 
 import build_qollanma as q
 from build_qollanma import C, X, STAGES, block, chapter, e, last_day, link, host, ol, paras, table, ul
-from qollanma_extra import APOSTILLE, APO_SRC, E
+from qollanma_extra import COST, FILES
 
-WHO = [("uz", "O'zbekiston"), ("kz", "Qozog'iston"), ("tj", "Tojikiston"), ("tr", "Turkiya")]
+VIZA = q.load("viza")
+E = VIZA["countries"]
 
 
 # a chapter whose last page would hold only a line or two is set a little tighter
@@ -36,7 +38,7 @@ def begin(cid, x, items):
     out += "<h2>Yo'l xaritasi</h2>" + table(["", "Bosqich", "Qachon"], [[str(i), f"<b>{e(s['title'])}</b>" + (f"<br>{e(s['sub'])}" if s.get("sub") else ""), e(s["when"])] for i, s in enumerate(items, 1)], "road")
     f = C[cid]["facts"]
     out += "<h2>Asosiy raqamlar</h2>" + table(["", "", ""], [[t, f"<b>{e(f[k]['v'])}</b>", e(f[k].get("n"))] for k, t in q.FACT_ROWS], "trio")
-    return out + "<h2>Xarajatlar: arizadan birinchi oygacha</h2>" + table(["Nima uchun", "Qancha"], [[e(a), e(b)] for a, b in E[cid]["cost"]], "cost") + "</section>"
+    return out + "<h2>Xarajatlar: arizadan birinchi oygacha</h2>" + table(["Nima uchun", "Qancha"], [[e(a), e(b)] for a, b in COST[cid]], "cost") + "</section>"
 
 
 def paths(cid, x):
@@ -58,12 +60,11 @@ def paths(cid, x):
 def visa(cid):
     d = E[cid]
     out = chapter("viza", "Viza: davlatingiz bo'yicha to'liq yo'riqnoma", "Qayerga borish, nima olib borish, pulni qanday ko'rsatish va rad javobi kelsa nima qilish.")
-    out += "<h2>Qayerga topshirasiz</h2>" + table(["Qayerda yashaysiz", "Qayerga", "To'lov", "Ko'rib chiqish"], [[f"<b>{e(r[0])}</b>"] + [e(v) for v in r[1:]] for r in d["where"]], "where")
+    out += "<h2>Qayerga topshirasiz</h2>" + table(["Qayerda yashaysiz", "Qayerga", "To'lov", "Ko'rib chiqish"], [[f"<b>{e(r['country'])}</b>", e(r["place"]), e(r["pay"]), e(r["term"])] for r in d["where"]], "where")
     out += f"<h2>Apostil va tarjima</h2>{paras(d['apo'])}"
-    if cid not in ("buyuk-britaniya",):
-        who = [w for w in WHO if not (cid == "germaniya" and w[0] in ("uz", "tj")) and not (cid == "turkiya" and w[0] == "tr")]
-        out += table(["Qayerda", "Ta'lim hujjatiga apostil"], [[f"<b>{n}</b>", e(APOSTILLE[k])] for k, n in who], "rules")
-    return out + "<h2>Hujjatlar, suhbat, javob</h2>" + blocks(d["visa"]) + "</section>"
+    if d["code"]:
+        out += table(["Qayerda", "Ta'lim hujjatiga apostil"], [[f"<b>{e(a['country'])}</b>", e(a["text"])] for a in VIZA["apostille"] if a["code"] in d["code"]], "rules")
+    return out + "<h2>Hujjatlar, suhbat, javob</h2>" + blocks(d["docs"] + [VIZA["talk"]] + d["refusal"] + [VIZA["fly"]]) + "</section>"
 
 
 def dates(cid):
@@ -80,7 +81,7 @@ def end(cid, items, links):
     out += ul([f"{s['title']}: {s['when']}" for s in items], "check")
     out += "<h2>Nimani topmadik</h2><p>Bularni taxmin qilib yozmadik. Topshirishdan oldin o'zingiz so'rab aniqlang.</p>" + ul(d["gaps"])
     out += "<h2>Viza va yashash bo'yicha manbalar</h2><p>Hammasi 24.12.2026 da ko'rildi. «O'qildi»: rasmiy sahifaning o'zi ochildi. «Qidiruv nusxasi»: sahifa dasturlarga yopiq, matn qidiruv tizimidagi nusxasidan olindi, shuning uchun uni o'zingiz yana oching.</p>"
-    out += "<ul class='src'>" + "".join(f"<li>{link(a, u)} <span>{e(host(u))}, {'o&#x27;qildi' if k != 'qidiruv' else 'qidiruv nusxasi'}</span></li>" for a, u, k in d["src"] + APO_SRC) + "</ul>"
+    out += "<ul class='src'>" + "".join(f"<li>{link(a, u)} <span>{e(host(u))}, {'o&#x27;qildi' if k == 'page' else 'qidiruv nusxasi'}</span></li>" for a, u, k in ((x["label"], x["url"], x["kind"]) for x in d["sources"] + VIZA["apostilleSources"])) + "</ul>"
     seen, rest = set(), []
     for s in links:
         if s.get("url") and s["url"] not in seen:
@@ -156,7 +157,7 @@ q.CSS += """
 if __name__ == "__main__":
     ids = sys.argv[1:]
     if ids and ids[0] in E:
-        q.publish(lambda p: build(ids[0], p), os.path.join(q.OUT, f"uniroad-{E[ids[0]]['file']}.pdf"))
+        q.publish(lambda p: build(ids[0], p), os.path.join(q.OUT, f"uniroad-{FILES[ids[0]]}.pdf"))
     else:
         runs = [subprocess.Popen([sys.executable, __file__, c]) for c in E]
         sys.exit(max(r.wait() for r in runs))

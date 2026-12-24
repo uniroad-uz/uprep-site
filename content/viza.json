@@ -1,0 +1,1053 @@
+{
+ "updated": "24.12.2026",
+ "apostille": [
+  {
+   "code": "UZ",
+   "country": "O'zbekiston",
+   "text": "Ta'lim hujjatiga apostilni ta'lim sifatini nazorat qilish davlat idorasi qo'yadi: davlat xizmatlari markazi yoki my.gov.uz orqali. To'lov BHMning 20 foizi (portal orqali 18 foizi), odatda 2 ish kuni, zarur bo'lsa 10 ish kunigacha. 2022-yildan elektron apostil ham bor."
+  },
+  {
+   "code": "KZ",
+   "country": "Qozog'iston",
+   "text": "Diplomga apostil: «Azamattarga arnalgan ukimet» markazi (XQKO) yoki eGov portali. 2021-yildan elektron apostil beriladi. Bugungi to'lovni topmadik: portalda ko'ring."
+  },
+  {
+   "code": "TJ",
+   "country": "Tojikiston",
+   "text": "Ta'lim hujjatlariga apostilni Tashqi ishlar vazirligi qo'yadi (Gaaga konferensiyasi ro'yxati). Bugungi to'lovni topmadik."
+  },
+  {
+   "code": "TR",
+   "country": "Turkiya",
+   "text": "Elektron apostil eapostil.gov.tr orqali so'raladi. Diplomning qog'oz nusxasi uchun qaysi idoraga borishni maktabingiz yoki universitetingizdan so'rang."
+  }
+ ],
+ "apostilleSources": [
+  {
+   "label": "O'zbekiston: ta'lim hujjatiga apostil",
+   "url": "https://gov.uz/oz/advice/616/document/2516",
+   "kind": "copy"
+  },
+  {
+   "label": "O'zbekiston: apostil xizmati, to'lov va muddat",
+   "url": "https://my.gov.uz/uz/service/543",
+   "kind": "copy"
+  },
+  {
+   "label": "Qozog'iston: hujjatga apostil",
+   "url": "https://egov.kz/cms/en/articles/apostille",
+   "kind": "copy"
+  },
+  {
+   "label": "Tojikiston: apostil qo'yadigan idoralar",
+   "url": "https://hcch.net/en/states/authorities/details3/?aid=1014",
+   "kind": "copy"
+  }
+ ],
+ "talk": {
+  "type": "list",
+  "title": "Suhbatda so'ralishi mumkin (bizning maslahatimiz, rasmiy ro'yxat emas)",
+  "style": "bullets",
+  "items": [
+   "Nega aynan shu davlat, shu universitet va shu yo'nalish? Dasturdagi 2–3 ta fanni ayta oling.",
+   "O'qishga kim pul to'laydi va u nima ish qiladi? Javobingiz bank hujjatlariga mos kelsin.",
+   "Avval nima o'qigansiz, oradagi bo'sh yillarda nima qilgansiz?",
+   "Qayerda yashaysiz, darslar qachon boshlanadi, dastur necha yil?",
+   "O'qishni tugatgach rejangiz nima?",
+   "Yodlangan matn o'qimang: qisqa va rost javob bering. Bilmasangiz, bilmayman deng."
+  ]
+ },
+ "fly": {
+  "type": "list",
+  "title": "Viza qo'lga tekkach, uchishdan oldin",
+  "style": "checklist",
+  "items": [
+   "Vizadagi ism, pasport raqami, boshlanish va tugash sanasini tekshiring",
+   "Asl hujjatlar qo'l yukida: pasport, qabul xati, attestat yoki diplom, tarjimalar, sug'urta, pul isboti",
+   "Har biridan 2 tadan nusxa va telefoningizda skan",
+   "Birinchi haftalar uchun turar joy va aeroportdan borish yo'li",
+   "Birinchi 2–3 oy uchun o'z pulingiz: stipendiya va bank hisobi darhol ishlamaydi",
+   "Universitetning xalqaro bo'limi telefoni va kelish kunlari"
+  ]
+ },
+ "countries": {
+  "italiya": {
+   "where": [
+    {
+     "code": "UZ",
+     "country": "O'zbekiston",
+     "place": "Italiyaning Toshkentdagi elchixonasi, viza bo'limi: Yusuf Xos Hojib ko'chasi 40. Talaba vizasi (D) faqat elchixonada topshiriladi, VFS faqat qisqa viza uchun.",
+     "pay": "58 USD, faqat naqd dollarda. Viza berilmasa ham qaytarilmaydi. Summa har chorakda o'zgaradi.",
+     "term": "90 kungacha"
+    },
+    {
+     "code": "KZ",
+     "country": "Qozog'iston",
+     "place": "Faqat VFS Global orqali: Ostona, Olmaota, Atirau, Oskemen, Chimkent. Yashash joyingizga qarab. Navbat: visa.vfsglobal.com/kaz/it/ita",
+     "pay": "50 € (tengeda) va VFS xizmat haqi",
+     "term": "90 kungacha"
+    },
+    {
+     "code": "TJ",
+     "country": "Tojikiston",
+     "place": "Italiyaning Toshkentdagi elchixonasi (Yusuf Xos Hojib ko'chasi 40): Tojikiston uchun ham D vizani faqat shu elchixona beradi. Dushanbeda qabul yo'q.",
+     "pay": "58 USD, naqd",
+     "term": "90 kungacha"
+    },
+    {
+     "code": "TR",
+     "country": "Turkiya",
+     "place": "iDATA orqali yoki yashash viloyatingizga qarab Anqara elchixonasi, Istanbul bosh konsulligi yoki Izmir konsulligi.",
+     "pay": "Konsullik sahifasidagi joriy jadval bo'yicha",
+     "term": "90 kungacha"
+    }
+   ],
+   "apo": "Italiya apostil va italyancha tarjimani talab qiladi. Toshkent elchixonasi O'zbekiston va Tojikiston hujjatini apostil bilan qabul qiladi, tarjima esa elchixona ro'yxatidagi tarjimonda qilinadi.",
+   "code": [
+    "UZ",
+    "KZ",
+    "TJ",
+    "TR"
+   ],
+   "docs": [
+    {
+     "type": "list",
+     "title": "Asosiy ro'yxat (Toshkent elchixonasi)",
+     "style": "checklist",
+     "items": [
+      "Imzolangan D viza anketasi (18 yoshgacha: ikkala ota-ona elchixonada o'zi imzolaydi)",
+      "1 ta rasm: oq fon, 6 oydan eski emas",
+      "Pasport: 10 yildan eski emas, viza tugagach yana 90 kun amal qiladi, 2 ta bo'sh sahifa",
+      "Pasport va ID karta nusxasi",
+      "Yashash joyi ma'lumotnomasi (O'zbekistonda my.gov.uz)",
+      "Universitaly pre-enrollment nusxasi",
+      "Universitetning qabul xati, italyan tilida: kurs turi, davomiyligi va darslar joyida yoki masofadan ekani yozilgan bo'lsin",
+      "Kontraktning kamida birinchi to'lovi kvitansiyasi",
+      "Dars tilidagi til sertifikati",
+      "Attestat yoki diplom va baholar varaqasi: asli va nusxasi",
+      "Ularning italyancha tarjimasi: asli va nusxasi",
+      "DoV yoki CIMEA taqqoslash hujjati: asli va nusxasi",
+      "E'tirozsizlik xati: ishlasangiz ish beruvchidan, aks holda sizni boqadigan oila a'zosidan (qarindoshlik hujjati tarjimasi va pasport nusxasi bilan)",
+      "Pul: so'nggi 3 oylik bank ko'chirmasi, karta ko'chirmasi, ish va maosh ma'lumotnomasi (my.gov.uz), biznes bo'lsa guvohnomasi",
+      "Sug'urta: kamida 30 000 €, butun Shengen va butun muddat uchun",
+      "Birinchi oy uchun turar joy isboti",
+      "Borib-kelish aviachiptasi broni",
+      "O'zingiz chop etib imzolagan ro'yxat (checklist)",
+      "# Faqat sizga tegishli bo'lsa",
+      "18 yoshga to'lmagan bo'lsangiz: ota-ona pasport nusxalari va ikkalasining yozma roziligi",
+      "18 yoshga to'lmagan bo'lsangiz: tug'ilganlik guvohnomasi: apostil va tarjima bilan",
+      "18 yoshga to'lmagan bo'lsangiz: Italiyada 18 yoshgacha kim javobgar bo'lishi haqidagi hujjat"
+     ]
+    },
+    {
+     "type": "callout",
+     "style": "warn",
+     "text": "Bank ko'chirmasi faqat O'zbekiston yoki Tojikiston bankidan, ho'l muhr bilan qabul qilinadi va topshirish kunida 10 ish kunidan eski bo'lmasligi kerak. Hujjat safardan 6 oydan ertaroq yoki 15 kundan kechroq topshirilsa, darhol qaytariladi.",
+     "code": [
+      "UZ",
+      "TJ"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "DoV va CIMEA: ko'pchilik adashadigan joy",
+     "style": "bullets",
+     "items": [
+      "DoV ham, CIMEA taqqoslash hujjati ham diplomning darajasini ko'rsatadi, haqiqiyligini emas. Haqiqiylikni apostil isbotlaydi: shuning uchun avval apostil, keyin DoV yoki CIMEA.",
+      "Elchixona CIMEA hujjatini faqat universitet Universitaly'da uni qabul qilishini bildirgan bo'lsa oladi. Pul to'lashdan oldin universitetdan yozma so'rang: DoV kerakmi yoki CIMEA yetadimi?",
+      "Diplom qaysi davlatda berilgan bo'lsa, DoV o'sha davlatdagi Italiya elchixonasidan olinadi."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Qozog'istondan topshirsangiz qo'shimcha",
+     "style": "bullets",
+     "items": [
+      "Bank ko'chirmasi so'nggi 6 oy uchun; bir martalik katta tushum yetarli hisoblanmaydi.",
+      "Til sertifikati kamida B2.",
+      "Sug'urta: Italiya polisi yoki konsullik tasdiqlagan chet el polisi, 2 nusxa.",
+      "Chipta sotib olish shart emas, bron yetadi. Elchixona suhbatga chaqirishi mumkin."
+     ],
+     "code": [
+      "KZ"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Turkiyadan topshirsangiz qo'shimcha",
+     "style": "bullets",
+     "items": [
+      "Pasport rejalashtirilgan kelish kunidan keyin kamida 15 oy amal qilsin.",
+      "Bakalavr uchun: shu yili YKS (TYT va AYT) topshirganingiz haqida ÖSYM hujjati.",
+      "Bank ko'chirmasi so'nggi 6 oy uchun, bank muhri va imzosi bilan."
+     ],
+     "code": [
+      "TR"
+     ]
+    }
+   ],
+   "refusal": [
+    {
+     "type": "list",
+     "title": "Rad javobi kelsa",
+     "style": "bullets",
+     "items": [
+      "Xatda sabab yoziladi. Eng oson yo'l: kamchilikni tuzatib, yangi ariza berish.",
+      "Shikoyat: Rimdagi ma'muriy sudga (TAR Lazio) javob berilgan kundan 60 kun ichida, advokat orqali.",
+      "2027/28 uchun viza muddati 31.10.2027: yangi arizaga vaqt qolishi uchun birinchi arizani yozda bering."
+     ]
+    }
+   ],
+   "after": [
+    {
+     "type": "list",
+     "title": "Permesso qancha turadi",
+     "style": "bullets",
+     "items": [
+      "Karta: 30,46 €. Davlat yig'imi: 1 yilgacha 40 €, 1 yildan 2 yilgacha 50 €.",
+      "Marka (marca da bollo): 16 €. Pochtaga topshirish: 30 €.",
+      "Jami: 1 yillik uchun taxminan 116,46 €, 2 yillik uchun 126,46 €."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Uzaytirish",
+     "style": "bullets",
+     "items": [
+      "Muddati tugashidan kamida 60 kun oldin topshiring (1 yillik permesso uchun politsiya sahifasidagi muddat).",
+      "Yozilganlik ma'lumotnomasi, topshirilgan imtihonlar, pul va sug'urta isboti kerak bo'ladi: imtihonlarsiz qolib ketmang.",
+      "Kvitansiyani yangi karta kelguncha pasport bilan birga olib yuring."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Diplomdan keyin",
+     "style": "bullets",
+     "items": [
+      "Ish qidirish yoki biznes ochish uchun permesso: 9 oydan 12 oygacha (Immigratsiya qonuni, 39-bis.1-modda). U odatda uzaytirilmaydi.",
+      "Ariza talaba permessosi tugashidan oldin beriladi, ish topilgach ish permessosiga almashtiriladi.",
+      "Vataningizda diplomni tan oldirish tartibini bitirishdan oldin so'rab qo'ying."
+     ]
+    }
+   ],
+   "gaps": [
+    "Turkiyadagi Italiya konsulliklarida talaba vizasining bugungi narxi.",
+    "2027/28 uchun Toshkent elchixonasining yangi ro'yxati hali chiqmagan: yuqoridagi ro'yxat 2026/27 uchun (2026-yil may).",
+    "Ish qidirish permessosining 2027-yilgi yig'imi."
+   ],
+   "sources": [
+    {
+     "label": "Toshkent elchixonasi: talaba vizasi ro'yxati (PDF, 05.2026)",
+     "url": "https://ambtashkent.esteri.it/wp-content/uploads/2026/05/6.-Studio-immatricolazione-e-corsi-propedeutici-ITALIANO.rev_.pdf",
+     "kind": "page"
+    },
+    {
+     "label": "Toshkent elchixonasi: viza narxi",
+     "url": "https://ambtashkent.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto/",
+     "kind": "page"
+    },
+    {
+     "label": "Toshkent elchixonasi: qayerga topshiriladi",
+     "url": "https://ambtashkent.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/",
+     "kind": "page"
+    },
+    {
+     "label": "Ostona elchixonasi: talaba vizasi ro'yxati (PDF, 06.2026)",
+     "url": "https://ambastana.esteri.it/wp-content/uploads/2026/06/4a_Checklist-for-Study-University-pre-enrolment-Laurea-Laurea-magistrale-AFAM-etc-2026_REV-2.pdf",
+     "kind": "page"
+    },
+    {
+     "label": "Ostona elchixonasi: qayerga topshiriladi",
+     "url": "https://ambastana.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/",
+     "kind": "page"
+    },
+    {
+     "label": "Anqara elchixonasi: qayerga topshiriladi",
+     "url": "https://ambankara.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/",
+     "kind": "page"
+    },
+    {
+     "label": "Italiya tashqi ishlar vazirligi: viza rad etilsa",
+     "url": "https://www.esteri.it/it/servizi-consolari-e-visti/ingressosoggiornoinitalia/visto_ingresso/diniego_visto/",
+     "kind": "copy"
+    },
+    {
+     "label": "Politsiya: permesso va uzaytirish muddati",
+     "url": "https://www.poliziadistato.it/articolo/10716",
+     "kind": "page"
+    },
+    {
+     "label": "Piza universiteti: permesso xarajatlari",
+     "url": "https://www.unipi.it/ateneo/rapporti-internazionali/info-e-servizi-di-accoglienza/ingresso-e-soggiorno-cittadini-extra-ue/permesso-per-studio/",
+     "kind": "copy"
+    },
+    {
+     "label": "Money.it: permesso narxi (rasmiy emas)",
+     "url": "https://www.money.it/quanto-costa-il-permesso-di-soggiorno-gli-importi-di-rinnovo-e-richiesta",
+     "kind": "copy"
+    },
+    {
+     "label": "Qonun, 39-bis.1-modda: diplomdan keyin ish qidirish",
+     "url": "https://brocardi.it/testo-unico-immigrazione/titolo-v/capo-ii/art39bis1.html",
+     "kind": "copy"
+    }
+   ]
+  },
+  "germaniya": {
+   "where": [
+    {
+     "code": "UZ",
+     "country": "O'zbekiston",
+     "place": "Onlayn ariza: Auslandsportal (digital.diplo.de). 1.07.2025 dan hujjat qabuli Toshkentdagi TLScontact markazida. Davlat mablag'idan stipendiya olganlar elchixonaning o'ziga topshira oladi.",
+     "pay": "75 € va TLScontact xizmati 31 € (450 000 so'm)",
+     "term": "Navbat bilan bir necha hafta yoki oy"
+    },
+    {
+     "code": "KZ",
+     "country": "Qozog'iston",
+     "place": "Yashash joyingizga qarab Ostonadagi elchixona yoki Olmaotadagi bosh konsullik hududi; shaxsan borasiz, barmoq izi olinadi.",
+     "pay": "75 € (18 yoshgacha 37,50 €) va markaz xizmati",
+     "term": "Bloklangan hisob bo'lsa, Germaniya idorasining roziligi odatda 23 kun ichida"
+    },
+    {
+     "code": "TJ",
+     "country": "Tojikiston",
+     "place": "Dushanbedagi elchixona. 20.09.2026 dan faqat Auslandsportal orqali; navbat ro'yxatiga alohida yozilish shart emas.",
+     "pay": "75 €",
+     "term": "Rasmiy muddat topilmadi"
+    },
+    {
+     "code": "TR",
+     "country": "Turkiya",
+     "place": "iDATA: milliy viza navbati (ulusalrandevu.idata.com.tr), yashash joyingizga qarab elchixona yoki konsullik.",
+     "pay": "75 € va iDATA xizmati",
+     "term": "Odatda 8–10 hafta, ba'zan uzoqroq; navbatni ham hisobga oling"
+    }
+   ],
+   "apo": "Germaniya va O'zbekiston o'rtasida apostil konvensiyasi ishlamaydi: Germaniya bunga e'tiroz bildirgan, O'zbekiston hujjatlarini legalizatsiya qilish ham 2002-yilda to'xtatilgan. Tojikistonda legalizatsiya 1999-yilda, hujjat tekshiruvi 2019-yil iyulda to'xtagan. Ya'ni bu ikki davlat hujjatiga apostil Germaniya uchun qonuniy kuch bermaydi va idora hujjatni o'zi baholaydi. Universitet so'ramasa, faqat Germaniya uchun apostilga pul sarflamang; notarius tasdiqlagan tarjima esa kerak. Qozog'iston bilan apostil ishlaydi.",
+   "code": [
+    "KZ",
+    "TR"
+   ],
+   "docs": [
+    {
+     "type": "list",
+     "title": "Umumiy ro'yxat (Toshkent, Ostona va Dushanbe sahifalari bo'yicha)",
+     "style": "checklist",
+     "items": [
+      "Auslandsportal'dagi ariza va pasport (imzolangan, kamida 3 ta bo'sh sahifa bilan)",
+      "Biometrik rasm",
+      "Universitet yoki Studienkolleg qabul xati: dars tili yozilgan bo'lsin",
+      "Pul isboti: birinchi yil uchun 11 904 € (oyiga 992 €)",
+      "Attestat, diplom va baholar",
+      "Dars tilidagi sertifikat: universitet tilni qabul xatida tasdiqlamagan bo'lsa, odatda kamida B2",
+      "Motivatsion xat va tarjimai hol",
+      "Birinchi yil xarajatlari rejasi va kontrakt to'lagan bo'lsangiz, kvitansiyasi (Toshkent sahifasi)",
+      "Germaniyaga kelgan kundan boshlanadigan tibbiy sug'urta",
+      "Nemis yoki ingliz tilida bo'lmagan hujjatlarning tarjimasi",
+      "Hammasi asl nusxada va 2 ta oddiy nusxa bilan (Dushanbe talabi; boshqa joyda ham shunday tayyorlang)",
+      "# Faqat sizga tegishli bo'lsa",
+      "18 yoshga to'lmagan bo'lsangiz: ota-onaning notarius tasdiqlagan roziligi va tug'ilganlik guvohnomasi"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Pulni to'g'ri ko'rsatish",
+     "style": "bullets",
+     "items": [
+      "Bloklangan hisobning rasmiy ochilish tasdig'ida ikkita raqam bo'lishi shart: jami tushgan summa va har oy yechiladigan summa.",
+      "Kafillik xati (Verpflichtungserklärung): «Studium» maqsadi va kafilning to'lov qobiliyati tekshirilgani yozilgan, Qozog'istonda 6 oydan eski bo'lmasin.",
+      "Oddiy bank ko'chirmasi bularning o'rnini bosmaydi.",
+      "Bloklangan hisob vizani tezlashtiradi: Germaniya idorasi belgilangan muddatda e'tiroz bildirmasa, rozilik berilgan hisoblanadi.",
+      "Hali qabul xati yo'q bo'lsa (Studienbewerber vizasi), kattaroq summa so'raladi: oyiga 1 091 €."
+     ]
+    }
+   ],
+   "refusal": [
+    {
+     "type": "list",
+     "title": "Rad javobi kelsa",
+     "style": "bullets",
+     "items": [
+      "2025-yil 1-iyuldan elchixonaga e'tiroz xati (Remonstration) yo'li butun dunyoda bekor qilingan.",
+      "Ikki yo'l qoldi: istalgan payt yangi ariza berish yoki Germaniyada sudga murojaat qilish. Sud muddati rad xatida yoziladi.",
+      "Ko'pincha tuzatilgan hujjat bilan yangi ariza tezroq: rad xatidagi sababni bittalab yoping."
+     ]
+    }
+   ],
+   "after": [
+    {
+     "type": "list",
+     "title": "Ish",
+     "style": "bullets",
+     "items": [
+      "Yiliga 140 to'liq kun. 4 soatgacha ishlangan kun yarim kun hisoblanadi.",
+      "O'qish davrida haftasiga 20 soatgacha ish bu hisobga kirmaydi, ta'tilda ham cheklov yengil. Universitet ichidagi talaba ishi umuman hisoblanmaydi.",
+      "Qoida Studienkolleg yilida ham amal qiladi.",
+      "Yakka tartibda ishlash (freelance) uchun chet elliklar idorasidan alohida ruxsat so'rang."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Ruxsatnomani uzaytirish",
+     "style": "bullets",
+     "items": [
+      "Odatda 1–2 yilga beriladi. Narxi shaharga bog'liq: Berlinda uzaytirish 49 €, Myunxenda 93–100 €.",
+      "Kerak bo'ladi: yozilganlik ma'lumotnomasi, manzil, sug'urta, pul. Berlinda so'nggi 6 oylik hisob ko'chirmasi ham qabul qilinadi.",
+      "Idora o'qishni real muddatda tugata olishingizni tekshiradi: imtihonlardan ko'p qolsangiz, universitetdan izoh so'raladi.",
+      "Yo'nalish yoki universitetni almashtirmoqchi bo'lsangiz, avval chet elliklar idorasi bilan gaplashing, keyin hujjat topshiring."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Diplomdan keyin",
+     "style": "bullets",
+     "items": [
+      "Ish qidirish uchun 18 oygacha ruxsat (20-modda). Hisob diplom natijasi chiqqan kundan boshlanadi, uzaytirilmaydi, istalgan ishda ishlash mumkin.",
+      "Shartlar: tugatilgan o'qish, sug'urta va yashashga yetadigan pul. Arizani talaba ruxsatnomasi tugashidan oldin bering.",
+      "Mutaxassislik bo'yicha ish topsangiz: malakali mutaxassis ruxsatnomasi yoki EU Blue Card (maosh chegarasi har yili o'zgaradi).",
+      "Heidelberg universiteti qo'llanmasiga ko'ra, malakali ishda 2 yildan keyin doimiy yashash ruxsatiga ariza berish mumkin. Shartlarini o'sha paytda idoradan so'rang."
+     ]
+    }
+   ],
+   "gaps": [
+    "Toshkent, Ostona va Dushanbe elchixonalari sahifalari dasturlarga yopiq: ularni qidiruv tizimidagi nusxasidan o'qidik. Topshirishdan oldin sahifani o'zingiz oching.",
+    "Toshkent sahifasining bir nusxasida oyiga 1 027 €, boshqasida 992 € turibdi. 11 904 € umumiy summasi 992 € ga mos; hisob ochishdan oldin portaldagi raqamni tekshiring.",
+    "Dushanbe va Toshkentda qancha kutish: rasmiy raqam topilmadi.",
+    "2027-yil uchun EU Blue Card maosh chegarasi."
+   ],
+   "sources": [
+    {
+     "label": "Toshkent elchixonasi: o'qish vizasi",
+     "url": "https://taschkent.diplo.de/uz-de/service/05-visaeinreise/2445770-2445770",
+     "kind": "copy"
+    },
+    {
+     "label": "Ostona elchixonasi: o'qish vizasi",
+     "url": "https://kasachstan.diplo.de/kz-de/2724496-2724496",
+     "kind": "copy"
+    },
+    {
+     "label": "Dushanbe elchixonasi: o'qish vizasi",
+     "url": "https://duschanbe.diplo.de/tj-de/service/visa-neu/1671990-1671990",
+     "kind": "copy"
+    },
+    {
+     "label": "Turkiya: viza savol-javoblari",
+     "url": "https://tuerkei.diplo.de/tr-tr/service/1697506-1697506",
+     "kind": "copy"
+    },
+    {
+     "label": "iDATA: milliy viza",
+     "url": "https://www.idata.com.tr/de/tr/p/ulusal-vize-de",
+     "kind": "copy"
+    },
+    {
+     "label": "TLScontact Toshkent: xizmat haqi",
+     "url": "https://visas-de.tlscontact.com/en-us/country/uz/vac/uzTAS2de/application-fees",
+     "kind": "copy"
+    },
+    {
+     "label": "Toshkent elchixonasi: hujjatlarni tekshirish (legalizatsiya to'xtatilgan)",
+     "url": "https://taschkent.diplo.de/uz-de/service/1443968-1443968",
+     "kind": "copy"
+    },
+    {
+     "label": "Dushanbe elchixonasi: hujjatlar va legalizatsiya",
+     "url": "https://duschanbe.diplo.de/tj-de/service/2777242-2777242",
+     "kind": "copy"
+    },
+    {
+     "label": "Tashqi ishlar vazirligi: Remonstration bekor qilingan",
+     "url": "https://www.auswaertiges-amt.de/de/2715934-2715934",
+     "kind": "copy"
+    },
+    {
+     "label": "Qonun, 16b-modda: ishlash",
+     "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html",
+     "kind": "copy"
+    },
+    {
+     "label": "Qonun, 20-modda: ish qidirish",
+     "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__20.html",
+     "kind": "copy"
+    },
+    {
+     "label": "Berlin: talaba ruxsatnomasi",
+     "url": "https://service.berlin.de/dienstleistung/305244/de/",
+     "kind": "copy"
+    },
+    {
+     "label": "Make it in Germany: o'qishdan keyin",
+     "url": "https://www.make-it-in-germany.com/de/studium-ausbildung/studieren-in-deutschland/perspektiven-danach",
+     "kind": "copy"
+    }
+   ]
+  },
+  "vengriya": {
+   "where": [
+    {
+     "code": "UZ",
+     "country": "O'zbekiston",
+     "place": "Toshkentdagi VFS Global markazi (3.03.2025 dan; elchixonaning o'zi qabul qilmaydi). Elchixona e'loniga ko'ra (15.06.2026) talabalar oldindan yozilmasdan, ish kunlari 09:00–14:00 da kela oladi. O'zbekiston va Turkmanistonda yashovchilar uchun.",
+     "pay": "Stipendium Hungaricum: viza bepul, lekin VFS xizmat haqi to'lanadi. O'z hisobidan: 110 € va VFS haqi",
+     "term": "VFS: 15 kun; elchixona: 3–4 hafta"
+    },
+    {
+     "code": "KZ",
+     "country": "Qozog'iston",
+     "place": "VFS Global: Olmaota yoki Ostona. Faqat o'zingiz borasiz, 6 yoshdan barmoq izi olinadi.",
+     "pay": "110 € va 40 € xizmat haqi, tengeda",
+     "term": "O'qish vizasi 15 ish kunigacha, kerak bo'lsa 60 kungacha"
+    },
+    {
+     "code": "TJ",
+     "country": "Tojikiston",
+     "place": "Vengriyaning Olmaotadagi bosh konsulligi Tojikiston uchun ham javobgar: ariza Olmaota yoki Ostonadagi VFS markazida. Dushanbe va Toshkentda qabul topilmadi.",
+     "pay": "110 € va xizmat haqi",
+     "term": "15 ish kunigacha; tezkor ko'rib chiqish yo'q"
+    },
+    {
+     "code": "TR",
+     "country": "Turkiya",
+     "place": "Istanbul: D viza arizasi AS VISA idorasiga 08:00–10:00 da topshiriladi. Anqara tartibini elchixonadan so'rang.",
+     "pay": "110 € va 25 € xizmat haqi; Stipendium Hungaricum g'oliblariga viza bepul, xizmat haqi 15 €",
+     "term": "Rasmiy muddat topilmadi"
+    }
+   ],
+   "apo": "Vengriyaga hujjat ingliz yoki venger tilida, boshqa tilda bo'lsa rasmiy tarjima bilan beriladi. Apostil kerakligini universitet va yuboruvchi tashkilot belgilaydi: chaqiruv matnidan tekshiring.",
+   "code": [
+    "UZ",
+    "KZ",
+    "TJ",
+    "TR"
+   ],
+   "docs": [
+    {
+     "type": "list",
+     "title": "O'z hisobidan o'qisangiz: vizagacha tartib",
+     "style": "bullets",
+     "items": [
+      "Universitet portalida ariza, kerak bo'lsa ariza to'lovi va imtihon yoki suhbat.",
+      "Shartli qabul xati va kontrakt hisob-fakturasi: ko'pincha birinchi semestr yoki yil to'langach yakuniy qabul xati beriladi.",
+      "Viza rad etilsa, kontrakt qaytariladimi? To'lashdan oldin universitetdan yozma javob oling.",
+      "Turar joy: yotoqxona tasdig'i yoki ijara shartnomasi. Bularsiz viza arizasi to'liq emas."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Hujjatlarga qo'shimcha (7-qadamdagi ro'yxat bilan birga)",
+     "style": "checklist",
+     "items": [
+      "Ariza ingliz tilida, ikki joyda imzolangan va o'qish uchun 9.13-ilova",
+      "Bank ko'chirmasi: 3 oylik harakat bilan",
+      "Butun muddatga tibbiy sug'urta (Stipendium Hungaricum'da davlat sug'urtasi beriladi)",
+      "Qaytish chiptasi yoki unga yetadigan pul",
+      "Til bilimi isboti"
+     ]
+    }
+   ],
+   "refusal": [
+    {
+     "type": "list",
+     "title": "Rad javobi kelsa",
+     "style": "bullets",
+     "items": [
+      "Shikoyat qaror qo'lga tekkach 8 kun ichida, ariza topshirilgan joy orqali beriladi. Toshkent elchixonasi shikoyat uchun 180 USD yig'im yozgan.",
+      "8 kun juda qisqa: qaror olingan kuniyoq universitet koordinatoriga yozing."
+     ]
+    }
+   ],
+   "after": [
+    {
+     "type": "list",
+     "title": "Ruxsatnomani uzaytirish",
+     "style": "bullets",
+     "items": [
+      "Ruxsatnoma 1 yildan 3 yilgacha beriladi, pasport muddatidan oshmaydi.",
+      "Uzaytirish faqat Vengriyada, Enter Hungary tizimida, tugashidan kamida 30 kun oldin.",
+      "Universitetdan o'qishdagi natija haqida ma'lumotnoma so'raladi. ELTE ogohlantiradi: dastur muddatidan 1,5 barobar vaqt o'tib diplom olinmasa, uzaytirish rad etilishi mumkin.",
+      "Yig'im: chet elliklar politsiyasi sahifasida 26 000 Ft, Yevropa Komissiyasi sahifasida 23 000 Ft. To'lashdan oldin tekshiring."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Talabalik to'xtasa",
+     "style": "bullets",
+     "items": [
+      "Universitet talaba maqomidagi o'zgarishni 8 ish kuni ichida idoraga xabar qiladi.",
+      "Passiv semestr olsangiz, ruxsatnoma kuchini yo'qotadi: avval xalqaro bo'lim bilan gaplashing.",
+      "Karta olmasdan Vengriyadan chiqib ketmang: qayta kira olmaysiz."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Diplomdan keyin",
+     "style": "bullets",
+     "items": [
+      "Ish qidirish yoki biznes ochish uchun ruxsatnoma: ko'pi bilan 9 oy, uzaytirilmaydi.",
+      "Ariza Enter Hungary orqali, talaba ruxsatnomasi tugashidan kamida 15 kun oldin. Ko'rib chiqish 60–70 kun davom etishi mumkin.",
+      "Pul, sug'urta va manzil isboti kerak. Ish yoki biznes diplomingiz darajasiga mos bo'lsin.",
+      "Shu muddat ichida boshqa asosga o'tasiz: masalan, EU Blue Card."
+     ]
+    }
+   ],
+   "gaps": [
+    "Elchixona va chet elliklar politsiyasi sahifalarining ko'pi dasturlarga ochilmadi: qidiruv tizimidagi nusxasidan o'qidik.",
+    "Viza uchun ko'rsatiladigan aniq rasmiy summa topilmadi. «Butun davr xarajatini qoplashi kerak» deyilgan, xolos: VFS'dan so'rang.",
+    "Olmaota konsulligining bir sahifasida 60 €, boshqasida 110 € turibdi. 110 € ni Yevropa Komissiyasi va VFS sahifalari ham tasdiqlaydi.",
+    "Tojikistonlik Stipendium Hungaricum g'oliblari uchun alohida tartib."
+   ],
+   "sources": [
+    {
+     "label": "VFS: Qozog'istondan Vengriya vizasi",
+     "url": "https://www.vfsglobal.com/one-pager/hungary/kazakhstan/english/",
+     "kind": "page"
+    },
+    {
+     "label": "Yevropa Komissiyasi: Vengriyada talaba (18.09.2025)",
+     "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
+     "kind": "page"
+    },
+    {
+     "label": "Toshkent elchixonasi: o'qish vizasi VFS markazida",
+     "url": "https://taskent.mfa.gov.hu/en/articles/study-visas-at-the-vfs-visa-application-centre",
+     "kind": "copy"
+    },
+    {
+     "label": "Toshkent elchixonasi: D viza",
+     "url": "https://taskent.mfa.gov.hu/en/d-type-visa",
+     "kind": "copy"
+    },
+    {
+     "label": "Olmaota bosh konsulligi: viza (Qozog'iston va Tojikiston)",
+     "url": "https://almati.mfa.gov.hu/ru/viza-v-vengriyu",
+     "kind": "copy"
+    },
+    {
+     "label": "Istanbul bosh konsulligi: o'qish",
+     "url": "https://isztambul.mfa.gov.hu/en/tanulmanyi",
+     "kind": "copy"
+    },
+    {
+     "label": "Chet elliklar politsiyasi: diplomdan keyin ish qidirish",
+     "url": "https://www.oif.gov.hu/factsheets/residence-permit-for-the-purpose-of-seeking-a-job-or-starting-a-business",
+     "kind": "copy"
+    },
+    {
+     "label": "Chet elliklar politsiyasi: yig'imlar",
+     "url": "https://oif.gov.hu/factsheets/procedural-fees",
+     "kind": "copy"
+    },
+    {
+     "label": "ELTE: viza va ruxsatnoma",
+     "url": "https://elte.hu/en/visa",
+     "kind": "page"
+    },
+    {
+     "label": "Pécs universiteti: yashash ruxsatnomasi",
+     "url": "https://international.pte.hu/residence_permit",
+     "kind": "page"
+    }
+   ]
+  },
+  "buyuk-britaniya": {
+   "where": [
+    {
+     "code": "UZ",
+     "country": "O'zbekiston",
+     "place": "Onlayn ariza gov.uk saytida, keyin VFS Global markazida barmoq izi va surat (yoki arizada aytilsa, telefon ilovasi). Navbat odatda 5 ish kuni ichida bepul, ayrim joylarda £76.50.",
+     "pay": "£558 va yiliga £776 tibbiy yig'im",
+     "term": "Odatda 3 hafta"
+    },
+    {
+     "code": "KZ",
+     "country": "Qozog'iston",
+     "place": "Onlayn ariza gov.uk saytida, keyin VFS Global markazida barmoq izi va surat (yoki arizada aytilsa, telefon ilovasi). Navbat odatda 5 ish kuni ichida bepul, ayrim joylarda £76.50. Pul hujjati ariza bilan so'ralmaydi, lekin keyin so'ralishi mumkin.",
+     "pay": "£558 va yiliga £776 tibbiy yig'im",
+     "term": "Odatda 3 hafta"
+    },
+    {
+     "code": "TJ",
+     "country": "Tojikiston",
+     "place": "Onlayn ariza gov.uk saytida, keyin VFS Global markazida barmoq izi va surat (yoki arizada aytilsa, telefon ilovasi). Navbat odatda 5 ish kuni ichida bepul, ayrim joylarda £76.50. Markaz qaysi kunlari ishlashini VFS sahifasidan ko'ring.",
+     "pay": "£558 va yiliga £776 tibbiy yig'im",
+     "term": "Odatda 3 hafta"
+    },
+    {
+     "code": "TR",
+     "country": "Turkiya",
+     "place": "Onlayn ariza gov.uk saytida, keyin VFS Global markazida barmoq izi va surat (yoki arizada aytilsa, telefon ilovasi). Navbat odatda 5 ish kuni ichida bepul, ayrim joylarda £76.50. Sil testi kerak emas.",
+     "pay": "£558 va yiliga £776 tibbiy yig'im",
+     "term": "Odatda 3 hafta"
+    }
+   ],
+   "apo": "Student visa uchun gov.uk sahifalarida apostil talabi yo'q. Ingliz tilida bo'lmagan hujjatlarni tarjima bilan bering: tarjimon ismi, imzosi, sana va aloqa ma'lumoti yozilgan bo'lsin. Universitet asl nusxani yoki apostilni alohida so'rashi mumkin.",
+   "code": [],
+   "docs": [
+    {
+     "type": "list",
+     "title": "Sil testi: O'zbekiston",
+     "style": "bullets",
+     "items": [
+      "Tashkent International Clinic, Sarikul ko'chasi 38, +998 78 120 11 44. 95 USD, 11 yoshgacha 50 USD.",
+      "Iyun–sentyabrda navbat 10 kungacha cho'ziladi. Sertifikat rentgen kunidan 6 oy amal qiladi."
+     ],
+     "code": [
+      "UZ"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Sil testi: Qozog'iston",
+     "style": "bullets",
+     "items": [
+      "IOM Olmaota va IOM Ostona, +7 701 305 63 61. 125 USD, 11 yoshgacha 60 USD.",
+      "Iyun–sentyabrda navbat 10 kungacha cho'ziladi. Sertifikat rentgen kunidan 6 oy amal qiladi."
+     ],
+     "code": [
+      "KZ"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Sil testi: Tojikiston",
+     "style": "bullets",
+     "items": [
+      "Prospekt Medical, F. Niyoziy ko'chasi 34, Dushanbe, +992 37 224 30 92. Narxini klinikadan so'rang.",
+      "Iyun–sentyabrda navbat 10 kungacha cho'ziladi. Sertifikat rentgen kunidan 6 oy amal qiladi."
+     ],
+     "code": [
+      "TJ"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Pul kimning hisobida bo'lishi mumkin",
+     "style": "bullets",
+     "items": [
+      "O'zingizning hisobingizda yoki ota-onangiznikida. Ota-ona hisobi bo'lsa: rozilik xati va qarindoshlik isboti (tug'ilganlik guvohnomasi, tarjimasi bilan).",
+      "Aka-uka, amaki, do'st yoki firma hisobi bu ro'yxatda yo'q.",
+      "Qabul qilinmaydi: overdraft, kriptovalyuta, aksiya, pensiya jamg'armasi.",
+      "28 kunlik davr ariza kunidan ko'pi bilan 31 kun oldin tugasin. Chet el valyutasi ariza kunidagi OANDA kursi bilan hisoblanadi: kurs tushishi uchun zaxira qoldiring.",
+      "Universitet yotoqxonasi yoki kontraktga oldindan to'langan pul CAS'da yozilgan bo'lsin."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Hisob-kitob: qancha pul kerak",
+     "style": "steps",
+     "items": [
+      "CAS'dagi birinchi yil kontraktidan to'laganingizni ayiring.",
+      "Yashash pulini qo'shing: Londonda £1 570 × 9 = £14 130, boshqa shaharlarda £1 203 × 9 = £10 827.",
+      "Kurs 9 oydan qisqa bo'lsa, haqiqiy oylar soniga ko'paytiring.",
+      "Chiqqan summadan biroz ko'proq qoldiq bilan 28 kun kuting."
+     ]
+    },
+    {
+     "type": "callout",
+     "style": "info",
+     "text": "Pul hujjatlari haqidagi gov.uk yo'riqnomasida eskiroq raqam (£1 529 va £1 171) ham uchraydi. Viza sahifasidagi kattaroq summani oling: £1 570 va £1 203."
+    },
+    {
+     "type": "list",
+     "title": "Tezroq javob kerak bo'lsa",
+     "style": "bullets",
+     "items": [
+      "Priority: £500 qo'shimcha, odatda 5 ish kuni. Super priority: £1 000, keyingi ish kuni oxirigacha. Hamma markazda ham taklif qilinmaydi."
+     ]
+    }
+   ],
+   "refusal": [
+    {
+     "type": "list",
+     "title": "Rad javobi kelsa",
+     "style": "bullets",
+     "items": [
+      "Ma'muriy ko'rib chiqish (administrative review): javobdan keyin 28 kun ichida, £80. U faqat idoraning xatosini tekshiradi va 12 oy yoki undan ko'p cho'zilishi mumkin.",
+      "Shuning uchun kurs boshlanishiga ulgurish uchun ko'pincha yangi CAS bilan yangi ariza beriladi: universitet bilan darhol bog'laning.",
+      "Yolg'on hujjat eng yomon natijaga olib keladi: keyingi arizalaringiz ham yopilishi mumkin."
+     ]
+    }
+   ],
+   "after": [
+    {
+     "type": "list",
+     "title": "Ish: aniq chegaralar",
+     "style": "bullets",
+     "items": [
+      "Bakalavr va undan yuqori kurs: o'quv davrida haftasiga 20 soat, ta'tilda to'liq kun.",
+      "Foundation va bakalavrdan past kurs: haftasiga faqat 10 soat, ta'tilda to'liq kun.",
+      "Yarim kunlik (part-time) kursda ishlash mumkin emas.",
+      "Hafta dushanbadan yakshanbagacha hisoblanadi, bir nechta ish qo'shiladi.",
+      "Taqiqlangan: frilans va «contractor» shartnomasi, ilova orqali o'zingizga ishlash, sotuv, professional sport, artistlik."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Kursni almashtirish va vizani uzaytirish",
+     "style": "bullets",
+     "items": [
+      "Faqat CAS berilgan kursda o'qiysiz. Boshqa kursga o'tishni avval universitetdan so'rang.",
+      "Uzaytirish: £558 va tibbiy yig'im, Britaniya ichidan, vizangiz tugashidan oldin; yangi kurs 28 kun ichida boshlansin. Odatda 8 hafta.",
+      "Yangi kurs oldingisidan yuqori bo'lishi kerak (academic progress), istisnolar kam."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Diplomdan keyin: Graduate visa",
+     "style": "bullets",
+     "items": [
+      "Universitet Home Office'ga bitirganingizni bildirgach, Student visa tugashidan oldin, Britaniya ichidan ariza berasiz.",
+      "1.01.2027 dan boshlab 18 oy, PhD uchun 3 yil. Uzaytirilmaydi.",
+      "Narxi: £937 va yiliga £1 035 tibbiy yig'im: 18 oy uchun jami £2 489.50.",
+      "Istalgan ishda, jumladan o'zingizga ishlash mumkin; keyin ish beruvchi homiyligidagi vizaga o'tasiz."
+     ]
+    }
+   ],
+   "gaps": [
+    "2027-yil aprelidan viza narxi o'zgaradimi: e'lon topmadik.",
+    "Toshkent va Dushanbe viza markazining bugungi manzili: VFS sahifasi faqat ariza ichida ko'rinadi.",
+    "Tarjima talabining so'zma-so'z matni gov.uk'ning biz o'qigan sahifalarida uchramadi: yuqoridagi tavsiya ehtiyot chorasi."
+   ],
+   "sources": [
+    {
+     "label": "gov.uk: Student visa",
+     "url": "https://www.gov.uk/student-visa",
+     "kind": "page"
+    },
+    {
+     "label": "gov.uk: pul talabi",
+     "url": "https://www.gov.uk/student-visa/money",
+     "kind": "page"
+    },
+    {
+     "label": "gov.uk: pul hujjatlari yo'riqnomasi",
+     "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
+     "kind": "page"
+    },
+    {
+     "label": "gov.uk: tibbiy yig'im",
+     "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+     "kind": "page"
+    },
+    {
+     "label": "gov.uk: tezkor javob",
+     "url": "https://www.gov.uk/faster-decision-visa-settlement",
+     "kind": "page"
+    },
+    {
+     "label": "gov.uk: rad javobini qayta ko'rish",
+     "url": "https://www.gov.uk/ask-for-a-visa-administrative-review",
+     "kind": "page"
+    },
+    {
+     "label": "Immigratsiya qoidalari, Student (10.12.2026)",
+     "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student",
+     "kind": "page"
+    },
+    {
+     "label": "UKCISA: talabaning ishlashi (28.01.2026)",
+     "url": "https://www.ukcisa.org.uk/student-advice/working/student-work/",
+     "kind": "page"
+    },
+    {
+     "label": "gov.uk: Graduate visa",
+     "url": "https://www.gov.uk/graduate-visa",
+     "kind": "page"
+    },
+    {
+     "label": "Sil testi: O'zbekiston",
+     "url": "https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-uzbekistan/tuberculosis-testing-in-uzbekistan",
+     "kind": "page"
+    },
+    {
+     "label": "Sil testi: Tojikiston",
+     "url": "https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-tajikistan/tuberculosis-testing-in-tajikistan",
+     "kind": "page"
+    },
+    {
+     "label": "Sil testi: Qozog'iston",
+     "url": "https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-kazakhstan/tuberculosis-testing-in-kazakhstan",
+     "kind": "page"
+    },
+    {
+     "label": "gov.uk: viza markazlari",
+     "url": "https://www.gov.uk/find-a-visa-application-centre",
+     "kind": "page"
+    }
+   ]
+  },
+  "turkiya": {
+   "where": [
+    {
+     "code": "UZ",
+     "country": "O'zbekiston",
+     "place": "Sefa Visa markazi. Toshkent: Mirzo Ulug'bek tumani, O'zbekiston shoh ko'chasi 22, +998 78 122 10 40. Samarqand: Bo'stonsaroy ko'chasi. Dushanba–juma 08:30–17:00. Qarorni elchixona chiqaradi.",
+     "pay": "Elchixona e'lonida 194 $ (sug'urtasiz)",
+     "term": "Rasmiy muddat topilmadi"
+    },
+    {
+     "code": "KZ",
+     "country": "Qozog'iston",
+     "place": "Ostonadagi elchixona yoki Olmaotadagi bosh konsullik; oldindan ariza konsolosluk.gov.tr orqali.",
+     "pay": "Konsullikdan so'rang",
+     "term": "Rasmiy muddat topilmadi"
+    },
+    {
+     "code": "TJ",
+     "country": "Tojikiston",
+     "place": "Dushanbedagi viza markazi. Oddiy pasport bilan vizasiz kirish yo'q: viza shart.",
+     "pay": "2024-yilda 60 $ yoki 190 $ (ko'p martalik)",
+     "term": "Rasmiy muddat topilmadi"
+    },
+    {
+     "code": "TR",
+     "country": "Turkiya",
+     "place": "Bu bo'lim chet el fuqarolari uchun. Turkiya fuqarolari universitetga ichki tartib (ÖSYM) bilan kiradi.",
+     "pay": "–",
+     "term": "–"
+    }
+   ],
+   "apo": "Attestat yoki diplomga avval apostil, keyin turkcha yoki inglizcha notarial tarjima. Turkiya, O'zbekiston, Qozog'iston va Tojikiston Gaaga konvensiyasi a'zosi.",
+   "code": [
+    "UZ",
+    "KZ",
+    "TJ"
+   ],
+   "docs": [
+    {
+     "type": "list",
+     "title": "Vizasiz kirsam bo'ladimi? Rasmiy javoblar bir xil emas",
+     "style": "bullets",
+     "items": [
+      "O'zbekiston va Qozog'iston fuqarolari sayohat uchun 180 kun ichida 90 kungacha vizasiz kiradi.",
+      "Turkiya Tashqi ishlar vazirligi: o'qish uchun viza elchixona yoki konsullikdan olinadi.",
+      "Hacettepe universiteti: vizasiz davlat fuqarosi ham talaba vizasi bilan kelishi shart.",
+      "METU universiteti (Migratsiya idorasi bilan ishlash tartibi): vizasiz kirgan talaba ham yashash ruxsatiga topshira oladi; 18 yoshgacha bo'lsa, qo'shimcha hujjat so'raladi.",
+      "Xulosa: eng xavfsiz yo'l talaba vizasi. Vizasiz kelmoqchi bo'lsangiz, avval o'z universitetingizdan yozma javob oling."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Toshkent markazi ro'yxati (Education Visa)",
+     "style": "checklist",
+     "items": [
+      "Universitetning qabul xati",
+      "Diplom, attestat yoki talaba ma'lumotnomasi",
+      "Pasport: kamida 12 oy amal qilsin",
+      "Bank ko'chirmasi va bank xati",
+      "Butun o'qish davriga pul yetishini ko'rsatadigan hujjatlar",
+      "Oldingi vizalar nusxasi (bo'lsa)",
+      "# Faqat sizga tegishli bo'lsa",
+      "O'zbekiston fuqarosi bo'lmasangiz: O'zbekistonda yashash ruxsatnomasi",
+      "18 yoshga to'lmagan bo'lsangiz: ota-ona roziligi"
+     ]
+    },
+    {
+     "type": "callout",
+     "style": "warn",
+     "text": "Pasport muddatini hozir tekshiring: viza uchun 12 oy, yashash ruxsati uchun esa ruxsat muddatidan yana 60 kun ko'p amal qilishi kerak. Pasport qisqa bo'lsa, ruxsat ham qisqa beriladi."
+    }
+   ],
+   "refusal": [
+    {
+     "type": "list",
+     "title": "Rad javobi kelsa",
+     "style": "bullets",
+     "items": [
+      "Sababni yozma so'rang va kamchilikni tuzatib, qayta topshiring.",
+      "Universitetga darhol yozing: yozilish muddatini uzaytirish yoki joyni saqlash mumkinmi? Bunga har bir universitet o'zi qaror qiladi."
+     ]
+    }
+   ],
+   "after": [
+    {
+     "type": "list",
+     "title": "Yashash ruxsati: METU misolida tartib",
+     "style": "steps",
+     "items": [
+      "e-ikamet.goc.gov.tr da ariza to'ldirib, PDF'ni chiqarib oling.",
+      "Karta pulini to'lang: 2026-yilda 964 TL. Talabadan boshqa yig'im olinmaydi.",
+      "Hujjatlarni belgilangan kuni universitetning xalqaro talabalar idorasiga bering, Migratsiya idorasiga o'zingiz bormaysiz. Barmoq izi uchun chaqirilsangiz, borasiz.",
+      "Arizadan keyin 30 kundan oshirmang: kechikkan fayl ko'rilmaydi.",
+      "Ariza ko'rilayotganda Turkiyadan chiqmoqchi bo'lsangiz, avval universitet idorasiga ayting."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Ruxsat muddati va uzaytirish",
+     "style": "bullets",
+     "items": [
+      "Muddat uchta narsaga bog'liq: kutilayotgan bitirish sanasi, sug'urta va pasport muddati.",
+      "Ruxsat tugashiga 60 kundan kam qolganda darhol uzaytirishga ariza bering, tugaguncha kutmang.",
+      "Universitetdan ketsangiz yoki haydalsangiz, universitet bu haqda idoraga xabar beradi va ruxsat bekor qilinadi.",
+      "Yo'nalish, pasport, ism yoki manzil o'zgarsa, darhol xabar bering."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Ish",
+     "style": "bullets",
+     "items": [
+      "Talaba yashash ruxsati ishlash huquqini bermaydi: alohida ish ruxsatnomasi kerak, uni ish beruvchi bilan birga rasmiylashtirasiz.",
+      "Dasturga kiradigan majburiy amaliyot uchun ish ruxsatnomasi kerak emas."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Diplomdan keyin",
+     "style": "bullets",
+     "items": [
+      "Talaba ruxsati kartadagi sanagacha amal qiladi (METU, 2026-yil iyun ma'lumoti).",
+      "Qolmoqchi bo'lsangiz: bitirgandan keyin 6 oy ichida va karta tugashidan oldin qisqa muddatli ruxsatga ariza bering.",
+      "Ish topsangiz, ish beruvchi orqali ish ruxsatnomasiga o'tasiz."
+     ]
+    }
+   ],
+   "gaps": [
+    "Migratsiya idorasi (goc.gov.tr) va elchixona saytlari bizga ochilmadi: ruxsat tartibi METU va boshqa universitet sahifasidan olindi.",
+    "Talaba haftasiga necha soat ishlashi mumkinligi: rasmiy manbada aniq son topmadik, boshqa saytlardagi raqamlar bir-biriga zid.",
+    "Talaba vizasini ko'rib chiqish muddati.",
+    "2027-yil karta narxi va universitetlarning 2027/28 ariza sanalari hali e'lon qilinmagan."
+   ],
+   "sources": [
+    {
+     "label": "METU: yashash ruxsati (01.12.2026)",
+     "url": "https://iso.metu.edu.tr/en/residence-permit",
+     "kind": "page"
+    },
+    {
+     "label": "Fatih Sultan Mehmet universiteti: ruxsat e'loni (13.08.2026)",
+     "url": "https://iso.fsm.edu.tr/duyuru/2026-08-13-14-18-13pm",
+     "kind": "page"
+    },
+    {
+     "label": "Sefa Visa Toshkent: viza turlari",
+     "url": "https://sefavisa.com/uz/en/visa-types",
+     "kind": "page"
+    },
+    {
+     "label": "Tashqi ishlar vazirligi: viza qoidalari",
+     "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+     "kind": "page"
+    },
+    {
+     "label": "Study in Türkiye: viza va yashash ruxsati",
+     "url": "https://www.studyinturkiye.gov.tr/StudyinTurkey/ShowDetail?rID=Egqvn0o1tiU=&&cId=PE4Nr0mMoY4=",
+     "kind": "page"
+    },
+    {
+     "label": "Study in Türkiye: ishlash",
+     "url": "https://www.studyinturkiye.gov.tr/StudyinTurkey/ShowDetail?rID=rlsyTUzKZzY=&&cId=PE4Nr0mMoY4=",
+     "kind": "page"
+    },
+    {
+     "label": "Study in Türkiye: tibbiy sug'urta",
+     "url": "https://www.studyinturkiye.gov.tr/StudyinTurkey/ShowDetail?rID=aOSryNclUYg=&&cId=PE4Nr0mMoY4=",
+     "kind": "page"
+    }
+   ]
+  }
+ }
+}

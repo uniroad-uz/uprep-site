@@ -521,6 +521,9 @@ main > .card,main > .list,main > .links,main > .proscons{margin-top:14px}
 .auth h1{margin:0;font:800 30px/1.1 var(--display);letter-spacing:-.02em}
 .auth .intro{font-size:15.5px;color:var(--muted)}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:20px 0 6px;padding:4px;border-radius:14px;background:var(--surface-3)}
+.vz-seg{grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 14px}.vz-seg button{height:auto;min-height:44px;padding:6px 8px;overflow-wrap:anywhere}
+.vz-w > div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line)}.vz-w > div:first-child{padding-top:0}.vz-w > div:last-child{padding-bottom:0;border:0}.vz-w dt{color:var(--muted);font-size:14.5px}.vz-w dd{margin:0;font-weight:600;line-height:1.5}
+@media(max-width:560px){.vz-seg{grid-template-columns:1fr 1fr}.vz-w > div{grid-template-columns:1fr}}
 .seg button{height:40px;border-radius:11px;text-align:center;font-weight:600;font-size:14.5px;color:var(--muted)}
 .seg button.on{background:var(--surface);color:var(--ink);box-shadow:var(--sh-1)}
 .form{display:grid;gap:14px;margin-top:14px}

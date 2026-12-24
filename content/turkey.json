@@ -405,7 +405,7 @@
     {
      "type": "callout",
      "style": "warn",
-     "text": "90 kunlik vizasiz kirish o'qish uchun emas. Hacettepe buni ochiq yozgan: vizasiz davlat fuqarosi ham talaba vizasi bilan kelishi shart."
+     "text": "90 kunlik vizasiz kirish sayohat uchun berilgan. Hacettepe vizasiz davlat fuqarosidan ham talaba vizasini talab qiladi, METU esa vizasiz kirgan talabaning ham yashash ruxsatiga topshirishiga ruxsat beradi. Eng xavfsiz yo'l: talaba vizasi. Vizasiz kelmoqchi bo'lsangiz, avval universitetingizdan yozma javob oling."
     },
     {
      "type": "list",
