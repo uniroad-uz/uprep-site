@@ -2011,7 +2011,7 @@ main > .row{margin-top:28px}
 .stepbox + .price{margin-top:14px}
 .price > .btn,.price > a{margin-top:14px}
 /* scholarships */
-.gcards{display:grid;gap:14px;margin-top:18px}
+.gcards{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:18px}
 .gcard{display:flex;flex-direction:column;padding:20px;border-radius:var(--r-xl);background:var(--surface);border:1px solid var(--line)}
 .gtop{margin-top:18px}
 .g-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 14px}
@@ -2195,3 +2195,10 @@ main > .row{margin-top:28px}
 /* how to apply, inside a scholarship card */
 .gcard .fold{margin:6px 0 10px;border-radius:var(--r-lg);background:var(--surface-2);box-shadow:none}.gcard .fold-btn{min-height:48px;padding:12px 16px;font-size:16px}.gcard .fold-body{padding:0 16px 14px}
 .g-how h3{margin:16px 0 0;font:700 16px/1.3 var(--display)}.g-how .ticks{margin:10px 0}.g-how .res-link{min-height:44px}.g-how .upd{margin:6px 0 0}
+/* scholarship search */
+.gs-w{display:flex;align-items:center;margin:0 0 8px;font-size:14.5px;color:var(--muted)}.gs-w .flg{margin-right:8px}.gs-w,.gs-w span:not(.flg){white-space:pre-wrap}
+.gs .g-h h2{font-size:clamp(18px,2vw,20.5px)}.gs .g-h h2 a{color:inherit;text-decoration:none}.gs .g-h h2 a:hover{text-decoration:underline;text-underline-offset:4px}
+.gs-a{margin:10px 0 0;font-size:16.5px;font-weight:700;line-height:1.45;color:var(--accent)}.gs-x{margin:10px 0 0;font-size:15.5px;line-height:1.5}
+.gs-t{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.gs-t .tag{height:auto;min-height:26px;padding:3px 9px;font-size:13px;white-space:pre-wrap}
+.gs-h{margin:14px 0 0;font:700 17px/1.3 var(--display)}.gs-c{grid-column:1/-1;margin:14px 0 0;font-size:16px;font-weight:700;color:var(--ink-2)}.gs-by a{text-decoration:none}
+.gs-t .tag{max-width:100%;overflow-wrap:anywhere}.gs .g-left{min-width:0}.gs .res-link{min-width:0;overflow-wrap:anywhere}

@@ -75,6 +75,21 @@ def i18n(lang, *args):
     return r.stdout + r.stderr, r.returncode
 
 
+def grant_dates():
+    """scholarship search tags (_g): every o/d date must also stand in the text of the same entry"""
+    out, nz = [], lambda t: {tuple(map(int, x)) for x in re.findall(r"(?<!\d)(\d{1,2})\.(\d{1,2})(?=\D|$)", t)}
+    for n in ("germany", "hungary", "uk", "turkey", "dsu"):
+        D = json.loads(Path(f"content/{n}.json").read_text())
+        rows = D.get("scholarships", []) + [u["sch"] for u in D.get("unis", []) if u.get("sch")] + D.get("uniScholarships", [])
+        for x in rows:
+            text = nz(json.dumps({k: v for k, v in x.items() if k not in ("_g", "src", "url")}, ensure_ascii=False))
+            for v in x.get("_g", []):
+                for k in "od":
+                    if v.get(k) and tuple(map(int, v[k].split(".")[:2])) not in text:
+                        out.append(f"{n}: {x.get('name') or x.get('title') or x.get('text', '')[:40]}: _g.{k} = {v[k]} matnda yo'q (matn va _g birga yangilanadi)")
+    return out
+
+
 def finish():
     bad = []
     names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem != "photos")
@@ -100,6 +115,7 @@ def finish():
         print(r.stdout.strip()[-120:])
         if r.returncode:
             bad.append("build_ics ishlamadi: " + r.stderr[-200:])
+    bad += grant_dates()
     if "noindex" not in Path("index.html").read_text():
         bad.append("index.html da noindex yo'q")
     print("\n".join("XATO " + b for b in bad) if bad else "HAMMASI JOYIDA")

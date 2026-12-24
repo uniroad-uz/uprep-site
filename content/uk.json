@@ -598,14 +598,28 @@
      }
     ],
     "checked": "24.12.2026"
-   }
+   },
+   "_g": [
+    {
+     "l": "mp",
+     "k": "full",
+     "d": "6.01.2027"
+    }
+   ]
   },
   {
    "name": "Clarendon Fund (Oxford)",
    "amount": "To'liq: kontrakt va yashash puli",
    "who": "Oxford magistraturasi yoki PhD'ga topshirgan hamma: fuqarolik va yo'nalish cheklanmagan. Alohida ariza yo'q, o'zi ko'rib chiqiladi.",
    "when": "Kursingizning dekabr yoki yanvar muddatigacha",
-   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon"
+   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon",
+   "_g": [
+    {
+     "l": "mp",
+     "k": "full",
+     "a": 1
+    }
+   ]
   },
   {
    "name": "Weidenfeld-Hoffmann (Oxford)",
@@ -623,7 +637,14 @@
      "Muddatdan keyin yuborilgan ariza stipendiyaga ko'rib chiqilmaydi, kursga joy bo'lsa ham."
     ],
     "checked": "24.12.2026"
-   }
+   },
+   "_g": [
+    {
+     "l": "m",
+     "k": "full",
+     "c": "UZ KZ TJ TR"
+    }
+   ]
   },
   {
    "name": "Chevening (Buyuk Britaniya hukumati)",
@@ -651,21 +672,49 @@
      }
     ],
     "checked": "24.12.2026"
-   }
+   },
+   "_g": [
+    {
+     "l": "m",
+     "k": "full",
+     "c": "UZ KZ TJ TR",
+     "x": 1
+    }
+   ]
   },
   {
    "name": "Exeter Excellence",
    "amount": "£15 000 chegirma: bakalavrga har yili, magistraturaga 1-yil",
    "who": "Hamma davlatdan, o'z hisobidan o'qiydiganlar: 150 ta bakalavrga, 150 ta magistraturaga. Bakalavr uchun A level AAB, magistratura uchun 2:1 darajasiga teng natija kerak. Exeter'ning xalqaro kollejidagi foundation'dan o'tganlarga berilmaydi.",
    "when": "1-bosqich: bakalavr 4.03.2027, magistratura 28.01.2027 gacha",
-   "url": "https://www.exeter.ac.uk/study/funding/exeterexcellence/"
+   "url": "https://www.exeter.ac.uk/study/funding/exeterexcellence/",
+   "_g": [
+    {
+     "l": "b",
+     "k": "cut",
+     "d": "4.03.2027"
+    },
+    {
+     "l": "m",
+     "k": "cut",
+     "d": "28.01.2027"
+    }
+   ]
   },
   {
    "name": "Essex International Undergraduate",
    "amount": "Bakalavrning 1-yil kontraktidan £5 000 chegirma",
    "who": "O'zbekiston, Qozog'iston va Tojikiston ro'yxatda bor. Chet ellik kontrakti bilan 2027/28 da Essex bakalavriga kiradiganlar uchun.",
    "when": "Alohida ariza yo'q: universitetga topshirsangiz, o'zi ko'rib chiqiladi",
-   "url": "https://www.essex.ac.uk/scholarships/international-undergraduate-scholarship"
+   "url": "https://www.essex.ac.uk/scholarships/international-undergraduate-scholarship",
+   "_g": [
+    {
+     "l": "b",
+     "k": "cut",
+     "c": "UZ KZ TJ",
+     "a": 1
+    }
+   ]
   },
   {
    "name": "GREAT Scholarships 2027",
@@ -689,7 +738,14 @@
      }
     ],
     "checked": "24.12.2026"
-   }
+   },
+   "_g": [
+    {
+     "l": "m",
+     "k": "cut",
+     "c": "TR"
+    }
+   ]
   },
   {
    "name": "Universitetlarning o'z stipendiyalari",
@@ -714,7 +770,12 @@
    "amount": "Dasturga qarab",
    "who": "O'zbekiston: El-yurt umidi jamg'armasi; Qozog'iston: Bolashak; Turkiya: YLSY (Milliy ta'lim vazirligi). Bu dasturlar xorijda o'qishni moliyalashtiradi. Ularning rasmiy saytlari 22.12.2026 da ochilmadi: joriy yil shartlari va universitetlar ro'yxatini o'zlaridan tekshiring.",
    "when": "Har bir dasturning o'z muddati",
-   "url": "https://el-yurt.uz"
+   "url": "https://el-yurt.uz",
+   "_g": [
+    {
+     "c": "UZ KZ TR"
+    }
+   ]
   }
  ],
  "landAll": "Barcha hududlar",
@@ -882,7 +943,19 @@
      "https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/international-undergraduate-scholarship-2027",
      "https://sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027"
     ],
-    "dl": "Alohida ariza yo'q"
+    "dl": "Alohida ariza yo'q",
+    "_g": [
+     {
+      "l": "b",
+      "k": "cut",
+      "a": 1
+     },
+     {
+      "l": "m",
+      "k": "cut",
+      "c": "TR"
+     }
+    ]
    },
    "qs": "82"
   },
@@ -993,6 +1066,12 @@
     "text": "Magistratura: Global Talent £6 000 (2:1 kerak) yoki Global Merit £5 000. Hamma davlatga, 2027-yil aprelgacha.",
     "src": [
      "https://www.qmul.ac.uk/scholarships/items/global-talent-scholarship-pgt-2027.html"
+    ],
+    "_g": [
+     {
+      "l": "m",
+      "k": "cut"
+     }
     ]
    },
    "qs": "103"
@@ -1203,7 +1282,15 @@
     "src": [
      "https://www.ncl.ac.uk/undergraduate/fees-funding/scholarships-bursaries/vc-international/"
     ],
-    "dl": "13.01.2027"
+    "dl": "13.01.2027",
+    "_g": [
+     {
+      "l": "b",
+      "k": "cut",
+      "c": "TR",
+      "d": "13.01.2027"
+     }
+    ]
    },
    "qs": "149"
   },
@@ -1263,7 +1350,14 @@
     "src": [
      "https://www.york.ac.uk/study/postgraduate-taught/funding/international/international-masters-achievement-scholarship/"
     ],
-    "dl": "Alohida ariza yo'q"
+    "dl": "Alohida ariza yo'q",
+    "_g": [
+     {
+      "l": "m",
+      "k": "cut",
+      "a": 1
+     }
+    ]
    },
    "qs": "158"
   },
@@ -1320,7 +1414,14 @@
     "src": [
      "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/masters-excellence-scholarship/"
     ],
-    "dl": "Alohida ariza yo'q"
+    "dl": "Alohida ariza yo'q",
+    "_g": [
+     {
+      "l": "m",
+      "k": "cut",
+      "a": 1
+     }
+    ]
    }
   },
   {
@@ -1427,7 +1528,14 @@
     "src": [
      "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vice-chancellors-international-scholarship-ug"
     ],
-    "dl": "Alohida ariza yo'q"
+    "dl": "Alohida ariza yo'q",
+    "_g": [
+     {
+      "l": "b",
+      "k": "cut",
+      "a": 1
+     }
+    ]
    },
    "qs": "179"
   },
@@ -1525,7 +1633,18 @@
     "src": [
      "https://www.strath.ac.uk/studywithus/scholarships/facultyofscienceinternationalexcellencescholarshipforpostgraduatetaughtmastersstudents/"
     ],
-    "dl": "29.07.2027 / 31.07.2027"
+    "dl": "29.07.2027 / 31.07.2027",
+    "_g": [
+     {
+      "l": "b",
+      "k": "cut"
+     },
+     {
+      "l": "m",
+      "k": "cut",
+      "d": "31.07.2027"
+     }
+    ]
    }
   },
   {
@@ -1578,7 +1697,14 @@
     "src": [
      "https://www.surrey.ac.uk/fees-and-funding/scholarships-and-bursaries/international-excellence-award-undergraduate"
     ],
-    "dl": "24.08.2027"
+    "dl": "24.08.2027",
+    "_g": [
+     {
+      "l": "b",
+      "k": "cut",
+      "d": "24.08.2027"
+     }
+    ]
    }
   },
   {
@@ -1634,6 +1760,12 @@
     "text": "Bakalavr: Chancellor's stipendiyasi yiliga £3 000; talabdan ikki pog'ona yuqori baholilarga yiliga £5 000; 10 talabaga 3 yilgacha yiliga £10 000. Magistratura: £3 000.",
     "src": [
      "https://le.ac.uk/study/undergraduates/scholarships-bursaries-discounts/chancellor"
+    ],
+    "_g": [
+     {
+      "l": "bm",
+      "k": "cut"
+     }
     ]
    }
   },
@@ -1685,7 +1817,15 @@
     "src": [
      "https://www.swansea.ac.uk/international-students/my-finances/international-scholarships/ug-scholarships/"
     ],
-    "dl": "Alohida ariza yo'q"
+    "dl": "Alohida ariza yo'q",
+    "_g": [
+     {
+      "l": "bm",
+      "k": "cut",
+      "c": "UZ TR",
+      "a": 1
+     }
+    ]
    }
   },
   {
@@ -1736,7 +1876,15 @@
     "src": [
      "https://brunel.ac.uk/international/scholarships"
     ],
-    "dl": "01.09.2027"
+    "dl": "01.09.2027",
+    "_g": [
+     {
+      "l": "m",
+      "k": "cut",
+      "d": "1.09.2027",
+      "a": 1
+     }
+    ]
    }
   },
   {
@@ -1785,6 +1933,12 @@
     "text": "Sentyabr 2027: bakalavrga £5 000 gacha, magistraturaga £5 000, Kent Business School magistraturasiga £3 000 chegirma. Hamma davlat fuqarolariga.",
     "src": [
      "https://kent.ac.uk/international/international-scholarships"
+    ],
+    "_g": [
+     {
+      "l": "bm",
+      "k": "cut"
+     }
     ]
    }
   },
@@ -1835,6 +1989,12 @@
     "text": "Magistratura: taklif olgan chet ellik talabalarga £5 500 chegirma (masalan, Artificial Intelligence kursi sahifasida yozilgan).",
     "src": [
      "https://www.aston.ac.uk/study/courses/artificial-intelligence-msc/september-2027"
+    ],
+    "_g": [
+     {
+      "l": "m",
+      "k": "cut"
+     }
     ]
    }
   },
@@ -1977,7 +2137,14 @@
     "src": [
      "https://www.hud.ac.uk/international/scholarships/"
     ],
-    "dl": "Alohida ariza yo'q"
+    "dl": "Alohida ariza yo'q",
+    "_g": [
+     {
+      "l": "bm",
+      "k": "cut",
+      "a": 1
+     }
+    ]
    },
    "qs": "521",
    "short": "Huddersfield"
@@ -2029,7 +2196,14 @@
     "src": [
      "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/"
     ],
-    "dl": "Alohida ariza yo'q"
+    "dl": "Alohida ariza yo'q",
+    "_g": [
+     {
+      "l": "bm",
+      "k": "cut",
+      "a": 1
+     }
+    ]
    }
   },
   {
@@ -2079,6 +2253,12 @@
     "text": "Bakalavr: Global Excellence, 1-yil £5 000, keyin yiliga £3 000 (A level'da BBB yoki unga teng baho). Country Scholarship: 1-yil £4 000 gacha, keyin yiliga £2 000.",
     "src": [
      "https://www.ulster.ac.uk/global/apply/scholarships"
+    ],
+    "_g": [
+     {
+      "l": "b",
+      "k": "cut"
+     }
     ]
    }
   },
@@ -2130,6 +2310,11 @@
     "text": "Ko'p chet ellik talabaga stipendiya yoki chegirma beriladi. Aniq summani sahifadan topmadik: taklif xatida yoziladi, oldindan so'rang.",
     "src": [
      "https://www.mmu.ac.uk/study/international/before-you-apply/fees-and-funding/tuition-fees"
+    ],
+    "_g": [
+     {
+      "k": "cut"
+     }
     ]
    }
   },
@@ -2181,7 +2366,13 @@
     "src": [
      "https://www.ntu.ac.uk/international/scholarships"
     ],
-    "dl": "26.05.2027"
+    "dl": "26.05.2027",
+    "_g": [
+     {
+      "k": "cut",
+      "d": "26.05.2027"
+     }
+    ]
    }
   },
   {
@@ -2361,6 +2552,12 @@
     "text": "International Scholarship Award: 1 yil uchun £3 000 gacha chegirma. Sahifada 2026 yil sentyabr qabuli yozilgan: 2027 shartlarini so'rang.",
     "src": [
      "https://www.gre.ac.uk/postgraduate-courses/ach/international-relations-ma"
+    ],
+    "_g": [
+     {
+      "l": "m",
+      "k": "cut"
+     }
     ]
    }
   },
@@ -2412,7 +2609,14 @@
     "src": [
      "https://www.bournemouth.ac.uk/study/postgraduate/fees-funding/scholarships/international-student-scholarships"
     ],
-    "dl": "Alohida ariza yo'q"
+    "dl": "Alohida ariza yo'q",
+    "_g": [
+     {
+      "l": "m",
+      "k": "cut",
+      "a": 1
+     }
+    ]
    }
   },
   {
@@ -2503,7 +2707,20 @@
     "src": [
      "https://www.lincoln.ac.uk/studywithus/scholarshipsandbursaries/globalpostgraduatescholarship/"
     ],
-    "dl": "16.08.2027"
+    "dl": "16.08.2027",
+    "_g": [
+     {
+      "l": "b",
+      "k": "cut",
+      "d": "16.08.2027",
+      "a": 1
+     },
+     {
+      "l": "m",
+      "k": "cut",
+      "a": 1
+     }
+    ]
    }
   },
   {
@@ -2554,6 +2771,12 @@
     "text": "Kaplan kollejidan yaxshi natija bilan o'tganlarga £2 000 chegirma. Magistratura uchun boshqa stipendiyalar rasmiy sahifada.",
     "src": [
      "https://www.westminster.ac.uk/study/fees-and-funding/scholarships"
+    ],
+    "_g": [
+     {
+      "l": "b",
+      "k": "cut"
+     }
     ]
    }
   },
@@ -2599,6 +2822,12 @@
     "text": "Regional or International Merit Award: kontraktdan £2 000 gacha chegirma.",
     "src": [
      "https://www.mdx.ac.uk/courses/postgraduate/computer-science-msc/"
+    ],
+    "_g": [
+     {
+      "l": "m",
+      "k": "cut"
+     }
     ]
    }
   },
@@ -2688,6 +2917,12 @@
     "text": "O'zbekistonlik talabalarga £2 500 gacha chegirma. Miqdor va shartni ariza paytida tasdiqlatib oling.",
     "src": [
      "https://www.uel.ac.uk/study/fees-funding/international-fees-funding"
+    ],
+    "_g": [
+     {
+      "k": "cut",
+      "c": "UZ"
+     }
     ]
    }
   },
@@ -2738,7 +2973,18 @@
     "src": [
      "https://www.uwl.ac.uk/international/fees-and-funding-international-students/international-scholarships-and-bursaries"
     ],
-    "dl": "02.07.2027"
+    "dl": "02.07.2027",
+    "_g": [
+     {
+      "l": "b",
+      "k": "cut"
+     },
+     {
+      "l": "m",
+      "k": "cut",
+      "d": "2.07.2027"
+     }
+    ]
    },
    "qs": "-"
   }

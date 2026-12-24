@@ -1487,9 +1487,49 @@
 "5 davlatdagi 145 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "145 основных университета в 5 странах: условия приёма, сроки, направления и цены",
 "Nemis tilidagi dasturlar": "Программы на немецком",
 "Qanday topshiriladi": "Как подать",
-"Uy, sug'urta, ish va kundalik to'lovlar": "Жильё, страховка, работа и повседневные платежи"
+"Uy, sug'urta, ish va kundalik to'lovlar": "Жильё, страховка, работа и повседневные платежи",
+"Stipendiya qidirish": "Поиск стипендий",
+"Stipendiya yoki universitet nomi": "Название стипендии или университета",
+"Har qanday fuqarolik": "Любое гражданство",
+"Hamma turlari": "Все виды",
+"To'liq: kontrakt va yashash puli": "Полная: обучение и проживание",
+"Naqd pul yoki oylik": "Деньги или ежемесячная выплата",
+"Kontraktdan chegirma": "Скидка на обучение",
+"Har qanday muddat": "Любой срок",
+"Hozir topshirish mumkin": "Можно подать сейчас",
+"60 kun ichida tugaydi": "Закроется за 60 дней",
+"Alohida ariza yo'q": "Отдельная заявка не нужна",
+"Hozir yopiq": "Сейчас закрыто",
+"Sanasi rasmiy sahifada": "Срок на официальной странице",
+"Shartlar va topshirish tartibi": "Условия и порядок подачи",
+"Shartlar": "Условия",
+"Bunday stipendiya topilmadi. Bitta filtrni olib tashlang yoki «Tozalash»ni bosing.": "Такой стипендии не нашлось. Уберите один фильтр или нажмите «Сбросить».",
+"Hozir yopiq. Keyingi qabulga tayyorlaning:": "Сейчас закрыто. Готовьтесь к следующему набору:",
+"Davlat bo'yicha to'liq ma'lumot": "Подробно по странам",
+"5 davlat stipendiyalaridan qidirish": "Искать стипендии в 5 странах",
+"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "Это не все стипендии: здесь только те, чьи официальные страницы мы прочитали и проверили. Если вашего университета нет в списке, это не значит, что у него нет стипендий. Перед подачей ещё раз проверьте условия и срок на официальной странице."
 },
 "p": [
+[
+"^Muddatlar har hafta rasmiy manbalardan AI yordamida qayta tekshiriladi: Italiya to'liq, qolgan 4 davlat universitetlari navbat bilan\\. Har bir universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
+"Сроки каждую неделю перепроверяются по официальным источникам с помощью ИИ: Италия полностью, университеты остальных 4 стран по очереди. Дата последней проверки указана на странице каждого университета. Каждая дата добавляется только после подтверждения официальным источником. Последнее обновление: $1"
+],
+[
+"^(\\d{1,2}\\.\\d{2}\\.\\d{4}) dan ochiladi$",
+"откроется $1"
+],
+[
+"^(\\d{1,2}\\.\\d{2}\\.\\d{4}) gacha$",
+"до $1"
+],
+[
+"^(\\d+) ta stipendiya$",
+"$1 {1|стипендия|стипендии|стипендий}"
+],
+[
+"^5 davlatdagi (\\d+) ta stipendiya va chegirma bitta ro'yxatda\\. O'zingizga mosini tanlang\\.$",
+"$1 {1|стипендия и скидка|стипендии и скидки|стипендий и скидок} из 5 стран в одном списке. Выберите подходящую."
+],
 [
 "^Narxlar yevroga o'girilgan: (.+) \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
 "Цены пересчитаны в евро: $1 (Европейский центральный банк, $2)."
@@ -1637,10 +1677,6 @@
 [
 "^Tanlandi: (\\d) / 3$",
 "Выбрано: $1 / 3"
-],
-[
-"^Italiya muddatlari har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida qayta tekshiriladi\\. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
-"Сроки по Италии каждую неделю перепроверяются по официальным источникам (университеты, MUR, посольство, DSU) с помощью ИИ. Другие страны пока не входят в еженедельную проверку: дата последней проверки указана на странице университета. Каждая дата добавляется только после подтверждения официальным источником. Последнее обновление: $1"
 ],
 [
 "^(\\d\\d\\.\\d\\d\\.\\d{4}) dan beri$",

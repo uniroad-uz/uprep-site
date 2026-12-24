@@ -1485,9 +1485,49 @@
 "5 davlatdagi 145 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "145 main universities in 5 countries: entry requirements, deadlines, courses and fees",
 "Nemis tilidagi dasturlar": "Programmes in German",
 "Qanday topshiriladi": "How to apply",
-"Uy, sug'urta, ish va kundalik to'lovlar": "Housing, insurance, work and everyday payments"
+"Uy, sug'urta, ish va kundalik to'lovlar": "Housing, insurance, work and everyday payments",
+"Stipendiya qidirish": "Scholarship search",
+"Stipendiya yoki universitet nomi": "Scholarship or university name",
+"Har qanday fuqarolik": "Any citizenship",
+"Hamma turlari": "All types",
+"To'liq: kontrakt va yashash puli": "Full: tuition and living costs",
+"Naqd pul yoki oylik": "Cash or monthly payment",
+"Kontraktdan chegirma": "Tuition discount",
+"Har qanday muddat": "Any deadline",
+"Hozir topshirish mumkin": "Open now",
+"60 kun ichida tugaydi": "Closes within 60 days",
+"Alohida ariza yo'q": "No separate application",
+"Hozir yopiq": "Closed now",
+"Sanasi rasmiy sahifada": "Date on the official page",
+"Shartlar va topshirish tartibi": "Conditions and how to apply",
+"Shartlar": "Conditions",
+"Bunday stipendiya topilmadi. Bitta filtrni olib tashlang yoki «Tozalash»ni bosing.": "No scholarship found. Remove one filter or press “Clear”.",
+"Hozir yopiq. Keyingi qabulga tayyorlaning:": "Closed now. Prepare for the next round:",
+"Davlat bo'yicha to'liq ma'lumot": "Full details by country",
+"5 davlat stipendiyalaridan qidirish": "Search scholarships in 5 countries",
+"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "This list does not cover every scholarship: it has only those whose official page we have read and checked. If your university is not listed, it may still offer one. Check the conditions and deadline on the official page before you apply."
 },
 "p": [
+[
+"^Muddatlar har hafta rasmiy manbalardan AI yordamida qayta tekshiriladi: Italiya to'liq, qolgan 4 davlat universitetlari navbat bilan\\. Har bir universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
+"Deadlines are re-checked every week against official sources with the help of AI: Italy in full, universities in the other 4 countries in turn. Each university page shows the date of the last check. A date is added only after an official source confirms it. Last update: $1"
+],
+[
+"^(\\d{1,2}\\.\\d{2}\\.\\d{4}) dan ochiladi$",
+"opens $1"
+],
+[
+"^(\\d{1,2}\\.\\d{2}\\.\\d{4}) gacha$",
+"until $1"
+],
+[
+"^(\\d+) ta stipendiya$",
+"$1 scholarships"
+],
+[
+"^5 davlatdagi (\\d+) ta stipendiya va chegirma bitta ro'yxatda\\. O'zingizga mosini tanlang\\.$",
+"$1 scholarships and discounts from 5 countries in one list. Pick the ones that suit you."
+],
 [
 "^Narxlar yevroga o'girilgan: (.+) \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
 "Prices converted to euros: $1 (European Central Bank, $2)."
@@ -1635,10 +1675,6 @@
 [
 "^Tanlandi: (\\d) / 3$",
 "Selected: $1 / 3"
-],
-[
-"^Italiya muddatlari har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida qayta tekshiriladi\\. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
-"Italian deadlines are rechecked every week against official sources (universities, MUR, the embassy, DSU) with the help of AI. Other countries are not part of the weekly check yet: each university page shows the date it was last checked. A date is added only after an official source confirms it. Last update: $1"
 ],
 [
 "^(\\d\\d\\.\\d\\d\\.\\d{4}) dan beri$",

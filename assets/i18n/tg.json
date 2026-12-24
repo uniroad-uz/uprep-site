@@ -1491,9 +1491,49 @@
 "5 davlatdagi 145 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "145 донишгоҳи асосӣ дар 5 давлат: шартҳои қабул, мӯҳлатҳо, самтҳо ва нархҳо",
 "Nemis tilidagi dasturlar": "Барномаҳо ба забони олмонӣ",
 "Qanday topshiriladi": "Чӣ тавр ариза дода мешавад",
-"Uy, sug'urta, ish va kundalik to'lovlar": "Хона, суғурта, кор ва пардохтҳои рӯзмарра"
+"Uy, sug'urta, ish va kundalik to'lovlar": "Хона, суғурта, кор ва пардохтҳои рӯзмарра",
+"Stipendiya qidirish": "Ҷустуҷӯи стипендия",
+"Stipendiya yoki universitet nomi": "Номи стипендия ё донишгоҳ",
+"Har qanday fuqarolik": "Ҳар шаҳрвандӣ",
+"Hamma turlari": "Ҳамаи намудҳо",
+"To'liq: kontrakt va yashash puli": "Пурра: пули таҳсил ва зиндагӣ",
+"Naqd pul yoki oylik": "Пули нақд ё моҳона",
+"Kontraktdan chegirma": "Тахфиф аз пули таҳсил",
+"Har qanday muddat": "Ҳар мӯҳлат",
+"Hozir topshirish mumkin": "Ҳоло супоридан мумкин",
+"60 kun ichida tugaydi": "Дар 60 рӯз пӯшида мешавад",
+"Alohida ariza yo'q": "Аризаи алоҳида лозим нест",
+"Hozir yopiq": "Ҳоло пӯшида",
+"Sanasi rasmiy sahifada": "Мӯҳлат дар саҳифаи расмӣ",
+"Shartlar va topshirish tartibi": "Шартҳо ва тартиби супоридан",
+"Shartlar": "Шартҳо",
+"Bunday stipendiya topilmadi. Bitta filtrni olib tashlang yoki «Tozalash»ni bosing.": "Чунин стипендия ёфт нашуд. Як филтрро бардоред ё «Тоза кардан»-ро пахш кунед.",
+"Hozir yopiq. Keyingi qabulga tayyorlaning:": "Ҳоло пӯшида. Ба қабули навбатӣ омода шавед:",
+"Davlat bo'yicha to'liq ma'lumot": "Маълумоти пурра аз рӯи кишвар",
+"5 davlat stipendiyalaridan qidirish": "Ҷустуҷӯ дар стипендияҳои 5 кишвар",
+"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "Ин рӯйхат ҳамаи стипендияҳоро дар бар намегирад: танҳо онҳое ҳастанд, ки саҳифаи расмиашонро хонда санҷидаем. Агар донишгоҳи шумо дар рӯйхат набошад, ин маънои онро надорад, ки стипендия надорад. Пеш аз супоридан шарт ва мӯҳлатро дар саҳифаи расмӣ боз санҷед."
 },
 "p": [
+[
+"^Muddatlar har hafta rasmiy manbalardan AI yordamida qayta tekshiriladi: Italiya to'liq, qolgan 4 davlat universitetlari navbat bilan\\. Har bir universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
+"Мӯҳлатҳо ҳар ҳафта аз манбаъҳои расмӣ бо ёрии ЗС аз нав санҷида мешаванд: Италия пурра, донишгоҳҳои 4 кишвари дигар бо навбат. Дар саҳифаи ҳар донишгоҳ санаи санҷиши охирин навишта шудааст. Ҳар сана танҳо пас аз тасдиқи манбаи расмӣ илова мешавад. Навсозии охирин: $1"
+],
+[
+"^(\\d{1,2}\\.\\d{2}\\.\\d{4}) dan ochiladi$",
+"аз $1 кушода мешавад"
+],
+[
+"^(\\d{1,2}\\.\\d{2}\\.\\d{4}) gacha$",
+"то $1"
+],
+[
+"^(\\d+) ta stipendiya$",
+"$1 стипендия"
+],
+[
+"^5 davlatdagi (\\d+) ta stipendiya va chegirma bitta ro'yxatda\\. O'zingizga mosini tanlang\\.$",
+"$1 стипендия ва тахфиф аз 5 кишвар дар як рӯйхат. Мувофиқи худро интихоб кунед."
+],
 [
 "^Narxlar yevroga o'girilgan: (.+) \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
 "Нархҳо ба евро гардонда шуданд: $1 (Бонки марказии Аврупо, $2)."
@@ -1641,10 +1681,6 @@
 [
 "^Tanlandi: (\\d) / 3$",
 "Интихоб шуд: $1 / 3"
-],
-[
-"^Italiya muddatlari har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida qayta tekshiriladi\\. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
-"Мӯҳлатҳои Италия ҳар ҳафта аз рӯи манбаъҳои расмӣ (донишгоҳҳо, MUR, сафорат, DSU) бо ёрии зеҳни сунъӣ аз нав санҷида мешаванд. Кишварҳои дигар ҳоло ба санҷиши ҳафтагӣ дохил нестанд: санаи санҷиши охирин дар саҳифаи донишгоҳ навишта шудааст. Ҳар сана танҳо пас аз тасдиқи манбаи расмӣ илова мешавад. Навсозии охирин: $1"
 ],
 [
 "^(\\d\\d\\.\\d\\d\\.\\d{4}) dan beri$",

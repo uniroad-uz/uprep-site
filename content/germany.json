@@ -667,7 +667,14 @@
           }
         ],
         "checked": "24.12.2026"
-      }
+      },
+      "_g": [
+        {
+          "l": "mp",
+          "k": "month",
+          "d": "2.11.2026"
+        }
+      ]
     },
     {
       "name": "Deutschlandstipendium",
@@ -703,7 +710,13 @@
           }
         ],
         "checked": "24.12.2026"
-      }
+      },
+      "_g": [
+        {
+          "l": "bm",
+          "k": "month"
+        }
+      ]
     },
     {
       "name": "Universitetning o'z grantlari",
@@ -735,7 +748,12 @@
           }
         ],
         "checked": "24.12.2026"
-      }
+      },
+      "_g": [
+        {
+          "k": "month"
+        }
+      ]
     }
   ],
   "unis": [
@@ -877,6 +895,11 @@
         "dl": "Yangi talabalar uchun: qishki semestr 15-iyulgacha, yozgi semestr 15-yanvargacha.",
         "src": [
           "https://www.uni-heidelberg.de/en/study/management-of-studies/semester-fees/tuition-fees-for-international-students"
+        ],
+        "_g": [
+          {
+            "k": "cut"
+          }
         ]
       }
     },
@@ -1346,6 +1369,12 @@
         "dl": "Ehtiyojga qarab, qishki semestr: bakalavr 15.05–15.07, magistratura 1.01–31.05. Yozgi semestr, magistratura: 1.11–15.01.",
         "src": [
           "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers"
+        ],
+        "_g": [
+          {
+            "l": "bm",
+            "k": "cut"
+          }
         ]
       }
     },

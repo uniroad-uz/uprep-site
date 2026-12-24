@@ -623,14 +623,26 @@
           }
         ],
         "checked": "24.12.2026"
-      }
+      },
+      "_g": [
+        {
+          "l": "bmp",
+          "k": "full",
+          "d": "15.01.2027"
+        }
+      ]
     },
     {
       "name": "Universitetning o'z chegirmalari",
       "amount": "Dasturga qarab",
       "who": "O'z hisobidan o'qiydiganlar; ba'zi universitetlar a'lochilarga kontraktdan chegirma beradi",
       "when": "Har bir universitet sahifasida",
-      "url": "https://www.studyinhungary.hu"
+      "url": "https://www.studyinhungary.hu",
+      "_g": [
+        {
+          "k": "cut"
+        }
+      ]
     }
   ],
   "unis": [

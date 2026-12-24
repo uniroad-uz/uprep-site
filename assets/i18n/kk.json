@@ -1491,9 +1491,49 @@
 "5 davlatdagi 145 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "5 елдегі 145 негізгі университет: қабылдау шарттары, мерзімдер, бағыттар және бағалар",
 "Nemis tilidagi dasturlar": "Неміс тіліндегі бағдарламалар",
 "Qanday topshiriladi": "Қалай тапсырылады",
-"Uy, sug'urta, ish va kundalik to'lovlar": "Баспана, сақтандыру, жұмыс және күнделікті төлемдер"
+"Uy, sug'urta, ish va kundalik to'lovlar": "Баспана, сақтандыру, жұмыс және күнделікті төлемдер",
+"Stipendiya qidirish": "Стипендия іздеу",
+"Stipendiya yoki universitet nomi": "Стипендия немесе университет атауы",
+"Har qanday fuqarolik": "Кез келген азаматтық",
+"Hamma turlari": "Барлық түрлері",
+"To'liq: kontrakt va yashash puli": "Толық: оқу ақысы және күнкөріс",
+"Naqd pul yoki oylik": "Ақшалай немесе ай сайынғы төлем",
+"Kontraktdan chegirma": "Оқу ақысына жеңілдік",
+"Har qanday muddat": "Кез келген мерзім",
+"Hozir topshirish mumkin": "Қазір тапсыруға болады",
+"60 kun ichida tugaydi": "60 күн ішінде жабылады",
+"Alohida ariza yo'q": "Бөлек өтінім керек емес",
+"Hozir yopiq": "Қазір жабық",
+"Sanasi rasmiy sahifada": "Мерзімі ресми бетте",
+"Shartlar va topshirish tartibi": "Шарттар және тапсыру тәртібі",
+"Shartlar": "Шарттар",
+"Bunday stipendiya topilmadi. Bitta filtrni olib tashlang yoki «Tozalash»ni bosing.": "Мұндай стипендия табылмады. Бір сүзгіні алып тастаңыз немесе «Тазалау» түймесін басыңыз.",
+"Hozir yopiq. Keyingi qabulga tayyorlaning:": "Қазір жабық. Келесі қабылдауға дайындалыңыз:",
+"Davlat bo'yicha to'liq ma'lumot": "Елдер бойынша толық ақпарат",
+"5 davlat stipendiyalaridan qidirish": "5 елдің стипендияларынан іздеу",
+"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "Бұл тізімде барлық стипендия жоқ: тек ресми бетін оқып тексергендеріміз бар. Университетіңіз тізімде болмаса, оның стипендиясы жоқ деген сөз емес. Тапсырар алдында шарт пен мерзімді ресми беттен қайта тексеріңіз."
 },
 "p": [
+[
+"^Muddatlar har hafta rasmiy manbalardan AI yordamida qayta tekshiriladi: Italiya to'liq, qolgan 4 davlat universitetlari navbat bilan\\. Har bir universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
+"Мерзімдер апта сайын ресми дереккөздерден ЖИ көмегімен қайта тексеріледі: Италия толық, қалған 4 елдің университеттері кезекпен. Әр университет бетінде соңғы тексерілген күні жазылған. Әр күн ресми дереккөз растағаннан кейін ғана қосылады. Соңғы жаңарту: $1"
+],
+[
+"^(\\d{1,2}\\.\\d{2}\\.\\d{4}) dan ochiladi$",
+"$1 ашылады"
+],
+[
+"^(\\d{1,2}\\.\\d{2}\\.\\d{4}) gacha$",
+"$1 дейін"
+],
+[
+"^(\\d+) ta stipendiya$",
+"$1 стипендия"
+],
+[
+"^5 davlatdagi (\\d+) ta stipendiya va chegirma bitta ro'yxatda\\. O'zingizga mosini tanlang\\.$",
+"5 елдегі $1 стипендия мен жеңілдік бір тізімде. Өзіңізге сайын таңдаңыз."
+],
 [
 "^Narxlar yevroga o'girilgan: (.+) \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
 "Бағалар еуроға айналдырылды: $1 (Еуропа орталық банкі, $2)."
@@ -1641,10 +1681,6 @@
 [
 "^Tanlandi: (\\d) / 3$",
 "Таңдалды: $1 / 3"
-],
-[
-"^Italiya muddatlari har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida qayta tekshiriladi\\. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
-"Италия бойынша мерзімдер апта сайын ресми дереккөздер (университеттер, MUR, елшілік, DSU) арқылы ЖИ көмегімен қайта тексеріледі. Басқа елдер әзірге апталық тексеруге кірмейді: соңғы тексерілген күн университет бетінде жазылған. Әр күн ресми дереккөз растағаннан кейін ғана қосылады. Соңғы жаңарту: $1"
 ],
 [
 "^(\\d\\d\\.\\d\\d\\.\\d{4}) dan beri$",

@@ -54,7 +54,7 @@ const TRIM = {
     if (Array.isArray(s.blocks)) p.blocks = free ? s.blocks : s.blocks.map(b => b && typeof b === "object" ? pick(b, ["title", "label"]) : null);
     return p;
   }),
-  dsu: d => ({ national: (d || {}).national || {} }),
+  dsu: d => ({ national: (d || {}).national || {}, search: (d || {}).search, uniScholarships: (d || {}).uniScholarships || [] }),
   // country guides: overview, universities and scholarships stay; only the free step keeps its full text
   germany: (d, base) => countryTrim(d, base),
   hungary: (d, base) => countryTrim(d, base),

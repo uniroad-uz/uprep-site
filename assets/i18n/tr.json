@@ -1489,9 +1489,49 @@
 "5 davlatdagi 145 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "5 ülkedeki 145 başlıca üniversite: kabul şartları, tarihler, bölümler ve ücretler",
 "Nemis tilidagi dasturlar": "Almanca programlar",
 "Qanday topshiriladi": "Nasıl başvurulur",
-"Uy, sug'urta, ish va kundalik to'lovlar": "Ev, sigorta, iş ve günlük ödemeler"
+"Uy, sug'urta, ish va kundalik to'lovlar": "Ev, sigorta, iş ve günlük ödemeler",
+"Stipendiya qidirish": "Burs arama",
+"Stipendiya yoki universitet nomi": "Burs veya üniversite adı",
+"Har qanday fuqarolik": "Tüm vatandaşlıklar",
+"Hamma turlari": "Tüm türler",
+"To'liq: kontrakt va yashash puli": "Tam: öğrenim ücreti ve yaşam gideri",
+"Naqd pul yoki oylik": "Nakit veya aylık ödeme",
+"Kontraktdan chegirma": "Öğrenim ücreti indirimi",
+"Har qanday muddat": "Tüm tarihler",
+"Hozir topshirish mumkin": "Şimdi başvurulabilir",
+"60 kun ichida tugaydi": "60 gün içinde kapanıyor",
+"Alohida ariza yo'q": "Ayrı başvuru gerekmez",
+"Hozir yopiq": "Şu an kapalı",
+"Sanasi rasmiy sahifada": "Tarih resmî sayfada",
+"Shartlar va topshirish tartibi": "Koşullar ve başvuru adımları",
+"Shartlar": "Koşullar",
+"Bunday stipendiya topilmadi. Bitta filtrni olib tashlang yoki «Tozalash»ni bosing.": "Böyle bir burs bulunamadı. Bir filtreyi kaldırın veya «Temizle»ye basın.",
+"Hozir yopiq. Keyingi qabulga tayyorlaning:": "Şu an kapalı. Bir sonraki döneme hazırlanın:",
+"Davlat bo'yicha to'liq ma'lumot": "Ülkelere göre ayrıntılı bilgi",
+"5 davlat stipendiyalaridan qidirish": "5 ülkenin burslarında ara",
+"Bu ro'yxat hamma stipendiyalarni qamrab olmaydi: faqat rasmiy sahifasini o'qib tekshirganlarimiz bor. Universitetingiz ro'yxatda bo'lmasa, uning stipendiyasi yo'q degani emas. Topshirishdan oldin shart va muddatni rasmiy sahifadan qayta tekshiring.": "Bu liste bütün bursları kapsamaz: yalnızca resmî sayfasını okuyup kontrol ettiklerimiz var. Üniversitenizin listede olmaması bursu olmadığı anlamına gelmez. Başvurmadan önce koşulları ve son tarihi resmî sayfadan yeniden kontrol edin."
 },
 "p": [
+[
+"^Muddatlar har hafta rasmiy manbalardan AI yordamida qayta tekshiriladi: Italiya to'liq, qolgan 4 davlat universitetlari navbat bilan\\. Har bir universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
+"Son tarihler her hafta resmî kaynaklardan yapay zekâ yardımıyla yeniden kontrol edilir: İtalya tamamen, diğer 4 ülkenin üniversiteleri sırayla. Her üniversite sayfasında son kontrol tarihi yazar. Bir tarih ancak resmî kaynakla doğrulandıktan sonra eklenir. Son güncelleme: $1"
+],
+[
+"^(\\d{1,2}\\.\\d{2}\\.\\d{4}) dan ochiladi$",
+"$1 tarihinde açılıyor"
+],
+[
+"^(\\d{1,2}\\.\\d{2}\\.\\d{4}) gacha$",
+"son gün $1"
+],
+[
+"^(\\d+) ta stipendiya$",
+"$1 burs"
+],
+[
+"^5 davlatdagi (\\d+) ta stipendiya va chegirma bitta ro'yxatda\\. O'zingizga mosini tanlang\\.$",
+"5 ülkeden $1 burs ve indirim tek listede. Size uygun olanı seçin."
+],
 [
 "^Narxlar yevroga o'girilgan: (.+) \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
 "Ücretler avroya çevrildi: $1 (Avrupa Merkez Bankası, $2)."
@@ -1639,10 +1679,6 @@
 [
 "^Tanlandi: (\\d) / 3$",
 "Seçildi: $1 / 3"
-],
-[
-"^Italiya muddatlari har hafta rasmiy manbalardan \\(universitetlar, MUR, elchixona, DSU\\) AI yordamida qayta tekshiriladi\\. Boshqa davlatlar hozircha haftalik tekshiruvga kirmagan: universitet sahifasida oxirgi tekshirilgan sana yozilgan\\. Har bir sana rasmiy manba bilan tasdiqlanganidan keyingina qo'shiladi\\. Oxirgi yangilanish: (.+)$",
-"İtalya tarihleri her hafta resmî kaynaklardan (üniversiteler, MUR, büyükelçilik, DSU) yapay zekâ yardımıyla yeniden kontrol edilir. Diğer ülkeler henüz haftalık kontrole dâhil değildir: son kontrol tarihi üniversite sayfasında yazar. Her tarih ancak resmî kaynak doğruladıktan sonra eklenir. Son güncelleme: $1"
 ],
 [
 "^(\\d\\d\\.\\d\\d\\.\\d{4}) dan beri$",

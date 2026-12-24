@@ -732,14 +732,32 @@
      }
     ],
     "checked": "24.12.2026"
-   }
+   },
+   "_g": [
+    {
+     "l": "bmp",
+     "k": "full",
+     "c": "UZ KZ TJ",
+     "o": "10.01.2027",
+     "d": "20.02.2027"
+    }
+   ]
   },
   {
    "name": "Türkiye Bursları: Merit dasturi",
    "amount": "Oylik stipendiya ikki barobar",
    "who": "O'rtacha bahosi 90% dan yuqori va SAT 1350–1400 yoki IB 33 hamda TOEFL 80 yoki IELTS 6.5 bo'lganlar. Magistraturaga GRE yoki ALES va IELTS 7.0.",
-   "when": "Türkiye Bursları bilan birga",
-   "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms"
+   "when": "Türkiye Bursları bilan birga: 10.01–20.02.2027",
+   "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+   "_g": [
+    {
+     "l": "bmp",
+     "k": "full",
+     "c": "UZ KZ TJ",
+     "o": "10.01.2027",
+     "d": "20.02.2027"
+    }
+   ]
   },
   {
    "name": "Başarı Bursu",
@@ -763,14 +781,29 @@
      }
     ],
     "checked": "24.12.2026"
-   }
+   },
+   "_g": [
+    {
+     "l": "bm",
+     "k": "month",
+     "c": "UZ KZ TJ",
+     "x": 1
+    }
+   ]
   },
   {
    "name": "METU: magistraturada chegirma",
    "amount": "Kontraktdan 50–100%",
    "who": "METU magistraturasiga topshirganlar, o'rtacha bahoga qarab.",
    "when": "Magistratura arizasi bilan birga",
-   "url": "https://iso.metu.edu.tr/en/system/files/grad-handout-eng.pdf"
+   "url": "https://iso.metu.edu.tr/en/system/files/grad-handout-eng.pdf",
+   "_g": [
+    {
+     "l": "m",
+     "k": "cut",
+     "a": 1
+    }
+   ]
   }
  ],
  "landAll": "Barcha shaharlar",
