@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:89946330be249120b6d3@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:NHL Stenden: Avrupa dışından öğrenciler\, birçok program
@@ -30,6 +30,29 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Yarın: NHL Stenden: Avrupa dışından öğrenciler\, birçok 
  program
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d6d2fb33873796f8fc11@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:NHL Stenden: Yüksek lisans
+DESCRIPTION:Yüksek lisans (31.05.2027)\n\nŞartlar ve belgeler: https://un
+ iroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universitetlar/nhlsten
+ den
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/nhlstenden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: NHL Stenden: Yüksek lisans
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: NHL Stenden: Yüksek lisans
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

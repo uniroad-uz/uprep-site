@@ -9,8 +9,31 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:2ee9520bf20d7f88e820@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Wageningen: Master's
+DESCRIPTION:Master's (15.04.2027)\n\nRequirements and documents: https://un
+ iroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universitetlar/wagenin
+ gen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/wageningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Wageningen: Master's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Wageningen: Master's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:31df1f8cc7d126ba5f2f@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Wageningen: Register in Studielink (the page does not state the yea

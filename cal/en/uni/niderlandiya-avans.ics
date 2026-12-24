@@ -9,8 +9,30 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:403526a9dbc09791433d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Avans: Master's
+DESCRIPTION:Master's (01.05.2027)\n\nRequirements and documents: https://un
+ iroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universitetlar/avans
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#niderlandiya/universit
+ etlar/avans
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Avans: Master's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Avans: Master's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fda9ad63f05f5d9fd059@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Avans: Non-European students\, many programmes

@@ -9,8 +9,54 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:1a05fd84a6fcef13aa01@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Amsterdam UAS: Yüksek lisans\, 1. son tarih
+DESCRIPTION:Yüksek lisans\, 1. son tarih (01.04.2027)\n\nŞartlar ve belge
+ ler: https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/univers
+ itetlar/auas
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/auas
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Amsterdam UAS: Yüksek lisans\, 1. son tarih
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Amsterdam UAS: Yüksek lisans\, 1. son tarih
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d8a55c1021ad2d4b13bd@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Amsterdam UAS: Yüksek lisans\, 2. son tarih
+DESCRIPTION:Yüksek lisans\, 2. son tarih (15.04.2027)\n\nŞartlar ve belge
+ ler: https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/univers
+ itetlar/auas
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/auas
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Amsterdam UAS: Yüksek lisans\, 2. son tarih
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Amsterdam UAS: Yüksek lisans\, 2. son tarih
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:83d25ccd68ea08e2b922@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Amsterdam UAS: Lisans programları (vize gerekiyorsa çok daha önc

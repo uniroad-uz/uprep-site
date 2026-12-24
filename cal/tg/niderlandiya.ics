@@ -10,8 +10,36 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:77e18984e4c9f94ff077@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:TU/e Scholarship for Excellence (23:59): қабули ариза б
+ арои магистратура тамом мешавад
+DESCRIPTION:TU/e Scholarship for Excellence (23:59): қабули ариз
+ а барои магистратура тамом мешавад (01.01.20
+ 27)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: TU/e Scholarship for Excellence (23:59):
+  қабули ариза барои магистратура тамом м
+ ешавад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: TU/e Scholarship for Excellence (23:59): қабул
+ и ариза барои магистратура тамом мешава
+ д
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:886751ee123e687cf9ba@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Studielink: Қабули ариза ба барномаҳои ҷо
@@ -39,37 +67,170 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8389ce48a4bcf9e0769c@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-SUMMARY:Radboud Scholarship: қабули аризаҳо барои маг
- истратура ба охир мерасад (23:59\; ариза боя
- д пурра бошад)
-DESCRIPTION:Radboud Scholarship: қабули аризаҳо барои м
- агистратура ба охир мерасад (23:59\; ариза б
- ояд пурра бошад) (14.02.2027)\n\nҲамаи мӯҳлатҳо:
-  https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+UID:30130cadb784a7d062ff@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:UvA: Amsterdam Merit Scholarship: қабули ариза баро
+ и магистратура тамом мешавад
+DESCRIPTION:Amsterdam Merit Scholarship: қабули ариза барои
+  магистратура тамом мешавад (15.01.2027)\n\nҲам
+ аи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#ka
+ lendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Radboud Scholarship: қабули ари
- заҳо барои магистратура ба охир мерасад 
- (23:59\; ариза бояд пурра бошад)
+DESCRIPTION:1 ҳафта монд: UvA: Amsterdam Merit Scholarship: қаб
+ ули ариза барои магистратура тамом меша
+ вад
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Radboud Scholarship: қабули аризаҳо б
- арои магистратура ба охир мерасад (23:59\; а
- риза бояд пурра бошад)
+DESCRIPTION:Фардо: UvA: Amsterdam Merit Scholarship: қабули ар
+ иза барои магистратура тамом мешавад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a23c521d9f01f6826f30@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Radboud Scholarship (23:59): қабули ариза барои м
+ агистратура тамом мешавад
+DESCRIPTION:Radboud Scholarship (23:59): қабули ариза барои
+  магистратура тамом мешавад (31.01.2027)\n\nҲам
+ аи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#ka
+ lendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Radboud Scholarship (23:59): қабул
+ и ариза барои магистратура тамом мешава
+ д
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Radboud Scholarship (23:59): қабули ариз
+ а барои магистратура тамом мешавад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:092af18f249d2b026212@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Groningen: NL Scholarship (5 000 €): қабули ариза ба
+ рои магистратура тамом мешавад
+DESCRIPTION:NL Scholarship (5 000 €): қабули ариза барои 
+ магистратура тамом мешавад (01.02.2027)\n\nҲам
+ аи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#ka
+ lendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Groningen: NL Scholarship (5 000 €): 
+ қабули ариза барои магистратура тамом м
+ ешавад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Groningen: NL Scholarship (5 000 €): қабули
+  ариза барои магистратура тамом мешавад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4af00a0f1a572c759a2f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Utrecht: NL Scholarship\, LEGITS (23:59): қабули ариза 
+ барои магистратура тамом мешавад
+DESCRIPTION:NL Scholarship\, LEGITS (23:59): қабули ариза бар
+ ои магистратура тамом мешавад (01.02.2027)\n\nҲ
+ амаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=t
+ g#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Utrecht: NL Scholarship\, LEGITS (23:59)
+ : қабули ариза барои магистратура тамом 
+ мешавад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Utrecht: NL Scholarship\, LEGITS (23:59): қабу
+ ли ариза барои магистратура тамом мешав
+ ад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c77b7dd84b9e49e1dd8a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:VU Amsterdam: VU Fellowship (23:59): қабули ариза бар
+ ои магистратура тамом мешавад
+DESCRIPTION:VU Fellowship (23:59): қабули ариза барои ма
+ гистратура тамом мешавад (01.02.2027)\n\nҲамаи 
+ мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalenda
+ r
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: VU Amsterdam: VU Fellowship (23:59): қ
+ абули ариза барои магистратура тамом ме
+ шавад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: VU Amsterdam: VU Fellowship (23:59): қабули 
+ ариза барои магистратура тамом мешавад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:92cdfac94c84d8ad14d9@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Radboud Scholarship: рӯзи охирин\, ки ҳуҷҷатҳо 
+ бояд пурра бошанд (23:59)
+DESCRIPTION:Radboud Scholarship: рӯзи охирин\, ки ҳуҷҷат
+ ҳо бояд пурра бошанд (23:59) (14.02.2027)\n\nҲамаи 
+ мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalenda
+ r
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Radboud Scholarship: рӯзи охири
+ н\, ки ҳуҷҷатҳо бояд пурра бошанд (23:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Radboud Scholarship: рӯзи охирин\, ки 
+ ҳуҷҷатҳо бояд пурра бошанд (23:59)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:55685590b46fc8450f8c@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Studielink: Дар бисёр донишгоҳҳои тадқиқо
@@ -97,8 +258,35 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:1f092dbdbbcc81c668e1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Tilburg University Waiver (50%): қабули ариза барои
+  магистратура тамом мешавад
+DESCRIPTION:Tilburg University Waiver (50%): қабули ариза бар
+ ои магистратура тамом мешавад (01.04.2027)\n\nҲ
+ амаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=t
+ g#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Tilburg University Waiver (50%): қаб
+ ули ариза барои магистратура тамом меша
+ вад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Tilburg University Waiver (50%): қабули ар
+ иза барои магистратура тамом мешавад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:33d73684f20ab9d96ff3@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Twente: University of Twente Scholarship: қабули аризаҳ
@@ -127,7 +315,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:24b8d8f18e535a943438@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Studielink: Numerus fixus: рақамҳои навбат эълон
@@ -153,8 +341,59 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:91f3e2e947d4aee9ae08@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Hanze Scholarship: қабули ариза барои магист
+ ратура тамом мешавад
+DESCRIPTION:Hanze Scholarship: қабули ариза барои маги
+ стратура тамом мешавад (30.04.2027)\n\nҲамаи мӯ
+ ҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Hanze Scholarship: қабули ариз
+ а барои магистратура тамом мешавад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Hanze Scholarship: қабули ариза баро
+ и магистратура тамом мешавад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:34fbe26215d6b7c58bd6@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:NHL Stenden: NL Scholarship (5 000 €): қабули ариза б
+ арои бакалавр тамом мешавад
+DESCRIPTION:NL Scholarship (5 000 €): қабули ариза барои 
+ бакалавр тамом мешавад (30.04.2027)\n\nҲамаи мӯ
+ ҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: NHL Stenden: NL Scholarship (5 000 €):
+  қабули ариза барои бакалавр тамом мешав
+ ад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: NHL Stenden: NL Scholarship (5 000 €): қабул
+ и ариза барои бакалавр тамом мешавад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ace22f9dd30638ec8d93@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Saxion Talent Scholarship: қабули аризаҳо ба охи
@@ -178,8 +417,34 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:32119c3c7950ee3d6a08@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:HU\, HZ: NL Scholarship (5 000 €): қабули ариза бар
+ ои бакалавр тамом мешавад
+DESCRIPTION:NL Scholarship (5 000 €): қабули ариза барои 
+ бакалавр тамом мешавад (01.05.2027)\n\nҲамаи мӯ
+ ҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: HU\, HZ: NL Scholarship (5 000 €): қ
+ абули ариза барои бакалавр тамом мешава
+ д
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: HU\, HZ: NL Scholarship (5 000 €): қабули 
+ ариза барои бакалавр тамом мешавад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:77add615457adec187eb@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Studielink: Қабули ариза ба бисёр барнома

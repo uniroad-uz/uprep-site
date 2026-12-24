@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:fda9ad63f05f5d9fd059@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Avans: Еуропадан тыс студенттер\, көпте
@@ -32,6 +32,29 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: Avans: Еуропадан тыс студентте
  р\, көптеген бағдарламалар
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:403526a9dbc09791433d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Avans: Магистратура
+DESCRIPTION:Магистратура (01.05.2027)\n\nТалаптар ме
+ н құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#nide
+ rlandiya/universitetlar/avans
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/avans
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Avans: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Avans: Магистратура
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

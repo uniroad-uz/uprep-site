@@ -9,8 +9,31 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:22a5dc10f0aa52481a6d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:BUas: Магистратура
+DESCRIPTION:Магистратура (01.05.2027)\n\nТребования 
+ и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#ni
+ derlandiya/universitetlar/buas
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universit
+ etlar/buas
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: BUas: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: BUas: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:05b344aadddb0878e25c@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:BUas: Студенты не из Европы\, многие про

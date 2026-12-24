@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:eb147f23c7b5c2d63b43@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Erasmus Rotterdam: International Business Administration\, Psycholo
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876c9bc2152d8cba4aec@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Erasmus Rotterdam: International Bachelor History
@@ -57,6 +57,56 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: Erasmus Rotterdam: International Bachelor History
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d9eb85223ea7d0c341c7@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Erasmus Rotterdam: Магистратура\, мӯҳлати 1
+DESCRIPTION:Магистратура\, мӯҳлати 1 (01.04.2027)\n\nТ
+ алабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=tg#niderlandiya/universitetlar/erasmus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/erasmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Erasmus Rotterdam: Магистрату
+ ра\, мӯҳлати 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Erasmus Rotterdam: Магистратура\, мӯ
+ ҳлати 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7cc28ece37e19873daeb@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Erasmus Rotterdam: Магистратура\, мӯҳлати 2
+DESCRIPTION:Магистратура\, мӯҳлати 2 (15.05.2027)\n\nТ
+ алабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=tg#niderlandiya/universitetlar/erasmus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/erasmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Erasmus Rotterdam: Магистрату
+ ра\, мӯҳлати 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Erasmus Rotterdam: Магистратура\, мӯ
+ ҳлати 2
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

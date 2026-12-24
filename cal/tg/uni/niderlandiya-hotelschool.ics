@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:380b7cf9a1b569fdc039@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Hotelschool The Hague: Барномаи Fast Track
@@ -34,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:08a52e07058f6760092e@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Hotelschool The Hague: Бакалавриати 4-сола
@@ -54,6 +54,30 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: Hotelschool The Hague: Бакалавриати 4-
  сола
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b1712816a57e550fa902@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Hotelschool The Hague: Магистратура
+DESCRIPTION:Магистратура (01.05.2027)\n\nТалабот ва ҳ
+ уҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#niderland
+ iya/universitetlar/hotelschool
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/hotelschool
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Hotelschool The Hague: Магистра
+ тура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Hotelschool The Hague: Магистратура
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

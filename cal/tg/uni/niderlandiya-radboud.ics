@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:0077c93438ffebec4025@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Radboud: Барномаҳои numerus fixus (ҷояшон маҳд
@@ -36,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e26463efeb01819168d4@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Radboud: Донишҷӯёни берун аз Аврупо\, бис
@@ -58,6 +58,29 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: Radboud: Донишҷӯёни берун аз Ав
  рупо\, бисёр барномаҳо
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1eb0a4e4afaa42cdd5ca@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Radboud: Магистратура
+DESCRIPTION:Магистратура (01.04.2027)\n\nТалабот ва ҳ
+ уҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#niderland
+ iya/universitetlar/radboud
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/radboud
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Radboud: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Radboud: Магистратура
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

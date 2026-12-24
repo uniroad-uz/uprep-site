@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:eb147f23c7b5c2d63b43@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Erasmus Rotterdam: International Business Administration\, Psycholo
@@ -36,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876c9bc2152d8cba4aec@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Erasmus Rotterdam: International Bachelor History
@@ -55,6 +55,52 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Erasmus Rotterdam: International Bachelor History
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d9eb85223ea7d0c341c7@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Erasmus Rotterdam: Magistratura\, 1-muddat
+DESCRIPTION:Magistratura\, 1-muddat (01.04.2027)\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/erasm
+ us
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/er
+ asmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Erasmus Rotterdam: Magistratura\, 1-muddat
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Erasmus Rotterdam: Magistratura\, 1-muddat
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7cc28ece37e19873daeb@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Erasmus Rotterdam: Magistratura\, 2-muddat
+DESCRIPTION:Magistratura\, 2-muddat (15.05.2027)\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/erasm
+ us
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/er
+ asmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Erasmus Rotterdam: Magistratura\, 2-muddat
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Erasmus Rotterdam: Magistratura\, 2-muddat
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

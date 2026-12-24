@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:31df1f8cc7d126ba5f2f@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Wageningen: Бақайдгирӣ дар Studielink (дар саҳи
@@ -32,6 +32,29 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: Wageningen: Бақайдгирӣ дар Studielink 
  (дар саҳифа сол навишта нашудааст)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2ee9520bf20d7f88e820@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Wageningen: Магистратура
+DESCRIPTION:Магистратура (15.04.2027)\n\nТалабот ва ҳ
+ уҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#niderland
+ iya/universitetlar/wageningen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/wageningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Wageningen: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Wageningen: Магистратура
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

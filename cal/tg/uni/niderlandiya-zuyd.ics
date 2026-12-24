@@ -9,8 +9,56 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:34abe33a068d4187978b@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Zuyd: Магистратура\, мӯҳлати 1
+DESCRIPTION:Магистратура\, мӯҳлати 1 (01.03.2027)\n\nТ
+ алабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=tg#niderlandiya/universitetlar/zuyd
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/zuyd
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Zuyd: Магистратура\, мӯҳ
+ лати 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Zuyd: Магистратура\, мӯҳлати 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:82fd98c1ed564860c56a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Zuyd: Магистратура\, мӯҳлати 2
+DESCRIPTION:Магистратура\, мӯҳлати 2 (01.05.2027)\n\nТ
+ алабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=tg#niderlandiya/universitetlar/zuyd
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/zuyd
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Zuyd: Магистратура\, мӯҳ
+ лати 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Zuyd: Магистратура\, мӯҳлати 2
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:c4757fc4bd029e1df802@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Zuyd: Донишҷӯёни берун аз Аврупо\, бисё
@@ -32,6 +80,30 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: Zuyd: Донишҷӯёни берун аз Авру
  по\, бисёр барномаҳо
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8f39d95662237daddb30@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Zuyd: Магистратура\, мӯҳлати 3
+DESCRIPTION:Магистратура\, мӯҳлати 3 (01.06.2027)\n\nТ
+ алабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=tg#niderlandiya/universitetlar/zuyd
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/zuyd
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Zuyd: Магистратура\, мӯҳ
+ лати 3
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Zuyd: Магистратура\, мӯҳлати 3
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

@@ -9,8 +9,33 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:77e18984e4c9f94ff077@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:TU/e Scholarship for Excellence (23:59): magistratura uchun ariza t
+ ugaydi
+DESCRIPTION:TU/e Scholarship for Excellence (23:59): magistratura uchun ari
+ za tugaydi (01.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/
+ uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: TU/e Scholarship for Excellence (23:59): magistr
+ atura uchun ariza tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: TU/e Scholarship for Excellence (23:59): magistratura u
+ chun ariza tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:886751ee123e687cf9ba@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Studielink: O'rni cheklangan (numerus fixus) dasturlarga ariza tuga
@@ -34,33 +59,156 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8389ce48a4bcf9e0769c@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-SUMMARY:Radboud Scholarship: magistratura uchun ariza tugaydi (23:59\; ariz
- a to'liq bo'lishi kerak)
-DESCRIPTION:Radboud Scholarship: magistratura uchun ariza tugaydi (23:59\; 
- ariza to'liq bo'lishi kerak) (14.02.2027)\n\nBarcha muddatlar: https://uni
- road-uz.github.io/uprep-site/#kalendar
+UID:30130cadb784a7d062ff@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:UvA: Amsterdam Merit Scholarship: magistratura uchun ariza tugaydi
+DESCRIPTION:Amsterdam Merit Scholarship: magistratura uchun ariza tugaydi (
+ 15.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#
+ kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Radboud Scholarship: magistratura uchun ariza tu
- gaydi (23:59\; ariza to'liq bo'lishi kerak)
+DESCRIPTION:1 hafta qoldi: UvA: Amsterdam Merit Scholarship: magistratura u
+ chun ariza tugaydi
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Radboud Scholarship: magistratura uchun ariza tugaydi (
- 23:59\; ariza to'liq bo'lishi kerak)
+DESCRIPTION:Ertaga: UvA: Amsterdam Merit Scholarship: magistratura uchun ar
+ iza tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a23c521d9f01f6826f30@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Radboud Scholarship (23:59): magistratura uchun ariza tugaydi
+DESCRIPTION:Radboud Scholarship (23:59): magistratura uchun ariza tugaydi (
+ 31.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#
+ kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Radboud Scholarship (23:59): magistratura uchun 
+ ariza tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Radboud Scholarship (23:59): magistratura uchun ariza t
+ ugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:092af18f249d2b026212@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Groningen: NL Scholarship (5 000 €): magistratura uchun ariza tug
+ aydi
+DESCRIPTION:NL Scholarship (5 000 €): magistratura uchun ariza tugaydi (0
+ 1.02.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#k
+ alendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Groningen: NL Scholarship (5 000 €): magistrat
+ ura uchun ariza tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Groningen: NL Scholarship (5 000 €): magistratura uch
+ un ariza tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4af00a0f1a572c759a2f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Utrecht: NL Scholarship\, LEGITS (23:59): magistratura uchun ariza 
+ tugaydi
+DESCRIPTION:NL Scholarship\, LEGITS (23:59): magistratura uchun ariza tugay
+ di (01.02.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-si
+ te/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Utrecht: NL Scholarship\, LEGITS (23:59): magist
+ ratura uchun ariza tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Utrecht: NL Scholarship\, LEGITS (23:59): magistratura 
+ uchun ariza tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c77b7dd84b9e49e1dd8a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:VU Amsterdam: VU Fellowship (23:59): magistratura uchun ariza tugay
+ di
+DESCRIPTION:VU Fellowship (23:59): magistratura uchun ariza tugaydi (01.02.
+ 2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalend
+ ar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: VU Amsterdam: VU Fellowship (23:59): magistratur
+ a uchun ariza tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: VU Amsterdam: VU Fellowship (23:59): magistratura uchun
+  ariza tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:92cdfac94c84d8ad14d9@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Radboud Scholarship: hujjatlar to'liq bo'lishi kerak bo'lgan oxirgi
+  kun (23:59)
+DESCRIPTION:Radboud Scholarship: hujjatlar to'liq bo'lishi kerak bo'lgan ox
+ irgi kun (23:59) (14.02.2027)\n\nBarcha muddatlar: https://uniroad-uz.gith
+ ub.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Radboud Scholarship: hujjatlar to'liq bo'lishi k
+ erak bo'lgan oxirgi kun (23:59)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Radboud Scholarship: hujjatlar to'liq bo'lishi kerak bo
+ 'lgan oxirgi kun (23:59)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:55685590b46fc8450f8c@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Studielink: Ko'p tadqiqot universitetlarida Yevropadan tashqari tal
@@ -84,8 +232,32 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:1f092dbdbbcc81c668e1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Tilburg University Waiver (50%): magistratura uchun ariza tugaydi
+DESCRIPTION:Tilburg University Waiver (50%): magistratura uchun ariza tugay
+ di (01.04.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-si
+ te/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Tilburg University Waiver (50%): magistratura uc
+ hun ariza tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Tilburg University Waiver (50%): magistratura uchun ari
+ za tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:33d73684f20ab9d96ff3@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Twente: University of Twente Scholarship: magistratura uchun ariza 
@@ -110,7 +282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:24b8d8f18e535a943438@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Studielink: Numerus fixus: o'rin raqamlari e'lon qilinadi\, javob u
@@ -134,8 +306,55 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:91f3e2e947d4aee9ae08@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Hanze Scholarship: magistratura uchun ariza tugaydi
+DESCRIPTION:Hanze Scholarship: magistratura uchun ariza tugaydi (30.04.2027
+ )\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Hanze Scholarship: magistratura uchun ariza tuga
+ ydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Hanze Scholarship: magistratura uchun ariza tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:34fbe26215d6b7c58bd6@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:NHL Stenden: NL Scholarship (5 000 €): bakalavr uchun ariza tugay
+ di
+DESCRIPTION:NL Scholarship (5 000 €): bakalavr uchun ariza tugaydi (30.04
+ .2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalen
+ dar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: NHL Stenden: NL Scholarship (5 000 €): bakalav
+ r uchun ariza tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: NHL Stenden: NL Scholarship (5 000 €): bakalavr uchun
+  ariza tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ace22f9dd30638ec8d93@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Saxion Talent Scholarship: ariza tugaydi
@@ -155,8 +374,32 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:32119c3c7950ee3d6a08@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:HU\, HZ: NL Scholarship (5 000 €): bakalavr uchun ariza tugaydi
+DESCRIPTION:NL Scholarship (5 000 €): bakalavr uchun ariza tugaydi (01.05
+ .2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalen
+ dar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: HU\, HZ: NL Scholarship (5 000 €): bakalavr uc
+ hun ariza tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: HU\, HZ: NL Scholarship (5 000 €): bakalavr uchun ari
+ za tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:77add615457adec187eb@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Studielink: Boshqa ko'p dasturlarga ariza tugaydi: sanani universit

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:fda9ad63f05f5d9fd059@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Avans: Avrupa dışından öğrenciler\, birçok program
@@ -30,6 +30,28 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Yarın: Avans: Avrupa dışından öğrenciler\, birçok progra
  m
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:403526a9dbc09791433d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Avans: Yüksek lisans
+DESCRIPTION:Yüksek lisans (01.05.2027)\n\nŞartlar ve belgeler: https://un
+ iroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universitetlar/avans
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#niderlandiya/universit
+ etlar/avans
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Avans: Yüksek lisans
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Avans: Yüksek lisans
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

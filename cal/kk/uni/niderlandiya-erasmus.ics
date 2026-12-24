@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:eb147f23c7b5c2d63b43@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Erasmus Rotterdam: International Business Administration\, Psycholo
@@ -39,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876c9bc2152d8cba4aec@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Erasmus Rotterdam: International Bachelor History
@@ -58,6 +58,56 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: Erasmus Rotterdam: International Bachelor History
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d9eb85223ea7d0c341c7@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Erasmus Rotterdam: Магистратура\, 1-мерзім
+DESCRIPTION:Магистратура\, 1-мерзім (01.04.2027)\n\nТа
+ лаптар мен құжаттар: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=kk#niderlandiya/universitetlar/erasmus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/erasmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Erasmus Rotterdam: Магистрату
+ ра\, 1-мерзім
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Erasmus Rotterdam: Магистратура\, 1-м
+ ерзім
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7cc28ece37e19873daeb@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Erasmus Rotterdam: Магистратура\, 2-мерзім
+DESCRIPTION:Магистратура\, 2-мерзім (15.05.2027)\n\nТа
+ лаптар мен құжаттар: https://uniroad-uz.github.io/uprep-s
+ ite/?lang=kk#niderlandiya/universitetlar/erasmus
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#niderlandiya/universit
+ etlar/erasmus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Erasmus Rotterdam: Магистрату
+ ра\, 2-мерзім
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Erasmus Rotterdam: Магистратура\, 2-м
+ ерзім
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:89946330be249120b6d3@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:NHL Stenden: Донишҷӯёни берун аз Аврупо\, б
@@ -32,6 +32,29 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: NHL Stenden: Донишҷӯёни берун аз 
  Аврупо\, бисёр барномаҳо
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d6d2fb33873796f8fc11@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:NHL Stenden: Магистратура
+DESCRIPTION:Магистратура (31.05.2027)\n\nТалабот ва ҳ
+ уҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#niderland
+ iya/universitetlar/nhlstenden
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#niderlandiya/universit
+ etlar/nhlstenden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: NHL Stenden: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: NHL Stenden: Магистратура
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

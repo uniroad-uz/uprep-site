@@ -9,8 +9,56 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:7c2213bf501250a6d24f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Fontys: Магистратура\, срок 1
+DESCRIPTION:Магистратура\, срок 1 (31.03.2027)\n\nТреб
+ ования и документы: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=ru#niderlandiya/universitetlar/fontys
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universit
+ etlar/fontys
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Fontys: Магистратур
+ а\, срок 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Fontys: Магистратура\, срок 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dcab2741dc0be258dfd6@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Fontys: Магистратура\, срок 2
+DESCRIPTION:Магистратура\, срок 2 (01.05.2027)\n\nТреб
+ ования и документы: https://uniroad-uz.github.io/uprep-sit
+ e/?lang=ru#niderlandiya/universitetlar/fontys
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#niderlandiya/universit
+ etlar/fontys
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Fontys: Магистратур
+ а\, срок 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Fontys: Магистратура\, срок 2
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:e12c82d842ce029579e7@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Fontys: Набор на сентябрь

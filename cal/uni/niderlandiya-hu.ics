@@ -9,8 +9,29 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:1ffc37de16ce8c31a5a4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:HU Utrecht: Magistratura
+DESCRIPTION:Magistratura (31.05.2027)\n\nTalablar va hujjatlar: https://uni
+ road-uz.github.io/uprep-site/#niderlandiya/universitetlar/hu
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/hu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: HU Utrecht: Magistratura
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: HU Utrecht: Magistratura
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:38b04539ed1fc69b4fe8@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:HU Utrecht: Yevropadan tashqarida yashaydigan talabalar

@@ -9,8 +9,54 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:7c2213bf501250a6d24f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Fontys: Magistratura\, 1-muddat
+DESCRIPTION:Magistratura\, 1-muddat (31.03.2027)\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/fonty
+ s
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/fo
+ ntys
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Fontys: Magistratura\, 1-muddat
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Fontys: Magistratura\, 1-muddat
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dcab2741dc0be258dfd6@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Fontys: Magistratura\, 2-muddat
+DESCRIPTION:Magistratura\, 2-muddat (01.05.2027)\n\nTalablar va hujjatlar: 
+ https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/fonty
+ s
+URL:https://uniroad-uz.github.io/uprep-site/#niderlandiya/universitetlar/fo
+ ntys
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Fontys: Magistratura\, 2-muddat
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Fontys: Magistratura\, 2-muddat
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:e12c82d842ce029579e7@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Fontys: Sentyabrdagi qabul
