@@ -1455,11 +1455,70 @@
 "Dastur": "Барнома",
 "Kurs sahifasida": "Дар саҳифаи курс",
 "Topmadik": "Наёфтем",
-"4 davlatdagi 130 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "130 донишгоҳи асосӣ дар 4 кишвар: шартҳои қабул, мӯҳлатҳо, самтҳо ва нархҳо",
-"Bir xil savollar bo'yicha to'rtta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Чор кишвар паҳлӯ ба паҳлӯ аз рӯи саволҳои якхела. Ҳар рақам аз манбаи расмӣ гирифта шудааст.",
-"Germaniya, Vengriya va Buyuk Britaniya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "Дар саҳифаҳои Олмон, Маҷористон ва Британияи Кабир қоидаи марбут ба ин кишвар аввал меояд ва сатри раводид ҷудо нишон дода мешавад."
+"Germaniya, Vengriya va Buyuk Britaniya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "Дар саҳифаҳои Олмон, Маҷористон ва Британияи Кабир қоидаи марбут ба ин кишвар аввал меояд ва сатри раводид ҷудо нишон дода мешавад.",
+"Turkiyada o'qish": "Таҳсил дар Туркия",
+"Turkiya universitetlari": "Донишгоҳҳои Туркия",
+"Turkiyaga 8 qadam": "8 қадам ба Туркия",
+"Turkiyadagi stipendiyalar": "Стипендияҳо дар Туркия",
+"Ariza oynasi (2026)": "Мӯҳлати ариза (2026)",
+"Istanbul": "Истанбул",
+"Anqara": "Анкара",
+"Izmir": "Измир",
+"Bursa": "Бурса",
+"Antalya": "Анталия",
+"Kayseri": "Кайсери",
+"QS reytingi (2027)": "Рейтинги QS (2027)",
+"Reytingda yo'q": "Дар рейтинг нест",
+"Reyting va dasturlar": "Рейтинг ва барномаҳо",
+"Ingliz tilida bakalavr": "Бакалаврӣ ба забони англисӣ",
+"Ingliz tilida magistratura": "Магистратура ба забони англисӣ",
+"Dasturlar ro'yxati": "Рӯйхати барномаҳо",
+"Qabul talablari": "Талаботи қабул",
+"Attestat va diplom": "Аттестат ва диплом",
+"IELTS va TOEFL": "IELTS ва TOEFL",
+"SAT yoki kirish imtihoni": "SAT ё имтиҳони дохилшавӣ",
+"To'lovlar": "Пардохтҳо",
+"Stipendiya va yashash": "Стипендия ва зиндагӣ",
+"Stipendiya: summa va nimani qoplaydi": "Стипендия: маблағ ва чиро мепӯшонад",
+"Stipendiyadan keyin oyiga qancha kerak": "Баъди стипендия моҳе чанд лозим",
+"Shu shaharda yashash": "Зиндагӣ дар ин шаҳр",
+"Stipendiya muddati": "Мӯҳлати стипендия",
+"Rasmiy havolalar": "Пайвандҳои расмӣ",
+"Til talabi": "Талаботи забон",
+"Hali tekshirib kiritmadik. Rasmiy sahifadan so'rang.": "Ҳоло санҷида ворид накардаем. Аз саҳифаи расмӣ пурсед.",
+"Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Панҷ давлат паҳлӯи ҳам аз рӯи саволҳои якхела. Ҳар рақам аз манбаи расмӣ гирифта шудааст.",
+"Magistraturaga universitetning o'z saytida topshirasiz, UCAS orqali emas.": "Ба магистратура дар сайти худи донишгоҳ месупоред, на тавассути UCAS.",
+"5 davlatdagi 142 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "142 донишгоҳи асосӣ дар 5 давлат: шартҳои қабул, мӯҳлатҳо, самтҳо ва нархҳо"
 },
 "p": [
+[
+"^Narxlar yevroga o'girilgan: (.+) \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
+"Нархҳо ба евро гардонда шуданд: $1 (Бонки марказии Аврупо, $2)."
+],
+[
+"^Narxlar filtrda yevroga o'girilgan: (.+) \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
+"Нархҳо дар филтр ба евро гардонда шуданд: $1 (Бонки марказии Аврупо, $2)."
+],
+[
+"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"$1 донишгоҳи асосии 5 давлат дар як рӯйхат."
+],
+[
+"^Kamida (\\d+) ta$",
+"Ҳадди ақал $1"
+],
+[
+"^Bakalavr va magistraturada jami (\\d+) ta$",
+"Дар бакалаврӣ ва магистратура ҷамъ $1"
+],
+[
+"^Shahardagi yashash narxi oyiga (.+)\\. Eng yuqori viloyat stipendiyasi yiliga (.+), oyiga taxminan (.+)\\.$",
+"Нархи зиндагӣ дар шаҳр моҳе $1. Баландтарин стипендияи вилоятӣ соле $2, моҳе тақрибан $3."
+],
+[
+"^Taqqoslash \\((\\d+)/(\\d+)\\)$",
+"Муқоиса ($1/$2)"
+],
 [
 "^(\\d+) kun oldin$",
 "$1 рӯз пеш"
@@ -1481,7 +1540,7 @@
 "Баландтаринаш: $1"
 ],
 [
-"^Kontrakt, bir yilga \\((.)\\)$",
+"^Kontrakt, bir yilga \\((.+)\\)$",
 "Пули таҳсил барои як сол ($1)"
 ],
 [
@@ -1493,11 +1552,11 @@
 "$1 барои як семестр ($2)"
 ],
 [
-"^Tasdiqlangan stipendiya, bir yilga \\((.)\\)$",
+"^Tasdiqlangan stipendiya, bir yilga \\((.+)\\)$",
 "Стипендияи тасдиқшуда барои як сол ($1)"
 ],
 [
-"^Bitta ariza to'lovi \\((.)\\)$",
+"^Bitta ariza to'lovi \\((.+)\\)$",
 "Пардохти як ариза ($1)"
 ],
 [
@@ -1569,10 +1628,6 @@
 "Манбаи рақамҳо ($1 санҷида шуд)"
 ],
 [
-"^Britaniya narxi yevroga o'girilgan: 1 £ = (.+) € \\(Yevropa Markaziy banki, (.+)\\)\\.$",
-"Нархи Британия ба евро гардонида шудааст: 1 £ = $1 € (Бонки марказии Аврупо, $2)."
-],
-[
 "^3 tadan ko'p bo'lmaydi: (.+) o'rniga qo'shildi$",
 "Аз 3 зиёд намешавад: ба ҷои $1 илова шуд"
 ],
@@ -1603,14 +1658,6 @@
 [
 "^va yana (\\d+) ta dastur$",
 "ва боз $1 барнома"
-],
-[
-"^Britaniya narxlari filtrda yevroga o'girilgan: 1 £ = ([\\d,]+) € \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
-"Нархҳои Британия дар филтр ба евро табдил дода шудаанд: 1 £ = $1 € (Бонки марказии Аврупо, $2)."
-],
-[
-"^4 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
-"$1 донишгоҳи асосии 4 кишвар дар як рӯйхат."
 ],
 [
 "^(.+), rejangizga qayting$",
@@ -2263,6 +2310,10 @@
 [
 "^(\\d+) ta idora topildi$",
 "$1 идора ёфт шуд"
+],
+[
+"^Ariza: (.+)$",
+"Ариза: $1"
 ]
 ]
 }

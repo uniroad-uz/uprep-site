@@ -220,73 +220,58 @@
   }
  },
  {
-  "id": "fr",
-  "name": "Fransiya",
-  "code": "FR",
-  "status": "soon",
-  "blurb": ""
- },
- {
-  "id": "es",
-  "name": "Ispaniya",
-  "code": "ES",
-  "status": "soon",
-  "blurb": ""
- },
- {
-  "id": "at",
-  "name": "Avstriya",
-  "code": "AT",
-  "status": "soon",
-  "blurb": ""
- },
- {
-  "id": "pl",
-  "name": "Polsha",
-  "code": "PL",
-  "status": "soon",
-  "blurb": ""
- },
- {
-  "id": "cz",
-  "name": "Chexiya",
-  "code": "CZ",
-  "status": "soon",
-  "blurb": ""
- },
- {
-  "id": "us",
-  "name": "AQSh",
-  "code": "US",
-  "status": "soon",
-  "blurb": ""
- },
- {
-  "id": "ca",
-  "name": "Kanada",
-  "code": "CA",
-  "status": "soon",
-  "blurb": ""
- },
- {
-  "id": "kr",
-  "name": "Janubiy Koreya",
-  "code": "KR",
-  "status": "soon",
-  "blurb": ""
- },
- {
-  "id": "jp",
-  "name": "Yaponiya",
-  "code": "JP",
-  "status": "soon",
-  "blurb": ""
- },
- {
-  "id": "tr",
+  "id": "turkiya",
   "name": "Turkiya",
   "code": "TR",
-  "status": "soon",
-  "blurb": ""
+  "status": "open",
+  "blurb": "12 ta davlat universiteti, inglizcha va turkcha dasturlar",
+  "facts": {
+   "fee": {
+    "v": "≈ 560 € dan",
+    "n": "Yiliga (30 800 TL). Muhandislik ko'pincha 1 300–2 600 €, tibbiyot ancha qimmat.",
+    "src": "#turkiya/universitetlar"
+   },
+   "funds": {
+    "v": "Qat'iy summa yo'q",
+    "n": "Viza uchun oxirgi 6 oylik bank ko'chirmasi so'raladi.",
+    "src": "#turkiya/yol/tr6"
+   },
+   "tongue": {
+    "v": "Turk yoki ingliz",
+    "n": "METU va Boğaziçi deyarli to'liq inglizcha. Boshqalarida inglizcha dasturlar qisman.",
+    "src": "#turkiya/universitetlar"
+   },
+   "after": {
+    "v": "TR-YÖS yoki SAT bilan",
+    "n": "Attestatning o'zi ayrim universitetlarda yetadi: METU (90%), Erciyes (dasturga qarab 50–70%).",
+    "src": "#turkiya/yol/tr1"
+   },
+   "work": {
+    "v": "1-kursdan keyin",
+    "n": "Bakalavrda yarim kunlik, ish ruxsatnomasi bilan.",
+    "src": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6735.pdf"
+   },
+   "stay": {
+    "v": "1 yilgacha",
+    "n": "Bitirgach 6 oy ichida ariza berilsa, qisqa muddatli yashash ruxsati.",
+    "src": "https://www.goc.gov.tr/ikamet-izni-cesitleri17"
+   },
+   "grant": {
+    "v": "Türkiye Bursları",
+    "n": "To'liq: kontrakt, yotoqxona, sug'urta va oyiga 6 500–13 000 TL.",
+    "src": "#turkiya/stipendiya"
+   },
+   "due": {
+    "v": "Ko'pincha may–iyul",
+    "n": "2026-yil holati. Davlat stipendiyasi arizasi: 10.01–20.02.2027.",
+    "src": "#turkiya/universitetlar"
+   }
+  },
+  "cover": {
+   "img": "media/ctry-turkiya",
+   "by": "Mark Ahsmann",
+   "lic": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:20131206_Istanbul_019.jpg"
+  }
  }
 ]

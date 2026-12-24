@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Uniroad · Негізгі мерзімдер
 X-WR-CALDESC:Италия\, Германия\, Венгрия\, Ұлыбр
- итания: виза\, стипендия және өтінім мерз
- імдері. Uniroad.
+ итания\, Түркия: виза\, стипендия және өті
+ нім мерзімдері. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
@@ -202,6 +202,31 @@ DESCRIPTION:Ертең: Oxford\, Cambridge: Gates Cambridge стипенд
  иясы және көптеген магистратура курсы: с
  оңғы күн (курсқа қарай\, курс бетін тексе
  ріңіз)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f210f6f93da36b5c52c1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Türkiye Bursları: Мемлекеттік стипендияға 
+ өтінім ашылады
+DESCRIPTION:Мемлекеттік стипендияға өтінім аш
+ ылады (10.01.2027)\n\nБарлық мерзімдер: https://uniroa
+ d-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Türkiye Bursları: Мемлекетті
+ к стипендияға өтінім ашылады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Türkiye Bursları: Мемлекеттік стип
+ ендияға өтінім ашылады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -578,6 +603,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:75835e28eecc3242c04c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:TR-YÖS: Сәуір емтиханына тіркелу аяқта
+ лады (ашылуы 14.01)
+DESCRIPTION:Сәуір емтиханына тіркелу аяқталад
+ ы (ашылуы 14.01) (03.02.2027)\n\nБарлық мерзімдер: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: TR-YÖS: Сәуір емтиханына
+  тіркелу аяқталады (ашылуы 14.01)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: TR-YÖS: Сәуір емтиханына тірке
+ лу аяқталады (ашылуы 14.01)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b2bc16395d981d3669ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -649,6 +699,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: L'Aquila: халықаралық студентте
  р хабарландыруы аяқталады (13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d3bfecaaf10aac1115e4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Türkiye Bursları: Мемлекеттік стипендияға 
+ өтінім аяқталады
+DESCRIPTION:Мемлекеттік стипендияға өтінім ая
+ қталады (20.02.2027)\n\nБарлық мерзімдер: https://un
+ iroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Türkiye Bursları: Мемлекетті
+ к стипендияға өтінім аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Türkiye Bursları: Мемлекеттік стип
+ ендияға өтінім аяқталады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1033,6 +1108,28 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:42b8fd0bc73674d63745@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:TR-YÖS: 2027/1 емтихан күні
+DESCRIPTION:2027/1 емтихан күні (11.04.2027)\n\nБарлық м
+ ерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalenda
+ r
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: TR-YÖS: 2027/1 емтихан күні
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: TR-YÖS: 2027/1 емтихан күні
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:7fd246d3c50a5ba0cb9a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270415
@@ -1083,6 +1180,29 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: Sapienza: MoveIn алдын ала іріктеуі
   2027/28 аяқталады (визасы қажеттер)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:21bc534d8aa68ff2af51@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:TR-YÖS: 2027/1 нәтижелері шығады
+DESCRIPTION:2027/1 нәтижелері шығады (06.05.2027)\n\nБар
+ лық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=k
+ k#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: TR-YÖS: 2027/1 нәтижелері ш
+ ығады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: TR-YÖS: 2027/1 нәтижелері шығады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1196,6 +1316,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:87f491f93caba465578a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:TR-YÖS: Қазан емтиханына тіркелу аяқта
+ лады (ашылуы 7.07)
+DESCRIPTION:Қазан емтиханына тіркелу аяқталад
+ ы (ашылуы 7.07) (02.08.2027)\n\nБарлық мерзімдер: ht
+ tps://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: TR-YÖS: Қазан емтиханына
+  тіркелу аяқталады (ашылуы 7.07)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: TR-YÖS: Қазан емтиханына тірке
+ лу аяқталады (ашылуы 7.07)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:71ba924facfcd6775d1b@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270831
@@ -1244,6 +1389,28 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: UCAS: 2027 жылғы қабылдауға ең с
  оңғы өтінім күні (18:00\, Британия уақыты)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94faf3c0206306a2d2a5@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:TR-YÖS: 2027/2 емтихан күні
+DESCRIPTION:2027/2 емтихан күні (10.10.2027)\n\nБарлық м
+ ерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalenda
+ r
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: TR-YÖS: 2027/2 емтихан күні
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: TR-YÖS: 2027/2 емтихан күні
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

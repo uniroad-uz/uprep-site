@@ -13,20 +13,20 @@ import datetime, hashlib, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "cal")
 SITE = "https://uniroad-uz.github.io/uprep-site/"  # redirects to the custom domain once it is connected
-COUNTRIES = {"italiya": None, "germaniya": "germany", "vengriya": "hungary", "buyuk-britaniya": "uk"}
+COUNTRIES = {"italiya": None, "germaniya": "germany", "vengriya": "hungary", "buyuk-britaniya": "uk", "turkiya": "turkey"}
 # fixed words: country names in COUNTRIES order, then the rest
 W = {
-    "uz": {"c": ["Italiya", "Germaniya", "Vengriya", "Buyuk Britaniya"], "key": "Asosiy muddatlar", "what": "viza, stipendiya va ariza muddatlari", "uni": "ariza muddatlari",
+    "uz": {"c": ["Italiya", "Germaniya", "Vengriya", "Buyuk Britaniya", "Turkiya"], "key": "Asosiy muddatlar", "what": "viza, stipendiya va ariza muddatlari", "uni": "ariza muddatlari",
            "week": "1 hafta qoldi", "day": "Ertaga", "all": "Barcha muddatlar", "apply": "Ariza", "req": "Talablar va hujjatlar"},
-    "ru": {"c": ["Италия", "Германия", "Венгрия", "Великобритания"], "key": "Основные сроки", "what": "сроки виз, стипендий и заявок", "uni": "сроки подачи заявок",
+    "ru": {"c": ["Италия", "Германия", "Венгрия", "Великобритания", "Турция"], "key": "Основные сроки", "what": "сроки виз, стипендий и заявок", "uni": "сроки подачи заявок",
            "week": "Осталась 1 неделя", "day": "Завтра", "all": "Все сроки", "apply": "Заявка", "req": "Требования и документы"},
-    "en": {"c": ["Italy", "Germany", "Hungary", "United Kingdom"], "key": "Key dates", "what": "visa, scholarship and application deadlines", "uni": "application deadlines",
+    "en": {"c": ["Italy", "Germany", "Hungary", "United Kingdom", "Turkey"], "key": "Key dates", "what": "visa, scholarship and application deadlines", "uni": "application deadlines",
            "week": "1 week left", "day": "Tomorrow", "all": "All deadlines", "apply": "Apply", "req": "Requirements and documents"},
-    "kk": {"c": ["Италия", "Германия", "Венгрия", "Ұлыбритания"], "key": "Негізгі мерзімдер", "what": "виза, стипендия және өтінім мерзімдері", "uni": "өтінім мерзімдері",
+    "kk": {"c": ["Италия", "Германия", "Венгрия", "Ұлыбритания", "Түркия"], "key": "Негізгі мерзімдер", "what": "виза, стипендия және өтінім мерзімдері", "uni": "өтінім мерзімдері",
            "week": "1 апта қалды", "day": "Ертең", "all": "Барлық мерзімдер", "apply": "Өтінім", "req": "Талаптар мен құжаттар"},
-    "tg": {"c": ["Италия", "Германия", "Маҷористон", "Британияи Кабир"], "key": "Мӯҳлатҳои асосӣ", "what": "мӯҳлатҳои раводид, стипендия ва ариза", "uni": "мӯҳлатҳои ариза",
+    "tg": {"c": ["Италия", "Германия", "Маҷористон", "Британияи Кабир", "Туркия"], "key": "Мӯҳлатҳои асосӣ", "what": "мӯҳлатҳои раводид, стипендия ва ариза", "uni": "мӯҳлатҳои ариза",
            "week": "1 ҳафта монд", "day": "Фардо", "all": "Ҳамаи мӯҳлатҳо", "apply": "Ариза", "req": "Талабот ва ҳуҷҷатҳо"},
-    "tr": {"c": ["İtalya", "Almanya", "Macaristan", "Birleşik Krallık"], "key": "Önemli tarihler", "what": "vize, burs ve başvuru tarihleri", "uni": "başvuru tarihleri",
+    "tr": {"c": ["İtalya", "Almanya", "Macaristan", "Birleşik Krallık", "Türkiye"], "key": "Önemli tarihler", "what": "vize, burs ve başvuru tarihleri", "uni": "başvuru tarihleri",
            "week": "1 hafta kaldı", "day": "Yarın", "all": "Tüm tarihler", "apply": "Başvuru", "req": "Şartlar ve belgeler"},
 }
 KEEP_PAST_DAYS = 45  # recently passed dates stay visible for a while, older ones drop out

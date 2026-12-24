@@ -132,5 +132,23 @@
       ]
     }
   ],
-  "heroImage": "media/hero-rome.jpg"
+  "heroImage": "media/hero-rome.jpg",
+  "base": {
+    "acad": {
+      "ma": "Yo'nalishga mos bakalavr diplomi."
+    },
+    "exam": {
+      "v": "Dasturga qarab",
+      "n": "Bakalavrda ba'zi dasturlar SAT, CEnT-S yoki TOLC so'raydi. Magistraturada odatda hujjatlar va suhbat baholanadi.",
+      "src": "#testlar"
+    },
+    "af": {
+      "n": "Davlat universitetlarida odatda 20–70 €. Bu universitetnikini rasmiy sahifadan tekshiring."
+    },
+    "after": {
+      "v": "≈ 250 €",
+      "n": "Viza me'yori oyiga 848 €, eng yuqori viloyat stipendiyasi oyiga taxminan 598 €. Shahar narxi farq qilishi mumkin.",
+      "src": "#yashash"
+    }
+  }
 }

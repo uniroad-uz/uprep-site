@@ -506,7 +506,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Cheklovli dasturlarda sertifikat ariza bilan, cheklovsizlarda yozilishgacha topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://uni-freiburg.de/en/studies/applying/language-certificates/"
+      "reqsrc": "https://uni-freiburg.de/en/studies/applying/language-certificates/",
+      "qs": "245"
     },
     {
       "id": "heidelberg",
@@ -539,7 +540,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat o'qishga yozilishgacha topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-heidelberg.de/de/studium/service-beratung/sprachen-lernen/sprachanforderungen-fuer-internationale-studierende"
+      "reqsrc": "https://www.uni-heidelberg.de/de/studium/service-beratung/sprachen-lernen/sprachanforderungen-fuer-internationale-studierende",
+      "qs": "86"
     },
     {
       "id": "kit",
@@ -569,7 +571,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga B1 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Ingliz tilidagi magistraturaga: IELTS 6.5, har qismdan kamida 5.5. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.intl.kit.edu/istudies/7392.php"
+      "reqsrc": "https://www.intl.kit.edu/istudies/7392.php",
+      "qs": "110"
     },
     {
       "id": "mannheim",
@@ -596,7 +599,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat ariza bilan birga topshiriladi. Bakalavr dasturlari orasida to'liq ingliz tilidagisi yo'q. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/bachelors-program/citizens-from-outside-of-the-eu-eea/"
+      "reqsrc": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/bachelors-program/citizens-from-outside-of-the-eu-eea/",
+      "qs": "425"
     },
     {
       "id": "stuttgart",
@@ -623,7 +627,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat ariza bilan birga topshiriladi. Goethe C1 ham qabul qilinadi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-stuttgart.de/en/study/application/international-degree/language-prerequisites/"
+      "reqsrc": "https://www.uni-stuttgart.de/en/study/application/international-degree/language-prerequisites/",
+      "qs": "318"
     },
     {
       "id": "tuebingen",
@@ -654,7 +659,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat ariza bilan birga topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://uni-tuebingen.de/international/studierende-aus-dem-ausland/degree-seeking-students/bewerbung-fuer-internationale-studierende/nachweis-deutscher-sprachkenntnisse/"
+      "reqsrc": "https://uni-tuebingen.de/international/studierende-aus-dem-ausland/degree-seeking-students/bewerbung-fuer-internationale-studierende/nachweis-deutscher-sprachkenntnisse/",
+      "qs": "230"
     },
     {
       "id": "fau",
@@ -685,7 +691,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga B2 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Tibbiyot yo'nalishlarida sertifikat ariza bilan birga kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/german-language-courses-german-language-proficiency-and-language-certificates/"
+      "reqsrc": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/german-language-courses-german-language-proficiency-and-language-certificates/",
+      "qs": "218"
     },
     {
       "id": "tum",
@@ -709,7 +716,8 @@
       "dueNote": "Dasturga qarab",
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.tum.de/en/studies/application/application-info-portal/language-certificates"
+      "reqsrc": "https://www.tum.de/en/studies/application/application-info-portal/language-certificates",
+      "qs": "25"
     },
     {
       "id": "lmu",
@@ -740,7 +748,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Cheklovsiz dasturlarga arizada B2 yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.lmu.de/en/study/degree-students/prerequisites/german-proficiency/"
+      "reqsrc": "https://www.lmu.de/en/study/degree-students/prerequisites/german-proficiency/",
+      "qs": "61"
     },
     {
       "id": "wuerzburg",
@@ -772,7 +781,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Cheklovsiz dasturlarga arizada B2 yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-wuerzburg.de/en/studying-at-jmu/studienangelegenheiten/application-and-enrolment/international-degree-seeking-students/application/german-language-skills-and-courses/"
+      "reqsrc": "https://www.uni-wuerzburg.de/en/studying-at-jmu/studienangelegenheiten/application-and-enrolment/international-degree-seeking-students/application/german-language-skills-and-courses/",
+      "qs": "430"
     },
     {
       "id": "fu-berlin",
@@ -800,7 +810,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga C1 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.fu-berlin.de/en/studium/international/studium_fu/deutschkenntnisse/index.html"
+      "reqsrc": "https://www.fu-berlin.de/en/studium/international/studium_fu/deutschkenntnisse/index.html",
+      "qs": "98"
     },
     {
       "id": "hu-berlin",
@@ -832,7 +843,8 @@
       ],
       "req": "Nemis tili C1",
       "reqNote": "Bakalavr nemis tilida: arizaga C1 kerak (masalan, Goethe C1 yoki DSH-1). Qabul qilingandan keyin, DSH-2 darajasidagi sertifikatingiz bo'lmasa, universitetning DSH imtihonini topshirasiz. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.hu-berlin.de/en/studies/admission/requirements_for_undergraduate_programmes/language_skills"
+      "reqsrc": "https://www.hu-berlin.de/en/studies/admission/requirements_for_undergraduate_programmes/language_skills",
+      "qs": "140"
     },
     {
       "id": "tu-berlin",
@@ -867,7 +879,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Bakalavr dasturlari orasida to'liq ingliz tilidagisi yo'q. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.tu.berlin/en/studierendensekretariat/bachelors-application-enrollment/prospective-students-with-an-international-higher-education-entrance-qualification/admission-requirements/language-skills"
+      "reqsrc": "https://www.tu.berlin/en/studierendensekretariat/bachelors-application-enrollment/prospective-students-with-an-international-higher-education-entrance-qualification/admission-requirements/language-skills",
+      "qs": "158"
     },
     {
       "id": "potsdam",
@@ -895,7 +908,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat o'qishga yozilishgacha topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-potsdam.de/en/studium/application-enrollment/before-application-enrollment/language-skills"
+      "reqsrc": "https://www.uni-potsdam.de/en/studium/application-enrollment/before-application-enrollment/language-skills",
+      "qs": "500"
     },
     {
       "id": "bremen",
@@ -927,7 +941,8 @@
       ],
       "req": "Nemis tili C1",
       "reqNote": "Nemis tilidagi bakalavr dasturlariga C1 kerak (masalan, Goethe C1 yoki TestDaF), ba'zi dasturlarga pastroq daraja yetadi. Sertifikat muddati: qishki semestrga 15.09, yozgi semestrga 15.03. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-bremen.de/en/studies/orientation-application/applying-for-studies/applications-from-abroad/german-language-skills-for-degree-programs"
+      "reqsrc": "https://www.uni-bremen.de/en/studies/orientation-application/applying-for-studies/applications-from-abroad/german-language-skills-for-degree-programs",
+      "qs": "581"
     },
     {
       "id": "hamburg",
@@ -957,7 +972,8 @@
       ],
       "req": "DSH-2 yoki Goethe C1",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2, Goethe C1 yoki TestDaF (jami 15, uch qismdan 4 va bir qismdan 3). Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-hamburg.de/en/campuscenter/bewerbung/international/studium-mit-abschluss/sprachkenntnisse/deutschkenntnisse.html"
+      "reqsrc": "https://www.uni-hamburg.de/en/campuscenter/bewerbung/international/studium-mit-abschluss/sprachkenntnisse/deutschkenntnisse.html",
+      "qs": "209"
     },
     {
       "id": "tu-darmstadt",
@@ -979,7 +995,8 @@
       "dueNote": "Mayda e'lon qilinadi",
       "req": "DSH-2 yoki TestDaF",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (jami kamida 16). Arizaga B2 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/internationale_studierende/index.en.jsp"
+      "reqsrc": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/internationale_studierende/index.en.jsp",
+      "qs": "250"
     },
     {
       "id": "frankfurt",
@@ -1002,7 +1019,8 @@
       "dueNote": "Dasturga qarab",
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat ariza bilan birga topshiriladi. Tibbiyot va stomatologiyaga DSH-3 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-frankfurt.de/en/studium/bewerbung-einschreibung/internationale-studierende/sprachkenntnisse"
+      "reqsrc": "https://www.uni-frankfurt.de/en/studium/bewerbung-einschreibung/internationale-studierende/sprachkenntnisse",
+      "qs": "376"
     },
     {
       "id": "tu-braunschweig",
@@ -1033,7 +1051,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Cheklovsiz dasturlarga arizada B2 kursida o'qiyotganingiz yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.tu-braunschweig.de/en/international-students/application/"
+      "reqsrc": "https://www.tu-braunschweig.de/en/international-students/application/",
+      "qs": "781–790"
     },
     {
       "id": "goettingen",
@@ -1064,7 +1083,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga A1 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Tibbiyot yo'nalishlarida sertifikat ariza bilan birga kerak. Psixologiyaga DSH-3 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://uni-goettingen.de/en/language+requirements+for+international+prospective+students/47777.html"
+      "reqsrc": "https://uni-goettingen.de/en/language+requirements+for+international+prospective+students/47777.html",
+      "qs": "261"
     },
     {
       "id": "hannover",
@@ -1096,7 +1116,8 @@
       ],
       "req": "Nemis tili C1",
       "reqNote": "Nemis tilidagi bakalavr: arizaga B1, o'qishga yozilishga C1 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-hannover.de/en/studium/vor-dem-studium/bewerbung-zulassung/voraussetzungen-zum-studium/sprachnachweise"
+      "reqsrc": "https://www.uni-hannover.de/en/studium/vor-dem-studium/bewerbung-zulassung/voraussetzungen-zum-studium/sprachnachweise",
+      "qs": "470"
     },
     {
       "id": "rwth",
@@ -1127,7 +1148,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat o'qishga yozilishgacha topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.rwth-aachen.de/go/id/drar/lidx/1"
+      "reqsrc": "https://www.rwth-aachen.de/go/id/drar/lidx/1",
+      "qs": "104"
     },
     {
       "id": "bonn",
@@ -1161,7 +1183,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga B2 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Iqtisodiyot kabi ayrim bakalavr dasturlariga DSH-1 yetadi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/german-language-proficiency"
+      "reqsrc": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/german-language-proficiency",
+      "qs": "209"
     },
     {
       "id": "koeln",
@@ -1193,7 +1216,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Yevropa Ittifoqidan tashqaridagilardan ko'p bakalavr dasturlarida TestAS ham so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://uni-koeln.de/en/studying-teaching/international/study-in-cologne/international-applications/application-for-bachelor-studies-state-examination/application-procedure-for-non-eu-citizens"
+      "reqsrc": "https://uni-koeln.de/en/studying-teaching/international/study-in-cologne/international-applications/application-for-bachelor-studies-state-examination/application-procedure-for-non-eu-citizens",
+      "qs": "269"
     },
     {
       "id": "muenster",
@@ -1224,7 +1248,8 @@
       ],
       "req": "DSH-2 yoki TestDaF",
       "reqNote": "Nemis tilidagi ko'p dasturlarga DSH-2 darajasi kerak, aniq daraja har dasturning qoidasida yozilgan. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-muenster.de/studieninteressierte/en/bewerbung/nichteu_bewerber_ba.html"
+      "reqsrc": "https://www.uni-muenster.de/studieninteressierte/en/bewerbung/nichteu_bewerber_ba.html",
+      "qs": "370"
     },
     {
       "id": "mainz",
@@ -1255,7 +1280,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat o'qishga yozilishgacha topshiriladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.studium.uni-mainz.de/en/your-application/applying-with-international-certificates/language-proficiency/"
+      "reqsrc": "https://www.studium.uni-mainz.de/en/your-application/applying-with-international-certificates/language-proficiency/",
+      "qs": "500"
     },
     {
       "id": "tu-dresden",
@@ -1281,7 +1307,8 @@
       "dueNote": "Dasturga qarab",
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://tu-dresden.de/studium/vor-dem-studium/bewerbung/studienvoraussetzungen/sprachkenntnisse?set_language=en"
+      "reqsrc": "https://tu-dresden.de/studium/vor-dem-studium/bewerbung/studienvoraussetzungen/sprachkenntnisse?set_language=en",
+      "qs": "185"
     },
     {
       "id": "leipzig",
@@ -1313,7 +1340,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga B2 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Tibbiyot yo'nalishlarida sertifikat ariza bilan birga kerak. Ingliz tilidagi dasturlarga ingliz tili B2 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-leipzig.de/en/international/studying-at-leipzig-university/application-and-preparing-to-study/bachelors-diplom-state-examination"
+      "reqsrc": "https://www.uni-leipzig.de/en/international/studying-at-leipzig-university/application-and-preparing-to-study/bachelors-diplom-state-examination",
+      "qs": "540"
     },
     {
       "id": "magdeburg",
@@ -1341,7 +1369,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). C1 sertifikati bilan ariza bersangiz, universitet DSH imtihoniga taklif qiladi. Ingliz tilidagi dasturlarga ingliz tili B2 yoki C1 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.ovgu.de/unimagdeburg/en/International/Incoming+_+Ways+to+the+University/International+Students/Full_Time+Studies/General+Requirements-p-107050.html"
+      "reqsrc": "https://www.ovgu.de/unimagdeburg/en/International/Incoming+_+Ways+to+the+University/International+Students/Full_Time+Studies/General+Requirements-p-107050.html",
+      "qs": "646"
     },
     {
       "id": "kiel",
@@ -1373,7 +1402,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.international.uni-kiel.de/en/incomings/application-admission/degree-seeking/bachelor"
+      "reqsrc": "https://www.international.uni-kiel.de/en/incomings/application-admission/degree-seeking/bachelor",
+      "qs": "620"
     },
     {
       "id": "jena",
@@ -1406,7 +1436,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat o'qishga yozilishgacha topshiriladi. Tibbiyot yo'nalishlarida sertifikat ariza bilan birga kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.uni-jena.de/en/7370/language-requirements"
+      "reqsrc": "https://www.uni-jena.de/en/7370/language-requirements",
+      "qs": "567"
     },
     {
       "id": "th-deg",
@@ -1437,7 +1468,8 @@
       ],
       "req": "Ingliz yoki nemis tili B2",
       "reqNote": "Ingliz tilidagi dasturlarga ingliz tili B2 kerak. Nemis tilidagi dasturlarga nemis tili B2 kerak. O'qish tili ingliz tili bo'lgani haqidagi ma'lumotnoma qabul qilinmaydi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.th-deg.de/en/apply"
+      "reqsrc": "https://www.th-deg.de/en/apply",
+      "qs": "-"
     },
     {
       "id": "hochschule-rhein-waal",
@@ -1463,7 +1495,8 @@
       ],
       "req": "Ingliz yoki nemis tili B2",
       "reqNote": "Ingliz tilidagi dasturlarga ingliz tili B2 kerak. Nemis tilidagi dasturlar uchun: B2, masalan, DSH-2 yoki TestDaF 4. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.hochschule-rhein-waal.de/en/study/before-starting-university/application-process/guide-for-international-applicants"
+      "reqsrc": "https://www.hochschule-rhein-waal.de/en/study/before-starting-university/application-process/guide-for-international-applicants",
+      "qs": "-"
     },
     {
       "id": "hs-anhalt",
@@ -1496,7 +1529,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). International Business dasturiga IELTS 6.5 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.hs-anhalt.de/en/study/paths-to-university/admission-requirements.html"
+      "reqsrc": "https://www.hs-anhalt.de/en/study/paths-to-university/admission-requirements.html",
+      "qs": "-"
     },
     {
       "id": "htw-berlin",
@@ -1526,7 +1560,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Sertifikat 2 yildan eski bo'lmasligi kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.htw-berlin.de/en/studies/application/admission-requirements/language-certificate"
+      "reqsrc": "https://www.htw-berlin.de/en/studies/application/admission-requirements/language-certificate",
+      "qs": "-"
     },
     {
       "id": "hwr-berlin",
@@ -1558,7 +1593,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Boshqa tildagi dasturlarning talabi dastur sahifasida yozilgan. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.hwr-berlin.de/en/study/how-to-apply/admission-requirements"
+      "reqsrc": "https://www.hwr-berlin.de/en/study/how-to-apply/admission-requirements",
+      "qs": "-"
     },
     {
       "id": "fh-aachen",
@@ -1588,7 +1624,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga B2 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Ingliz tilidagi dasturlarga ingliz tili B2 kerak. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.fh-aachen.de/en/studies/applying/admission-requirements/general-admission-requirements"
+      "reqsrc": "https://www.fh-aachen.de/en/studies/applying/admission-requirements/general-admission-requirements",
+      "qs": "-"
     },
     {
       "id": "frankfurt-university",
@@ -1618,7 +1655,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga C1 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.frankfurt-university.de/en/start/international-admission/required-language-proficiency"
+      "reqsrc": "https://www.frankfurt-university.de/en/start/international-admission/required-language-proficiency",
+      "qs": "-"
     },
     {
       "id": "th-koeln",
@@ -1639,7 +1677,8 @@
       "dueNote": "Dasturga qarab",
       "req": "DSH-2 yoki TestDaF",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (jami kamida 16). Arizaga C1 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://www.th-koeln.de/en/academics/german-language-skills_5986.php"
+      "reqsrc": "https://www.th-koeln.de/en/academics/german-language-skills_5986.php",
+      "qs": "-"
     },
     {
       "id": "h-da-2",
@@ -1669,7 +1708,8 @@
       ],
       "req": "DSH-2 yoki TestDaF 4",
       "reqNote": "Nemis tilidagi dasturlar uchun: DSH-2 yoki TestDaF (har qismdan kamida 4). Arizaga B2 darajasi yetadi, asosiy sertifikat o'qishga yozilishda so'raladi. Attestat bilan kirish qoidasi davlatingizga bog'liq: Germaniya sahifasida yozilgan.",
-      "reqsrc": "https://h-da.de/en/studies/study-programmes/application-procedure/applying-with-a-foreign-certificate/required-german-skills"
+      "reqsrc": "https://h-da.de/en/studies/study-programmes/application-procedure/applying-with-a-foreign-certificate/required-german-skills",
+      "qs": "-"
     }
   ],
   "uniNote": "Ro'yxatda biz tanlagan 40 ta asosiy davlat oliygohi bor: yirik universitetlar, texnika universitetlari va 9 ta amaliy fanlar universiteti. Bu reyting emas. Germaniyada boshqa oliygohlar ham ko'p: to'liq ro'yxat rektorlar konferensiyasi (HRK) saytida.\n\nKontrakt qoidasi Yevropa Ittifoqidan tashqaridan kelib, birinchi marta o'qishga kirayotganlar uchun. \"Kontrakt yo'q\" degani shu yerning qonunida birinchi oliy ta'lim uchun kontrakt yo'qligini bildiradi. Semestr to'lovi (odatda 100–450 €) har bir oliygohda alohida. Bavariyada 2024 yildan har bir oliygoh xorijliklar uchun to'lovni o'zi belgilaydi, shu sabab u yerda summa tez o'zgaradi.\n\n\"uni-assist\" belgisi: bu oliygoh uni-assist a'zosi. Lekin hamma dasturlar ham uni-assist orqali qabul qilmaydi: dastur sahifasida qaysi yo'l bilan ariza berilishini tekshiring.",
@@ -2088,5 +2128,31 @@
       "label": "uni-assist: ko'rib chiqish muddati",
       "url": "https://www.uni-assist.de/bewerben/online-bewerben/status-pruefergebnis/"
     }
-  ]
+  ],
+  "base": {
+    "acad": {
+      "ma": "Yo'nalishga mos bakalavr diplomi."
+    },
+    "af": {
+      "v": "uni-assist: 75 €",
+      "n": "Faqat uni-assist orqali topshirsangiz: birinchi dastur 75 €, keyingilari 30 € dan. O'z portali bor universitetlar buni so'ramaydi.",
+      "src": "https://www.uni-assist.de/en/how-to-apply/pay-your-fees/"
+    },
+    "exam": {
+      "v": "Umumiy kirish imtihoni yo'q",
+      "n": "Ayrim universitetlar TestAS natijasini so'raydi. Studienkolleg orqali kirsangiz, oxirida Feststellungsprüfung imtihonini topshirasiz.",
+      "src": "#germaniya/yol"
+    },
+    "sch": {
+      "v": "Oyiga 300 €",
+      "n": "Deutschlandstipendium: kamida 2 semestrga, har qanday davlat fuqarosiga. Baho, jamoat faolligi va yutuqlarga qarab, tanlov bilan beriladi. Kontrakt va yotoqxonani qoplamaydi.",
+      "dl": "Universitet o'zi e'lon qiladi",
+      "src": "https://www.deutschlandstipendium.de/deutschlandstipendium/de/services/english/the-deutschlandstipendium-best-of-both-worlds-for-students.html"
+    },
+    "after": {
+      "v": "≈ 692 €",
+      "n": "Viza me'yori oyiga 992 € (uy-joy bilan), undan 300 € stipendiya ayirildi. Myunxen kabi shaharlarda ko'proq kerak.",
+      "src": "#germaniya/yol"
+    }
+  }
 }

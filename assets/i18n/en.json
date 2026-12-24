@@ -1449,11 +1449,70 @@
 "Dastur": "Programme",
 "Kurs sahifasida": "On the course page",
 "Topmadik": "Not found",
-"4 davlatdagi 130 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "130 key universities in 4 countries: entry requirements, deadlines, programmes and fees",
-"Bir xil savollar bo'yicha to'rtta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Four countries side by side on the same questions. Every figure comes from an official source.",
-"Germaniya, Vengriya va Buyuk Britaniya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "On the Germany, Hungary and UK pages the rule for this country comes first and its visa line is highlighted."
+"Germaniya, Vengriya va Buyuk Britaniya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "On the Germany, Hungary and UK pages the rule for this country comes first and its visa line is highlighted.",
+"Turkiyada o'qish": "Study in Turkey",
+"Turkiya universitetlari": "Universities in Turkey",
+"Turkiyaga 8 qadam": "8 steps to Turkey",
+"Turkiyadagi stipendiyalar": "Scholarships in Turkey",
+"Ariza oynasi (2026)": "Application window (2026)",
+"Istanbul": "Istanbul",
+"Anqara": "Ankara",
+"Izmir": "Izmir",
+"Bursa": "Bursa",
+"Antalya": "Antalya",
+"Kayseri": "Kayseri",
+"QS reytingi (2027)": "QS ranking (2027)",
+"Reytingda yo'q": "Not ranked",
+"Reyting va dasturlar": "Ranking and programmes",
+"Ingliz tilida bakalavr": "Bachelor's in English",
+"Ingliz tilida magistratura": "Master's in English",
+"Dasturlar ro'yxati": "List of programmes",
+"Qabul talablari": "Entry requirements",
+"Attestat va diplom": "School certificate and degree",
+"IELTS va TOEFL": "IELTS and TOEFL",
+"SAT yoki kirish imtihoni": "SAT or entrance exam",
+"To'lovlar": "Fees",
+"Stipendiya va yashash": "Scholarship and living costs",
+"Stipendiya: summa va nimani qoplaydi": "Scholarship: amount and what it covers",
+"Stipendiyadan keyin oyiga qancha kerak": "What you still need each month after the scholarship",
+"Shu shaharda yashash": "Living in this city",
+"Stipendiya muddati": "Scholarship deadline",
+"Rasmiy havolalar": "Official links",
+"Til talabi": "Language requirement",
+"Hali tekshirib kiritmadik. Rasmiy sahifadan so'rang.": "We have not checked and added this yet. Ask on the official page.",
+"Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Five countries side by side on the same questions. Every figure comes from an official source.",
+"Magistraturaga universitetning o'z saytida topshirasiz, UCAS orqali emas.": "You apply for a master's on the university's own website, not through UCAS.",
+"5 davlatdagi 142 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "142 main universities in 5 countries: entry requirements, deadlines, courses and fees"
 },
 "p": [
+[
+"^Narxlar yevroga o'girilgan: (.+) \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
+"Prices converted to euros: $1 (European Central Bank, $2)."
+],
+[
+"^Narxlar filtrda yevroga o'girilgan: (.+) \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
+"Prices in the filter are converted to euros: $1 (European Central Bank, $2)."
+],
+[
+"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"$1 main universities in 5 countries in one list."
+],
+[
+"^Kamida (\\d+) ta$",
+"At least $1"
+],
+[
+"^Bakalavr va magistraturada jami (\\d+) ta$",
+"$1 in total for bachelor's and master's"
+],
+[
+"^Shahardagi yashash narxi oyiga (.+)\\. Eng yuqori viloyat stipendiyasi yiliga (.+), oyiga taxminan (.+)\\.$",
+"Living costs in the city are $1 a month. The highest regional scholarship is $2 a year, about $3 a month."
+],
+[
+"^Taqqoslash \\((\\d+)/(\\d+)\\)$",
+"Compare ($1/$2)"
+],
 [
 "^(\\d+) kun oldin$",
 "$1 {1|day|days|days} before"
@@ -1475,7 +1534,7 @@
 "Highest: $1"
 ],
 [
-"^Kontrakt, bir yilga \\((.)\\)$",
+"^Kontrakt, bir yilga \\((.+)\\)$",
 "Tuition per year ($1)"
 ],
 [
@@ -1487,11 +1546,11 @@
 "$1 per semester ($2)"
 ],
 [
-"^Tasdiqlangan stipendiya, bir yilga \\((.)\\)$",
+"^Tasdiqlangan stipendiya, bir yilga \\((.+)\\)$",
 "Confirmed scholarship per year ($1)"
 ],
 [
-"^Bitta ariza to'lovi \\((.)\\)$",
+"^Bitta ariza to'lovi \\((.+)\\)$",
 "One application fee ($1)"
 ],
 [
@@ -1563,10 +1622,6 @@
 "Sources of the figures (checked $1)"
 ],
 [
-"^Britaniya narxi yevroga o'girilgan: 1 £ = (.+) € \\(Yevropa Markaziy banki, (.+)\\)\\.$",
-"The UK price is converted to euros: £1 = €$1 (European Central Bank, $2)."
-],
-[
 "^3 tadan ko'p bo'lmaydi: (.+) o'rniga qo'shildi$",
 "No more than 3: it replaced $1"
 ],
@@ -1597,14 +1652,6 @@
 [
 "^va yana (\\d+) ta dastur$",
 "and {1|more programme|more programmes|more programmes}"
-],
-[
-"^Britaniya narxlari filtrda yevroga o'girilgan: 1 £ = ([\\d,]+) € \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
-"For the filter, UK fees are converted to euros: £1 = €$1 (European Central Bank, $2)."
-],
-[
-"^4 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
-"$1 key universities in 4 countries, in one list."
 ],
 [
 "^(.+), rejangizga qayting$",
@@ -2257,6 +2304,10 @@
 [
 "^(\\d+) ta idora topildi$",
 "Offices found: $1"
+],
+[
+"^Ariza: (.+)$",
+"Application: $1"
 ]
 ]
 }

@@ -1454,11 +1454,69 @@
 "Dastur": "Program",
 "Kurs sahifasida": "Bölüm sayfasında",
 "Topmadik": "Bulamadık",
-"4 davlatdagi 130 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "4 ülkede 130 başlıca üniversite: kabul şartları, tarihler, bölümler ve ücretler",
-"Bir xil savollar bo'yicha to'rtta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Aynı sorularla dört ülke yan yana. Her rakam resmî kaynaktan alındı.",
-"Germaniya, Vengriya va Buyuk Britaniya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "Almanya, Macaristan ve Birleşik Krallık sayfalarında bu ülkeye ait kural ilk sırada çıkar, vize satırı işaretlenir."
+"Germaniya, Vengriya va Buyuk Britaniya sahifalarida shu davlatga tegishli qoida birinchi chiqadi, viza qatori belgilab ko'rsatiladi.": "Almanya, Macaristan ve Birleşik Krallık sayfalarında bu ülkeye ait kural ilk sırada çıkar, vize satırı işaretlenir.",
+"Turkiyada o'qish": "Türkiye'de eğitim",
+"Turkiya universitetlari": "Türkiye üniversiteleri",
+"Turkiyaga 8 qadam": "Türkiye'ye 8 adım",
+"Turkiyadagi stipendiyalar": "Türkiye'deki burslar",
+"Ariza oynasi (2026)": "Başvuru dönemi (2026)",
+"Anqara": "Ankara",
+"Izmir": "İzmir",
+"Bursa": "Bursa",
+"Antalya": "Antalya",
+"Kayseri": "Kayseri",
+"QS reytingi (2027)": "QS sıralaması (2027)",
+"Reytingda yo'q": "Sıralamada yok",
+"Reyting va dasturlar": "Sıralama ve programlar",
+"Ingliz tilida bakalavr": "İngilizce lisans",
+"Ingliz tilida magistratura": "İngilizce yüksek lisans",
+"Dasturlar ro'yxati": "Program listesi",
+"Qabul talablari": "Kabul şartları",
+"Attestat va diplom": "Diploma",
+"IELTS va TOEFL": "IELTS ve TOEFL",
+"SAT yoki kirish imtihoni": "SAT veya giriş sınavı",
+"To'lovlar": "Ücretler",
+"Stipendiya va yashash": "Burs ve yaşam",
+"Stipendiya: summa va nimani qoplaydi": "Burs: tutar ve neleri karşılar",
+"Stipendiyadan keyin oyiga qancha kerak": "Burstan sonra ayda ne kadar gerekir",
+"Shu shaharda yashash": "Bu şehirde yaşam",
+"Stipendiya muddati": "Burs son tarihi",
+"Rasmiy havolalar": "Resmî bağlantılar",
+"Til talabi": "Dil şartı",
+"Hali tekshirib kiritmadik. Rasmiy sahifadan so'rang.": "Henüz kontrol edip eklemedik. Resmî sayfadan sorun.",
+"Bir xil savollar bo'yicha beshta davlat yonma-yon. Har bir raqam rasmiy manbadan olingan.": "Aynı sorularla beş ülke yan yana. Her rakam resmî kaynaktan alındı.",
+"Magistraturaga universitetning o'z saytida topshirasiz, UCAS orqali emas.": "Yüksek lisansa UCAS ile değil, üniversitenin kendi sitesinden başvurursunuz.",
+"5 davlatdagi 142 ta asosiy universitet: qabul shartlari, muddatlar, yo'nalishlar va narxlar": "5 ülkedeki 142 başlıca üniversite: kabul şartları, tarihler, bölümler ve ücretler"
 },
 "p": [
+[
+"^Narxlar yevroga o'girilgan: (.+) \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
+"Ücretler avroya çevrildi: $1 (Avrupa Merkez Bankası, $2)."
+],
+[
+"^Narxlar filtrda yevroga o'girilgan: (.+) \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
+"Filtredeki ücretler avroya çevrildi: $1 (Avrupa Merkez Bankası, $2)."
+],
+[
+"^5 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
+"5 ülkedeki $1 başlıca üniversite tek listede."
+],
+[
+"^Kamida (\\d+) ta$",
+"En az $1"
+],
+[
+"^Bakalavr va magistraturada jami (\\d+) ta$",
+"Lisans ve yüksek lisansta toplam $1"
+],
+[
+"^Shahardagi yashash narxi oyiga (.+)\\. Eng yuqori viloyat stipendiyasi yiliga (.+), oyiga taxminan (.+)\\.$",
+"Şehirde yaşam gideri ayda $1. En yüksek bölge bursu yılda $2, ayda yaklaşık $3."
+],
+[
+"^Taqqoslash \\((\\d+)/(\\d+)\\)$",
+"Karşılaştır ($1/$2)"
+],
 [
 "^(\\d+) kun oldin$",
 "$1 gün önce"
@@ -1480,7 +1538,7 @@
 "En yükseği: $1"
 ],
 [
-"^Kontrakt, bir yilga \\((.)\\)$",
+"^Kontrakt, bir yilga \\((.+)\\)$",
 "Öğrenim ücreti, yıllık ($1)"
 ],
 [
@@ -1492,11 +1550,11 @@
 "$1, dönemlik ($2)"
 ],
 [
-"^Tasdiqlangan stipendiya, bir yilga \\((.)\\)$",
+"^Tasdiqlangan stipendiya, bir yilga \\((.+)\\)$",
 "Onaylanmış burs, yıllık ($1)"
 ],
 [
-"^Bitta ariza to'lovi \\((.)\\)$",
+"^Bitta ariza to'lovi \\((.+)\\)$",
 "Bir başvuru ücreti ($1)"
 ],
 [
@@ -1568,10 +1626,6 @@
 "Rakamların kaynağı ($1 tarihinde kontrol edildi)"
 ],
 [
-"^Britaniya narxi yevroga o'girilgan: 1 £ = (.+) € \\(Yevropa Markaziy banki, (.+)\\)\\.$",
-"Britanya ücreti avroya çevrildi: 1 £ = $1 € (Avrupa Merkez Bankası, $2)."
-],
-[
 "^3 tadan ko'p bo'lmaydi: (.+) o'rniga qo'shildi$",
 "En fazla 3: $1 yerine eklendi"
 ],
@@ -1602,14 +1656,6 @@
 [
 "^va yana (\\d+) ta dastur$",
 "ve $1 program daha"
-],
-[
-"^Britaniya narxlari filtrda yevroga o'girilgan: 1 £ = ([\\d,]+) € \\(Yevropa Markaziy banki, ([\\d.]+)\\)\\.$",
-"Birleşik Krallık ücretleri filtrede avroya çevrilmiştir: 1 £ = $1 € (Avrupa Merkez Bankası, $2)."
-],
-[
-"^4 davlatdagi (\\d+) ta asosiy universitet bitta ro'yxatda\\.$",
-"4 ülkedeki $1 başlıca üniversite tek listede."
 ],
 [
 "^(.+), rejangizga qayting$",
@@ -2262,6 +2308,10 @@
 [
 "^(\\d+) ta idora topildi$",
 "$1 kurum bulundu"
+],
+[
+"^Ariza: (.+)$",
+"Başvuru: $1"
 ]
 ]
 }

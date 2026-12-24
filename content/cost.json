@@ -231,5 +231,80 @@
       }
     ],
     "ph": 20000
+  },
+  "turkiya": {
+    "checked": "24.12.2026",
+    "cur": "TRY",
+    "live": [
+      {
+        "v": 18000,
+        "t": "Universitet yotoqxonasi",
+        "n": "METU hisobi (Anqara, 2026): yotoqxonada tejab yashasangiz oyiga 12 000–18 000 TL. Hisobga yuqorisi olindi."
+      },
+      {
+        "v": 35000,
+        "t": "Sherik bilan ijara",
+        "n": "METU hisobi (Anqara, 2026): oyiga 20 000–35 000 TL. Istanbulda qimmatroq bo'lishi mumkin."
+      },
+      {
+        "v": 40000,
+        "t": "Yolg'iz ijara",
+        "n": "METU hisobi (Anqara, 2026): oyiga 40 000 TL va undan ko'p."
+      }
+    ],
+    "year": [
+      {
+        "k": "gss",
+        "v": 15854,
+        "t": "Tibbiy sug'urta (GSS)",
+        "opt": true,
+        "n": "Oyiga 1 321,20 TL × 12 (2026). Xususiy sug'urta olsangiz, belgini olib tashlang."
+      }
+    ],
+    "once": [
+      {
+        "k": "card",
+        "v": 964,
+        "t": "Yashash ruxsati kartasi",
+        "n": "2026-yil narxi."
+      },
+      {
+        "k": "yos",
+        "v": 1650,
+        "t": "TR-YÖS imtihoni",
+        "n": "Toshkent, Olmaota, Turkiston va Dushanbe markazlarida (2026/2). Turkiya ichida 3 700 TL."
+      }
+    ],
+    "apply": {
+      "each": 0,
+      "edit": true,
+      "n": "Ko'p universitetda bepul. Hacettepe 2 500 TL, Erciyes 3 000 TL, Boğaziçi 103 $."
+    },
+    "funds": [
+      {
+        "v": 0,
+        "n": "Elchixona qat'iy summa yozmagan: oxirgi 6 oylik bank ko'chirmasi so'raladi. Ege universiteti 2 500 $ ko'rsatishni talab qiladi."
+      }
+    ],
+    "out": "viza yig'imi, denklik, tarjima, chipta, uy garovi",
+    "sources": [
+      {
+        "label": "METU: Anqarada yashash narxi",
+        "url": "https://iso.metu.edu.tr/en/cost-living"
+      },
+      {
+        "label": "DEÜ: talabalar tibbiy sug'urtasi (GSS)",
+        "url": "https://deyos.deu.edu.tr/en/health-insurance/"
+      },
+      {
+        "label": "Migratsiya boshqarmasi: karta narxi",
+        "url": "https://www.goc.gov.tr/belge-bedeli-ve-harc-miktari"
+      },
+      {
+        "label": "ÖSYM: TR-YÖS 2026/2 qo'llanmasi",
+        "url": "https://dokuman.osym.gov.tr/web/2026/8/2026-turkye-yurt-disindan-ogrenc-kabul-sinavi-tr-yos2-kilavuzu-aouv3h-03164633.pdf"
+      }
+    ],
+    "ph": 95000
   }
 }

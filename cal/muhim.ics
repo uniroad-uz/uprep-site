@@ -4,8 +4,8 @@ PRODID:-//Uniroad//Muddatlar//UZ
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Uniroad · Asosiy muddatlar
-X-WR-CALDESC:Italiya\, Germaniya\, Vengriya\, Buyuk Britaniya: viza\, stipe
- ndiya va ariza muddatlari. Uniroad.
+X-WR-CALDESC:Italiya\, Germaniya\, Vengriya\, Buyuk Britaniya\, Turkiya: vi
+ za\, stipendiya va ariza muddatlari. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
@@ -182,6 +182,29 @@ ACTION:DISPLAY
 DESCRIPTION:Ertaga: Oxford\, Cambridge: Gates Cambridge stipendiyasi va ko'
  p magistratura kurslari: oxirgi kun (kursga qarab\, kurs sahifasini tekshi
  ring)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f210f6f93da36b5c52c1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Türkiye Bursları: Davlat stipendiyasiga ariza ochiladi
+DESCRIPTION:Davlat stipendiyasiga ariza ochiladi (10.01.2027)\n\nBarcha mud
+ datlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Türkiye Bursları: Davlat stipendiyasiga ariza 
+ ochiladi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Türkiye Bursları: Davlat stipendiyasiga ariza ochilad
+ i
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -515,6 +538,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:75835e28eecc3242c04c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:TR-YÖS: Aprel imtihoniga ro'yxatdan o'tish tugaydi (ochilishi 14.0
+ 1)
+DESCRIPTION:Aprel imtihoniga ro'yxatdan o'tish tugaydi (ochilishi 14.01) (0
+ 3.02.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#k
+ alendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: TR-YÖS: Aprel imtihoniga ro'yxatdan o'tish tuga
+ ydi (ochilishi 14.01)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: TR-YÖS: Aprel imtihoniga ro'yxatdan o'tish tugaydi (oc
+ hilishi 14.01)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b2bc16395d981d3669ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -580,6 +628,28 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: L'Aquila: xalqaro talabalar chaqirig'i tugaydi (13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d3bfecaaf10aac1115e4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Türkiye Bursları: Davlat stipendiyasiga ariza tugaydi
+DESCRIPTION:Davlat stipendiyasiga ariza tugaydi (20.02.2027)\n\nBarcha mudd
+ atlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Türkiye Bursları: Davlat stipendiyasiga ariza 
+ tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Türkiye Bursları: Davlat stipendiyasiga ariza tugaydi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -935,6 +1005,27 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:42b8fd0bc73674d63745@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:TR-YÖS: 2027/1 imtihon kuni
+DESCRIPTION:2027/1 imtihon kuni (11.04.2027)\n\nBarcha muddatlar: https://u
+ niroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: TR-YÖS: 2027/1 imtihon kuni
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: TR-YÖS: 2027/1 imtihon kuni
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:7fd246d3c50a5ba0cb9a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270415
@@ -981,6 +1072,27 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Sapienza: MoveIn oldindan saralash 2027/28 tugaydi (viz
  a kerak bo'lganlar)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:21bc534d8aa68ff2af51@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:TR-YÖS: 2027/1 natijalari chiqadi
+DESCRIPTION:2027/1 natijalari chiqadi (06.05.2027)\n\nBarcha muddatlar: htt
+ ps://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: TR-YÖS: 2027/1 natijalari chiqadi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: TR-YÖS: 2027/1 natijalari chiqadi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1085,6 +1197,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:87f491f93caba465578a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:TR-YÖS: Oktabr imtihoniga ro'yxatdan o'tish tugaydi (ochilishi 7.0
+ 7)
+DESCRIPTION:Oktabr imtihoniga ro'yxatdan o'tish tugaydi (ochilishi 7.07) (0
+ 2.08.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#k
+ alendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: TR-YÖS: Oktabr imtihoniga ro'yxatdan o'tish tug
+ aydi (ochilishi 7.07)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: TR-YÖS: Oktabr imtihoniga ro'yxatdan o'tish tugaydi (o
+ chilishi 7.07)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:71ba924facfcd6775d1b@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270831
@@ -1129,6 +1266,27 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: UCAS: 2027-yil qabuli uchun eng oxirgi ariza kuni (18:0
  0\, Britaniya vaqti)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94faf3c0206306a2d2a5@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:TR-YÖS: 2027/2 imtihon kuni
+DESCRIPTION:2027/2 imtihon kuni (10.10.2027)\n\nBarcha muddatlar: https://u
+ niroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: TR-YÖS: 2027/2 imtihon kuni
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: TR-YÖS: 2027/2 imtihon kuni
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

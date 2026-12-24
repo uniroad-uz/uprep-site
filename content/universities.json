@@ -839,7 +839,8 @@
     "feeShort": "700 € dan",
     "fy": 700,
     "req": "Ingliz tili B2",
-    "reqNote": "Ko'p magistraturada IELTS 5.5 dan. Bakalavr diplomi va dasturning o'z talablari."
+    "reqNote": "Ko'p magistraturada IELTS 5.5 dan. Bakalavr diplomi va dasturning o'z talablari.",
+    "qs": "123"
   },
   {
     "id": "sapienza",
@@ -1438,7 +1439,8 @@
     "tuition": "Davlatga qarab qat'iy to'lov: O'zbekiston va Tojikiston uchun 300 €, Qozog'iston va Turkiya uchun 700 € yiliga. Ustiga 140 € viloyat solig'i va 16 € gerb yig'imi qo'shiladi. Universitet 2027/28 uchun umumiy oraliqni 300–1 500 € deb ko'rsatgan.",
     "admUpdated": "23.12.2026",
     "req": "Ingliz tili B2 (IELTS 5.5)",
-    "reqNote": "Bakalavrga 12 yillik ta'lim yoki 11 yil + Foundation. ACSAI bakalavrida o'rtacha baho kamida 80/100 va SAT 960 yoki CEnT-S."
+    "reqNote": "Bakalavrga 12 yillik ta'lim yoki 11 yil + Foundation. ACSAI bakalavrida o'rtacha baho kamida 80/100 va SAT 960 yoki CEnT-S.",
+    "qs": "111"
   },
   {
     "id": "unipd",
@@ -2211,7 +2213,8 @@
     "feeShort": "2 750–2 990 €",
     "fy": 2750,
     "req": "Ingliz tili B2",
-    "reqNote": "Dasturga qarab B1 dan IELTS 6.5 gacha farq qiladi, masalan Sustainable Agriculture (double degree) IELTS 6.5 so'raydi."
+    "reqNote": "Dasturga qarab B1 dan IELTS 6.5 gacha farq qiladi, masalan Sustainable Agriculture (double degree) IELTS 6.5 so'raydi.",
+    "qs": "204"
   },
   {
     "id": "polimi",
@@ -2742,7 +2745,8 @@
     "fy": 723,
     "tuition": "2026/27: oila daromadiga (ISEEU parificato) qarab 723 – 3 726 € yiliga. Muhim: bakalavrni chet elda tugatib, magistraturaga stipendiyasiz kirgan non-EU talaba to'liq 3 726 € to'laydi. Viloyat solig'i, gerb yig'imi va sug'urta alohida.",
     "req": "IELTS 6.0",
-    "reqNote": "Magistratura uchun. IELTS umumiy ball 6.0 yoki TOEFL iBT 78 (yangi shkalada 4.5). Turkiya diplomida GPA kamida 3 / 4. O'zbekiston, Qozog'iston va Tojikiston uchun alohida minimal GPA ko'rsatilmagan."
+    "reqNote": "Magistratura uchun. IELTS umumiy ball 6.0 yoki TOEFL iBT 78 (yangi shkalada 4.5). Turkiya diplomida GPA kamida 3 / 4. O'zbekiston, Qozog'iston va Tojikiston uchun alohida minimal GPA ko'rsatilmagan.",
+    "qs": "87"
   },
   {
     "id": "polito",
@@ -3102,7 +3106,8 @@
     "fy": 761,
     "tuition": "2026/27, daromadi chet elda bo'lgan talabalar uchun: O'zbekiston va Tojikiston 761 €, Qozog'iston 1 397 €, Turkiya 1 709 € yiliga.",
     "req": "Ingliz tili B2",
-    "reqNote": "Magistratura uchun. Italyan tilidagi yoki aralash dasturlarda italyan tili B2 ham kerak. O'zbekiston, Qozog'iston va Turkiya bakalavr diplomlari davlatlar jadvalida bor."
+    "reqNote": "Magistratura uchun. Italyan tilidagi yoki aralash dasturlarda italyan tili B2 ham kerak. O'zbekiston, Qozog'iston va Turkiya bakalavr diplomlari davlatlar jadvalida bor.",
+    "qs": "206"
   },
   {
     "id": "unimi",
@@ -3571,7 +3576,8 @@
     "fy": 346,
     "tuition": "2026/27, hammasi bilan: O'zbekiston va Tojikiston 346 – 402 €, Qozog'iston va Turkiya 1 086 – 1 340 € yiliga (yo'nalishga qarab).",
     "req": "Ingliz tili B2",
-    "reqNote": "Sertifikat 3 yildan eski bo'lmasin (TOEFL 2 yil)."
+    "reqNote": "Sertifikat 3 yildan eski bo'lmasin (TOEFL 2 yil).",
+    "qs": "270"
   },
   {
     "id": "unimib",
@@ -3795,7 +3801,8 @@
     "fy": 346,
     "tuition": "2026/27: O'zbekiston, Qozog'iston, Tojikiston va Turkiya bitta guruhda, yiliga 346 – 446 €; viloyat solig'i farqi bilan 506 € gacha. Qabul qilingach 150 € tasdiqlash depoziti to'lanadi.",
     "req": "B2 va o'rtacha baho 80/100",
-    "reqNote": "Magistratura uchun 2027/28 dan minimal baho: O'zbekiston 4 / 5 yoki 80/100, Qozog'iston 3 / 4 yoki 80/100, Turkiya 2.7 / 4. Tojikiston ro'yxatda yo'q, universitetdan so'rang. Bakalavrga 12 yillik ta'lim yoki 11 yil + Foundation yoki 1 yil universitet."
+    "reqNote": "Magistratura uchun 2027/28 dan minimal baho: O'zbekiston 4 / 5 yoki 80/100, Qozog'iston 3 / 4 yoki 80/100, Turkiya 2.7 / 4. Tojikiston ro'yxatda yo'q, universitetdan so'rang. Bakalavrga 12 yillik ta'lim yoki 11 yil + Foundation yoki 1 yil universitet.",
+    "qs": "554"
   },
   {
     "id": "unito",
@@ -4255,7 +4262,8 @@
     "feeShort": "156–2 800 €",
     "fy": 156,
     "req": "Ingliz tili B2",
-    "reqNote": "Bakalavrga 12 yillik ta'lim yoki Foundation. Magistraturaga CV va motivatsion xat majburiy."
+    "reqNote": "Bakalavrga 12 yillik ta'lim yoki Foundation. Magistraturaga CV va motivatsion xat majburiy.",
+    "qs": "397"
   },
   {
     "id": "unipi",
@@ -4560,7 +4568,8 @@
     "feeShort": "446–2 900 €",
     "fy": 446,
     "req": "Ingliz tili B2",
-    "reqNote": "Magistratura uchun. Ba'zi dasturlarda baho ham so'raladi: Cybersecurity uchun maksimal balning kamida 75% i. Sertifikat bo'lmasa, universitetning o'z B2 testi bor."
+    "reqNote": "Magistratura uchun. Ba'zi dasturlarda baho ham so'raladi: Cybersecurity uchun maksimal balning kamida 75% i. Sertifikat bo'lmasa, universitetning o'z B2 testi bor.",
+    "qs": "341"
   },
   {
     "id": "unifi",
@@ -4795,7 +4804,8 @@
     "fy": 939,
     "tuition": "2026/27: O'zbekiston va Tojikiston 939 €, Qozog'iston va Turkiya 1 467,30 € yiliga.",
     "req": "Ingliz tili B2 (IELTS 5.5)",
-    "reqNote": "Ingliz tilidagi Software: Science and Technology misolida. Boshqa dasturlarda talab farq qilishi mumkin."
+    "reqNote": "Ingliz tilidagi Software: Science and Technology misolida. Boshqa dasturlarda talab farq qilishi mumkin.",
+    "qs": "409"
   },
   {
     "id": "unisi",
@@ -5090,7 +5100,8 @@
     "fy": 500,
     "tuition": "2026/27: to'lov davlat koeffitsiyenti bo'yicha hisoblanadi, eng kami 500 €. Bizning hisobimizda O'zbekiston va Tojikiston 500 €, Qozog'iston 767 – 918 €, Turkiya 949 – 1 134 € (birinchi kurs, yo'nalishga qarab). Viloyat solig'i va gerb yig'imi alohida.",
     "req": "Ingliz tili B2",
-    "reqNote": "Ingliz tilidagi barcha dasturlar uchun. Foundation kursiga B1 yetarli."
+    "reqNote": "Ingliz tilidagi barcha dasturlar uchun. Foundation kursiga B1 yetarli.",
+    "qs": "572"
   },
   {
     "id": "unipv",
@@ -5418,7 +5429,8 @@
     "feeShort": "156 € + ISEE bo'yicha",
     "fy": 156,
     "req": "Ingliz tili B2 (IELTS 5.5)",
-    "reqNote": "Neurobiology magistraturasi misolida. Sertifikatsiz ariza ko'rilmaydi."
+    "reqNote": "Neurobiology magistraturasi misolida. Sertifikatsiz ariza ko'rilmaydi.",
+    "qs": "395"
   },
   {
     "id": "unitn",
@@ -5770,7 +5782,8 @@
     "fy": 1000,
     "tuition": "2027/28 dan, davlatning daromad guruhiga qarab (bakalavr / magistratura): O'zbekiston va Tojikiston 1 000 / 1 500 €, Qozog'iston va Turkiya 2 500 / 4 000 €. Guruh 01.07.2027 holatiga ko'ra belgilanadi. Qabul bali 90 va undan yuqori bo'lsa yoki stipendiya olinsa, to'lov yo'q.",
     "req": "Ingliz tili B2",
-    "reqNote": "Magistratura uchun. O'qish ingliz tilida bo'lgani haqidagi ma'lumotnoma (MOI) hamma dasturda ham qabul qilinmaydi. Italyan tilidagi dasturlarga italyan tili B2."
+    "reqNote": "Magistratura uchun. O'qish ingliz tilida bo'lgani haqidagi ma'lumotnoma (MOI) hamma dasturda ham qabul qilinmaydi. Italyan tilidagi dasturlarga italyan tili B2.",
+    "qs": "438"
   },
   {
     "id": "unive",
@@ -6119,7 +6132,8 @@
     "fy": 1300,
     "tuition": "2027/28: O'zbekiston, Qozog'iston va Tojikiston fuqarolari 1 300 €, Turkiya fuqarolari 2 100 € (bakalavr) yoki 2 300 € (magistratura) yiliga. Digital Management (8 934 €) va Hospitality Innovation (7 123 €) kabi dasturlar qimmatroq.",
     "req": "Ingliz tili B2",
-    "reqNote": "Ingliz tilidagi dasturlar uchun. Ba'zi bakalavr dasturlarida kirish testi (CEnT-S yoki Selexi) bor."
+    "reqNote": "Ingliz tilidagi dasturlar uchun. Ba'zi bakalavr dasturlarida kirish testi (CEnT-S yoki Selexi) bor.",
+    "qs": "600"
   },
   {
     "id": "univr",
@@ -6303,7 +6317,8 @@
     "feeShort": "1 000 €",
     "fy": 1000,
     "req": "Ingliz tili B2",
-    "reqNote": "Data Science magistraturasi misolida. Bakalavr diplomi yo'nalishi mos bo'lishi kerak."
+    "reqNote": "Data Science magistraturasi misolida. Bakalavr diplomi yo'nalishi mos bo'lishi kerak.",
+    "qs": "781–790"
   },
   {
     "id": "units",
@@ -6552,7 +6567,8 @@
     "feeShort": "600 €",
     "fy": 600,
     "req": "Ingliz tili B2",
-    "reqNote": "To'liq ingliz tilidagi dasturlar uchun, ro'yxatdan o'tishdan oldin."
+    "reqNote": "To'liq ingliz tilidagi dasturlar uchun, ro'yxatdan o'tishdan oldin.",
+    "qs": "761–770"
   },
   {
     "id": "unige",
@@ -6840,7 +6856,8 @@
     "fy": 136,
     "tuition": "Oila daromadiga (ISEE-U parificato) qarab 0 – 3 300 €, ustiga 136 € majburiy birinchi to'lov. Birinchi kursda ISEE 24 000 € gacha bo'lsa, faqat 136 €. ISEE topshirilmasa, eng yuqori summa olinadi.",
     "req": "Ingliz tili B2 (IELTS 5.5)",
-    "reqNote": "B1 so'raladigan dasturlarda IELTS 4.0 yetarli. Management kabi magistraturalar maksimal balning kamida 80% ini so'raydi."
+    "reqNote": "B1 so'raladigan dasturlarda IELTS 4.0 yetarli. Management kabi magistraturalar maksimal balning kamida 80% ini so'raydi.",
+    "qs": "502"
   },
   {
     "id": "unipr",
@@ -7045,7 +7062,8 @@
     "feeShort": "0–2 000 €",
     "fy": 0,
     "req": "IELTS 5.5",
-    "reqNote": "Yoki FCE, CAE, TOEFL 69. Dasturga qarab farq qiladi."
+    "reqNote": "Yoki FCE, CAE, TOEFL 69. Dasturga qarab farq qiladi.",
+    "qs": "1001–1200"
   },
   {
     "id": "unipg",
@@ -7251,7 +7269,8 @@
     "feeShort": "150–2 200 €",
     "fy": 150,
     "req": "Ingliz tili B1 yoki B2",
-    "reqNote": "Magistraturaga B2, darajasi dasturga qarab. Italyan tilidagi dasturlarga italyan tili B2."
+    "reqNote": "Magistraturaga B2, darajasi dasturga qarab. Italyan tilidagi dasturlarga italyan tili B2.",
+    "qs": "1001–1200"
   },
   {
     "id": "unina",
@@ -7591,7 +7610,8 @@
     "fy": 167,
     "tuition": "2026/27: non-EU fuqarolar o'qish to'lovidan to'liq ozod. Faqat viloyat solig'i (151 €) va gerb yig'imi (16 €) to'lanadi.",
     "req": "Ingliz tili B2",
-    "reqNote": "Ko'p dasturlarda. Viza uchun IELTS yoki TOEFL kabi xalqaro sertifikat foydali."
+    "reqNote": "Ko'p dasturlarda. Viza uchun IELTS yoki TOEFL kabi xalqaro sertifikat foydali.",
+    "qs": "401"
   },
   {
     "id": "torvergata",
@@ -7844,7 +7864,8 @@
     "fy": 0,
     "tuition": "2026/27: dastur sinfi va daromadga (ISEE parificato) qarab 0 – 5 250 €, ustiga 156 € viloyat solig'i va gerb yig'imi. Economics, Finance and Banking va Pharmacy 4 250 € gacha. Business Administration 5 250 € gacha, ingliz tilidagi tibbiyot 7 250 € gacha. ISEE nol bo'lsa qabul qilinmaydi va qat'iy to'lov olinadi.",
     "req": "Ingliz tili B2",
-    "reqNote": "Global Governance (bakalavr): B2 sertifikati, hujjatlar bahosi va suhbat. Ingliz tilidagi Foundation kursiga B1."
+    "reqNote": "Global Governance (bakalavr): B2 sertifikati, hujjatlar bahosi va suhbat. Ingliz tilidagi Foundation kursiga B1.",
+    "qs": "342"
   },
   {
     "id": "unipa",
@@ -8216,7 +8237,8 @@
     "feeShort": "211–267 €",
     "fy": 211,
     "req": "Ingliz tili B2",
-    "reqNote": "Ingliz tilidagi bakalavr va magistratura uchun rasmiy sertifikat."
+    "reqNote": "Ingliz tilidagi bakalavr va magistratura uchun rasmiy sertifikat.",
+    "qs": "801–850"
   },
   {
     "id": "unime",
@@ -8520,7 +8542,8 @@
     "feeShort": "156–506 €",
     "fy": 156,
     "req": "Ingliz tili B2",
-    "reqNote": "Bakalavrga 12 yillik ta'lim yoki Foundation."
+    "reqNote": "Bakalavrga 12 yillik ta'lim yoki Foundation.",
+    "qs": "761–770"
   },
   {
     "id": "unict",
@@ -8678,7 +8701,8 @@
     "fy": 306,
     "tuition": "2026/27: chet elda yashovchi non-EU uchun 150 € o'qish to'lovi, 140 € viloyat solig'i va 16 € gerb yig'imi, jami 306 € yiliga.",
     "req": "Ingliz tili sertifikati",
-    "reqNote": "Ingliz tilidagi magistratura uchun sertifikat nusxasi so'raladi, aniq daraja har yilgi chaqiriqda. Italyan tilidagi dasturlarga italyan tili B2."
+    "reqNote": "Ingliz tilidagi magistratura uchun sertifikat nusxasi so'raladi, aniq daraja har yilgi chaqiriqda. Italyan tilidagi dasturlarga italyan tili B2.",
+    "qs": "851–900"
   },
   {
     "id": "unica",
@@ -8909,7 +8933,8 @@
     "fy": 0,
     "tuition": "2026/27: oila daromadiga (ISEE parificato) qarab. ISEE 24 335 € gacha bo'lsa o'qish to'lovi 0 €, eng yuqorisi 3 598,80 €. Viloyat solig'i va gerb yig'imi alohida.",
     "req": "Ingliz tili B2",
-    "reqNote": "Ingliz tilidagi magistratura uchun. Italyan tilidagi yoki aralash dasturlarga italyan tili B2."
+    "reqNote": "Ingliz tilidagi magistratura uchun. Italyan tilidagi yoki aralash dasturlarga italyan tili B2.",
+    "qs": "1201–1400"
   },
   {
     "id": "univpm",
@@ -9639,7 +9664,8 @@
     "fy": 1019,
     "tuition": "2026/27: xalqaro talabalar uchun qat'iy 1 000 € (viloyat solig'i bilan), ustiga 16 € gerb yig'imi va 2,75 € sug'urta. UnicalAdmission stipendiyasi g'oliblari faqat 18,75 € to'laydi.",
     "req": "Ingliz tili B2",
-    "reqNote": "AI and Computer Science magistraturasi misolida."
+    "reqNote": "AI and Computer Science magistraturasi misolida.",
+    "qs": "851–900"
   },
   {
     "id": "unicas",
@@ -9777,6 +9803,7 @@
     "feeShort": "1 000 € dan",
     "fy": 1000,
     "req": "Ingliz tili B2",
-    "reqNote": "Sertifikat bilan tasdiqlanadi."
+    "reqNote": "Sertifikat bilan tasdiqlanadi.",
+    "qs": "1001–1200"
   }
 ]

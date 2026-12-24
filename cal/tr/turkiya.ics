@@ -1,0 +1,163 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniroad//Muddatlar//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uniroad · Türkiye
+X-WR-CALDESC:Türkiye: vize\, burs ve başvuru tarihleri. Uniroad.
+X-WR-TIMEZONE:Asia/Tashkent
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:f210f6f93da36b5c52c1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Türkiye Bursları: Devlet bursu başvurusu açılır
+DESCRIPTION:Devlet bursu başvurusu açılır (10.01.2027)\n\nTüm tarihler
+ : https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Türkiye Bursları: Devlet bursu başvurusu aç
+ ılır
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Türkiye Bursları: Devlet bursu başvurusu açılır
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:75835e28eecc3242c04c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:TR-YÖS: Nisan sınavına kayıt biter (açılış 14.01)
+DESCRIPTION:Nisan sınavına kayıt biter (açılış 14.01) (03.02.2027)\n
+ \nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: TR-YÖS: Nisan sınavına kayıt biter (açıl
+ ış 14.01)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: TR-YÖS: Nisan sınavına kayıt biter (açılış 14.0
+ 1)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d3bfecaaf10aac1115e4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Türkiye Bursları: Devlet bursu başvurusu biter
+DESCRIPTION:Devlet bursu başvurusu biter (20.02.2027)\n\nTüm tarihler: ht
+ tps://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Türkiye Bursları: Devlet bursu başvurusu bit
+ er
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Türkiye Bursları: Devlet bursu başvurusu biter
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42b8fd0bc73674d63745@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:TR-YÖS: 2027/1 sınav günü
+DESCRIPTION:2027/1 sınav günü (11.04.2027)\n\nTüm tarihler: https://uni
+ road-uz.github.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: TR-YÖS: 2027/1 sınav günü
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: TR-YÖS: 2027/1 sınav günü
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:21bc534d8aa68ff2af51@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:TR-YÖS: 2027/1 sonuçları çıkar
+DESCRIPTION:2027/1 sonuçları çıkar (06.05.2027)\n\nTüm tarihler: https
+ ://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: TR-YÖS: 2027/1 sonuçları çıkar
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: TR-YÖS: 2027/1 sonuçları çıkar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:87f491f93caba465578a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:TR-YÖS: Ekim sınavına kayıt biter (açılış 7.07)
+DESCRIPTION:Ekim sınavına kayıt biter (açılış 7.07) (02.08.2027)\n\n
+ Tüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: TR-YÖS: Ekim sınavına kayıt biter (açılı
+ ş 7.07)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: TR-YÖS: Ekim sınavına kayıt biter (açılış 7.07)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94faf3c0206306a2d2a5@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:TR-YÖS: 2027/2 sınav günü
+DESCRIPTION:2027/2 sınav günü (10.10.2027)\n\nTüm tarihler: https://uni
+ road-uz.github.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: TR-YÖS: 2027/2 sınav günü
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: TR-YÖS: 2027/2 sınav günü
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

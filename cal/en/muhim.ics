@@ -4,8 +4,8 @@ PRODID:-//Uniroad//Muddatlar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Uniroad · Key dates
-X-WR-CALDESC:Italy\, Germany\, Hungary\, United Kingdom: visa\, scholarship
-  and application deadlines. Uniroad.
+X-WR-CALDESC:Italy\, Germany\, Hungary\, United Kingdom\, Turkey: visa\, sc
+ holarship and application deadlines. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
@@ -177,6 +177,29 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: Oxford\, Cambridge: Gates Cambridge scholarship and m
  any master's courses: last day (depends on the course\, check its page)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f210f6f93da36b5c52c1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Türkiye Bursları: State scholarship applications open
+DESCRIPTION:State scholarship applications open (10.01.2027)\n\nAll deadlin
+ es: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Türkiye Bursları: State scholarship applications
+  open
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Türkiye Bursları: State scholarship applications op
+ en
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -505,6 +528,30 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:75835e28eecc3242c04c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:TR-YÖS: Registration for the April exam closes (opens 14.01)
+DESCRIPTION:Registration for the April exam closes (opens 14.01) (03.02.202
+ 7)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kale
+ ndar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: TR-YÖS: Registration for the April exam closes (o
+ pens 14.01)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: TR-YÖS: Registration for the April exam closes (open
+ s 14.01)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b2bc16395d981d3669ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -570,6 +617,29 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: L'Aquila: international students call closes (13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d3bfecaaf10aac1115e4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Türkiye Bursları: State scholarship applications close
+DESCRIPTION:State scholarship applications close (20.02.2027)\n\nAll deadli
+ nes: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Türkiye Bursları: State scholarship applications
+  close
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Türkiye Bursları: State scholarship applications cl
+ ose
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -920,6 +990,27 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:42b8fd0bc73674d63745@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:TR-YÖS: 2027/1 exam day
+DESCRIPTION:2027/1 exam day (11.04.2027)\n\nAll deadlines: https://uniroad-
+ uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: TR-YÖS: 2027/1 exam day
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: TR-YÖS: 2027/1 exam day
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:7fd246d3c50a5ba0cb9a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270415
@@ -966,6 +1057,27 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: Sapienza: MoveIn pre-selection 2027/28 closes (applic
  ants who need a visa)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:21bc534d8aa68ff2af51@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:TR-YÖS: 2027/1 results come out
+DESCRIPTION:2027/1 results come out (06.05.2027)\n\nAll deadlines: https://
+ uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: TR-YÖS: 2027/1 results come out
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: TR-YÖS: 2027/1 results come out
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1068,6 +1180,30 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:87f491f93caba465578a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:TR-YÖS: Registration for the October exam closes (opens 7.07)
+DESCRIPTION:Registration for the October exam closes (opens 7.07) (02.08.20
+ 27)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kal
+ endar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: TR-YÖS: Registration for the October exam closes 
+ (opens 7.07)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: TR-YÖS: Registration for the October exam closes (op
+ ens 7.07)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:71ba924facfcd6775d1b@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270831
@@ -1112,6 +1248,27 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: UCAS: The very last day to apply for 2027 entry (18:0
  0\, UK time)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94faf3c0206306a2d2a5@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:TR-YÖS: 2027/2 exam day
+DESCRIPTION:2027/2 exam day (10.10.2027)\n\nAll deadlines: https://uniroad-
+ uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: TR-YÖS: 2027/2 exam day
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: TR-YÖS: 2027/2 exam day
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

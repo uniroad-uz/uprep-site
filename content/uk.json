@@ -477,7 +477,8 @@
      "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon",
      "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme"
     ]
-   }
+   },
+   "qs": "4"
   },
   {
    "id": "cambridge",
@@ -519,7 +520,8 @@
     "src": [
      "https://www.gatescambridge.org/apply/timeline/"
     ]
-   }
+   },
+   "qs": "6"
   },
   {
    "id": "imperial",
@@ -589,7 +591,8 @@
     "src": [
      "https://www.imperial.ac.uk/study/fees-and-funding/undergraduate/tuition-fees/"
     ]
-   }
+   },
+   "qs": "2"
   },
   {
    "id": "ucl",
@@ -642,7 +645,8 @@
     "src": [
      "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship"
     ]
-   }
+   },
+   "qs": "8"
   },
   {
    "id": "lse",
@@ -683,7 +687,8 @@
    },
    "fnd": {
     "req": "Chet ellik talabalar uchun o'z foundation dasturini topmadik."
-   }
+   },
+   "qs": "62"
   },
   {
    "id": "kcl",
@@ -730,7 +735,8 @@
     "src": [
      "https://www.kcl.ac.uk/study/international-foundation/how-to-apply"
     ]
-   }
+   },
+   "qs": "37"
   },
   {
    "id": "edinburgh",
@@ -778,7 +784,8 @@
      "https://cahss.ed.ac.uk/international-and-study-abroad/foundation-programme/applying-for-ifp/fees-and-finance",
      "https://cahss.ed.ac.uk/sites/default/files/2026-10/IFP%20Academic%20Entry%20Requirements%202027.pdf"
     ]
-   }
+   },
+   "qs": "35"
   },
   {
    "id": "manchester",
@@ -825,7 +832,8 @@
     "src": [
      "https://www.intostudy.com/en/universities/the-university-of-manchester/scholarships"
     ]
-   }
+   },
+   "qs": "40"
   },
   {
    "id": "bristol",
@@ -883,7 +891,8 @@
     "src": [
      "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/"
     ]
-   }
+   },
+   "qs": "57"
   },
   {
    "id": "warwick",
@@ -934,7 +943,8 @@
     "src": [
      "https://warwick.ac.uk/study/international-foundation-programme/dates/"
     ]
-   }
+   },
+   "qs": "68"
   },
   {
    "id": "glasgow",
@@ -1007,7 +1017,8 @@
     "src": [
      "https://www.gla.ac.uk/scholarships/globalleadershipscholarship/"
     ]
-   }
+   },
+   "qs": "80"
   },
   {
    "id": "durham",
@@ -1060,7 +1071,8 @@
     "src": [
      "https://www.durham.ac.uk/study/scholarships/international/durham-inspiring-excellence-scholarships/postgraduate/"
     ]
-   }
+   },
+   "qs": "85"
   },
   {
    "id": "birmingham",
@@ -1111,7 +1123,8 @@
     "src": [
      "https://www.kaplanpathways.com/where-to-study/university-of-birmingham/fees-and-dates/"
     ]
-   }
+   },
+   "qs": "68"
   },
   {
    "id": "southampton",
@@ -1156,7 +1169,8 @@
     "src": [
      "https://www.oncampus.global/our-study-centres/oncampus-southampton/oncampus-southampton-dates-and-fees"
     ]
-   }
+   },
+   "qs": "111"
   },
   {
    "id": "leeds",
@@ -1208,7 +1222,8 @@
      "https://www.leeds.ac.uk/international-foundation-year/doc/ify-fees-scholarships",
      "https://www.leeds.ac.uk/international-foundation-year/doc/ify-entry-requirements"
     ]
-   }
+   },
+   "qs": "77"
   },
   {
    "id": "sheffield",
@@ -1267,7 +1282,8 @@
      "https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/international-undergraduate-scholarship-2027",
      "https://sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027"
     ]
-   }
+   },
+   "qs": "82"
   },
   {
    "id": "nottingham",
@@ -1319,7 +1335,8 @@
     "src": [
      "https://www.kaplanpathways.com/where-to-study/university-of-nottingham-international-college/fees-and-dates/"
     ]
-   }
+   },
+   "qs": "97"
   },
   {
    "id": "qmul",
@@ -1376,7 +1393,8 @@
     "src": [
      "https://www.qmul.ac.uk/scholarships/items/global-talent-scholarship-pgt-2027.html"
     ]
-   }
+   },
+   "qs": "103"
   },
   {
    "id": "exeter",
@@ -1431,7 +1449,8 @@
      "https://www.exeter.ac.uk/study/funding/award/?id=5911",
      "https://www.exeter.ac.uk/study/funding/award/?id=5910"
     ]
-   }
+   },
+   "qs": "136"
   },
   {
    "id": "york",
@@ -1489,7 +1508,8 @@
     "src": [
      "https://www.york.ac.uk/study/postgraduate-taught/funding/international/international-masters-achievement-scholarship/"
     ]
-   }
+   },
+   "qs": "158"
   },
   {
    "id": "newcastle",
@@ -1541,7 +1561,8 @@
     "src": [
      "https://www.ncl.ac.uk/undergraduate/fees-funding/scholarships-bursaries/vc-international/"
     ]
-   }
+   },
+   "qs": "149"
   },
   {
    "id": "liverpool",
@@ -1593,7 +1614,8 @@
     "src": [
      "https://www.kaplanpathways.com/where-to-study/university-of-liverpool-international-college/fees-and-dates/"
     ]
-   }
+   },
+   "qs": "139"
   },
   {
    "id": "cardiff",
@@ -1647,7 +1669,8 @@
     "src": [
      "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vice-chancellors-international-scholarship-ug"
     ]
-   }
+   },
+   "qs": "179"
   },
   {
    "id": "qub",
@@ -1698,7 +1721,8 @@
     "src": [
      "https://www.qubisc.com/en/tuition-and-scholarships"
     ]
-   }
+   },
+   "qs": "174"
   },
   {
    "id": "york-st-john-university",
@@ -2063,7 +2087,8 @@
      "https://www.bradford.ac.uk/money/fees/pgt-international",
      "https://www.bradford.ac.uk/international/country/uzbekistan/"
     ]
-   }
+   },
+   "qs": "497"
   },
   {
    "id": "university-of-salford",
@@ -2427,5 +2452,36 @@
    "label": "Warwick: xalqaro hujjatlar (2027)",
    "url": "https://warwick.ac.uk/study/undergraduate/courses/ug-international-qualifications/"
   }
- ]
+ ],
+ "base": {
+  "acad": {
+   "ma": "Yo'nalishga mos bakalavr diplomi."
+  },
+  "enb": {
+   "v": "Hammasi ingliz tilida"
+  },
+  "enm": {
+   "v": "Hammasi ingliz tilida"
+  },
+  "exam": {
+   "v": "Ko'p kursda yo'q",
+   "n": "Tibbiyot va stomatologiyaga UCAT, ayrim universitetlarda huquqqa LNAT so'raladi. Kurs sahifasida tekshiring.",
+   "src": "https://www.ucat.ac.uk/about-ucat/ucat-essentials/"
+  },
+  "af": {
+   "v": "£34.50",
+   "n": "UCAS: bitta arizada 5 tagacha kurs. Magistraturada to'lov bor-yo'qligini universitet belgilaydi.",
+   "src": "https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle"
+  },
+  "sch": {
+   "v": "GREAT, Chevening",
+   "n": "Asosan magistratura uchun. Chevening to'liq, GREAT kontraktning bir qismini qoplaydi.",
+   "src": "#buyuk-britaniya/stipendiya"
+  },
+  "after": {
+   "v": "£1 203, Londonda £1 570",
+   "n": "Viza me'yori. Ko'p stipendiya faqat kontraktni kamaytiradi: yashash puli o'zingizdan. Chevening kabi to'liq stipendiyalar yashash pulini ham beradi.",
+   "src": "https://www.gov.uk/student-visa/money"
+  }
+ }
 }

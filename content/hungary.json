@@ -436,7 +436,16 @@
       ],
       "req": "Kirish imtihoni (biologiya, kimyo, ingliz tili)",
       "reqNote": "Til sertifikati va o'rtacha baho bo'yicha minimal talab yo'q: qarorda asosiysi imtihon.",
-      "reqsrc": "https://semmelweis.hu/admission/process/faq-for-medicine-dentistry-and-pharmaceutical-sciences/"
+      "reqsrc": "https://semmelweis.hu/admission/process/faq-for-medicine-dentistry-and-pharmaceutical-sciences/",
+      "af": {
+        "v": "250–475 €",
+        "n": "Tibbiyot va stomatologiya 250 €, boshqa dasturlar 340–475 €."
+      },
+      "exam": {
+        "v": "Kirish imtihoni bor",
+        "n": "Til sertifikati va o'rtacha baho bo'yicha minimal talab yo'q: qarorda asosiysi imtihon."
+      },
+      "qs": "-"
     },
     {
       "id": "elte",
@@ -468,7 +477,12 @@
       ],
       "req": "Ingliz tili B2 (IELTS 5.5)",
       "reqNote": "Ko'p dasturlarga B2 yetadi, ayrim magistraturalar C1 (IELTS 6.5–7.0) so'raydi. Aniq IELTS bali dastur sahifasida ko'rsatiladi.",
-      "reqsrc": "https://www.elte.hu/en/computer-science-bsc"
+      "reqsrc": "https://www.elte.hu/en/computer-science-bsc",
+      "af": {
+        "v": "50–180 €",
+        "n": "Ko'pincha 100 €."
+      },
+      "qs": "595"
     },
     {
       "id": "bme",
@@ -497,7 +511,15 @@
       "dueNote": "Hali e'lon qilinmagan",
       "req": "IELTS 5.5 + kirish imtihoni",
       "reqNote": "Muhandislik bakalavriga onlayn imtihon bor: matematika va fizika (kimyo muhandisligida kimyo yoki fizika).",
-      "reqsrc": "https://xplore.bme.hu/admission/"
+      "reqsrc": "https://xplore.bme.hu/admission/",
+      "af": {
+        "v": "150 €"
+      },
+      "exam": {
+        "v": "Kirish imtihoni bor",
+        "n": "Muhandislik bakalavriga onlayn imtihon bor: matematika va fizika (kimyo muhandisligida kimyo yoki fizika)."
+      },
+      "qs": "751–760"
     },
     {
       "id": "corvinus",
@@ -534,7 +556,11 @@
       ],
       "req": "IELTS 6.0",
       "reqNote": "Bakalavrga: B2 sertifikati, minimal o'rtacha baho yo'q. Ayrim iqtisodiy dasturlarga matematika natijasi (SAT, IB, A level) yoki universitetning matematika imtihoni kerak. Magistraturaga ingliz tili sertifikati so'ralmaydi (CEMS dasturidan tashqari).",
-      "reqsrc": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en"
+      "reqsrc": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+      "af": {
+        "v": "100 €"
+      },
+      "qs": "-"
     },
     {
       "id": "debrecen",
@@ -567,7 +593,12 @@
       ],
       "req": "Ingliz tili B2",
       "reqNote": "Avval ingliz tilida o'qigan bo'lsangiz, sertifikat o'rniga shu haqdagi rasmiy hujjat qabul qilinadi. Tibbiyotga: IELTS 5.5 yoki teng sertifikat va kirish imtihoni (biologiya, fizika yoki kimyo).",
-      "reqsrc": "https://edu.unideb.hu/p/apply-online"
+      "reqsrc": "https://edu.unideb.hu/p/apply-online",
+      "af": {
+        "v": "150 $",
+        "n": "Kirish imtihoni 350 $."
+      },
+      "qs": "600"
     },
     {
       "id": "szeged",
@@ -599,7 +630,12 @@
       ],
       "req": "Ingliz tili B2 (IELTS 5.5)",
       "reqNote": "Kompyuter fanlari bakalavriga onlayn suhbat bor, tibbiyotga kirish imtihoni bor. Xalqaro munosabatlar magistraturasiga IELTS 6.5 kerak. Aniq IELTS bali dastur sahifasida ko'rsatiladi.",
-      "reqsrc": "https://apply.u-szeged.hu/en_GB/courses/course/515-bsc-international-college---sztecomputer-science"
+      "reqsrc": "https://apply.u-szeged.hu/en_GB/courses/course/515-bsc-international-college---sztecomputer-science",
+      "af": {
+        "v": "79 €",
+        "n": "Har bir dastur uchun. Tibbiyotda ariza va imtihon birga 300 €."
+      },
+      "qs": "633"
     },
     {
       "id": "pecs",
@@ -631,7 +667,12 @@
       ],
       "req": "IELTS 6.0",
       "reqNote": "IELTS: umumiy 6.0, har qismdan kamida 5.5. Muhandislik va informatika fakultetida sertifikat shart emas: ingliz tili suhbatda tekshiriladi.",
-      "reqsrc": "https://ktk.pte.hu/en/applicants/admission/application-guide/language-proficiency-requirements-university-of-pecs"
+      "reqsrc": "https://ktk.pte.hu/en/applicants/admission/application-guide/language-proficiency-requirements-university-of-pecs",
+      "af": {
+        "v": "100–200 €",
+        "n": "Dasturga qarab."
+      },
+      "qs": "791–800"
     },
     {
       "id": "mate",
@@ -663,7 +704,11 @@
       ],
       "req": "Ingliz tili B2 (IELTS 6.0)",
       "reqNote": "Ayrim dasturlarda IELTS 5.5 ham yetadi. Duolingo qabul qilinmaydi.",
-      "reqsrc": "https://apply.uni-mate.hu/courses/course/33-bsc-mechanical-engineering-godollo"
+      "reqsrc": "https://apply.uni-mate.hu/courses/course/33-bsc-mechanical-engineering-godollo",
+      "af": {
+        "v": "100 €"
+      },
+      "qs": "1001–1200"
     },
     {
       "id": "obuda",
@@ -696,7 +741,12 @@
       ],
       "req": "IELTS 5.5–6.0",
       "reqNote": "IELTS: bakalavrga 5.5, magistraturaga 6.0. Bakalavrga matematika, fizika va ingliz tili baholari ko'rsatilgan maktab hujjati so'raladi. Duolingo qabul qilinmaydi. Avval ingliz tilida o'qigan bo'lsangiz, sertifikat o'rniga shu haqdagi rasmiy hujjat qabul qilinadi.",
-      "reqsrc": "https://uni-obuda.hu/required-documents/"
+      "reqsrc": "https://uni-obuda.hu/required-documents/",
+      "af": {
+        "v": "150 €",
+        "n": "Qaytarilmaydi."
+      },
+      "qs": "1001–1200"
     },
     {
       "id": "sze",
@@ -723,7 +773,11 @@
       "dueNote": "Hali e'lon qilinmagan",
       "req": "Ingliz tili B2 (IELTS 5.5–6.0)",
       "reqNote": "Bakalavrga IELTS 5.5–6.0 yoki og'zaki imtihon, magistraturaga C1 darajasidagi sertifikat yoki onlayn suhbat.",
-      "reqsrc": "https://admissions.sze.hu/application-information"
+      "reqsrc": "https://admissions.sze.hu/application-information",
+      "af": {
+        "v": "100 €"
+      },
+      "qs": "1001–1200"
     },
     {
       "id": "miskolc",
@@ -750,7 +804,12 @@
       "dueNote": "Hali e'lon qilinmagan",
       "req": "Ingliz tili B2",
       "reqNote": "Hujjatlar mos kelsa, onlayn og'zaki kirish imtihoni bo'ladi. Avval ingliz tilida o'qigan bo'lsangiz, sertifikat o'rniga shu haqdagi rasmiy hujjat qabul qilinadi. Aniq IELTS bali dastur sahifasida ko'rsatiladi.",
-      "reqsrc": "https://www.uni-miskolc.hu/en/admission/faq/application-and-admission/"
+      "reqsrc": "https://www.uni-miskolc.hu/en/admission/faq/application-and-admission/",
+      "af": {
+        "v": "150 €",
+        "n": "Qaytarilmaydi."
+      },
+      "qs": "1401+"
     },
     {
       "id": "pannon",
@@ -778,7 +837,12 @@
       "dueNote": "Aprel oxirigacha",
       "req": "Ingliz tili B2",
       "reqNote": "Avval ingliz tilida o'qigan bo'lsangiz, sertifikat o'rniga shu haqdagi rasmiy hujjat qabul qilinadi. Aniq IELTS bali dastur sahifasida ko'rsatiladi.",
-      "reqsrc": "https://www.gtk.uni-pannon.hu/en/ba-in-international-business-economics/"
+      "reqsrc": "https://www.gtk.uni-pannon.hu/en/ba-in-international-business-economics/",
+      "af": {
+        "v": "150 €",
+        "n": "Qaytarilmaydi."
+      },
+      "qs": "1001–1200"
     },
     {
       "id": "univet",
@@ -810,7 +874,16 @@
       ],
       "req": "Kirish imtihoni (biologiya, kimyo, ingliz tili)",
       "reqNote": "Yozma imtihondan kamida 50% (biologiya va kimyo alohida 30%, ingliz tili 50%), keyin og'zaki imtihon.",
-      "reqsrc": "https://univet.hu/en/education/admission/application/application-and-admission-requirements/"
+      "reqsrc": "https://univet.hu/en/education/admission/application/application-and-admission-requirements/",
+      "af": {
+        "v": "200 €",
+        "n": "Kirish imtihoni 250 €."
+      },
+      "exam": {
+        "v": "Kirish imtihoni bor",
+        "n": "Yozma imtihondan kamida 50% (biologiya va kimyo alohida 30%, ingliz tili 50%), keyin og'zaki imtihon."
+      },
+      "qs": "-"
     },
     {
       "id": "bge",
@@ -841,7 +914,11 @@
       ],
       "req": "Ingliz tili B2 (suhbatda tekshiriladi)",
       "reqNote": "IELTS yoki TOEFL shart emas: ingliz tili onlayn qabul suhbatida ham tekshiriladi.",
-      "reqsrc": "https://uni-bge.hu/en/news/admission-requirements-and-documents-what-to-pay-attention-to-when-applying-to-bueb"
+      "reqsrc": "https://uni-bge.hu/en/news/admission-requirements-and-documents-what-to-pay-attention-to-when-applying-to-bueb",
+      "af": {
+        "v": "150 €"
+      },
+      "qs": "-"
     },
     {
       "id": "metu",
@@ -872,7 +949,12 @@
       ],
       "req": "IELTS 5.5–6.0",
       "reqNote": "IELTS: bakalavrga 5.5, magistraturaga 6.0. Onlayn qabul suhbati bor.",
-      "reqsrc": "https://apply.metropolitan.hu/courses/course/172-ba-international-business-economics---spring"
+      "reqsrc": "https://apply.metropolitan.hu/courses/course/172-ba-international-business-economics---spring",
+      "af": {
+        "v": "150 €",
+        "n": "Qaytarilmaydi."
+      },
+      "qs": "-"
     },
     {
       "id": "nje",
@@ -898,7 +980,8 @@
       "dueNote": "Hali e'lon qilinmagan",
       "req": "Ingliz tili B2",
       "reqNote": "Bakalavrga B2 darajasi, MBA dasturiga IELTS 6.0 kerak.",
-      "reqsrc": "https://nje.hu/en/study-programmes/in-english/preparatory-course"
+      "reqsrc": "https://nje.hu/en/study-programmes/in-english/preparatory-course",
+      "qs": "-"
     },
     {
       "id": "sopron",
@@ -925,7 +1008,12 @@
       "dueNote": "30-maygacha",
       "req": "Ingliz tili B2",
       "reqNote": "Avval ingliz tilida o'qigan bo'lsangiz, sertifikat o'rniga shu haqdagi rasmiy hujjat qabul qilinadi. Aniq IELTS bali dastur sahifasida ko'rsatiladi.",
-      "reqsrc": "https://international.uni-sopron.hu/application-step-by-step"
+      "reqsrc": "https://international.uni-sopron.hu/application-step-by-step",
+      "af": {
+        "v": "150 $",
+        "n": "Qaytarilmaydi."
+      },
+      "qs": "-"
     },
     {
       "id": "eszterhazy",
@@ -956,7 +1044,12 @@
       ],
       "req": "Ingliz tili B2",
       "reqNote": "Onlayn qabul suhbati bor. Aniq IELTS bali dastur sahifasida ko'rsatiladi.",
-      "reqsrc": "https://uni-eszterhazy.hu/en/business-administration-and-management-bsc"
+      "reqsrc": "https://uni-eszterhazy.hu/en/business-administration-and-management-bsc",
+      "af": {
+        "v": "100 €",
+        "n": "Qaytarilmaydi."
+      },
+      "qs": "-"
     },
     {
       "id": "kre",
@@ -988,7 +1081,12 @@
       ],
       "req": "Ingliz tili B2",
       "reqNote": "Ingliz tili o'qituvchiligi magistraturasiga C1 kerak. Aniq IELTS bali dastur sahifasida ko'rsatiladi.",
-      "reqsrc": "https://english.kre.hu/index.php/admission-degree-programmes/ma-in-international-relations-with-a-focus-on-east-asia.html"
+      "reqsrc": "https://english.kre.hu/index.php/admission-degree-programmes/ma-in-international-relations-with-a-focus-on-east-asia.html",
+      "af": {
+        "v": "50 €",
+        "n": "Har bir dastur uchun."
+      },
+      "qs": "-"
     },
     {
       "id": "ppke",
@@ -1023,7 +1121,12 @@
       ],
       "req": "Ingliz tili B2",
       "reqNote": "Bioinformatika magistraturasiga IELTS 6.0 va kirish imtihoni kerak. Duolingo qabul qilinmaydi.",
-      "reqsrc": "https://apply.ppke.hu/courses/course/3-msc-bioinformatics"
+      "reqsrc": "https://apply.ppke.hu/courses/course/3-msc-bioinformatics",
+      "af": {
+        "v": "200 €",
+        "n": "Ayrim dasturlarda."
+      },
+      "qs": "-"
     }
   ],
   "uniNote": "Ro'yxatda biz tanlagan 20 ta asosiy universitet bor: hammasida ingliz tilida kamida bitta to'liq dastur bor va hammasi Stipendium Hungaricum'da qatnashadi. Bu reyting emas: Vengriyadagi barcha oliygohlar ro'yxati rektorlar konferensiyasi (MRK) saytida. To'lov va muddatlar oliygohlarning o'z portallaridan, imkon bo'lgan joyda O'zbekiston fuqaroligi tanlangan holda olindi: boshqa fuqarolik uchun farq qilishi mumkin. Stipendium Hungaricum'da qaysi dastur borligini stipendiumhungaricum.hu saytidagi Study Finder'da tekshiring: davlatingiz uchun ochiq yo'nalishlargina chiqadi. Stipendiya bilan kirganlar qabul to'lovlarini to'lamaydi. Ayrim oliygohlar 2027/28 narxlarini hali e'lon qilmagan: bunday joyda oxirgi e'lon qilingan yil yozilgan.",
@@ -1075,5 +1178,25 @@
       "url": "https://unideb.hu/hu/page/altalanos-tajekoztato"
     }
   ],
-  "docsNote": "Bu ro'yxat Stipendium Hungaricum uchun. O'z hisobingizdan o'qisangiz, ariza hujjatlarini har bir universitet o'z portalida so'raydi: universitet sahifasidagi «Qayerga topshiriladi» qatoriga qarang. Viza hujjatlari ikkala yo'lda ham kerak."
+  "docsNote": "Bu ro'yxat Stipendium Hungaricum uchun. O'z hisobingizdan o'qisangiz, ariza hujjatlarini har bir universitet o'z portalida so'raydi: universitet sahifasidagi «Qayerga topshiriladi» qatoriga qarang. Viza hujjatlari ikkala yo'lda ham kerak.",
+  "base": {
+    "acad": {
+      "ma": "Yo'nalishga mos bakalavr diplomi."
+    },
+    "exam": {
+      "v": "Dasturga qarab",
+      "n": "Ko'p universitetda onlayn suhbat yoki universitetning o'z imtihoni bor."
+    },
+    "sch": {
+      "v": "Kontrakt 0 + oyiga 43 700 Ft",
+      "n": "Stipendium Hungaricum: yotoqxona yoki oyiga 40 000 Ft va tibbiy sug'urta ham bor. Davlatingiz vazirligining nominatsiyasi kerak.",
+      "dl": "15.01.2027, 14:00",
+      "src": "https://stipendiumhungaricum.hu/apply/"
+    },
+    "after": {
+      "v": "≈ 380–480 €",
+      "n": "Yashash oyiga 500–600 € (Yevropa Komissiyasi), stipendiya 43 700 Ft, taxminan 119 €. Bepul yotoqxona olsangiz, bundan ham kam.",
+      "src": "#vengriya/stipendiya"
+    }
+  }
 }

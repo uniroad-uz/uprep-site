@@ -1,0 +1,1929 @@
+{
+ "title": "Turkiyada o'qish",
+ "lead": "Turkiyada davlat universitetiga TR-YÖS yoki SAT natijasi bilan kiriladi. Kontrakt ko'p universitetda yiliga taxminan 600–2 600 €, muhandislik bo'yicha eng qimmatlari Boğaziçi va Hacettepe. Bu bo'limda siz uchun tanlangan 12 ta asosiy davlat universiteti bor.",
+ "updated": "24.12.2026",
+ "inOne": "TR-YÖS imtihonini topshirasiz (Toshkent, Olmaota, Turkiston va Dushanbeda ham bor), har bir universitetga alohida ariza berasiz va qabul xati bilan talaba vizasini olasiz.",
+ "notice": "Bu sahifa chet el fuqarolari uchun. Litseyni Turkiyada tugatgan Turkiya fuqarolari chet ellik talabalar kvotasidan foydalana olmaydi: ular YKS orqali kiradi. Litseyni to'liq chet elda tugatgan Turkiya fuqarolari esa topshira oladi.",
+ "base": {
+  "acad": {
+   "n": "Oxirgi sinfda o'qiyotgan yoki maktabni bitirgan chet elliklar topshira oladi. Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik O'zbekiston attestati uchun alohida rasmiy qoidani topmadik: universitetdan va Turkiyaning ta'lim maslahatchisidan so'rang.",
+   "src": "https://egitim.yok.gov.tr/documentFiles/1791785021756.yurt-disindan-ogrenci-kabulune-iliskin-esaslar.pdf"
+  },
+  "sch": {
+   "v": "Oyiga 6 500 TL + kontrakt",
+   "n": "Türkiye Bursları (davlat stipendiyasi), bakalavr uchun. Magistraturada oyiga 9 500 TL. Kontrakt, 1 yillik turk tili kursi, yotoqxona, tibbiy sug'urta va aviachiptani ham to'laydi. Bakalavrga attestatda kamida 70% (tibbiyotga 90%), magistraturaga 75% kerak. Avtomatik berilmaydi: tanlov va suhbat bor.",
+   "dl": "10.01–20.02.2027",
+   "src": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms"
+  },
+  "after": {
+   "v": "1 500–8 500 TL",
+   "n": "Hisobimiz: Anqarada uy-joysiz xarajat oyiga 8 000–15 000 TL (METU, 2026), stipendiya 6 500 TL, yotoqxona bepul. Magistraturada (9 500 TL) o'zingizdan 0–5 500 TL. Stipendiyasiz va yotoqxonada tejab yashasangiz: 12 000–18 000 TL.",
+   "src": "https://iso.metu.edu.tr/en/cost-living"
+  }
+ },
+ "stats": [
+  {
+   "big": "TR-YÖS",
+   "small": "asosiy kirish imtihoni, yiliga 2 marta",
+   "info": {
+    "title": "TR-YÖS: qachon va qayerda",
+    "lines": [
+     "2027/1: ariza 14.01–3.02.2027 (kechikkanlar uchun 9–11.02), imtihon 11.04.2027, natija 6.05.2027.",
+     "2027/2: ariza 7.07–2.08.2027 (kechikkanlar uchun 6–10.08), imtihon 10.10.2027, natija 4.11.2027.",
+     "2026-yilda Toshkent, Olmaota, Turkiston va Dushanbeda ham o'tdi. 2027-yil markazlari ariza ochilganda qo'llanmada chiqadi.",
+     "2026/2 da bu markazlarda narxi 1 650 TL edi, Turkiya ichida 3 700 TL. 2027 narxi hali e'lon qilinmagan.",
+     "80 ta savol, 100 daqiqa. Ingliz, rus, turk, arab, nemis va fransuz tillarida. Natija 2 yil amal qiladi."
+    ]
+   }
+  },
+  {
+   "big": "≈ 560 € dan",
+   "small": "yiliga kontrakt (davlat universiteti)",
+   "info": {
+    "title": "Kontrakt qancha",
+    "lines": [
+     "Eng pasti ro'yxatimizda: Sakarya'da ijtimoiy fanlar, yiliga 30 800 TL.",
+     "Muhandislik: Yıldız Teknik 70 000 TL, Erciyes 82 000 TL, İTÜ 94 500 TL, METU 2 400 $, Ankara 3 600 $, Hacettepe 7 500 $, Boğaziçi 10 000 $.",
+     "Tibbiyot ancha qimmat: ro'yxatimizda 375 000 dan 742 000 TL gacha.",
+     "Narx har yili o'zgaradi. Bular 2026/27 narxlari, Akdeniz'niki 2025/26."
+    ]
+   }
+  },
+  {
+   "big": "10.01–20.02",
+   "small": "Türkiye Bursları arizasi, har yili",
+   "info": {
+    "title": "Türkiye Bursları: to'liq davlat stipendiyasi",
+    "lines": [
+     "Oylik stipendiya: bakalavr 6 500 TL, magistratura 9 500 TL, PhD 13 000 TL.",
+     "Kontrakt, 1 yillik turk tili kursi, yotoqxona, tibbiy sug'urta va aviachipta ham to'lanadi.",
+     "Yosh: bakalavrga 21 gacha, magistraturaga 30 gacha, PhD'ga 35 gacha.",
+     "Baho: bakalavrga 70%, magistratura va PhD'ga 75%, tibbiyot, stomatologiya va farmatsiyaga 90%.",
+     "Turkiya fuqarolari topshira olmaydi."
+    ]
+   }
+  },
+  {
+   "big": "1-kursdan keyin",
+   "small": "ishlash mumkin, ruxsatnoma bilan",
+   "info": {
+    "title": "Ishlash va o'qishdan keyin qolish",
+    "lines": [
+     "Har qanday ish uchun ish ruxsatnomasi kerak: uni ish beruvchi orqali olasiz.",
+     "Bakalavr talabasi faqat 1-kursni tugatgach va faqat yarim kunlik ishlay oladi. Magistratura va PhD talabalariga bu cheklov yo'q.",
+     "O'qishni tugatgach 6 oy ichida ariza bersangiz, bir marta 1 yilgacha qisqa muddatli yashash ruxsatini olishingiz mumkin."
+    ]
+   }
+  }
+ ],
+ "paths": [
+  {
+   "title": "TR-YÖS yoki SAT bilan bakalavr",
+   "text": "Eng asosiy yo'l. Ko'p universitet TR-YÖS'da 200–450 ball yoki SAT'da 1000–1350 so'raydi. Har bir universitetga uning o'z saytida, odatda may–iyulda ariza berasiz."
+  },
+  {
+   "title": "Attestat bilan bakalavr",
+   "text": "Kam universitetda bor. Ro'yxatimizda: Erciyes (muhandislikka 70/100), METU (O'zbekiston va Tojikiston attestatida 90%), Sakarya'ning qo'shimcha bosqichi va Ankara'dagi bo'sh qolgan o'rinlar (80/100)."
+  },
+  {
+   "title": "Magistratura",
+   "text": "Bakalavr diplomi bilan to'g'ridan-to'g'ri institutga topshirasiz. Kontrakt arzonroq: masalan, METU 750 $, İTÜ 33 300 TL, Sakarya 26 000 TL bir yilga. Inglizcha dasturlar Boğaziçi va METU'da eng ko'p."
+  }
+ ],
+ "rules": [
+  {
+   "country": "O'zbekiston",
+   "code": "UZ",
+   "rule": "Attestatning o'zi bilan METU'ga (kamida 90%) va Erciyes'ga (muhandislikka 70/100) topshirish mumkin, qolganlarida TR-YÖS yoki SAT kerak. Turkiyaga 90 kungacha vizasiz kirasiz, lekin o'qish uchun jo'nashdan oldin talaba vizasini oling."
+  },
+  {
+   "country": "Qozog'iston",
+   "code": "KZ",
+   "rule": "UBT (ENT) natijasi ham o'tadi: METU 125/140, İTÜ 100/140, Uludağ 90/140, Sakarya muhandislikka 120/140, Erciyes 90/120. Turkiyaga 90 kungacha vizasiz kirasiz, lekin bu o'qishni qamramaydi: talaba vizasi kerak."
+  },
+  {
+   "country": "Tojikiston",
+   "code": "TJ",
+   "rule": "METU attestatda kamida 90%, Erciyes muhandislikka 70/100 so'raydi, qolganlarida TR-YÖS yoki SAT kerak. Turkiyaga kirish uchun viza shart: ariza Dushanbedagi viza markazi orqali beriladi."
+  },
+  {
+   "country": "Turkiya",
+   "code": "TR",
+   "rule": "Litseyni Turkiyada tugatgan bo'lsangiz, bu kvota sizga emas: YKS topshirasiz (2027: 19–20.06.2027). Litseyni to'liq chet elda tugatgan Turkiya fuqarosi chet elliklar kvotasiga topshira oladi."
+  }
+ ],
+ "accessNote": "Manba: YÖK qabul qoidalari va universitetlarning o'z sahifalari (24.12.2026 holati). Yakuniy qarorni universitet chiqaradi.",
+ "order": {
+  "title": "Ariza strategiyasi: muhandislik misolida",
+  "lead": "Turkiyada yagona ariza tizimi yo'q: har bir universitetga alohida topshirasiz. Shuning uchun bu rasmiy «afzallik tartibi» emas, qaysi biriga kuch sarflash rejasi: yuqorida kuchlilari, pastda kirish osonroqlari.",
+  "rows": [
+   {
+    "id": "itu",
+    "req": "TR-YÖS 400 yoki SAT 1200",
+    "fee": "94 500 TL",
+    "win": "17.07 va 26.08"
+   },
+   {
+    "id": "odtu",
+    "req": "Attestat 90% yoki SAT 1200",
+    "fee": "2 400 $",
+    "win": "1.06–12.07"
+   },
+   {
+    "id": "boun",
+    "req": "SAT 1350 yoki TR-YÖS 450",
+    "fee": "10 000 $",
+    "win": "6.04–5.06"
+   },
+   {
+    "id": "ytu",
+    "req": "TR-YÖS 450 yoki SAT 1100",
+    "fee": "70 000 TL",
+    "win": "20–31.07"
+   },
+   {
+    "id": "hacettepe",
+    "req": "TR-YÖS 300 yoki SAT 1000",
+    "fee": "7 500 $",
+    "win": "25.05–31.07"
+   },
+   {
+    "id": "ankara",
+    "req": "TR-YÖS 275–440",
+    "fee": "3 600 $",
+    "win": "22.05–26.06"
+   },
+   {
+    "id": "ege",
+    "req": "TR-YÖS 200",
+    "fee": "3 450 $",
+    "win": "22–26.06"
+   },
+   {
+    "id": "deu",
+    "req": "TR-YÖS 375",
+    "fee": "140 700 TL",
+    "win": "27–31.07"
+   },
+   {
+    "id": "uludag",
+    "req": "TR-YÖS 100 yoki SAT 1100",
+    "fee": "136 218 TL",
+    "win": "25.05–21.06"
+   },
+   {
+    "id": "akdeniz",
+    "req": "TR-YÖS, ball raqobatga qarab",
+    "fee": "3 200 $ (2025/26)",
+    "win": "15.06–5.07"
+   },
+   {
+    "id": "sakarya",
+    "req": "TR-YÖS 300 yoki SAT",
+    "fee": "96 000 TL",
+    "win": "4.05–28.06"
+   },
+   {
+    "id": "erciyes",
+    "req": "Attestat 70% yoki TR-YÖS 200",
+    "fee": "82 000 TL",
+    "win": "8–14.07"
+   }
+  ],
+  "tips": [
+   "Birinchi navbatda muddatga qarang: 2026-yilda Boğaziçi 5-iyunda, Uludağ 21-iyunda, Ege, Ankara va Sakarya 26–28-iyunda yopilgan.",
+   "Bitta TR-YÖS yoki SAT natijasi hammasiga yetadi: 11.04.2027 dagi imtihon yozgi qabulga ulguradi.",
+   "Ball eng past chegara: o'rinlar yuqori balldan boshlab to'ladi.",
+   "Attestati 90% dan yuqori bo'lsa, METU'ga imtihonsiz ham topshiring."
+  ],
+  "note": "Kontrakt muhandislik uchun, bir yilga (2026/27). Oynalar 2026-yilniki: 2027-yil sanalari hali e'lon qilinmagan."
+ },
+ "steps": [
+  {
+   "id": "tr1",
+   "title": "Yo'lingizni tanlang",
+   "sub": "til, imtihon va byudjet",
+   "when": "O'qishdan 10–12 oy oldin",
+   "free": true,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Nimani hal qilasiz",
+     "style": "bullets",
+     "items": [
+      "O'qish tili: inglizcha dasturlar METU va Boğaziçi'da deyarli hammasi, boshqalarida qisman. Qolganlari turkcha: turk tili C1 kerak, bo'lmasa 1 yil til kursi.",
+      "Imtihon: TR-YÖS yoki SAT. Natijasi 2 yil amal qiladi.",
+      "Byudjet: muhandislik Yıldız Teknik'da 70 000 TL, Boğaziçi'da 10 000 $ (bir yilga).",
+      "Stipendiya: Türkiye Bursları arizasi 10-yanvarda ochilib, 20-fevralda yopiladi."
+     ]
+    },
+    {
+     "type": "callout",
+     "style": "info",
+     "text": "Davlat universitetlari 2024/25 dan o'z kirish imtihonini o'tkazmaydi: hammasi TR-YÖS natijasini qabul qiladi."
+    }
+   ]
+  },
+  {
+   "id": "tr2",
+   "title": "TR-YÖS yoki SAT topshiring",
+   "sub": "ro'yxatdan o'tish, joy, narx",
+   "when": "Ariza 14.01–3.02.2027, imtihon 11.04.2027",
+   "free": true,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Tartib",
+     "style": "steps",
+     "items": [
+      "ÖSYM saytida (osym.gov.tr) chet el fuqarosi sifatida profil ochasiz.",
+      "Imtihon markazini tanlaysiz: 2026-yilda Toshkent, Olmaota, Turkiston va Dushanbe bor edi. Ulardan tashqari Turkiyadagi kamida bitta markazni ham belgilash so'ralgan.",
+      "To'lovni bank kartasi bilan qilasiz.",
+      "Natija ÖSYM saytida chiqadi: 2027/1 uchun 6.05.2027."
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Imtihon qanday",
+     "body": "80 ta savol, 100 daqiqa: matematika va umumiy qobiliyat. Tilni o'zingiz tanlaysiz: ingliz, rus, turk, arab, nemis yoki fransuz."
+    },
+    {
+     "type": "callout",
+     "style": "warn",
+     "text": "Kuzgi imtihon (10.10.2027) 2027-yil qabuliga kech: yozgi arizalar uchun aprel imtihonini tanlang."
+    }
+   ]
+  },
+  {
+   "id": "tr3",
+   "title": "Hujjatlarni tayyorlang",
+   "sub": "attestat, tarjima, denklik",
+   "when": "Fevral–may",
+   "free": false,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Odatda kerak bo'ladi",
+     "style": "checklist",
+     "items": [
+      "Pasport.",
+      "Attestat yoki diplom va baholar varaqasi: apostil bilan, turk yoki ingliz tiliga notarial tarjimasi.",
+      "TR-YÖS, SAT yoki boshqa imtihon natijasi.",
+      "Pasport o'lchamidagi surat.",
+      "# Faqat sizga tegishli bo'lsa",
+      "Hali maktabni bitirmagan bo'lsangiz: maktabdan 11-sinf o'quvchisi ekaningiz haqida ma'lumotnoma.",
+      "Til sertifikati: inglizcha dasturga TOEFL yoki PTE, turkchasiga turk tili sertifikati."
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Denklik: attestatni tan oldirish",
+     "body": "Universitetga yozilishda attestatingiz Turkiyada tan olingani haqida hujjat (denklik) so'raladi. Uni Turkiya ta'lim vazirligining e-Denklik tizimi, elchixonadagi ta'lim maslahatchisi yoki Turkiyadagi viloyat ta'lim boshqarmasi orqali olasiz. Toshkentdagi maslahatchi: Yahyo G'ulomov ko'chasi 87, +998 71 206 22 41."
+    },
+    {
+     "type": "callout",
+     "style": "info",
+     "text": "11 yillik O'zbekiston attestati uchun alohida rasmiy qoida topmadik. Arizadan oldin maslahatchiga yozib, tasdiq oling."
+    }
+   ]
+  },
+  {
+   "id": "tr4",
+   "title": "Universitetlarga ariza bering",
+   "sub": "har biriga alohida",
+   "when": "Ko'pincha may–iyul",
+   "free": false,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Tartib",
+     "style": "steps",
+     "items": [
+      "Universitet saytida profil ochasiz va dasturlarni afzallik tartibida belgilaysiz.",
+      "Hujjat va imtihon natijasini yuklaysiz.",
+      "Ariza to'lovi bo'lsa, to'laysiz: Hacettepe 2 500 TL, Erciyes 3 000 TL, Boğaziçi 103 $. Ankara, DEÜ, METU va Sakarya'da bepul.",
+      "Natijadan keyin belgilangan kunlarda joyingizni tasdiqlaysiz va qabul xatini olasiz."
+     ]
+    },
+    {
+     "type": "callout",
+     "style": "warn",
+     "text": "2027/28 ariza sanalari hali e'lon qilinmagan. Sahifalardagi oynalar 2026-yilniki, mo'ljal uchun."
+    },
+    {
+     "type": "callout",
+     "style": "info",
+     "text": "Qabul xatida YÖKSİS raqami bo'lishi kerak: viza va yashash ruxsati shu raqam bilan tekshiriladi."
+    }
+   ]
+  },
+  {
+   "id": "tr5",
+   "title": "Kontrakt va pul",
+   "sub": "to'lov, pul isboti, yashash narxi",
+   "when": "Qabul xatidan keyin",
+   "free": false,
+   "blocks": [
+    {
+     "type": "text",
+     "title": "Kontrakt",
+     "body": "Ko'p universitetda ikki semestrga bo'lib to'lanadi. Dollardagi narx ko'pincha avgust boshidagi kurs bo'yicha lirada olinadi. Bir oiladan ikki talaba o'qisa, ikkinchisiga 25% chegirma bor."
+    },
+    {
+     "type": "text",
+     "title": "Yashash",
+     "body": "METU hisobi (2026, Anqara): universitet yotoqxonasida tejab yashasangiz oyiga 12 000–18 000 TL, sherik bilan ijarada 20 000–35 000 TL, yolg'iz yashasangiz 40 000 TL dan ko'p."
+    },
+    {
+     "type": "text",
+     "title": "Davlat yotoqxonasi (KYK)",
+     "body": "Topshirish uchun chet ellik raqami (yashash ruxsatidan keyin beriladi) kerak. 2026-yilda asosiy ariza 25–29.08 edi. Chet elliklarga o'rin kam: zaxira joyni ham oldindan toping."
+    }
+   ]
+  },
+  {
+   "id": "tr6",
+   "title": "Talaba vizasini oling",
+   "sub": "jo'nashdan oldin",
+   "when": "Iyul–sentyabr",
+   "free": false,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Tartib",
+     "style": "steps",
+     "items": [
+      "visa.gov.tr saytida oldindan ariza to'ldirasiz.",
+      "Hujjatlarni viza markaziga topshirasiz.",
+      "Vizani olgach jo'naysiz."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Hujjatlar (Dushanbe elchixonasi ro'yxati bo'yicha)",
+     "style": "checklist",
+     "items": [
+      "Universitetning qabul xati",
+      "Pasport: yana kamida 6 oy amal qilsin, 2 ta bo'sh sahifasi bo'lsin",
+      "Diplom yoki attestat va baholar varaqasi",
+      "2 ta surat",
+      "Oxirgi 6 oylik bank ko'chirmasi",
+      "Chipta va turar joy band qilingani",
+      "Tibbiy sug'urta"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Qayerga borasiz",
+     "style": "bullets",
+     "items": [
+      "O'zbekiston: Toshkent va Samarqanddagi viza markazi. Elchixona e'lonida yig'im 194 $ (sug'urtasiz) deb yozilgan.",
+      "Qozog'iston: Turkiyaning Ostonadagi elchixonasi yoki Olmaotadagi konsulligi.",
+      "Tojikiston: Dushanbedagi viza markazi. 2024-yil qo'llanmasida narxi 60 $ (bir martalik) yoki 190 $ (ko'p martalik)."
+     ]
+    },
+    {
+     "type": "callout",
+     "style": "warn",
+     "text": "90 kunlik vizasiz kirish o'qish uchun emas. Hacettepe buni ochiq yozgan: vizasiz davlat fuqarosi ham talaba vizasi bilan kelishi shart."
+    }
+   ]
+  },
+  {
+   "id": "tr7",
+   "title": "Yetib borgach: yashash ruxsati",
+   "sub": "ikamet va sug'urta",
+   "when": "Yozilgandan keyin darhol",
+   "free": false,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Tartib",
+     "style": "steps",
+     "items": [
+      "Universitetga yozilib, talaba ma'lumotnomasini olasiz.",
+      "e-ikamet.goc.gov.tr saytida talaba yashash ruxsatiga ariza berasiz, viza muddati tugashidan oldin.",
+      "Hujjatlarni ko'pincha universitet orqali topshirasiz.",
+      "Karta tayyor bo'lgach, manzilingiz o'zgarsa 20 ish kuni ichida xabar berasiz."
+     ]
+    },
+    {
+     "type": "list",
+     "title": "Hujjatlar",
+     "style": "checklist",
+     "items": [
+      "Ariza shakli",
+      "Pasport: ruxsat muddatidan yana 60 kun ko'p amal qilsin",
+      "4 ta biometrik surat",
+      "Tibbiy sug'urta",
+      "Talaba ma'lumotnomasi",
+      "Manzil hujjati (yotoqxona yoki ijara)",
+      "Karta puli kvitansiyasi: 2026-yilda 964 TL",
+      "# Faqat sizga tegishli bo'lsa",
+      "18 yoshga to'lmagan bo'lsangiz: ota-ona roziligi va tug'ilganlik guvohnomasi, apostil va tarjima bilan"
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Tibbiy sug'urta (GSS)",
+     "body": "Universitetga birinchi yozilgandan keyin 3 oy ichida ijtimoiy sug'urta idorasiga (SGK) ariza berasiz. 2026-yilda oyiga taxminan 1 321 TL. Yoki xususiy sug'urta olasiz."
+    }
+   ]
+  },
+  {
+   "id": "tr8",
+   "title": "O'qish, ish va keyingi reja",
+   "sub": "ishlash, stipendiya, bitirgach",
+   "when": "1-kursdan boshlab",
+   "free": false,
+   "blocks": [
+    {
+     "type": "list",
+     "title": "Bilib oling",
+     "style": "bullets",
+     "items": [
+      "Bakalavr: 1-kursdan keyin, ish ruxsatnomasi bilan, yarim kunlik ishlash mumkin. Magistratura va PhD'da bu cheklov yo'q.",
+      "1 yil o'qigach Türkiye Bursları'ning Başarı Bursu'ga topshirish mumkin. 2025-yil shartlari: o'rtacha baho bakalavrda 3,00/4, oyiga 3 500 TL, 9 oygacha.",
+      "Bitirgach 6 oy ichida ariza bersangiz, 1 yilgacha yashash ruxsatini olishingiz mumkin."
+     ]
+    },
+    {
+     "type": "callout",
+     "style": "tip",
+     "text": "Diplomingizni vataningizda ishlatish uchun bitirishdan oldin tan olish tartibini tekshiring."
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "pul",
+   "title": "Bir yilga qancha pul kerak?",
+   "blocks": [
+    {
+     "type": "list",
+     "style": "bullets",
+     "items": [
+      "Kontrakt: muhandislik misolida Yıldız Teknik'da 70 000 TL, İTÜ'da 94 500 TL, METU'da 2 400 $.",
+      "Yashash: universitet yotoqxonasida tejab 12 oyga 144 000–216 000 TL (METU hisobi, Anqara).",
+      "Tibbiy sug'urta: 12 oyga taxminan 15 900 TL.",
+      "Yashash ruxsati kartasi: 964 TL (2026).",
+      "TR-YÖS: 1 650 TL (2026/2, O'zbekiston, Qozog'iston va Tojikiston markazlarida)."
+     ]
+    },
+    {
+     "type": "text",
+     "title": "Eslatma",
+     "body": "Turkiyada narxlar tez o'zgaradi. Bular 2026-yil raqamlari, 2027 narxlari chiqqach yangilaymiz."
+    }
+   ]
+  },
+  {
+   "id": "savol",
+   "title": "Ko'p so'raladigan savollar",
+   "blocks": [
+    {
+     "type": "text",
+     "title": "Turkchani bilmasam bo'ladimi?",
+     "body": "Ha: inglizcha dasturga topshirasiz yoki 1 yillik turk tili kursidan o'tasiz. Turkcha dasturda o'qish uchun ko'p universitet C1 daraja so'raydi."
+    },
+    {
+     "type": "text",
+     "title": "IELTS kerakmi?",
+     "body": "Ariza uchun odatda yo'q. Inglizcha dasturda u tayyorlov yilidan ozod bo'lish uchun kerak va ko'p davlat universiteti IELTS o'rniga TOEFL iBT yoki PTE'ni tan oladi. IELTS'ni Boğaziçi qabul qiladi (6.5), METU 2022-yildan qabul qilmaydi."
+    },
+    {
+     "type": "text",
+     "title": "Bir nechta universitetga topshirsa bo'ladimi?",
+     "body": "Ha, cheklov yo'q: har biriga o'z saytida alohida ariza berasiz."
+    }
+   ]
+  }
+ ],
+ "scholarships": [
+  {
+   "name": "Türkiye Bursları",
+   "amount": "To'liq: kontrakt, yotoqxona, tibbiy sug'urta, aviachipta va oyiga 6 500 TL (bakalavr), 9 500 TL (magistratura), 13 000 TL (PhD)",
+   "who": "Chet el fuqarolari. Baho: bakalavrga 70%, magistratura va PhD'ga 75%, tibbiyotga 90%. Yosh: 21, 30 va 35 gacha. Turkiya fuqarolariga berilmaydi.",
+   "when": "Har yili 10-yanvardan 20-fevralgacha (2027: 10.01–20.02)",
+   "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms"
+  },
+  {
+   "name": "Türkiye Bursları: Merit dasturi",
+   "amount": "Oylik stipendiya ikki barobar",
+   "who": "O'rtacha bahosi 90% dan yuqori va SAT 1350–1400 yoki IB 33 hamda TOEFL 80 yoki IELTS 6.5 bo'lganlar. Magistraturaga GRE yoki ALES va IELTS 7.0.",
+   "when": "Türkiye Bursları bilan birga",
+   "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms"
+  },
+  {
+   "name": "Başarı Bursu",
+   "amount": "2025-yilda oyiga 3 500 TL (bakalavr), 5 000 TL (magistratura), ko'pi bilan 9 oy",
+   "who": "Turkiyada o'z hisobidan kamida 1 yil o'qiganlar. O'rtacha baho: bakalavr 3,00/4, magistratura 3,50/4.",
+   "when": "2025-yilda 23.10–18.11 edi. Keyingi sana e'lon qilinmagan",
+   "url": "https://turkiyeburslari.gov.tr/announcements/-119"
+  },
+  {
+   "name": "METU: magistraturada chegirma",
+   "amount": "Kontraktdan 50–100%",
+   "who": "METU magistraturasiga topshirganlar, o'rtacha bahoga qarab.",
+   "when": "Magistratura arizasi bilan birga",
+   "url": "https://iso.metu.edu.tr/en/system/files/grad-handout-eng.pdf"
+  }
+ ],
+ "landAll": "Barcha shaharlar",
+ "landLabel": "Shahar",
+ "unis": [
+  {
+   "id": "itu",
+   "official": "İstanbul Teknik Üniversitesi",
+   "short": "İTÜ",
+   "city": "Istanbul",
+   "land": "Istanbul",
+   "web": "https://www.itu.edu.tr",
+   "cur": "TRY",
+   "fy": 79000,
+   "feeShort": "79 000–119 000 TL",
+   "fee": "2026/27, bir yilga: muhandislik va arxitektura 94 500 TL, menejment 86 500 TL, tabiiy va ijtimoiy fanlar 79 000 TL, kemasozlik, dengizchilik va to'qimachilik 119 000 TL, konservatoriya 264 000 TL. Ikki bo'lib to'lanadi.",
+   "deadline": "2026-yilda ikki bosqich bo'ldi: 17.07.2026 va 26.08.2026 gacha (17:00). 2027/28 sanalari hali e'lon qilinmagan.",
+   "dueNote": "Iyul va avgust (2026 holati)",
+   "apply": "İTÜ'ning onlayn qabul tizimi (sis.itu.edu.tr).",
+   "src": [
+    "https://www.sis.itu.edu.tr/EN/student/tuition-fee/fees/20271020/tutionfees.php",
+    "https://www.sis.itu.edu.tr/duyuru_ekler/yabanci/202711/EN/202711.php"
+   ],
+   "req": "TR-YÖS 400 yoki SAT 1200",
+   "reqNote": "O'zbekiston va Tojikiston attestatining o'zi yetmaydi: ro'yxatdagi imtihonlardan bittasi kerak. Qozog'iston: UBT (ENT) kamida 100 ball.",
+   "reqsrc": "https://www.sis.itu.edu.tr/EN/regulations/valid-exam-results.php",
+   "exam": {
+    "v": "TR-YÖS 400/500 yoki SAT 1200",
+    "n": "SAT'da matematika kamida 650. Boshqa yo'llar: ACT 26, IB 30, A level matematika va fizikadan A.",
+    "src": "https://www.sis.itu.edu.tr/EN/regulations/valid-exam-results.php"
+   },
+   "til": {
+    "v": "TOEFL iBT 4.0 yoki PTE 59",
+    "n": "Ariza uchun emas, tayyorlov kursidan ozod bo'lish uchun kerak: jadvaldagi eng past chegara, TOEFL yangi 6 ballik shkalada. IELTS jadvalda yo'q. Ball yetmasa, 1 yil tayyorlov kursi.",
+    "src": "https://www.sis.itu.edu.tr/EN/regulations/valid-english-tests-and-minimum-scores.php"
+   },
+   "af": {
+    "v": "Ko'rsatilmagan",
+    "n": "Rasmiy qabul sahifasida ariza to'lovi ko'rsatilmagan. Topshirishdan oldin so'rang.",
+    "src": "https://www.sis.itu.edu.tr/duyuru_ekler/yabanci/202711/EN/202711.php"
+   },
+   "pg": {
+    "sum": "33 300 TL",
+    "cur": "TRY",
+    "fee": "Bir yilga 33 300 TL (2024–2026 da kirganlar uchun; 2026/27 da kirganlarning narxi alohida yozilmagan).",
+    "dl": "Kuzgi va bahorgi qabul bor, sanalar dastur sahifasida.",
+    "req": "Bakalavr diplomi. Ingliz tili dasturga qarab.",
+    "src": [
+     "https://www.sis.itu.edu.tr/EN/student/tuition-fee/fees/20271020/tutionfees.php"
+    ]
+   },
+   "live": {
+    "v": "3 850–7 850 TL",
+    "n": "Bu faqat İTÜ yotoqxonasi, bir oyga (1.11.2026 dan). Istanbul uchun rasmiy umumiy hisobni topmadik. Taqqoslash uchun: Anqarada uy-joysiz xarajat 8 000–15 000 TL, Istanbulda boshqacha bo'lishi mumkin.",
+    "src": "https://yurtburs.itu.edu.tr/en/dormitory/dormitory-prices"
+   },
+   "category": "Davlat universiteti",
+   "checked": "24.12.2026",
+   "en": true,
+   "qs": "279",
+   "qsrc": "https://uluslararasi.yok.gov.tr/en/news-detail/264",
+   "enb": {
+    "n": 25,
+    "list": [
+     "Architecture",
+     "Artificial Intelligence and Data Engineering",
+     "Astronautical Engineering",
+     "Civil Engineering",
+     "Computer Engineering",
+     "Control and Automation Engineering",
+     "Cyber Security Engineering",
+     "Economics",
+     "Economics and Finance",
+     "Electrical Engineering",
+     "Electrical-Electronics Engineering",
+     "Electronics and Communication Engineering",
+     "Environmental Engineering",
+     "Geomatics Engineering",
+     "Industrial Design",
+     "Industrial Engineering",
+     "Interior Architecture",
+     "Landscape Architecture",
+     "Management Engineering",
+     "Metallurgical and Materials Engineering",
+     "Molecular Biology and Genetics",
+     "Naval Architecture and Marine Engineering",
+     "Petroleum and Natural Gas Engineering",
+     "Textile Engineering",
+     "Urban and Regional Planning"
+    ],
+    "src": "https://egitim.yok.gov.tr/tr/page/493"
+   },
+   "enm": {
+    "n": 10,
+    "min": true,
+    "list": [
+     "Economics",
+     "Game and Interaction Technologies",
+     "Geoanthropology",
+     "Innovative Technical Textiles",
+     "Machinery Dynamics, Vibration and Acoustics",
+     "Music",
+     "Nanoscience and Nanoengineering",
+     "Polar Sciences",
+     "Political Studies",
+     "Polymer Science and Technology"
+    ],
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=115069"
+   },
+   "acad": {
+    "v": "Attestatning o'zi yetmaydi",
+    "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   }
+  },
+  {
+   "id": "odtu",
+   "official": "Orta Doğu Teknik Üniversitesi",
+   "short": "METU (ODTÜ)",
+   "city": "Anqara",
+   "land": "Anqara",
+   "web": "https://www.metu.edu.tr",
+   "cur": "USD",
+   "fy": 1600,
+   "feeShort": "1 600–2 400 $",
+   "fee": "2026/27: muhandislik, arxitektura va tabiiy fanlar semestriga 1 200 $ (yiliga 2 400 $), ijtimoiy fanlar, iqtisod va ta'lim semestriga 800 $ (yiliga 1 600 $).",
+   "deadline": "2026-yilda ariza 1.06–12.07.2026 da qabul qilindi. 2027/28 sanalari hali e'lon qilinmagan.",
+   "dueNote": "Iyun–iyul (2026 holati)",
+   "apply": "METU'ning xalqaro talabalar bo'limi sayti (iso.metu.edu.tr).",
+   "src": [
+    "https://iso.metu.edu.tr/tr/system/files/2026-2027_ogrenim_ucretleri_14092026.pdf",
+    "https://iso.metu.edu.tr/en/application-dates"
+   ],
+   "req": "Attestat 90% yoki SAT 1200",
+   "reqNote": "O'zbekiston va Tojikiston: maktab attestatida o'rtacha kamida 90% (METU hujjatining 5.01.2024 dagi nusxasi). Qozog'iston: UBT 125/140.",
+   "reqsrc": "https://iso.metu.edu.tr/en/system/files/odtu_iso_requirements.pdf",
+   "exam": {
+    "v": "SAT 1200 yoki TR-YÖS'da eng yaxshi 5%",
+    "n": "Muhandislik va tabiiy fanlar uchun SAT matematikasi kamida 700. Boshqa yo'llar: ACT 27, IB 33.",
+    "src": "https://iso.metu.edu.tr/en/system/files/odtu_iso_requirements.pdf"
+   },
+   "til": {
+    "v": "TOEFL iBT 75 yoki PTE 65",
+    "n": "Bakalavrda tayyorlov kursidan ozod bo'lish uchun (eski 120 ballik shkala). 24.12.2022 dan beri IELTS qabul qilinmaydi. Magistratura: TOEFL 79–95 yoki PTE 70–75.",
+    "src": "https://oidb.metu.edu.tr/en/equivalence-table-english-language-exams-recognized-metu-undergraduate-and-graduate-students"
+   },
+   "af": {
+    "v": "Bakalavr: 0 TL",
+    "n": "2026/27 bakalavr arizasi uchun to'lov olinmagan. Magistratura: har bir dasturga 55 $.",
+    "src": "https://iso.metu.edu.tr/tr/basvuru-belgeleri"
+   },
+   "pg": {
+    "sum": "750 $",
+    "cur": "USD",
+    "fee": "Semestriga 375 $, yiliga 750 $ (2026/27). O'rtacha bahoga qarab 50–100% chegirma bo'lishi mumkin.",
+    "dl": "Bahorgi semestr uchun noyabr–dekabr 2026. Kuzgi sanalar keyin e'lon qilinadi.",
+    "req": "Bakalavr diplomi, TOEFL yoki PTE; ko'p dasturda GRE 149–155.",
+    "src": [
+     "https://iso.metu.edu.tr/tr/system/files/2026-2027_ogrenim_ucretleri_14092026.pdf",
+     "https://iso.metu.edu.tr/en/system/files/grad-handout-eng.pdf"
+    ]
+   },
+   "live": {
+    "v": "8 000–15 000 TL",
+    "n": "Uy-joysiz, METU'ning 2026-yil hisobi. Universitet yotoqxonasida tejab yashasangiz, uy-joy bilan 12 000–18 000 TL, sherik bilan ijarada 20 000–35 000 TL.",
+    "src": "https://iso.metu.edu.tr/en/cost-living"
+   },
+   "sch": {
+    "text": "METU'ning o'zi: magistraturada o'rtacha bahoga qarab kontraktdan 50–100% chegirma.",
+    "src": [
+     "https://iso.metu.edu.tr/en/system/files/grad-handout-eng.pdf"
+    ]
+   },
+   "category": "Davlat universiteti",
+   "checked": "24.12.2026",
+   "en": true,
+   "qs": "305",
+   "qsrc": "https://uluslararasi.yok.gov.tr/en/news-detail/264",
+   "enb": {
+    "n": 39,
+    "list": [
+     "Aerospace Engineering",
+     "Architecture",
+     "Biology",
+     "Business Administration",
+     "Chemical Engineering",
+     "Chemistry",
+     "Chemistry Teaching",
+     "Civil Engineering",
+     "Computer Education and Instructional Technology",
+     "Computer Engineering",
+     "Cyber Security Engineering",
+     "Economics",
+     "Electrical-Electronics Engineering",
+     "English Language Teaching",
+     "Environmental Engineering",
+     "Food Engineering",
+     "Geological Engineering",
+     "History",
+     "Industrial Design",
+     "Industrial Engineering",
+     "International Relations",
+     "Mathematics",
+     "Mathematics Teaching",
+     "Mechanical Engineering",
+     "Metallurgical and Materials Engineering",
+     "Mining Engineering",
+     "Molecular Biology and Genetics",
+     "Petroleum and Natural Gas Engineering",
+     "Philosophy",
+     "Physical Education and Sports Teaching",
+     "Physics",
+     "Physics Teaching",
+     "Political Science and International Relations",
+     "Political Science and Public Administration",
+     "Psychology",
+     "Sociology",
+     "Software Engineering",
+     "Statistics",
+     "Urban and Regional Planning"
+    ],
+    "src": "https://egitim.yok.gov.tr/tr/page/493"
+   },
+   "enm": {
+    "n": 103,
+    "min": true,
+    "list": [
+     "Actuarial Sciences",
+     "Aeronautical Engineering",
+     "Applied Economics",
+     "Applied Ethics",
+     "Archaeometry",
+     "Architecture",
+     "Biochemistry (Engineering)",
+     "Bioinformatics",
+     "Biology",
+     "Biomedical Engineering",
+     "Biotechnology",
+     "Building Sciences",
+     "Business Administration",
+     "Cement Engineering",
+     "Chemical Engineering",
+     "Chemistry",
+     "Civil Engineering",
+     "Cognitive Sciences",
+     "Computational Design and Fabrication Technologies in Architecture",
+     "Computer Education and Instructional Technology",
+     "Computer Engineering",
+     "Conservation of Cultural Heritage",
+     "Cryptography",
+     "Curriculum and Instruction",
+     "Cyber Security",
+     "Data Science",
+     "Design for Interaction",
+     "Development of Human Resources in Education",
+     "Earth System Science",
+     "Earthquake Engineering and Engineering Seismology",
+     "Earthquake Studies",
+     "Economics",
+     "Educational Administration and Planning",
+     "Educational Sciences",
+     "Electrical-Electronics Engineering",
+     "Engineering Management",
+     "Engineering Sciences",
+     "English Language Teaching",
+     "English Literature",
+     "Environmental Engineering",
+     "Eurasian Studies",
+     "European Integration",
+     "European Studies",
+     "Executive MBA",
+     "Family Psychology",
+     "Financial Mathematics",
+     "Food Engineering",
+     "Gender Studies and Women's Studies",
+     "Geodetics and Geographic Information Systems",
+     "Geological Engineering",
+     "Guidance and Psychological Counseling",
+     "History",
+     "History of Architecture",
+     "Industrial Design",
+     "Industrial Engineering",
+     "Industrial and Organizational Psychology",
+     "Information Systems",
+     "International Relations",
+     "Latin and North American Studies",
+     "Marine Biology and Fisheries",
+     "Marine Geology and Geophysics",
+     "Marine Sciences",
+     "Mathematics",
+     "Mathematics Education",
+     "Mechanical Design and Manufacturing",
+     "Mechanical Engineering",
+     "Media and Cultural Studies",
+     "Metallurgical and Materials Engineering",
+     "Micro and Nanotechnology",
+     "Middle East Studies",
+     "Mining Engineering",
+     "Molecular Biology and Genetics",
+     "Multimedia Informatics",
+     "Natural and Applied Sciences Teaching",
+     "Occupational Health and Safety",
+     "Operational Research",
+     "Petroleum and Natural Gas Engineering",
+     "Philosophy",
+     "Physical Education and Sports",
+     "Physics",
+     "Political Science and International Relations",
+     "Political Science and Public Administration",
+     "Polymer Science and Technology",
+     "Preschool Education",
+     "Psychology",
+     "Regional Planning",
+     "Robotics",
+     "Science and Mathematics Teaching",
+     "Science and Technology Policy Studies",
+     "Scientific Computing",
+     "Secondary Education Science and Mathematics Education - Science and Mathematics for Secondary Education",
+     "Settlement Archaeology",
+     "Social Policy",
+     "Sociology",
+     "Software Engineering",
+     "Software Management",
+     "Soil",
+     "Statistics",
+     "Structural Mechanics",
+     "Sustainable Environment and Energy Systems",
+     "Urban Design",
+     "Urban Planning",
+     "Urban Policy Planning and Local Governments"
+    ],
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=122571"
+   },
+   "acad": {
+    "v": "Attestat kamida 90%",
+    "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   }
+  },
+  {
+   "id": "boun",
+   "official": "Boğaziçi Üniversitesi",
+   "short": "Boğaziçi",
+   "city": "Istanbul",
+   "land": "Istanbul",
+   "web": "https://bogazici.edu.tr",
+   "cur": "USD",
+   "fy": 8000,
+   "feeShort": "8 000–10 000 $",
+   "fee": "2026/27, bir yilga: muhandislik, iqtisod va ijtimoiy fanlar 10 000 $, tabiiy fanlar, ta'lim va huquq 8 000 $. Ingliz tili tayyorlov yili ham 10 000 $.",
+   "deadline": "2026-yilda ariza 6.04–5.06.2026 (17:00) da qabul qilindi. 2027/28 sanalari hali e'lon qilinmagan.",
+   "dueNote": "Aprel–iyun (2026 holati)",
+   "apply": "Boğaziçi'ning onlayn tizimi (globalstudents.bogazici.edu.tr).",
+   "src": [
+    "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022"
+   ],
+   "req": "SAT 1350 yoki TR-YÖS 450",
+   "reqNote": "O'zbekiston, Qozog'iston va Tojikiston attestati ro'yxatda yo'q: imtihon yoki xalqaro diplomlardan bittasi kerak.",
+   "reqsrc": "https://globalstudents.bogazici.edu.tr/en/pages/recognized-examinations-diplomas/3017",
+   "exam": {
+    "v": "SAT 1350 yoki TR-YÖS 450/500",
+    "n": "Muhandislik: SAT 1350, matematika 700. Tabiiy fanlar: 1300 va 700. Ta'lim: 1200. Boshqalar: 1300. Yoki ACT 29, IB 36, A level'da 3 ta A.",
+    "src": "https://globalstudents.bogazici.edu.tr/en/pages/recognized-examinations-diplomas/3017"
+   },
+   "til": {
+    "v": "IELTS 6.5 yoki TOEFL iBT 4.5",
+    "n": "IELTS Academic: umumiy 6.5, writing 6.5. TOEFL (yangi shkala): umumiy va har qismdan 4.5. Onlayn IELTS va uyda topshirilgan TOEFL o'tmaydi. Ball yetmasa, tayyorlov yili.",
+    "src": "https://globalstudents.bogazici.edu.tr/en/pages/english-proficiency-and-exemption/3020"
+   },
+   "af": {
+    "v": "103 $",
+    "n": "Bakalavr. Magistratura: 50 $.",
+    "src": "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022"
+   },
+   "pg": {
+    "sum": "1 000 $",
+    "cur": "USD",
+    "fee": "Semestriga 500 $, yiliga 1 000 $ (2026/27).",
+    "dl": "Kuzgi semestr uchun 2026-yilda 15.04–11.06 edi. Bahorgi qabul 21.12.2026 da yopildi.",
+    "req": "Bakalavr diplomi. ALES/GRE va ingliz tili balisiz ham topshirsa bo'ladi, lekin ro'yxatdan o'tishgacha kerak.",
+    "src": [
+     "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022",
+     "https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/All"
+    ]
+   },
+   "sch": {
+    "text": "Boğaziçi chet ellik talabalarga stipendiya yoki moliyaviy yordam bermasligini ochiq yozgan.",
+    "src": [
+     "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022"
+    ]
+   },
+   "category": "Davlat universiteti",
+   "checked": "24.12.2026",
+   "en": true,
+   "qs": "345",
+   "qsrc": "https://uluslararasi.yok.gov.tr/en/news-detail/264",
+   "enb": {
+    "n": 27,
+    "list": [
+     "Business Administration",
+     "Chemical Engineering",
+     "Chemistry",
+     "Civil Engineering",
+     "Computer Engineering",
+     "Early Childhood Education",
+     "Economics",
+     "Electrical-Electronics Engineering",
+     "English Language Teaching",
+     "English Language and Literature",
+     "Guidance and Psychological Counseling",
+     "History",
+     "Industrial Engineering",
+     "International Trade",
+     "Linguistics",
+     "Management Information Systems",
+     "Mathematics",
+     "Mathematics Teaching",
+     "Mechanical Engineering",
+     "Molecular Biology and Genetics",
+     "Philosophy",
+     "Physics",
+     "Political Science and International Relations",
+     "Psychology",
+     "Sociology",
+     "Translation Studies",
+     "Turkish Language and Literature"
+    ],
+    "src": "https://egitim.yok.gov.tr/tr/page/493"
+   },
+   "enm": {
+    "n": 48,
+    "min": true,
+    "list": [
+     "Asian Studies",
+     "Biomedical Engineering",
+     "Business Administration",
+     "Business Information Systems",
+     "Chemical Engineering",
+     "Chemistry",
+     "Civil Engineering",
+     "Cognitive Sciences",
+     "Computational Engineering",
+     "Computer Engineering",
+     "Critical and Cultural Studies",
+     "Curriculum and Instruction",
+     "Data Science and Artificial Intelligence",
+     "Early Childhood Education",
+     "Earthquake Engineering",
+     "Economics",
+     "Educational Technology",
+     "Electrical-Electronics Engineering",
+     "English Language Teaching",
+     "English Literature",
+     "Environmental Sciences",
+     "Environmental Technologies",
+     "Foreign Languages Teaching",
+     "Geodesy",
+     "Geophysics",
+     "Guidance and Psychological Counseling",
+     "History",
+     "History of the Republic of Turkey",
+     "Industrial Engineering",
+     "International Relations Turkey, Europe, and the Middle East",
+     "International Trade Management",
+     "Linguistics",
+     "Management Information Systems",
+     "Mathematics",
+     "Mathematics and Science Teaching",
+     "Mechanical Engineering",
+     "Mechatronics Engineering",
+     "Molecular Biology and Genetics",
+     "Philosophy",
+     "Physics",
+     "Political Science and International Relations",
+     "Psychology",
+     "Social Policy",
+     "Sociology",
+     "Sustainable Tourism Management",
+     "Systems and Control Engineering",
+     "Translation",
+     "Turkish Language and Literature"
+    ],
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=105322"
+   },
+   "acad": {
+    "v": "Attestatning o'zi yetmaydi",
+    "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   }
+  },
+  {
+   "id": "ytu",
+   "official": "Yıldız Teknik Üniversitesi",
+   "short": "Yıldız Teknik",
+   "city": "Istanbul",
+   "land": "Istanbul",
+   "web": "https://yildiz.edu.tr",
+   "cur": "TRY",
+   "fy": 70000,
+   "feeShort": "70 000 TL",
+   "fee": "2026/27: hamma fakultetda yiliga 70 000 TL.",
+   "deadline": "2026-yilda ariza 20–31.07.2026 da qabul qilindi. 2027/28 sanalari hali e'lon qilinmagan.",
+   "dueNote": "Iyul (2026 holati)",
+   "apply": "Xalqaro talabalar bo'limining onlayn tizimi (ogi.yildiz.edu.tr).",
+   "src": [
+    "https://ogi.yildiz.edu.tr/sites/ogi.yildiz.edu.tr/files/ytu-2026-2027yurt-disindan-lisans-programlarina-ogrenci-ogrenim-ucretleri.pdf",
+    "https://ogi.yildiz.edu.tr/en/node/16731"
+   ],
+   "req": "TR-YÖS 450 yoki SAT 1100",
+   "reqNote": "O'zbekiston, Qozog'iston va Tojikiston attestati qabul ro'yxatida yo'q: imtihon natijasi kerak. Turkcha dasturlarga turk tili sertifikati ham so'raladi.",
+   "reqsrc": "https://ogi.yildiz.edu.tr/en/node/16731",
+   "exam": {
+    "v": "TR-YÖS 450/500 yoki SAT 1100",
+    "n": "Muhandislik, arxitektura va tabiiy fanlar uchun SAT matematikasi kamida 550. Yoki ACT 24, IB 30.",
+    "src": "https://ogi.yildiz.edu.tr/en/node/16731"
+   },
+   "til": {
+    "v": "TOEFL iBT 72 yoki PTE 55",
+    "n": "Inglizcha dasturda tayyorlov kursidan ozod bo'lish uchun. IELTS ro'yxatda ko'rsatilmagan. Ball yetmasa, 1 yil tayyorlov kursi.",
+    "src": "https://ybd.yildiz.edu.tr/en/temel-ingilizce/frequently-asked-questions"
+   },
+   "af": {
+    "v": "Ko'rsatilmagan",
+    "n": "Rasmiy qabul sahifasida ariza to'lovi ko'rsatilmagan. Topshirishdan oldin so'rang.",
+    "src": "https://ogi.yildiz.edu.tr/en/node/16731"
+   },
+   "pg": {
+    "sum": "Narx topilmadi",
+    "fee": "Magistratura uchun 2026/27 narxini rasmiy sahifalardan topmadik: arizadan oldin so'rang.",
+    "dl": "Kuzgi semestr uchun 2026-yilda 1.06–7.07 edi.",
+    "req": "Bakalavr diplomi. Boshqa shartlar dastur sahifasida.",
+    "src": [
+     "https://yildiz.edu.tr/en/university/news/applications-graduate-programs-ytu-2026-2027-fall-semester-are-now-open"
+    ]
+   },
+   "category": "Davlat universiteti",
+   "checked": "24.12.2026",
+   "en": true,
+   "qs": "634",
+   "qsrc": "https://uluslararasi.yok.gov.tr/en/news-detail/264",
+   "enb": {
+    "n": 14,
+    "list": [
+     "Architecture",
+     "Artificial Intelligence and Data Engineering",
+     "Bioengineering",
+     "Biomedical Engineering",
+     "Business Administration",
+     "Chemical Engineering",
+     "Chemistry",
+     "Civil Engineering",
+     "Control and Automation Engineering",
+     "Economics",
+     "Industrial Engineering",
+     "Mathematical Engineering",
+     "Mechatronics Engineering",
+     "Metallurgical and Materials Engineering"
+    ],
+    "src": "https://egitim.yok.gov.tr/tr/page/493"
+   },
+   "enm": {
+    "n": 10,
+    "min": true,
+    "list": [
+     "Applied Urban Science and Urban Innovation",
+     "Biomaterials and Tissue Engineering",
+     "Biomedical Engineering",
+     "Chemistry",
+     "Civil Engineering",
+     "Food Engineering",
+     "Mathematical Engineering",
+     "Mathematics",
+     "Physics",
+     "Science Teaching"
+    ],
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=126982"
+   },
+   "acad": {
+    "v": "Attestatning o'zi yetmaydi",
+    "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   }
+  },
+  {
+   "id": "hacettepe",
+   "official": "Hacettepe Üniversitesi",
+   "short": "Hacettepe",
+   "city": "Anqara",
+   "land": "Anqara",
+   "web": "https://www.hacettepe.edu.tr",
+   "cur": "USD",
+   "fy": 4000,
+   "feeShort": "4 000–8 000 $",
+   "fee": "2026/27, bir yilga: muhandislik, kompyuter va arxitektura 7 500 $, tabiiy fanlar va san'at 5 000 $, huquq, iqtisod, ta'lim va sog'liqni saqlash 4 000 $, stomatologiya va farmatsiya 8 000 $, tibbiyot 12 000 $. Pul 3.08.2026 kursi bo'yicha lirada to'lanadi (masalan, 7 500 $ = 357 050 TL).",
+   "deadline": "2026-yilda ariza 25.05–31.07.2026 da qabul qilindi, natija 21.08 da chiqdi. 2027/28 sanalari hali e'lon qilinmagan.",
+   "dueNote": "May–iyul (2026 holati)",
+   "apply": "Hacettepe'ning xalqaro talabalar sayti (internationalstudents.hacettepe.edu.tr).",
+   "src": [
+    "https://internationalstudents.hacettepe.edu.tr/file/70a8bd57-14fb-4a1b-8a75-301fb5178ecb",
+    "https://internationalstudents.hacettepe.edu.tr/en/application"
+   ],
+   "req": "TR-YÖS 300 yoki SAT 1000",
+   "reqNote": "Attestatning o'zi bilan qabul yo'q: imtihon natijasi kerak. Vizasiz kira oladigan davlat fuqarosi ham talaba vizasini olishi shart.",
+   "reqsrc": "https://internationalstudents.hacettepe.edu.tr/file/84f82f30-c2af-4dbb-aa06-040a60c2111d",
+   "exam": {
+    "v": "TR-YÖS 300/500 yoki SAT 1000",
+    "n": "A level bilan ham topshirsa bo'ladi: o'rtacha C.",
+    "src": "https://internationalstudents.hacettepe.edu.tr/file/84f82f30-c2af-4dbb-aa06-040a60c2111d"
+   },
+   "til": {
+    "v": "Muafiyat imtihoni 65/100",
+    "n": "Inglizcha dasturga kirgach, universitetning ingliz tili imtihonidan 65 olsangiz, tayyorlov kursisiz boshlaysiz. TOEFL va IELTS uchun 2026/27 chegarasini topmadik.",
+    "src": "https://ydyo.hacettepe.edu.tr/tr/menu/yabanci_dil_sinav_esdegerlikleri-239"
+   },
+   "af": {
+    "v": "2 500 TL",
+    "n": "Xizmat to'lovi, 2026/27.",
+    "src": "https://internationalstudents.hacettepe.edu.tr/en/application"
+   },
+   "pg": {
+    "sum": "15 962 TL",
+    "cur": "TRY",
+    "fee": "Semestriga 7 981 TL (ijtimoiy fanlar instituti misolida, 2026/27). Chet tilidagi dasturda 1,5 barobar: 11 971,50 TL.",
+    "dl": "Har bir institutning o'z sanasi bor.",
+    "req": "Bakalavr diplomi. Ingliz tili dasturga qarab.",
+    "src": [
+     "https://sosyalbilimler.hacettepe.edu.tr/tr/lisansustu_programlara_kayitli-650"
+    ]
+   },
+   "live": {
+    "v": "8 000–15 000 TL",
+    "n": "Uy-joysiz, METU'ning 2026-yil hisobi. Universitet yotoqxonasida tejab yashasangiz, uy-joy bilan 12 000–18 000 TL, sherik bilan ijarada 20 000–35 000 TL.",
+    "src": "https://iso.metu.edu.tr/en/cost-living"
+   },
+   "category": "Davlat universiteti",
+   "checked": "24.12.2026",
+   "en": true,
+   "qs": "570",
+   "qsrc": "https://uluslararasi.yok.gov.tr/en/news-detail/264",
+   "enb": {
+    "n": 21,
+    "list": [
+     "American Culture and Literature",
+     "Architecture",
+     "Artificial Intelligence and Data Engineering",
+     "Business Administration",
+     "Chemical Engineering",
+     "Civil Engineering",
+     "Computer Engineering",
+     "Economics",
+     "Electrical-Electronics Engineering",
+     "English Language Teaching",
+     "English Language and Literature",
+     "English Linguistics",
+     "Environmental Engineering",
+     "Geomatics Engineering",
+     "Industrial Engineering",
+     "International Relations",
+     "Mechanical Engineering",
+     "Medicine",
+     "Mining Engineering",
+     "Nuclear Energy Engineering",
+     "Political Science and Public Administration"
+    ],
+    "src": "https://egitim.yok.gov.tr/tr/page/493"
+   },
+   "enm": {
+    "n": 11,
+    "min": true,
+    "list": [
+     "American Culture and Literature",
+     "Civil Engineering",
+     "Computer Engineering",
+     "Demography",
+     "Economics",
+     "English Language Teaching",
+     "Environmental Engineering",
+     "Geomatics",
+     "Mechanical Engineering",
+     "Medical Informatics",
+     "Social Research Methods"
+    ],
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=113082"
+   },
+   "acad": {
+    "v": "Attestatning o'zi yetmaydi",
+    "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   }
+  },
+  {
+   "id": "ankara",
+   "official": "Ankara Üniversitesi",
+   "short": "Ankara",
+   "city": "Anqara",
+   "land": "Anqara",
+   "web": "https://www.ankara.edu.tr",
+   "cur": "USD",
+   "fy": 1350,
+   "feeShort": "1 350–4 500 $",
+   "fee": "2026/27, bir yilga: huquq 1 350 $, til-tarix va tabiiy fanlar 2 000 $, siyosat, ta'lim va qishloq xo'jaligi 2 700 $, muhandislik 3 600 $, veterinariya 4 500 $, farmatsiya 6 300 $, stomatologiya 6 750 $, tibbiyot 9 900 $. Inglizcha dasturda 1,5 barobar (masalan, muhandislik 5 400 $).",
+   "deadline": "2026-yilda ariza 22.05–26.06.2026 (17:00) da qabul qilindi. 2027/28 sanalari hali e'lon qilinmagan.",
+   "dueNote": "May–iyun (2026 holati)",
+   "apply": "Ankara universitetining xalqaro talabalar sayti (isoidb.ankara.edu.tr).",
+   "src": [
+    "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/11/TRY-2026-2027-Katki-Payi-Ucretleri.pdf",
+    "https://isoidb.ankara.edu.tr/en/2026/05/20/2026-2027-academic-year-international-student-admission-of-ankara-university/"
+   ],
+   "req": "TR-YÖS 200–440 yoki SAT 1100",
+   "reqNote": "Attestat bo'yicha qabul faqat bo'sh qolgan o'rinlarga: o'rtacha kamida 80/100. Kompyuter, qurilish, tibbiyot, huquq kabi dasturlarga attestat bilan kirib bo'lmaydi. Turkcha dastur uchun turk tili C1.",
+   "reqsrc": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/07/YONERGE1-2026.pdf",
+   "exam": {
+    "v": "TR-YÖS 200–440 yoki SAT 1100",
+    "n": "TR-YÖS: kompyuter, elektr va dasturiy ta'minot muhandisligi 440, qurilish, biotibbiyot va farmatsiya 400, kimyo va oziq-ovqat muhandisligi, huquq 275, ko'p boshqa dasturlar 200. SAT matematikasi 650. Yoki IB 30.",
+    "src": "https://isoidb.ankara.edu.tr/wp-content/uploads/sites/381/2026/07/YONERGE1-2026.pdf"
+   },
+   "til": {
+    "v": "TOEFL iBT 3.5 yoki PTE 55",
+    "n": "Inglizcha dasturda tayyorlov kursidan ozod bo'lish uchun: TOEFL yangi shkalada umumiy va har qismdan 3.5 (eski shkalada 58). Filologiya uchun 4.5. IELTS jadvalda yo'q.",
+    "src": "https://oidb.ankara.edu.tr/wp-content/uploads/sites/91/2026/08/YABANCI-DILLER-YETERLIK-SINAVLARI-2026-Esdegerlik-Tablosu.pdf"
+   },
+   "af": {
+    "v": "Bepul",
+    "src": "https://isoidb.ankara.edu.tr/en/2026/05/20/2026-2027-academic-year-international-student-admission-of-ankara-university/"
+   },
+   "pg": {
+    "sum": "Narx topilmadi",
+    "fee": "Magistratura uchun 2026/27 narxini rasmiy sahifalardan topmadik: arizadan oldin so'rang.",
+    "dl": "Kuzgi semestr uchun 2026-yilda 4.05–12.06, bahorgi uchun 2.11–4.12.2026 edi.",
+    "req": "Bakalavr diplomi. Boshqa shartlar dastur sahifasida.",
+    "src": [
+     "https://oidb.ankara.edu.tr/"
+    ]
+   },
+   "live": {
+    "v": "8 000–15 000 TL",
+    "n": "Uy-joysiz, METU'ning 2026-yil hisobi. Universitet yotoqxonasida tejab yashasangiz, uy-joy bilan 12 000–18 000 TL, sherik bilan ijarada 20 000–35 000 TL.",
+    "src": "https://iso.metu.edu.tr/en/cost-living"
+   },
+   "category": "Davlat universiteti",
+   "checked": "24.12.2026",
+   "en": true,
+   "qs": "731–740",
+   "qsrc": "https://uluslararasi.yok.gov.tr/en/news-detail/264",
+   "enb": {
+    "n": 27,
+    "list": [
+     "Agricultural Sciences",
+     "American Culture and Literature",
+     "Archaeology",
+     "Biology",
+     "Biomedical Engineering",
+     "Business Administration",
+     "Chemical Engineering",
+     "Chemistry",
+     "Computer Engineering",
+     "Dentistry",
+     "Electrical-Electronics Engineering",
+     "English Language and Literature",
+     "Fisheries Engineering",
+     "Food Engineering",
+     "Geography",
+     "Geological Engineering",
+     "Geophysical Engineering",
+     "Law",
+     "Mathematics",
+     "Mechanical Engineering",
+     "Medicine",
+     "Pharmacy",
+     "Philosophy",
+     "Physics Engineering",
+     "Politics and Economics",
+     "Theology",
+     "Veterinary Medicine"
+    ],
+    "src": "https://egitim.yok.gov.tr/tr/page/493"
+   },
+   "enm": {
+    "n": 15,
+    "min": true,
+    "list": [
+     "Accelerator and Detector Technologies",
+     "Analytical Chemistry",
+     "Artificial Intelligence",
+     "Educational Sociology",
+     "Food Safety",
+     "Health Policy, Economics and Management",
+     "Law of Intellectual Property",
+     "Media and Communication Studies",
+     "Pharmaceutical Chemistry",
+     "Pharmaceutical Technology",
+     "Pharmaceutical Toxicology",
+     "Pharmacognosy",
+     "Pharmacology",
+     "Physical Activity, Health and Sports",
+     "Water Policies and Security"
+    ],
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=102738"
+   },
+   "acad": {
+    "v": "Attestat 80/100, faqat bo'sh o'rinlarga",
+    "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   }
+  },
+  {
+   "id": "ege",
+   "official": "Ege Üniversitesi",
+   "short": "Ege",
+   "city": "Izmir",
+   "land": "Izmir",
+   "web": "https://ege.edu.tr",
+   "cur": "USD",
+   "fy": 770,
+   "feeShort": "770–4 500 $",
+   "fee": "2026/27, bir yilga: muhandislik va kompyuter 3 450 $ (164 944,50 TL), iqtisod va sog'liqni saqlash 3 000 $, qishloq xo'jaligi 2 000 $, ta'lim, tabiiy fanlar, turizm va kommunikatsiya 1 000 $, sport va ilohiyot 770 $, hamshiralik 4 500 $, farmatsiya 8 450 $, tibbiyot va stomatologiya 10 000 $.",
+   "deadline": "2026-yilda uch bosqich bo'ldi: 22–26.06, 3–5.08 va 7–9.09.2026. 2027/28 sanalari hali e'lon qilinmagan.",
+   "dueNote": "Iyun, avgust, sentyabr (2026 holati)",
+   "apply": "Ege'ning onlayn tizimi (yutys.ege.edu.tr).",
+   "src": [
+    "https://oidb.ege.edu.tr/files/oidb/icerik/2026_2027_onlisans_lisans_katki_payi_ogrenim_ucreti.pdf",
+    "https://oidb.ege.edu.tr/files/oidb/icerik/2026_7_EGE_UNIVERSITESI_YOS_KILAVUZ_TR_%2006-AGUSTOS.pdf"
+   ],
+   "req": "TR-YÖS 200",
+   "reqNote": "Oxirgi bir yil ichidagi TR-YÖS natijasi kerak (kamida 200/500), attestatning o'zi yetmaydi. Pul isboti: 2 500 $.",
+   "reqsrc": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_7_EGE_UNIVERSITESI_YOS_KILAVUZ_TR_%2006-AGUSTOS.pdf",
+   "exam": {
+    "v": "TR-YÖS 200/500",
+    "n": "2026-yil qabuli uchun 19.10.2025 yoki 12.04.2026 dagi imtihon o'tgan. Joylar ball bo'yicha to'ladi: 200 faqat eng past chegara.",
+    "src": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_7_EGE_UNIVERSITESI_YOS_KILAVUZ_TR_%2006-AGUSTOS.pdf"
+   },
+   "til": {
+    "v": "Muafiyat imtihoni 70/100",
+    "n": "Inglizcha dasturga kirgach, universitet imtihonidan 70 olsangiz, tayyorlov kursisiz boshlaysiz. TOEFL uchun aniq chegarani topmadik.",
+    "src": "https://oidb.ege.edu.tr/files/yonergeler/yabancidilyonerge.pdf"
+   },
+   "af": {
+    "v": "Ko'rsatilmagan",
+    "n": "Rasmiy qabul sahifasida ariza to'lovi ko'rsatilmagan. Topshirishdan oldin so'rang.",
+    "src": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_7_EGE_UNIVERSITESI_YOS_KILAVUZ_TR_%2006-AGUSTOS.pdf"
+   },
+   "pg": {
+    "sum": "Narx topilmadi",
+    "fee": "Magistratura uchun 2026/27 narxini rasmiy sahifalardan topmadik: arizadan oldin so'rang.",
+    "dl": "Tabiiy fanlar institutining qo'shimcha bosqichi 2026-yilda 17–27.08 edi.",
+    "req": "Bakalavr diplomi. Boshqa shartlar dastur sahifasida.",
+    "src": [
+     "https://oidb.ege.edu.tr/"
+    ]
+   },
+   "category": "Davlat universiteti",
+   "checked": "24.12.2026",
+   "en": true,
+   "qs": "1001–1200",
+   "qsrc": "https://www.topuniversities.com/universities/ege-university",
+   "enb": {
+    "n": 12,
+    "list": [
+     "American Culture and Literature",
+     "Bioengineering",
+     "Chemical Engineering",
+     "Civil Engineering",
+     "Computer Engineering",
+     "Economics",
+     "Electrical-Electronics Engineering",
+     "English Language and Literature",
+     "Food Engineering",
+     "Leather Engineering",
+     "Mechanical Engineering",
+     "Textile Engineering"
+    ],
+    "src": "https://egitim.yok.gov.tr/tr/page/493"
+   },
+   "enm": {
+    "n": 7,
+    "min": true,
+    "list": [
+     "American Culture and Literature",
+     "Chemical Engineering",
+     "English Language and Literature",
+     "Horticultural Crops",
+     "International Relations",
+     "Plant Breeding",
+     "Textile Engineering"
+    ],
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=109290"
+   },
+   "acad": {
+    "v": "Attestatning o'zi yetmaydi",
+    "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   }
+  },
+  {
+   "id": "deu",
+   "official": "Dokuz Eylül Üniversitesi",
+   "short": "Dokuz Eylül",
+   "city": "Izmir",
+   "land": "Izmir",
+   "web": "https://www.deu.edu.tr",
+   "cur": "TRY",
+   "fy": 94500,
+   "feeShort": "94 500–197 400 TL",
+   "fee": "2026/27, bir yilga: muhandislik 140 700 TL, arxitektura 157 500 TL, tabiiy fanlar 117 600 TL, huquq va iqtisod 107 100 TL, adabiyot, ta'lim, biznes va turizm 94 500 TL, dengizchilik 176 400 TL, veterinariya 197 400 TL, stomatologiya 315 000 TL, tibbiyot 742 000 TL. Ikki bo'lib to'lanadi.",
+   "deadline": "2026-yilda ariza 27–31.07.2026 da, qo'shimcha bosqich 1–4.09 da bo'ldi. 2027/28 sanalari hali e'lon qilinmagan.",
+   "dueNote": "Iyul (2026 holati)",
+   "apply": "DEÜ'ning xalqaro qabul sayti (deyos.deu.edu.tr).",
+   "src": [
+    "https://deyos.deu.edu.tr/wp-content/uploads/2026/07/2026_Tuition_Fees.pdf",
+    "https://deyos.deu.edu.tr/en/quotas-requirements/"
+   ],
+   "req": "TR-YÖS 300–425",
+   "reqNote": "TR-YÖS natijasi kerak. Attestatni Turkiyada tan oldirish (denklik) hujjati ham so'raladi.",
+   "reqsrc": "https://deyos.deu.edu.tr/en/quotas-requirements/",
+   "exam": {
+    "v": "TR-YÖS 300–425",
+    "n": "Tibbiyot 425, stomatologiya va huquq 400, muhandislik, arxitektura va hamshiralik 375, iqtisod, tabiiy fanlar, ta'lim va biznes 350, san'at va ilohiyot 300.",
+    "src": "https://deyos.deu.edu.tr/en/quotas-requirements/"
+   },
+   "til": {
+    "v": "Muafiyat imtihoni 65/100",
+    "n": "Inglizcha dasturga kirgach, universitet imtihonidan 65 (ingliz filologiyasida 75) olsangiz, tayyorlov kursisiz boshlaysiz. TOEFL uchun ÖSYM tenglik jadvali ishlatiladi.",
+    "src": "https://ydy.deu.edu.tr/wp-content/uploads/2026/08/2026_2027_ogrenci_el_kitabi-.pdf"
+   },
+   "af": {
+    "v": "Bepul",
+    "src": "https://deyos.deu.edu.tr/en/quotas-requirements/"
+   },
+   "pg": {
+    "sum": "71 400 TL",
+    "cur": "TRY",
+    "fee": "Yiliga 71 400 TL (2026/27).",
+    "dl": "Chet elliklar uchun odatda iyunda (kuz) va dekabrda (bahor): aniq sana institut sahifasida.",
+    "req": "Bakalavr diplomi. Boshqa shartlar dastur sahifasida.",
+    "src": [
+     "https://deyos.deu.edu.tr/wp-content/uploads/2026/07/2026_Tuition_Fees.pdf"
+    ]
+   },
+   "category": "Davlat universiteti",
+   "checked": "24.12.2026",
+   "en": true,
+   "qs": "1201–1400",
+   "qsrc": "https://www.topuniversities.com/universities/dokuz-eylul-universitesi",
+   "enb": {
+    "n": 11,
+    "list": [
+     "American Culture and Literature",
+     "Business Administration",
+     "Computer Engineering",
+     "Economics",
+     "Electrical-Electronics Engineering",
+     "English Language Teaching",
+     "International Trade and Business",
+     "Logistics Management",
+     "Maritime Business Administration",
+     "Mathematics",
+     "Political Science and International Relations"
+    ],
+    "src": "https://egitim.yok.gov.tr/tr/page/493"
+   },
+   "enm": {
+    "n": 21,
+    "min": true,
+    "list": [
+     "American Culture and Literature",
+     "Biomedical Technologies",
+     "Business Administration",
+     "Business Administration Information Systems",
+     "Computer Engineering",
+     "Dispute Resolution",
+     "Economics",
+     "Electrical-Electronics Engineering",
+     "English Education",
+     "Environmental Engineering",
+     "Executive MBA",
+     "Finance-Economics",
+     "Geographic Information Systems",
+     "Geotechnics",
+     "Industrial Engineering",
+     "International Trade",
+     "Machine Theory and Dynamics",
+     "Maritime Management",
+     "Mathematics",
+     "Statistics",
+     "Translation and Interpretation"
+    ],
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=108163"
+   },
+   "acad": {
+    "v": "Attestatning o'zi yetmaydi",
+    "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   }
+  },
+  {
+   "id": "uludag",
+   "official": "Bursa Uludağ Üniversitesi",
+   "short": "Bursa Uludağ",
+   "city": "Bursa",
+   "land": "Bursa",
+   "web": "https://uludag.edu.tr",
+   "cur": "TRY",
+   "fy": 85674,
+   "feeShort": "85 674–218 726 TL",
+   "fee": "2026/27, bir yilga: muhandislik, arxitektura va qishloq xo'jaligi 136 218 TL, iqtisod va huquq 102 930 TL (inglizcha iqtisod 218 726,25 TL), tabiiy fanlar 114 162 TL, ta'lim 91 494 TL, adabiyot 85 674 TL, stomatologiya 249 846 TL, tibbiyot 692 610 TL.",
+   "deadline": "2026-yilda ariza 25.05–21.06.2026 (23:59) da qabul qilindi, natija 6.07 da chiqdi. 2027/28 sanalari hali e'lon qilinmagan.",
+   "dueNote": "May–iyun (2026 holati)",
+   "apply": "Uludağ'ning xalqaro qabul sahifasi (uludag.edu.tr/uluyos).",
+   "src": [
+    "https://www.uludag.edu.tr/dosyalar/uluyos/2026/TSL%20Katk%C4%B1%20Pay%C4%B1-%C3%96%C4%9Frenim%20%C3%9Ccreti%20Tablo%20TR.pdf",
+    "https://uludag.edu.tr/uluyos/basvuru-takvimi-tr-81370"
+   ],
+   "req": "TR-YÖS 100 yoki SAT 1100",
+   "reqNote": "O'zbekiston va Tojikiston attestatining o'zi yetmaydi. Qozog'iston: UBT 90/140.",
+   "reqsrc": "https://uludag.edu.tr/uluyos/kabul-edilen-sinavlar-69175",
+   "exam": {
+    "v": "TR-YÖS 100/500 yoki SAT 1100",
+    "n": "SAT matematikasi kamida 600. Yoki ACT 22, IB 30. Joylar ball bo'yicha to'ladi: 100 faqat eng past chegara.",
+    "src": "https://uludag.edu.tr/uluyos/kabul-edilen-sinavlar-69175"
+   },
+   "til": {
+    "v": "Ball topilmadi",
+    "n": "Inglizcha dasturda tayyorlov kursidan ozod qiladigan imtihonlar orasida TOEFL iBT, IELTS va PTE bor, lekin kerakli ballni topmadik. Universitetning o'z imtihoni ham bor.",
+    "src": "https://uludag.edu.tr/ydyo/yeni-2026-2027-yili-zorunlu-ve-istege-bagli-hazirlik-sinifi-basvuru-kayit-ve-aciklamalari-95188"
+   },
+   "af": {
+    "v": "Ko'rsatilmagan",
+    "n": "Rasmiy qabul sahifasida ariza to'lovi ko'rsatilmagan. Topshirishdan oldin so'rang.",
+    "src": "https://uludag.edu.tr/uluyos/tercih-basvuru-islemleri-69181"
+   },
+   "pg": {
+    "sum": "47 886 TL",
+    "cur": "TRY",
+    "fee": "Yiliga 47 886 TL (2026/27).",
+    "dl": "Sanalarni institut sahifasidan tekshiring.",
+    "req": "Bakalavr diplomi. Boshqa shartlar dastur sahifasida.",
+    "src": [
+     "https://www.uludag.edu.tr/dosyalar/uluyos/2026/TSL%20Katk%C4%B1%20Pay%C4%B1-%C3%96%C4%9Frenim%20%C3%9Ccreti%20Tablo%20TR.pdf"
+    ]
+   },
+   "live": {
+    "v": "350–450 €",
+    "n": "Uy-joy bilan, universitetning o'z hisobi (sahifada yili ko'rsatilmagan).",
+    "src": "https://uludag.edu.tr/en/ilahiyat/about-erasmus-17513"
+   },
+   "category": "Davlat universiteti",
+   "checked": "24.12.2026",
+   "en": true,
+   "qs": "-",
+   "qsrc": "https://uluslararasi.yok.gov.tr/en/news-detail/264",
+   "enb": {
+    "n": 3,
+    "list": [
+     "Business Administration",
+     "Economics",
+     "International Relations"
+    ],
+    "src": "https://egitim.yok.gov.tr/tr/page/493"
+   },
+   "enm": {
+    "n": 2,
+    "min": true,
+    "list": [
+     "English Language Teaching",
+     "Textile Engineering"
+    ],
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=362386"
+   },
+   "acad": {
+    "v": "Attestatning o'zi yetmaydi",
+    "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   }
+  },
+  {
+   "id": "akdeniz",
+   "official": "Akdeniz Üniversitesi",
+   "short": "Akdeniz",
+   "city": "Antalya",
+   "land": "Antalya",
+   "web": "https://www.akdeniz.edu.tr",
+   "cur": "USD",
+   "fy": 2470,
+   "feeShort": "2 470–5 280 $ (2025/26)",
+   "fee": "Hozircha faqat 2025/26 ro'yxati chiqqan, bir yilga: muhandislik 3 200 $ (kompyuter, elektr va sun'iy intellekt 5 280 $), tabiiy fanlar 3 080 $, adabiyot, iqtisod, ta'lim va turizm 2 470 $, huquq 4 060 $, arxitektura 3 200 $, stomatologiya 7 390 $, tibbiyot 10 150 $.",
+   "deadline": "2026-yilda ariza 15.06–5.07.2026 da, ikkinchi bosqich 29.07–16.08 da bo'ldi. 2027/28 sanalari hali e'lon qilinmagan.",
+   "dueNote": "Iyun–iyul (2026 holati)",
+   "apply": "Akdeniz'ning xalqaro qabul sayti (yos.akdeniz.edu.tr).",
+   "src": [
+    "https://yos.akdeniz.edu.tr/tr/ogrenim_ucretleri-11088",
+    "https://yos.akdeniz.edu.tr/tr/20252026_akademik_takvim-15897"
+   ],
+   "req": "TR-YÖS (2026: 285–456)",
+   "reqNote": "Joylar TR-YÖS bali bo'yicha to'ladi, rasmiy eng past chegarani topmadik. Turkcha dastur uchun turk tili C1.",
+   "reqsrc": "https://yos.akdeniz.edu.tr/tr/lisans_taban_puanlar-18854",
+   "exam": {
+    "v": "TR-YÖS, ball raqobatga qarab",
+    "n": "2026-yilda qabul qilinganlarning eng past ballari: kompyuter muhandisligi 455,9, sun'iy intellekt 447, elektr-elektronika 377,6, mashinasozlik 340,6, qurilish 335,2, oziq-ovqat 295,3.",
+    "src": "https://yos.akdeniz.edu.tr/tr/lisans_taban_puanlar-18854"
+   },
+   "til": {
+    "v": "YDS yoki YÖKDİL 80",
+    "n": "To'liq inglizcha dasturda tayyorlov kursidan ozod bo'lish uchun (30% inglizcha dasturda 75). TOEFL va IELTS uchun ballni topmadik.",
+    "src": "https://ydy.akdeniz.edu.tr"
+   },
+   "af": {
+    "v": "Ko'rsatilmagan",
+    "n": "Rasmiy qabul sahifasida ariza to'lovi ko'rsatilmagan. Topshirishdan oldin so'rang.",
+    "src": "https://yos.akdeniz.edu.tr/tr/20252026_akademik_takvim-15897"
+   },
+   "pg": {
+    "sum": "2 470 $",
+    "cur": "USD",
+    "fee": "Yiliga 2 470 $ (2025/26 ro'yxati).",
+    "dl": "Dekabr–yanvar (bahor) va iyul–avgust (kuz).",
+    "req": "Bakalavr diplomi. Turkcha dastur uchun turk tili C1.",
+    "src": [
+     "https://yos.akdeniz.edu.tr/tr/ogrenim_ucretleri-11088"
+    ]
+   },
+   "sch": {
+    "text": "Universitet chet ellik talabalarga o'z stipendiyasini bermaydi.",
+    "src": [
+     "https://yos.akdeniz.edu.tr/tr/ogrenim_ucretleri-11088"
+    ]
+   },
+   "category": "Davlat universiteti",
+   "checked": "24.12.2026",
+   "en": true,
+   "qs": "1401+",
+   "qsrc": "https://www.topuniversities.com/universities/akdeniz-universitesi",
+   "enb": {
+    "n": 5,
+    "list": [
+     "Artificial Intelligence and Data Engineering",
+     "Computer Engineering",
+     "English Language and Literature",
+     "English Translation and Interpretation",
+     "Tourism and Gastronomy Management"
+    ],
+    "src": "https://egitim.yok.gov.tr/tr/page/493"
+   },
+   "enm": {
+    "n": 6,
+    "min": true,
+    "list": [
+     "Agricultural Biotechnology",
+     "Business Administration",
+     "Computer Engineering",
+     "English Language and Literature",
+     "Gene and Cell Therapy",
+     "International Tourism Management"
+    ],
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=101458"
+   },
+   "acad": {
+    "v": "TR-YÖS bali bo'yicha",
+    "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   }
+  },
+  {
+   "id": "sakarya",
+   "official": "Sakarya Üniversitesi",
+   "short": "Sakarya",
+   "city": "Sakarya",
+   "land": "Sakarya",
+   "web": "https://www.sakarya.edu.tr",
+   "cur": "TRY",
+   "fy": 30800,
+   "feeShort": "30 800–120 000 TL",
+   "fee": "2026/27 da kirganlar uchun, bir yilga (2 semestr): muhandislik 96 000 TL, kompyuter muhandisligi 97 200 TL, inglizcha dasturiy ta'minot 115 200 TL, tabiiy fanlar 40 000 TL, tarix, falsafa va sotsiologiya 30 800 TL, iqtisod 38 500 TL, huquq 70 400 TL, inglizcha metallurgiya 120 000 TL, stomatologiya 295 000 TL.",
+   "deadline": "2026-yilda ariza 4.05–28.06.2026 da, qo'shimcha bosqichlar 19–30.08 va 15–25.10 da bo'ldi. 2027/28 sanalari hali e'lon qilinmagan.",
+   "dueNote": "May–iyun (2026 holati)",
+   "apply": "Sakarya'ning xalqaro qabul sayti (studyatsau.sakarya.edu.tr).",
+   "src": [
+    "https://ogrisl.sakarya.edu.tr/sites/ogrisl.sakarya.edu.tr/file/1-2026-2027_GU__Z_YABANCI_UYR.O__G__R_._KATKI_PAYI_U__CRET_TABLOSU_27_.08_.2026_.pdf",
+    "https://studyatsau.sakarya.edu.tr/sites/studyatsau.sakarya.edu.tr/file/Application_and_Registration_Calendar.pdf"
+   ],
+   "req": "TR-YÖS 200–400 yoki SAT",
+   "reqNote": "Attestat bilan faqat qo'shimcha bosqichda topshirish mumkin, tan olish (denklik) hujjati bilan. Qozog'iston: muhandislikka UBT 120/140, boshqalarga 100.",
+   "reqsrc": "https://studyatsau.sakarya.edu.tr/",
+   "exam": {
+    "v": "TR-YÖS 200–400",
+    "n": "Tibbiyot va stomatologiya 400, kompyuter, huquq va arxitektura 350, muhandislik 300, boshqa bakalavr 200. SAT: har bo'limdan muhandislikka 560, boshqalarga 480. ACT 25 yoki 23.",
+    "src": "https://studyatsau.sakarya.edu.tr/"
+   },
+   "til": {
+    "v": "TOEFL iBT 90 yoki PTE 75",
+    "n": "Majburiy tayyorlov kursidan ozod bo'lish uchun (eski 120 ballik shkala). IELTS jadvalda yo'q. Universitet imtihonida 75/100 kerak.",
+    "src": "https://yd.sakarya.edu.tr/sites/yd.sakarya.edu.tr/file/Gecerli_Ingilizce_Sinavlar_ve_Minimum_Puanlari.pdf"
+   },
+   "af": {
+    "v": "Bepul",
+    "src": "https://studyatsau.sakarya.edu.tr/"
+   },
+   "pg": {
+    "sum": "26 000 TL",
+    "cur": "TRY",
+    "fee": "Semestriga 13 000 TL, yiliga 26 000 TL (2026/27).",
+    "dl": "Sanalarni institut sahifasidan tekshiring.",
+    "req": "Bakalavr diplomi va turk tili A2. Chet elliklardan ALES so'ralmaydi.",
+    "src": [
+     "https://ogrisl.sakarya.edu.tr/sites/ogrisl.sakarya.edu.tr/file/1-2026-2027_GU__Z_YABANCI_UYR.O__G__R_._KATKI_PAYI_U__CRET_TABLOSU_27_.08_.2026_.pdf"
+    ]
+   },
+   "category": "Davlat universiteti",
+   "checked": "24.12.2026",
+   "en": true,
+   "qs": "1401+",
+   "qsrc": "https://www.topuniversities.com/universities/sakarya-university",
+   "enb": {
+    "n": 5,
+    "list": [
+     "Business Administration",
+     "English Language Teaching",
+     "English Translation and Interpretation",
+     "Metallurgical and Materials Engineering",
+     "Software Engineering"
+    ],
+    "src": "https://egitim.yok.gov.tr/tr/page/493"
+   },
+   "enm": {
+    "n": 13,
+    "min": true,
+    "list": [
+     "Biology",
+     "Chemistry",
+     "Civil Engineering",
+     "Computational Mechanics and Production",
+     "Computer Engineering",
+     "Cultural Studies and Media",
+     "Electrical-Electronics Engineering",
+     "Food Engineering",
+     "Industrial Engineering",
+     "Islamic Economics and Finance",
+     "Metallurgical and Materials Engineering",
+     "Middle East Studies",
+     "Nanoscience and Nanoengineering"
+    ],
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=123409"
+   },
+   "acad": {
+    "v": "Attestat faqat qo'shimcha bosqichda",
+    "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   }
+  },
+  {
+   "id": "erciyes",
+   "official": "Erciyes Üniversitesi",
+   "short": "Erciyes",
+   "city": "Kayseri",
+   "land": "Kayseri",
+   "web": "https://www.erciyes.edu.tr",
+   "cur": "TRY",
+   "fy": 52000,
+   "feeShort": "52 000–105 000 TL",
+   "fee": "2026/27 da kirganlar uchun, bir yilga: muhandislik, arxitektura va qishloq xo'jaligi 82 000 TL, tabiiy fanlar 64 000 TL, iqtisod va huquq 58 000 TL, adabiyot, ta'lim va sog'liqni saqlash 52 000 TL, veterinariya 105 000 TL, farmatsiya 145 000 TL, stomatologiya 175 000 TL, tibbiyot 375 000 TL.",
+   "deadline": "2026-yilda ariza 8–14.07.2026 da qabul qilindi, keyin qo'shimcha bosqichlar bo'ldi. 2027/28 sanalari hali e'lon qilinmagan.",
+   "dueNote": "Iyul (2026 holati)",
+   "apply": "Erciyes'ning talabalar bo'limi sayti (ogrisl.erciyes.edu.tr).",
+   "src": [
+    "https://ogrisl.erciyes.edu.tr/tr/katki-payiogrenim-ucretleri-2026-27",
+    "https://ogrisl.erciyes.edu.tr/tr/duyuru-detay/2026-2027-egitim-ogretim-yili-on-lisans-ve-lisans-programlarina-yurtdisindan-ogrenci-kabulu-basvuru-duyurusu"
+   ],
+   "req": "Attestat 50–70% yoki TR-YÖS 200",
+   "reqNote": "Attestat bilan topshirsa bo'ladi: muhandislik va huquqqa o'rtacha kamida 70/100, ko'p boshqa dasturlarga 50/100. Tibbiyot, stomatologiya va farmatsiyaga attestat o'tmaydi.",
+   "reqsrc": "https://ogrisl.erciyes.edu.tr/tr/duyuru-detay/2026-2027-egitim-ogretim-yili-on-lisans-ve-lisans-programlarina-yurtdisindan-ogrenci-kabulu-basvuru-duyurusu",
+   "exam": {
+    "v": "Majburiy emas; TR-YÖS 200",
+    "n": "Tibbiyot 400, stomatologiya 350, farmatsiya 300, boshqalar 200. Yoki SAT 1000 (matematika 500), ACT 21, IB 28.",
+    "src": "https://ogrisl.erciyes.edu.tr/tr/duyuru-detay/2026-2027-egitim-ogretim-yili-on-lisans-ve-lisans-programlarina-yurtdisindan-ogrenci-kabulu-basvuru-duyurusu"
+   },
+   "til": {
+    "v": "TOEFL iBT 72 yoki PTE 59",
+    "n": "Inglizcha dasturda tayyorlov kursidan ozod bo'lish uchun (eski 120 ballik shkala). IELTS jadvalda ko'rsatilmagan.",
+    "src": "https://ydyo.erciyes.edu.tr/tr/yardim/sikca-sorulan-sorular"
+   },
+   "af": {
+    "v": "3 000 TL",
+    "n": "Baholash to'lovi, qaytarilmaydi.",
+    "src": "https://ogrisl.erciyes.edu.tr/tr/katki-payiogrenim-ucretleri-2026-27"
+   },
+   "pg": {
+    "sum": "46 000 TL",
+    "cur": "TRY",
+    "fee": "Yiliga 46 000 TL (2026/27).",
+    "dl": "Sanalarni institut sahifasidan tekshiring.",
+    "req": "Bakalavr diplomi. Boshqa shartlar dastur sahifasida.",
+    "src": [
+     "https://ogrisl.erciyes.edu.tr/tr/katki-payiogrenim-ucretleri-2026-27"
+    ]
+   },
+   "live": {
+    "v": "300–400 €",
+    "n": "Universitetning o'z hisobi (sahifada yili ko'rsatilmagan).",
+    "src": "https://www.erciyes.edu.tr/en/7/ects-infopack/cost-of-living"
+   },
+   "sch": {
+    "text": "Universitetning o'z stipendiyasi yo'q: davlat stipendiyalariga topshirasiz.",
+    "src": [
+     "https://ogrisl.erciyes.edu.tr/en/help/sikca-sorulan-sorular"
+    ]
+   },
+   "category": "Davlat universiteti",
+   "checked": "24.12.2026",
+   "en": true,
+   "qs": "1201–1400",
+   "qsrc": "https://www.topuniversities.com/universities/erciyes-university",
+   "enb": {
+    "n": 4,
+    "list": [
+     "Energy Systems Engineering",
+     "International Relations",
+     "Mechanical Engineering",
+     "Software Engineering"
+    ],
+    "src": "https://egitim.yok.gov.tr/tr/page/493"
+   },
+   "enm": {
+    "n": 15,
+    "min": true,
+    "list": [
+     "Agronomics and Agricultural Technologies",
+     "Bioinformatics and Systems Biology",
+     "Biology",
+     "Chemistry",
+     "Civil Engineering",
+     "Computer Engineering",
+     "Educational Administration, Supervision, Planning and Economics",
+     "English Language Teaching",
+     "English Language and Literature",
+     "Food Engineering",
+     "Mathematics",
+     "Mechanical Engineering",
+     "Microbiology",
+     "Nanoscience and Nanotechnology",
+     "Physics"
+    ],
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=109868"
+   },
+   "acad": {
+    "v": "Attestat 50–70/100",
+    "n": "Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik attestat uchun alohida rasmiy qoida topmadik: universitetdan so'rang."
+   }
+  }
+ ],
+ "uniNote": "Bu reyting emas: Turkiyadagi 12 ta asosiy davlat universiteti. Ro'yxatdagi inglizcha bakalavr dasturlari YÖK'ning 2026-yil kvota jadvalidan, magistratura dasturlari YÖK'ning Study in Türkiye bazasidan olingan.",
+ "sources": [
+  {
+   "label": "YÖK: chet ellik talabalarni qabul qilish qoidalari",
+   "url": "https://egitim.yok.gov.tr/documentFiles/1791785021756.yurt-disindan-ogrenci-kabulune-iliskin-esaslar.pdf"
+  },
+  {
+   "label": "ÖSYM: 2027-yil imtihonlar taqvimi",
+   "url": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+  },
+  {
+   "label": "ÖSYM: TR-YÖS 2026/2 qo'llanmasi",
+   "url": "https://dokuman.osym.gov.tr/web/2026/8/2026-turkye-yurt-disindan-ogrenc-kabul-sinavi-tr-yos2-kilavuzu-aouv3h-03164633.pdf"
+  },
+  {
+   "label": "Türkiye Bursları: taqvim",
+   "url": "https://www.turkiyeburslari.gov.tr/calendar"
+  },
+  {
+   "label": "Turkiya TIV: viza rejimi",
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+  },
+  {
+   "label": "Migratsiya boshqarmasi: karta narxi",
+   "url": "https://www.goc.gov.tr/belge-bedeli-ve-harc-miktari"
+  },
+  {
+   "label": "6735-qonun: chet elliklarning ishlashi",
+   "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6735.pdf"
+  },
+  {
+   "label": "METU: Anqarada yashash narxi",
+   "url": "https://iso.metu.edu.tr/en/cost-living"
+  },
+  {
+   "label": "DEÜ: talabalar tibbiy sug'urtasi",
+   "url": "https://deyos.deu.edu.tr/en/health-insurance/"
+  },
+  {
+   "label": "Ta'lim vazirligi: e-Denklik",
+   "url": "https://edenklik.meb.gov.tr"
+  },
+  {
+   "label": "Davlat kontrakt qarori, 15.08.2026",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260815-7.pdf"
+  }
+ ],
+ "uniSources": [
+  {
+   "label": "YÖK: 2026-yil kvota jadvallari",
+   "url": "https://egitim.yok.gov.tr/tr/page/493"
+  },
+  {
+   "label": "YÖK: Study in Türkiye dasturlar bazasi",
+   "url": "https://www.studyinturkiye.gov.tr/StudySearch/List"
+  },
+  {
+   "label": "YÖK: QS 2027 reytingidagi Turkiya universitetlari",
+   "url": "https://uluslararasi.yok.gov.tr/en/news-detail/264"
+  }
+ ]
+}

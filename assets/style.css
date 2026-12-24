@@ -1449,7 +1449,9 @@ main.narrow{max-width:800px;margin-left:auto;margin-right:auto}
 }
 @media (min-width:600px){ .finder{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))} }
 @media (min-width:1100px){ .finder .fi-f:nth-of-type(3),.finder .btn{grid-column:auto} .finder .btn{padding:0 30px} .finder{grid-template-columns:repeat(3,minmax(0,1fr)) auto} }
-@media (min-width:1024px){ .ccards{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px} }
+@media (min-width:1024px){ .ccards{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px} }
+@media (max-width:639px){ .ccard2:last-child:nth-child(odd){grid-column:1/-1} .ccard2:last-child:nth-child(odd) img{aspect-ratio:21/8} }
+@media (min-width:640px) and (max-width:1023px){ .ccards{grid-template-columns:repeat(6,minmax(0,1fr))} .ccard2{grid-column:span 2} .ccard2:nth-child(n+4){grid-column:span 3} .ccard2:nth-child(n+4) img{aspect-ratio:2.2} }
 .boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .boxl{display:flex;flex-direction:column;gap:10px;min-width:0;padding:16px;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none}
 .boxl:hover{border-color:var(--ink)}
@@ -1641,6 +1643,38 @@ main > .crumbs:first-child{margin-top:18px}
 .ufacts .todo small{color:var(--muted)}
 .upd{margin:12px 0 0;font-size:14.5px;color:var(--muted)}
 @media (min-width:920px){ .uni-lay{grid-template-columns:minmax(0,1fr) 380px;gap:56px} .uni-side{grid-column:2;grid-row:1} .uni-main{grid-column:1;grid-row:1} }
+/* the twelve facts of a university page */
+.u12 > .sec:first-child{margin-top:0}
+.u12 dl{margin:0}
+.u12 dl > div{display:grid;gap:4px 28px;padding:16px 0;border-top:1px solid var(--line)}
+.u12 dt{font-size:15px;line-height:1.45;color:var(--muted)}
+.u12 dd{margin:0;min-width:0}
+.u12-i + .u12-i{margin-top:14px}
+.u12-i > b{display:block;font:900 18.5px/1.35 var(--display);overflow-wrap:break-word}
+.u12-l{display:block;margin-bottom:1px;font-size:14.5px;font-weight:700;color:var(--ink-2)}
+.uni-main .u12-n{margin:2px 0 0;font-size:16px;line-height:1.55;max-width:68ch;color:var(--ink-2)}
+.u12 .todo .u12-n{color:var(--muted)}
+.u12-p summary{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:700;color:var(--accent);cursor:pointer}
+.u12-p ul{columns:2 220px;column-gap:24px;margin:2px 0 8px;padding:0;list-style:none}
+.u12-p li{padding:4px 0;break-inside:avoid;font-size:15px;line-height:1.4}
+.u12 .agenda{margin-top:14px}
+@media (min-width:640px){ .u12 dl > div{grid-template-columns:190px minmax(0,1fr)} }
+/* where to apply first */
+.ordr{margin:0;padding:0;list-style:none;counter-reset:o}
+.ordr li{position:relative;padding:16px 0 16px 44px;border-top:1px solid var(--line);counter-increment:o}
+.ordr li::before{content:counter(o);position:absolute;left:0;top:15px;font:900 20px/1.3 var(--display);color:var(--gold-ink)}
+.ordr h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:0;font-size:18px;line-height:1.35}
+.ordr h3 a{color:var(--ink)}
+.ordr h3 small{font:400 15px/1.4 var(--body);color:var(--muted)}
+.ordr dl{display:grid;gap:6px 24px;margin:8px 0 0}
+.ordr dt{font-size:14px;color:var(--muted)}
+.ordr dd{margin:0;font-size:16px;line-height:1.45}
+@media (min-width:760px){
+  .ordr li{display:grid;grid-template-columns:230px minmax(0,1fr);align-items:end;gap:20px;padding:13px 0 13px 44px}
+  .ordr li::before{top:auto;bottom:12px}
+  .ordr dl{grid-template-columns:1.5fr 1fr 1fr;margin:0}
+  .ordr li:not(:first-child) dt{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
 .uni-main > .sec:first-child{margin-top:0}
 .uni-main .sec{margin-top:36px}
 .uni-main .sec-head h2{font-size:21px}

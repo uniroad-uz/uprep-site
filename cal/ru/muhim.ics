@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Uniroad · Основные сроки
 X-WR-CALDESC:Италия\, Германия\, Венгрия\, Велик
- обритания: сроки виз\, стипендий и заявок
- . Uniroad.
+ обритания\, Турция: сроки виз\, стипендий 
+ и заявок. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
@@ -204,6 +204,32 @@ DESCRIPTION:Завтра: Oxford\, Cambridge: Стипендия Gates Camb
  ridge и многие магистерские курсы: последн
  ий день (зависит от курса\, проверьте его 
  страницу)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f210f6f93da36b5c52c1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Türkiye Bursları: Открывается заявка на гос
+ ударственную стипендию
+DESCRIPTION:Открывается заявка на государстве
+ нную стипендию (10.01.2027)\n\nВсе сроки: https://uni
+ road-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Türkiye Bursları: Откры
+ вается заявка на государственную стипен
+ дию
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Türkiye Bursları: Открывается зая
+ вка на государственную стипендию
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -581,6 +607,32 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:75835e28eecc3242c04c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:TR-YÖS: Закрывается регистрация на апр
+ ельский экзамен (открытие 14.01)
+DESCRIPTION:Закрывается регистрация на апрель
+ ский экзамен (открытие 14.01) (03.02.2027)\n\nВсе с
+ роки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: TR-YÖS: Закрываетс
+ я регистрация на апрельский экзамен (отк
+ рытие 14.01)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: TR-YÖS: Закрывается регистра
+ ция на апрельский экзамен (открытие 14.01)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b2bc16395d981d3669ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -653,6 +705,32 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Завтра: Л'Акуила: L'Aquila: заканчивает
  ся набор иностранных студентов (13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d3bfecaaf10aac1115e4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Türkiye Bursları: Закрывается заявка на гос
+ ударственную стипендию
+DESCRIPTION:Закрывается заявка на государстве
+ нную стипендию (20.02.2027)\n\nВсе сроки: https://uni
+ road-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Türkiye Bursları: Закры
+ вается заявка на государственную стипен
+ дию
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Türkiye Bursları: Закрывается зая
+ вка на государственную стипендию
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1047,6 +1125,28 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:42b8fd0bc73674d63745@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:TR-YÖS: 2027/1: день экзамена
+DESCRIPTION:2027/1: день экзамена (11.04.2027)\n\nВсе сро
+ ки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: TR-YÖS: 2027/1: день эк
+ замена
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: TR-YÖS: 2027/1: день экзамена
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:7fd246d3c50a5ba0cb9a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270415
@@ -1100,6 +1200,29 @@ ACTION:DISPLAY
 DESCRIPTION:Завтра: Sapienza: Предварительный отбо
  р MoveIn 2027/28 заканчивается (для тех\, кому н
  ужна виза)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:21bc534d8aa68ff2af51@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:TR-YÖS: 2027/1: выходят результаты
+DESCRIPTION:2027/1: выходят результаты (06.05.2027)\n\nВ
+ се сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: TR-YÖS: 2027/1: выходя
+ т результаты
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: TR-YÖS: 2027/1: выходят результа
+ ты
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1210,6 +1333,32 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:87f491f93caba465578a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:TR-YÖS: Закрывается регистрация на окт
+ ябрьский экзамен (открытие 7.07)
+DESCRIPTION:Закрывается регистрация на октябр
+ ьский экзамен (открытие 7.07) (02.08.2027)\n\nВсе 
+ сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: TR-YÖS: Закрываетс
+ я регистрация на октябрьский экзамен (от
+ крытие 7.07)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: TR-YÖS: Закрывается регистра
+ ция на октябрьский экзамен (открытие 7.07)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:71ba924facfcd6775d1b@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270831
@@ -1257,6 +1406,28 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Завтра: UCAS: Самый последний день по
  дачи на 2027 год (18:00\, британское время)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94faf3c0206306a2d2a5@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:TR-YÖS: 2027/2: день экзамена
+DESCRIPTION:2027/2: день экзамена (10.10.2027)\n\nВсе сро
+ ки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: TR-YÖS: 2027/2: день эк
+ замена
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: TR-YÖS: 2027/2: день экзамена
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
