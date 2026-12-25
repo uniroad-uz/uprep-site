@@ -1546,6 +1546,8 @@ main > .crumbs:first-child{margin-top:18px}
 .fpane .fi-f{min-height:52px}
 .fp-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,146px),1fr));gap:10px}
 @media (min-width:600px){ .fp-row{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))} }
+.fp-row:has(> :nth-child(6):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px){ .fp-row:has(> :nth-child(6):last-child){grid-template-columns:repeat(3,minmax(0,1fr))} }
 @media (min-width:600px) and (max-width:1199px){ .fpane .fi-f:has(select) svg:not(.chev){display:none} .fpane .fi-f select{padding-left:14px} }
 @media (max-width:399px){ .fpane .fi-f select{padding:0 21px 0 8px;font-size:13.5px} .fpane .fi-f:has(select){padding:0 6px} :root:is([lang="kk"],[lang="tg"]) .fpane .fi-f select{font-size:12px} }
 .fp-ex{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;margin-top:10px}
