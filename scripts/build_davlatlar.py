@@ -2,8 +2,12 @@
 
     python3 scripts/build_davlatlar.py              all five (side by side)
     python3 scripts/build_davlatlar.py turkiya      one of them
+    QLANG=ru python3 scripts/build_davlatlar.py     in Russian; also kk (Kazakh) and tg (Tajik)
 
-    ->  dist/qollanma/uniroad-1-Italiya.pdf ... uniroad-5-Turkiya.pdf
+    ->  dist/qollanma/uniroad-1-Italiya.pdf ... uniroad-5-Turkiya.pdf   (uniroad-1-Italiya-ru.pdf ...)
+
+A translation takes the content from content/<lang>/ and the guide's own sentences from scripts/qollanma_<lang>.json;
+what is still without a translation is listed in dist/qollanma/*.miss.txt (names of programmes and towns are expected there).
 
 The site's own data (content/): steps, scholarships, universities and content/viza.json (visa by country
 of residence, papers, refusal, renewal, the time after graduation, what could not be found).
@@ -25,8 +29,28 @@ E = VIZA["countries"]
 
 # a chapter whose last page would hold only a line or two is set a little tighter
 SQUEEZE = {"italiya": ["shart"], "germaniya": ["qadam", "viza", "hayot"], "buyuk-britaniya": ["qadam", "viza"], "turkiya": ["qadam"]}
-TIGHT = {"germaniya": "#viza{font-size:9.7pt;line-height:1.38}#viza td{padding:1.2mm 2mm}#dastur .prog td{line-height:1.27}", "buyuk-britaniya": "#viza{font-size:9.4pt;line-height:1.33}#viza td{padding:1mm 2mm}#viza li{margin-bottom:.6mm}", "turkiya": "#qadam{font-size:9.8pt;line-height:1.4}"}
-if q.LANG == "ru":  # Russian runs longer
+
+
+def tight(size, leading, pad, ids):
+    return "".join(f"#{i}{{font-size:{size}pt;line-height:{leading}}}#{i} td{{padding:{pad}mm 2mm}}" + (f"#{i} li{{margin-bottom:.6mm}}" if size < 9.5 else "") for i in ids)
+
+
+def mid(*ids):
+    return tight(9.7, 1.38, 1.2, ids)
+
+
+def small(*ids):
+    return tight(9.4, 1.33, 1, ids)
+
+
+# the translations run longer, each in its own places
+_ROW = "#dastur .prog td{line-height:1.27}"
+TIGHT = {
+    "ru": {"germaniya": mid("viza") + _ROW, "buyuk-britaniya": small("viza"), "turkiya": mid("qadam")},
+    "kk": {"germaniya": mid("viza") + _ROW + "#dastur .prog td{padding:2.7pt 5pt}", "buyuk-britaniya": small("viza") + mid("stip"), "turkiya": mid("qadam")},
+    "tg": {"germaniya": small("viza") + _ROW + "#dastur .prog td{padding:2.7pt 5pt}", "vengriya": mid("viza"), "buyuk-britaniya": small("viza", "stip") + mid("hayot"), "turkiya": mid("qadam", "viza")},
+}.get(q.LANG, {})
+if q.LANG != "uz":
     SQUEEZE = {**SQUEEZE, "germaniya": ["qadam", "viza", "hayot", "stip"], "buyuk-britaniya": ["qadam", "viza", "hayot"], "turkiya": ["qadam", "viza"]}
 
 
@@ -279,7 +303,7 @@ def build(cid, pages):
     else:
         links = x["sources"] + x["uniSources"] + liv["sources"]
     out += end(cid, items, links)
-    out = "<style>" + "".join(f"#{i}{{font-size:10pt;line-height:1.43}}#{i} h2{{margin-top:13pt}}#{i} h3{{margin-top:11pt}}#{i} h4{{margin-top:7pt}}" for i in SQUEEZE.get(cid, [])) + (TIGHT.get(cid, "") if q.LANG == "ru" else "") + "</style>" + out
+    out = "<style>" + "".join(f"#{i}{{font-size:10pt;line-height:1.43}}#{i} h2{{margin-top:13pt}}#{i} h3{{margin-top:11pt}}#{i} h4{{margin-top:7pt}}" for i in SQUEEZE.get(cid, [])) + TIGHT.get(cid, "") + "</style>" + out
     name = C[cid]["name"]
     return q.frame(out, pages, f"{name}: 0 dan diplomgacha", "Yo'l tanlash, ariza, stipendiya, viza, kelgandan keyingi ishlar va diplomdan keyingi yo'llar. O'zbekiston, Qozog'iston, Tojikiston va Turkiyadan topshiruvchilar uchun.",
                    "Avval «Butun yo'l bir qarashda» bobini o'qing va o'z yo'lingizni tanlang. Keyin qadamlarni tartib bilan bajaring; viza bobida o'zingiz yashaydigan davlat qatoriga qarang.",

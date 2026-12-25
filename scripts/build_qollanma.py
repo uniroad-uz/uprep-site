@@ -64,7 +64,7 @@ def tr(s):
     if v is None:
         v = next((re.sub(r"\$(\d)", lambda g, m=m: tr(m[int(g[1])]).strip(), b) for a, b in WORDS["p"] for m in [a.fullmatch(t)] if m), None)
     if v is None:
-        if not re.search("[а-яё]{2}", t, re.I) or re.search(r"[og]'|\b(va|uchun|bilan|dan|gacha|kerak|yiliga|narxi|ariza|qadam|sahifa\w*)\b", t):
+        if not re.search("[Ѐ-ӿ]{2}", t) or re.search(r"[og]'|\b(va|uchun|bilan|dan|gacha|kerak|yiliga|narxi|ariza|qadam|sahifa\w*)\b", t):
             MISS.add(t)
         return s
     lead = len(s) - len(s.lstrip())
@@ -241,7 +241,7 @@ def living(x):
 def due(u):
     """only the dates that are still ahead; otherwise what the data says about them"""
     rows = [f"{d['date']}: {d['label']}" for d in (u.get("due") or u.get("deadlines") or [])
-            if (last_day(d["date"]) or TODAY) >= TODAY and not re.search("o'tgan yil|прошл", d["label"])]
+            if (last_day(d["date"]) or TODAY) >= TODAY and not re.search("o'tgan yil|прошл|өткен жыл|соли гузашта", d["label"])]
     return "<br>".join(e(r) for r in rows) or e(u.get("dueNote") or u.get("deadline") or u.get("deadlineNote"))
 
 
@@ -266,7 +266,7 @@ STAGES = load("stages")
 def event(x):
     """the tag in front of the text, unless the text names it already"""
     tag, text = x.get("tag") or "", x["text"]
-    return text if tag in ("", "Germaniya", "Vengriya", "Viza", "Германия", "Венгрия", "Виза") or tag.split(",")[0] in text else f"{tag}: {text}"
+    return text if tag in ("", "Germaniya", "Vengriya", "Viza", "Германия", "Венгрия", "Виза", "Олмон", "Маҷористон", "Раводид") or tag.split(",")[0] in text else f"{tag}: {text}"
 
 
 def overview():
@@ -386,7 +386,7 @@ CSS = """
 """ + "".join(
     f"@font-face{{font-family:L;font-weight:{w};src:url(file://{ROOT}/media/fonts/lato-{s}-{w}-normal.woff2);unicode-range:{r}}}"
     for w in (400, 700, 900) for s, r in (("latin-ext", "U+0100-02BA,U+02BD-02C5,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0"), ("latin", "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+2000-206F,U+20AC,U+2122,U+2212"))) + "".join(
-    f"@font-face{{font-family:L;font-weight:{w};src:url(file://{ROOT}/scripts/fonts/lato-cyrillic-{w}.woff2);unicode-range:U+0400-04FF,U+2116,U+2248}}" for w in (400, 700, 900)) + """
+    f"@font-face{{font-family:L;font-weight:{w};src:url(file://{ROOT}/scripts/fonts/lato2-{w}.woff2);unicode-range:U+0100-024F,U+02BB-02BC,U+0400-04FF,U+1E00-1EFF,U+20B8,U+20BA,U+2116,U+2190-2193,U+2248,U+2264-2265}}" for w in (400, 700, 900)) + """
 *{box-sizing:border-box}body{margin:0;font:10.5pt/1.5 L,sans-serif;color:#14283F}
 a{color:#00655f;text-decoration:none}p{margin:0 0 6pt;orphans:3;widows:3}
 .cover{height:297mm;padding:34mm 24mm;background:#14283F;color:#fff;display:flex;flex-direction:column;-webkit-print-color-adjust:exact}
