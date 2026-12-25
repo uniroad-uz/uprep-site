@@ -60,4 +60,28 @@ DESCRIPTION:Tomorrow: Messina (UniMe): 2027/28: non-EU applicants who need
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:a9a0c5a9a9dccbfecdad@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Messina (UniMe): Medicine and Surgery (IMAT) 2027/28
+DESCRIPTION:Medicine and Surgery (IMAT) 2027/28 (01.07 – 22.07.2027)\nApp
+ ly: https://international.unime.it/study-us/application-and-admission\n\nR
+ equirements and documents: https://uniroad-uz.github.io/uprep-site/?lang=e
+ n#uni-unime/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unime/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Messina (UniMe): Medicine and Surgery (IMAT) 2027/
+ 28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Messina (UniMe): Medicine and Surgery (IMAT) 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -9,119 +9,179 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ae4d604ee778b5ae9fbd@uniroad
+UID:5d550e92a4b287057912@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Bologna (Unibo): Master's 2027/28: 1st round (non-EU only\, except 
- Artificial Intelligence)
-DESCRIPTION:Master's 2027/28: 1st round (non-EU only\, except Artificial In
- telligence) (26.11.2026 – 12.01.2027)\nApply: https://studenti.unibo.it/
- sol/welcome.htm?siteLanguage=en\n\nRequirements and documents: https://uni
- road-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Engineering master's 2027/28: round 1 (non-EU only
+ )
+DESCRIPTION:Engineering master's 2027/28: round 1 (non-EU only) (26.11.2026
+  – 12.01.2027)\nApply: https://studenti.unibo.it/sol/welcome.htm?siteLan
+ guage=en\n\nRequirements and documents: https://uniroad-uz.github.io/uprep
+ -site/?lang=en#uni-unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Bologna (Unibo): Master's 2027/28: 1st round (non-
- EU only\, except Artificial Intelligence)
+DESCRIPTION:1 week left: Bologna (Unibo): Engineering master's 2027/28: rou
+ nd 1 (non-EU only)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bologna (Unibo): Master's 2027/28: 1st round (non-EU 
- only\, except Artificial Intelligence)
+DESCRIPTION:Tomorrow: Bologna (Unibo): Engineering master's 2027/28: round 
+ 1 (non-EU only)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7bc986e7190dfd2efc19@uniroad
+UID:d38a692f02483414573a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:Bologna (Unibo): Master's 2027/28: intake 2
-DESCRIPTION:Master's 2027/28: intake 2 (13.01 – 09.03.2027)\nApply: https
- ://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nRequirements and d
- ocuments: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Engineering master's 2027/28: round 2
+DESCRIPTION:Engineering master's 2027/28: round 2 (13.01 – 09.03.2027)\nA
+ pply: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nRequire
+ ments and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-
+ unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Bologna (Unibo): Master's 2027/28: intake 2
+DESCRIPTION:1 week left: Bologna (Unibo): Engineering master's 2027/28: rou
+ nd 2
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bologna (Unibo): Master's 2027/28: intake 2
+DESCRIPTION:Tomorrow: Bologna (Unibo): Engineering master's 2027/28: round 
+ 2
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9d268d54a783f7bb1470@uniroad
+UID:894b326c7f7b49ff5a60@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Bologna (Unibo): European Studies (bachelor's) 2027/28
+DESCRIPTION:European Studies (bachelor's) 2027/28 (01.04.2027)\nApply: http
+ s://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nRequirements and 
+ documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabu
+ l
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bologna (Unibo): European Studies (bachelor's) 202
+ 7/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bologna (Unibo): European Studies (bachelor's) 2027/2
+ 8
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:73b714e8aaf1b87fb6cc@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-SUMMARY:Bologna (Unibo): Master's 2027/28: 3rd round closes
-DESCRIPTION:Master's 2027/28: 3rd round closes (08.04.2027)\nApply: https:/
- /studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nRequirements and doc
- uments: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Engineering master's 2027/28: round 3 closes
+DESCRIPTION:Engineering master's 2027/28: round 3 closes (08.04.2027)\nAppl
+ y: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nRequiremen
+ ts and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-uni
+ bo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Bologna (Unibo): Master's 2027/28: 3rd round close
- s
+DESCRIPTION:1 week left: Bologna (Unibo): Engineering master's 2027/28: rou
+ nd 3 closes
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bologna (Unibo): Master's 2027/28: 3rd round closes
+DESCRIPTION:Tomorrow: Bologna (Unibo): Engineering master's 2027/28: round 
+ 3 closes
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:003151846bf25d83e235@uniroad
+UID:920a9e8813bd84cafc9b@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Bologna (Unibo): Management and Economics (bachelor's) 2027/28: sel
+ ection 1
+DESCRIPTION:Management and Economics (bachelor's) 2027/28: selection 1 (02.
+ 02 – 15.04.2027)\nApply: https://studenti.unibo.it/sol/welcome.htm?siteL
+ anguage=en\n\nRequirements and documents: https://uniroad-uz.github.io/upr
+ ep-site/?lang=en#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bologna (Unibo): Management and Economics (bachelo
+ r's) 2027/28: selection 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bologna (Unibo): Management and Economics (bachelor's
+ ) 2027/28: selection 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22d01c56566eaff7e722@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
-SUMMARY:Bologna (Unibo): Master's 2027/28: 4th round closes
-DESCRIPTION:Master's 2027/28: 4th round closes (18.05.2027)\nApply: https:/
- /studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nRequirements and doc
- uments: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Engineering master's 2027/28: round 4 closes
+DESCRIPTION:Engineering master's 2027/28: round 4 closes (18.05.2027)\nAppl
+ y: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nRequiremen
+ ts and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-uni
+ bo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Bologna (Unibo): Master's 2027/28: 4th round close
- s
+DESCRIPTION:1 week left: Bologna (Unibo): Engineering master's 2027/28: rou
+ nd 4 closes
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bologna (Unibo): Master's 2027/28: 4th round closes
+DESCRIPTION:Tomorrow: Bologna (Unibo): Engineering master's 2027/28: round 
+ 4 closes
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:940a31350cc16b5e886e@uniroad
+UID:96e024c07a6dccb93518@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
-SUMMARY:Bologna (Unibo): Master's 2027/28: 5th round closes
-DESCRIPTION:Master's 2027/28: 5th round closes (01.07.2027)\nApply: https:/
- /studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nRequirements and doc
- uments: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Engineering master's 2027/28: round 5 closes
+DESCRIPTION:Engineering master's 2027/28: round 5 closes (01.07.2027)\nAppl
+ y: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nRequiremen
+ ts and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-uni
+ bo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Bologna (Unibo): Master's 2027/28: 5th round close
- s
+DESCRIPTION:1 week left: Bologna (Unibo): Engineering master's 2027/28: rou
+ nd 5 closes
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bologna (Unibo): Master's 2027/28: 5th round closes
+DESCRIPTION:Tomorrow: Bologna (Unibo): Engineering master's 2027/28: round 
+ 5 closes
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

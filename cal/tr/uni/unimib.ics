@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:e71b6077579f6fb9c527@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Bicocca: 2027/28: serbest kabul programları\, 1. ilan
@@ -33,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b94d2a138509d2a40a28@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Bicocca: Dil sertifikası (1. ilan)
@@ -54,28 +54,52 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c59a374fd6767c9106da@uniroad
-DTSTAMP:20261223T000000Z
+UID:871fa9e63b3faa836438@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
-SUMMARY:Bicocca: Sınırlı kontenjanlı programlar (örneğin Scienze biol
- ogiche)
-DESCRIPTION:Sınırlı kontenjanlı programlar (örneğin Scienze biologich
- e) (11.01 – 08.03.2027)\nBaşvuru: https://apply.unimib.it/\n\nŞartlar 
- ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unimib/q
- abul
+SUMMARY:Bicocca: Kontenjanı sınırlı programlar (örneğin Scienze biolo
+ giche\, Marketing and Global Markets)
+DESCRIPTION:Kontenjanı sınırlı programlar (örneğin Scienze biologiche
+ \, Marketing and Global Markets) (11.01 – 08.03.2027)\nBaşvuru: https:/
+ /apply.unimib.it/\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/up
+ rep-site/?lang=tr#uni-unimib/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unimib/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Bicocca: Sınırlı kontenjanlı programlar (ö
- rneğin Scienze biologiche)
+DESCRIPTION:1 hafta kaldı: Bicocca: Kontenjanı sınırlı programlar (ör
+ neğin Scienze biologiche\, Marketing and Global Markets)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Bicocca: Sınırlı kontenjanlı programlar (örneğin 
- Scienze biologiche)
+DESCRIPTION:Yarın: Bicocca: Kontenjanı sınırlı programlar (örneğin S
+ cienze biologiche\, Marketing and Global Markets)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ae02e33e78b4f21c762a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Bicocca: Marine Sciences (yüksek lisans) 2027/28: 2. ilan
+DESCRIPTION:Marine Sciences (yüksek lisans) 2027/28: 2. ilan (15.01 – 16
+ .03.2027)\nBaşvuru: https://apply.unimib.it/\n\nŞartlar ve belgeler: htt
+ ps://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bicocca: Marine Sciences (yüksek lisans) 2027/
+ 28: 2. ilan
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bicocca: Marine Sciences (yüksek lisans) 2027/28: 2. i
+ lan
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

@@ -60,4 +60,29 @@ DESCRIPTION:Фардо: Messina (UniMe): 2027/28: non-EU\, ки виза л
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:a9a0c5a9a9dccbfecdad@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Messina (UniMe): Medicine and Surgery (IMAT) 2027/28
+DESCRIPTION:Medicine and Surgery (IMAT) 2027/28 (01.07 – 22.07.2027)\nА
+ риза: https://international.unime.it/study-us/application-and-admissio
+ n\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/up
+ rep-site/?lang=tg#uni-unime/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unime/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Messina (UniMe): Medicine and Surgery (I
+ MAT) 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Messina (UniMe): Medicine and Surgery (IMAT) 2027/2
+ 8
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

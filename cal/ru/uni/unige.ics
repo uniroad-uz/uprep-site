@@ -9,29 +9,76 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:3b4de3e8626964f7a498@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Genova: UniGeApply 2027/28 (дата окончания пока о
- риентировочная)
-DESCRIPTION:UniGeApply 2027/28 (дата окончания пока ори
- ентировочная) (14.12.2026 – конец марта 2027)\nЗ
- аявка: https://unige.it/en/international-enrolment\n\nТребова
- ния и документы: https://uniroad-uz.github.io/uprep-site/?lan
- g=ru#uni-unige/qabul
+UID:2a98d87e65edfe1ac139@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Genova: UniGeApply 2027/28: последний день оплат
+ ы заявки
+DESCRIPTION:UniGeApply 2027/28: последний день оплаты з
+ аявки (26.03.2027)\nЗаявка: https://unige.it/en/international-e
+ nrolment\n\nТребования и документы: https://uniroad-uz
+ .github.io/uprep-site/?lang=ru#uni-unige/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unige/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Genova: UniGeApply 2027/28 (д
- ата окончания пока ориентировочная)
+DESCRIPTION:Осталась 1 неделя: Genova: UniGeApply 2027/28: п
+ оследний день оплаты заявки
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Genova: UniGeApply 2027/28 (дата оконча
- ния пока ориентировочная)
+DESCRIPTION:Завтра: Genova: UniGeApply 2027/28: последний д
+ ень оплаты заявки
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a44916f9e210caa0fe9@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Genova: UniGeApply 2027/28: заявка (для тех\, кому 
+ нужна виза)
+DESCRIPTION:UniGeApply 2027/28: заявка (для тех\, кому ну
+ жна виза) (14.12.2026 – 31.03.2027)\nЗаявка: https://unige.
+ it/en/international-enrolment\n\nТребования и документ
+ ы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unige/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Genova: UniGeApply 2027/28: з
+ аявка (для тех\, кому нужна виза)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Genova: UniGeApply 2027/28: заявка (для 
+ тех\, кому нужна виза)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bcd06e9a41493f6839c8@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Genova: Результаты
+DESCRIPTION:Результаты (28.05.2027)\nЗаявка: https://unige.
+ it/en/international-enrolment\n\nТребования и документ
+ ы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unige/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Genova: Результаты
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Genova: Результаты
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

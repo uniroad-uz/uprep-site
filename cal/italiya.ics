@@ -158,27 +158,52 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c99ac04095eca26a175f@uniroad
+UID:848d09e62b4e1dda4651@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Bolonya: Magistratura 2027/28: 1-oqim tugaydi (faqat non-EU\, Artif
- icial Intelligence'dan tashqari\, soat 13:00)
-DESCRIPTION:Magistratura 2027/28: 1-oqim tugaydi (faqat non-EU\, Artificial
-  Intelligence'dan tashqari\, soat 13:00) (12.01.2027)\n\nBarcha muddatlar:
-  https://uniroad-uz.github.io/uprep-site/#kalendar
+SUMMARY:Bolonya: Muhandislik magistraturalari 2027/28: 1-oqim tugaydi (soat
+  13:00)
+DESCRIPTION:Muhandislik magistraturalari 2027/28: 1-oqim tugaydi (soat 13:0
+ 0) (12.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-si
+ te/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Bolonya: Magistratura 2027/28: 1-oqim tugaydi (f
- aqat non-EU\, Artificial Intelligence'dan tashqari\, soat 13:00)
+DESCRIPTION:1 hafta qoldi: Bolonya: Muhandislik magistraturalari 2027/28: 1
+ -oqim tugaydi (soat 13:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Bolonya: Magistratura 2027/28: 1-oqim tugaydi (faqat no
- n-EU\, Artificial Intelligence'dan tashqari\, soat 13:00)
+DESCRIPTION:Ertaga: Bolonya: Muhandislik magistraturalari 2027/28: 1-oqim t
+ ugaydi (soat 13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0347fe7e3f5019d88871@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Tor Vergata: Business Administration & Economics (bakalavr) 2027/28
+ : viza kerak bo'lganlar uchun yagona raund tugaydi
+DESCRIPTION:Business Administration & Economics (bakalavr) 2027/28: viza ke
+ rak bo'lganlar uchun yagona raund tugaydi (12.01.2027)\n\nBarcha muddatlar
+ : https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Tor Vergata: Business Administration & Economics
+  (bakalavr) 2027/28: viza kerak bo'lganlar uchun yagona raund tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Tor Vergata: Business Administration & Economics (bakal
+ avr) 2027/28: viza kerak bo'lganlar uchun yagona raund tugaydi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -576,27 +601,25 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:62d029816c56f992bae3@uniroad
+UID:1177010f9e9fe654c1f5@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Trento: International Management va italyan tilidagi magistraturala
- r 2027/28 (soat 12:00)
-DESCRIPTION:International Management va italyan tilidagi magistraturalar 20
- 27/28 (soat 12:00) (04.03.2027)\n\nBarcha muddatlar: https://uniroad-uz.gi
- thub.io/uprep-site/#kalendar
+SUMMARY:Trento: Magistratura 2027/28: ariza tugaydi (soat 12:00)
+DESCRIPTION:Magistratura 2027/28: ariza tugaydi (soat 12:00) (04.03.2027)\n
+ \nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Trento: International Management va italyan tili
- dagi magistraturalar 2027/28 (soat 12:00)
+DESCRIPTION:1 hafta qoldi: Trento: Magistratura 2027/28: ariza tugaydi (soa
+ t 12:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Trento: International Management va italyan tilidagi ma
- gistraturalar 2027/28 (soat 12:00)
+DESCRIPTION:Ertaga: Trento: Magistratura 2027/28: ariza tugaydi (soat 12:00
+ )
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -651,25 +674,52 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:15799ef08c99d1856d06@uniroad
+UID:964ea50551561a9b2db7@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:Bolonya: Magistratura 2027/28: 2-oqim tugaydi (soat 13:00)
-DESCRIPTION:Magistratura 2027/28: 2-oqim tugaydi (soat 13:00) (09.03.2027)\
- n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+SUMMARY:Bolonya: Muhandislik magistraturalari 2027/28: 2-oqim tugaydi (soat
+  13:00)
+DESCRIPTION:Muhandislik magistraturalari 2027/28: 2-oqim tugaydi (soat 13:0
+ 0) (09.03.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep-si
+ te/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Bolonya: Magistratura 2027/28: 2-oqim tugaydi (s
- oat 13:00)
+DESCRIPTION:1 hafta qoldi: Bolonya: Muhandislik magistraturalari 2027/28: 2
+ -oqim tugaydi (soat 13:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Bolonya: Magistratura 2027/28: 2-oqim tugaydi (soat 13:
- 00)
+DESCRIPTION:Ertaga: Bolonya: Muhandislik magistraturalari 2027/28: 2-oqim t
+ ugaydi (soat 13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:561e271df8598584b35e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Kataniya: Ingliz tilidagi magistraturalar 2027/28: non-EU arizasi t
+ ugaydi (taxminiy sana)
+DESCRIPTION:Ingliz tilidagi magistraturalar 2027/28: non-EU arizasi tugaydi
+  (taxminiy sana) (12.03.2027)\n\nBarcha muddatlar: https://uniroad-uz.gith
+ ub.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Kataniya: Ingliz tilidagi magistraturalar 2027/2
+ 8: non-EU arizasi tugaydi (taxminiy sana)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Kataniya: Ingliz tilidagi magistraturalar 2027/28: non-
+ EU arizasi tugaydi (taxminiy sana)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -735,6 +785,31 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Messina: vizaga muhtojlar\, 2-chaqiriq tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4bb992ea49c616178a5d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Genova: UniGeApply 2027/28: ariza to'lovining oxirgi kuni (ariza 31
+ .03.2027 gacha)
+DESCRIPTION:UniGeApply 2027/28: ariza to'lovining oxirgi kuni (ariza 31.03.
+ 2027 gacha) (26.03.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io
+ /uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Genova: UniGeApply 2027/28: ariza to'lovining ox
+ irgi kuni (ariza 31.03.2027 gacha)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Genova: UniGeApply 2027/28: ariza to'lovining oxirgi ku
+ ni (ariza 31.03.2027 gacha)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -882,6 +957,52 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:3ad5b9f6ac3e56eece5e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Bakalavr va magistratura 2027/28: viza kerak bo'lganlar uchu
+ n qabul tugaydi
+DESCRIPTION:Bakalavr va magistratura 2027/28: viza kerak bo'lganlar uchun q
+ abul tugaydi (05.05.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.i
+ o/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Siena: Bakalavr va magistratura 2027/28: viza ke
+ rak bo'lganlar uchun qabul tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Siena: Bakalavr va magistratura 2027/28: viza kerak bo'
+ lganlar uchun qabul tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:83e0cf29b06de606f112@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Messina: vizaga muhtojlar\, 3-chaqiriq tugaydi
+DESCRIPTION:Messina: vizaga muhtojlar\, 3-chaqiriq tugaydi (08.05.2027)\n\n
+ Barcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Messina: vizaga muhtojlar\, 3-chaqiriq tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Messina: vizaga muhtojlar\, 3-chaqiriq tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:3fcdf571b3363a80a78c@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270511
@@ -925,6 +1046,28 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: PoliTo: Bakalavr 2027/28: CEnT-S testining oxirgi kuni
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:79193cfbe6f4b1d5daf7@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Marche: 2027/28: 3-oqim tugaydi (non-EU uchun oxirgisi)
+DESCRIPTION:2027/28: 3-oqim tugaydi (non-EU uchun oxirgisi) (17.05.2027)\n\
+ nBarcha muddatlar: https://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Marche: 2027/28: 3-oqim tugaydi (non-EU uchun ox
+ irgisi)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Marche: 2027/28: 3-oqim tugaydi (non-EU uchun oxirgisi)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

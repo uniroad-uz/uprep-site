@@ -8,4 +8,34 @@ X-WR-CALDESC:Catania: мӯҳлатҳои ариза. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:67a4db4412164c75b4d4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Catania: 10 магистратураи англисизабон 202
+ 7/28\, non-EU (донишгоҳ санаро тахминӣ гуфтаас
+ т)
+DESCRIPTION:10 магистратураи англисизабон 2027/28\
+ , non-EU (донишгоҳ санаро тахминӣ гуфтааст) (
+ 02.02 – 12.03.2027)\nАриза: https://www.unict.it/en/education/maste
+ rs-degree-programmes-taught-english\n\nТалабот ва ҳуҷҷатҳ
+ о: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unict/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unict/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Catania: 10 магистратураи 
+ англисизабон 2027/28\, non-EU (донишгоҳ санаро 
+ тахминӣ гуфтааст)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Catania: 10 магистратураи англис
+ изабон 2027/28\, non-EU (донишгоҳ санаро тахмин
+ ӣ гуфтааст)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -1895,7 +1895,6 @@
 "Narxi bor, arzonidan": "Бо нарх, аввал арзонҳо",
 "Muddati yaqinidan": "Аз мӯҳлати наздиктарин",
 "Germaniyada 0 € o'qish puli yo'q degani: semestr to'lovi alohida.": "Дар Олмон 0 € маънои онро дорад, ки маблағи таҳсил нест: пардохти семестр алоҳида аст.",
-"Germaniya sanalari Yevropa Ittifoqidan tashqaridagi fuqarolar uchun.": "Санаҳои Олмон барои шаҳрвандони кишварҳои берун аз Иттиҳоди Аврупо мебошанд.",
 "bahorda boshlash uchun": "барои оғоз дар баҳор",
 "Bahorda boshlash uchun": "Барои оғоз дар баҳор",
 "Oxirgi kun": "Рӯзи охирин",
@@ -1922,7 +1921,21 @@
 "Rasmiy sahifada jadval qaysi yilniki ekani yozilmagan.": "Дар саҳифаи расмӣ навишта нашудааст, ки ҷадвал барои кадом сол аст.",
 "«Narxi topilmadi»: rasmiy sahifalarda aniq narx yo'q, universitetdan so'rang.": "«Нархаш ёфт нашуд»: дар саҳифаҳои расмӣ нархи дақиқ нест, аз донишгоҳ пурсед.",
 "Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Britaniya va Germaniyaning asosiy dasturlari, Vengriya va Turkiyaning deyarli hamma dasturlari. Italiyada narx oila daromadiga bog'liq: universitet sahifasida.": "Маблағи таҳсил барои як сол, аз рӯи қурби евро. Барномаҳои асосии Британия ва Олмон, қариб ҳамаи барномаҳои Маҷористон ва Туркия. Дар Италия нарх ба даромади оила вобаста аст: дар саҳифаи донишгоҳ.",
-"Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Vengriyaning 9 ta universiteti. Qolganlarida muddat universitet sahifasida.": "Барномаҳое, ки мӯҳлаташон ҳанӯз нагузаштааст: барномаҳои асосии Британия ва Олмон, 9 донишгоҳи Маҷористон. Барои дигарон мӯҳлат дар саҳифаи донишгоҳ."
+"taxminiy sana": "санаи тахминӣ",
+"faqat joy qolsa": "танҳо агар ҷой монад",
+"keyin faqat joy qolsa ochiladi": "баъд танҳо агар ҷой монад, кушода мешавад",
+"Tugagan": "Ба охир расид",
+"Hozir ochiq": "Ҳоло кушода",
+"Hali ochilmagan": "Ҳанӯз кушода нашудааст",
+"2027/28 uchun sana hali e'lon qilinmagan yoki dasturning o'z chaqirig'i bor: rasmiy sahifasini kuzating.": "Санаи 2027/28 ҳанӯз эълон нашудааст ё барнома даъвати худро дорад: саҳифаи расмиашро пайгирӣ кунед.",
+"Rasmiy sahifada oxirgi kun soat «12:00 a.m.» gacha deb yozilgan. Bu yarim tun bo'lishi mumkin: bir kun oldin topshiring.": "Дар саҳифаи расмӣ навишта шудааст, ки рӯзи охирин то соати «12:00 a.m.» аст. Ин метавонад нисфишаб бошад: як рӯз пештар супоред.",
+"Sananing rasmiy sahifasi": "Саҳифаи расмии сана",
+"Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Italiya va Vengriyaning sanasi e'lon qilingan dasturlari. Qolganlarida muddat universitet sahifasida.": "Барномаҳое, ки рӯзи охиринашон ҳанӯз нагузаштааст: барномаҳои асосии Британия ва Олмон, барномаҳои Италия ва Маҷористон, ки санаашон эълон шудааст. Барои дигарон мӯҳлат дар саҳифаи донишгоҳ аст.",
+"Italiya va Germaniya sanalari Yevropa Ittifoqidan tashqaridan viza bilan keladigan talabalar uchun.": "Санаҳои Италия ва Олмон барои донишҷӯёни берун аз Иттиҳоди Аврупо, ки бо раводид меоянд.",
+"Muddatlar 2027/28 o'quv yili uchun, chet elda yashaydigan va viza kerak bo'lgan talabalarga.": "Мӯҳлатҳо барои соли таҳсили 2027/28, барои донишҷӯёне, ки дар хориҷ зиндагӣ мекунанд ва раводид лозим доранд.",
+"Sanasi ko'rsatilmagan dasturlarda 2027/28 muddati hali e'lon qilinmagan yoki alohida chaqiriq bor.": "Агар сана нишон дода нашуда бошад, мӯҳлати 2027/28 ҳанӯз эълон нашудааст ё даъвати алоҳида дорад.",
+"Bu dasturlarning 2027/28 ariza muddatlari hali e'lon qilinmagan. O'tgan yilgi sana yuqorida, «Qachongacha?» qismida.": "Мӯҳлатҳои дархости ин барномаҳо барои 2027/28 ҳанӯз эълон нашудаанд. Санаи соли гузашта дар боло, дар қисми «То кай?».",
+"Muddati ma'lum": "Мӯҳлаташ маълум"
 },
 "p": [
 [
@@ -2896,6 +2909,18 @@
 [
 "^≈ belgisi: Yevropa Markaziy bankining (\\d\\d\\.\\d\\d\\.\\d{4}) kursi bo'yicha evroda\\.$",
 "Аломати ≈: бо евро аз рӯи қурби Бонки марказии Аврупо дар $1."
+],
+[
+"^keyin yana (\\d+) marta ochiladi$",
+"баъд боз $1 бор кушода мешавад"
+],
+[
+"^Oxirgi kuni soat (\\d\\d:\\d\\d) gacha \\(Italiya vaqti\\)\\.$",
+"Дар рӯзи охирин то соати $1 (вақти Италия)."
+],
+[
+"^Rasmiy sahifalar tekshirilgan sana: (.+)$",
+"Санаи санҷиши саҳифаҳои расмӣ: $1"
 ]
 ]
 }

@@ -14,36 +14,46 @@
     "fee": "Dasturga qarab (masalan International Management 50 €)",
     "deadlines": [
       {
-        "label": "Magistratura 2027/28: 1-oqim (faqat non-EU, Artificial Intelligence'dan tashqari)",
+        "label": "Muhandislik magistraturalari 2027/28: 1-oqim (faqat non-EU)",
         "date": "26.11.2026 – 12.01.2027",
         "lv": "ma"
       },
       {
-        "label": "Magistratura 2027/28: 2-oqim",
+        "label": "Muhandislik magistraturalari 2027/28: 2-oqim",
         "date": "13.01 – 09.03.2027",
         "lv": "ma"
       },
       {
-        "label": "Magistratura 2027/28: 3-oqim tugaydi",
+        "label": "Muhandislik magistraturalari 2027/28: 3-oqim tugaydi",
         "date": "08.04.2027",
         "lv": "ma"
       },
       {
-        "label": "Magistratura 2027/28: 4-oqim tugaydi",
+        "label": "Muhandislik magistraturalari 2027/28: 4-oqim tugaydi",
         "date": "18.05.2027",
         "lv": "ma"
       },
       {
-        "label": "Magistratura 2027/28: 5-oqim tugaydi",
+        "label": "Muhandislik magistraturalari 2027/28: 5-oqim tugaydi",
         "date": "01.07.2027",
         "lv": "ma"
+      },
+      {
+        "label": "European Studies (bakalavr) 2027/28",
+        "date": "01.04.2027",
+        "lv": "ba"
+      },
+      {
+        "label": "Management and Economics (bakalavr) 2027/28: 1-saralash",
+        "date": "02.02 – 15.04.2027",
+        "lv": "ba"
       },
       {
         "label": "2026/27 (o'tgan yil, mo'ljal uchun)",
         "date": "16.04.2026"
       }
     ],
-    "deadlineNote": "Magistratura 2027/28: 5 ta oqim. 1-oqim (12.01.2027, soat 13:00 gacha) faqat non-EU nomzodlar uchun; 2–5-oqimlar EU va non-EU uchun (ba'zi dasturlarda keyingi oqimlar faqat EU uchun). Bakalavr diplomini 31.12.2027 gacha olish kerak. Har dasturning o'z muddati bo'lishi mumkin. Bakalavr 2027/28 sanalari hali e'lon qilinmagan.",
+    "deadlineNote": "Bolonyada har dasturning o'z chaqirig'i bor: sanasi chiqqan dasturlar shu sahifadagi ro'yxatda. 5 ta oqim muhandislik magistraturalariga tegishli (Artificial Intelligence'da 3 ta), soat 13:00 da (Italiya vaqti) tugaydi. Bakalavr diplomini 31.12.2027 gacha olish kerak. Management and Economics (bakalavr): chet elda yashovchilar faqat 1-saralashda topshiradi, SAT natijasi ham shu muddatgacha yetib borishi kerak.",
     "levels": [
       {
         "name": "Bakalavr",
@@ -88,6 +98,14 @@
       {
         "label": "Bolonya: chet ellik talabalar uchun qat'iy kamaytirilgan to'lov",
         "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/reduced-fixed-fee-for-citizens-of-particularly-poor-and-developing-countries-or-non-eu-non-oecd-countries"
+      },
+      {
+        "label": "Bolonya: Management and Economics qabuli 2027/28",
+        "url": "https://corsi.unibo.it/1cycle/Management/how-to-enrol"
+      },
+      {
+        "label": "Bolonya: European Studies qabuli 2027/28",
+        "url": "https://corsi.unibo.it/1cycle/EuropeanStudies/how-to-enrol"
       }
     ],
     "type": "Davlat",
@@ -848,7 +866,7 @@
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "tuition": "2026/27, oilaning daromadi va mulki faqat chet elda bo'lsa, qat'iy kamaytirilgan to'lov: O'zbekiston, Qozog'iston va Tojikiston fuqarolariga bakalavrda 1 157,04 €, magistraturada 1 357,04 € yiliga (157,04 € birinchi qism bilan). Keyingi yillarda kredit yetmasa, 200 € ko'proq. ER.GO saytida ariza to'ldiriladi. Turkiya fuqarolariga bu to'lov berilmaydi: hujjat topshirilmasa, dasturning eng yuqori to'lovi olinadi.",
-    "admUpdated": "24.12.2026",
+    "admUpdated": "25.12.2026",
     "feeShort": "1 157–1 357 €",
     "fy": 1157,
     "by": {
@@ -3951,7 +3969,7 @@
       "Yo'q",
       "30 €"
     ],
-    "deadlineNote": "Qabul qilingach, chet el diplomi va chet elda yashovchilar 150 € qaytarilmaydigan depozit to'laydi. Bicocca International Scholarship ham bor.",
+    "deadlineNote": "Erkin qabulning 1-chaqirig'i tugadi. 2-chaqiriq sanasini rasmiy sahifalarda faqat Marine Sciences uchun topdik, qolgan dasturlarnikini apply.unimib.it'dan tekshiring. Qabul qilingach, chet el diplomi va chet elda yashovchilar 150 € qaytarilmaydigan depozit to'laydi. Bicocca International Scholarship ham bor.",
     "deadlines": [
       {
         "label": "2027/28: erkin qabul dasturlari, 1-chaqiriq",
@@ -3963,8 +3981,13 @@
         "info": true
       },
       {
-        "label": "Cheklangan joyli dasturlar (masalan Scienze biologiche)",
+        "label": "Cheklangan joyli dasturlar (masalan Scienze biologiche, Marketing and Global Markets)",
         "date": "11.01 – 08.03.2027"
+      },
+      {
+        "label": "Marine Sciences (magistratura) 2027/28: 2-chaqiriq",
+        "date": "15.01 – 16.03.2027",
+        "lv": "ma"
       }
     ],
     "sources": [
@@ -3979,9 +4002,13 @@
       {
         "label": "Bicocca: davlatlar bo'yicha talablar 2027/28",
         "url": "https://apply.unimib.it/en_GB/news/new/64-revised-entry-requirements"
+      },
+      {
+        "label": "Bicocca: Marine Sciences qabuli 2027/28",
+        "url": "https://elearning.unimib.it/course/section.php?id=311807"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "25.12.2026",
     "feeShort": "346–506 €",
     "fy": 346,
     "tuition": "2026/27: O'zbekiston, Qozog'iston, Tojikiston va Turkiya bitta guruhda, yiliga 346 – 446 €; viloyat solig'i farqi bilan 506 € gacha. Qabul qilingach 150 € tasdiqlash depoziti to'lanadi.",
@@ -4759,7 +4786,7 @@
       "30 €"
     ],
     "tuition": "2026/27: yiliga 446 – 2 900 € (talabaning davlatiga qarab)",
-    "deadlineNote": "Muddat dasturga qarab farq qiladi. Darslar sentyabr o'rtasida boshlanadi.",
+    "deadlineNote": "Muddat dasturga qarab farq qiladi. Darslar sentyabr o'rtasida boshlanadi: muddati sentabrda bo'lgan dasturga ham viza uchun ertaroq topshiring.",
     "deadlines": [
       {
         "label": "Ingliz tilidagi magistratura 2027/28 (ko'p dasturlar)",
@@ -4772,8 +4799,13 @@
         "info": true
       },
       {
-        "label": "Economics magistraturasi (chet el diplomi)",
+        "label": "Economics, Digital Intelligence and Change Management, Engineering of Paper and Cardboard (magistratura)",
         "date": "30.04.2027",
+        "lv": "ma"
+      },
+      {
+        "label": "Exploration and Applied Geophysics (magistratura)",
+        "date": "05.09.2027",
         "lv": "ma"
       }
     ],
@@ -4791,7 +4823,7 @@
         "url": "https://applymscenglish.unipi.it/downloads/downloadpdf/bandicdl/2027/bando_10_wcy-lm_en.pdf"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "25.12.2026",
     "feeShort": "446–2 900 €",
     "fy": 446,
     "req": "Ingliz tili B2",
@@ -5085,22 +5117,22 @@
         "lv": "ma"
       },
       {
-        "label": "Economics (magistratura) 2027/28: ariza muddati",
+        "label": "Economics and Management (bakalavr) 2027/28: viza kerak bo'lganlar",
+        "date": "18.12.2026 – 05.04.2027",
+        "lv": "ba"
+      },
+      {
+        "label": "Boshqa bakalavr va 5–6 yillik dasturlar 2027/28: viza kerak bo'lganlar",
+        "date": "05.05.2027",
+        "lv": "ba"
+      },
+      {
+        "label": "Magistratura 2027/28: viza kerak bo'lganlar",
         "date": "05.05.2027",
         "lv": "ma"
-      },
-      {
-        "label": "Magistratura, non-EU viza, 2026/27 (o'tgan yil)",
-        "date": "06.05.2026",
-        "lv": "ma"
-      },
-      {
-        "label": "Economics and Management (BA), 2026/27 (o'tgan yil)",
-        "date": "18.03 – 04.05.2026",
-        "lv": "ba"
       }
     ],
-    "deadlineNote": "2027/28 qabuli 2026-yil noyabrda ochiladi, sanalar hali yakunlanmagan. Siena International Excellence Scholarships bor.",
+    "deadlineNote": "Viza kerak bo'lganlar faqat qishki qabulda topshiradi: yozgi qabul ular uchun yopiq. Biotech Engineering for Health va Genetic Counsellors sanalari hali e'lon qilinmagan. Siena International Excellence Scholarships bor.",
     "levels": [
       {
         "name": "Foundation",
@@ -5357,7 +5389,7 @@
       }
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
-    "admUpdated": "23.12.2026",
+    "admUpdated": "25.12.2026",
     "feeShort": "500–1 134 €",
     "fy": 500,
     "by": {
@@ -6030,11 +6062,11 @@
         "url": "https://corsi.unitn.it/en/sociology-and-social-research"
       }
     ],
-    "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
+    "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak. 2027/28 da uchta magistratura yangi nomda: Agrifood Innovation Management o'rniga Agricultural Sciences for Innovation and Sustainability, Behavioural and Applied Economics o'rniga Data and Economic Decisions, Materials Engineering o'rniga Sustainable Materials and Manufacturing Engineering.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "30 € (2026/27)",
     "afs": "30 €",
-    "deadlineNote": "Muddatlar qat'iy, soat 12:00 da (Italiya vaqti) tugaydi. Ingliz tilidagi boshqa magistraturalarning 2027/28 chaqiriqlari dastur sahifalarida birin-ketin chiqmoqda. Har dasturda non-EU uchun joy cheklangan. Ariza to'lovi 30 €.",
+    "deadlineNote": "Magistraturada muddat qat'iy: soat 12:00 da (Italiya vaqti) tugaydi. European Master in Business Studies va Security, Intelligence and Strategic Studies dasturlarining o'z chaqirig'i bor. Har dasturda non-EU uchun joy cheklangan. Ariza to'lovi 30 €.",
     "deadlines": [
       {
         "label": "International Management (magistratura, ingliz tilida) 2027/28",
@@ -6042,9 +6074,19 @@
         "lv": "ma"
       },
       {
+        "label": "Ingliz tilidagi boshqa magistraturalar 2027/28",
+        "date": "14.01 – 04.03.2027",
+        "lv": "ma"
+      },
+      {
         "label": "Italyan tilidagi magistraturalar 2027/28",
         "date": "04.03.2027",
         "lv": "ma"
+      },
+      {
+        "label": "CEILS bakalavri (ingliz tilida) 2027/28",
+        "date": "14.01 – 08.03.2027",
+        "lv": "ba"
       },
       {
         "label": "Italyan tilidagi bakalavr 2027/28",
@@ -6059,7 +6101,7 @@
       },
       {
         "label": "Qabul ma'lumoti (rasmiy sahifa)",
-        "url": "https://corsi.unitn.it/en/data-science/enrollment/admission-non-europeans"
+        "url": "https://corsi.unitn.it/en/data-science/enrollment/admission-extra-europeans"
       },
       {
         "label": "Trento: non-EU to'lovlari",
@@ -6067,10 +6109,10 @@
       },
       {
         "label": "Trento: International Management qabuli 2027/28",
-        "url": "https://corsi.unitn.it/en/international-management/enrollment/admission-non-europeans"
+        "url": "https://corsi.unitn.it/en/international-management/enrollment/admission-extra-europeans"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "25.12.2026",
     "feeShort": "1 000–4 000 €",
     "fy": 1000,
     "by": {
@@ -7199,11 +7241,20 @@
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "30 € (2 tagacha ariza)",
     "afs": "30 €",
-    "deadlineNote": "UniGeApply viza kerak bo'lganlar uchun 14.12.2026 da ochildi, aniq tugash sanasini rasmiy sahifadan tekshiring. Ariza to'lovi 30 €, 2 tagacha ariza. Ba'zi magistraturalar (masalan Management) vizaga muhtoj talabadan o'z universitetida maksimal balning kamida 80% ini talab qiladi.",
+    "deadlineNote": "Rasmiy sahifada ikkala muddat ham soat «12:00 a.m.» gacha deb yozilgan. Bu yarim tun bo'lishi mumkin: kamida bir kun oldin tugating. Ba'zi magistraturalar (masalan Management) vizaga muhtoj talabadan o'z universitetida maksimal balning kamida 80% ini talab qiladi.",
     "deadlines": [
       {
-        "label": "UniGeApply 2027/28 (tugash sanasi hali taxminiy)",
-        "date": "14.12.2026 – mart oxiri 2027"
+        "label": "UniGeApply 2027/28: ariza to'lovining oxirgi kuni",
+        "date": "26.03.2027"
+      },
+      {
+        "label": "UniGeApply 2027/28: ariza (viza kerak bo'lganlar)",
+        "date": "14.12.2026 – 31.03.2027"
+      },
+      {
+        "label": "Natijalar",
+        "date": "28.05.2027",
+        "info": true
       }
     ],
     "sources": [
@@ -7218,9 +7269,13 @@
       {
         "label": "Genova: til sertifikatlari",
         "url": "https://clat.unige.it/en/CertificazioniRiconosciute"
+      },
+      {
+        "label": "Genova: UniGeApply taqvimi 2027/28",
+        "url": "https://unige.it/en/internazionale/iscrizioni-internazionali/unigeapply"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "25.12.2026",
     "feeShort": "136–3 436 €",
     "fy": 136,
     "tuition": "Oila daromadiga (ISEE-U parificato) qarab 0 – 3 300 €, ustiga 136 € majburiy birinchi to'lov. Birinchi kursda ISEE 24 000 € gacha bo'lsa, faqat 136 €. ISEE topshirilmasa, eng yuqori summa olinadi.",
@@ -8027,8 +8082,13 @@
     "portalUrl": "https://web.uniroma2.it/en/percorso/admissions",
     "infoUrl": "https://web.uniroma2.it/en/percorso/admissions",
     "programmesUrl": "https://web.uniroma2.it/en/percorso/admissions",
-    "fee": "Dasturga qarab: masalan Global Governance 156 €, EEBL magistraturasi 50 € (2026/27)",
+    "fee": "Dasturga qarab: Global Governance 156 €, magistraturalar 30–50 € (EEBL 50 €)",
     "deadlines": [
+      {
+        "label": "Business Administration & Economics (bakalavr) 2027/28: viza kerak bo'lganlar uchun yagona raund",
+        "date": "21.12.2026 – 12.01.2027",
+        "lv": "ba"
+      },
       {
         "label": "Global Governance (bakalavr) 2027/28: 2-raund",
         "date": "11.12.2026 – 21.01.2027",
@@ -8048,9 +8108,34 @@
         "date": "08.02 – 22.02.2027",
         "label": "Mechatronics Engineering (magistratura) 2027/28: 3-oyna (viza kerak bo'lganlar)",
         "lv": "ma"
+      },
+      {
+        "label": "Economics (magistratura) 2027/28: 1-oyna",
+        "date": "11.01 – 25.02.2027",
+        "lv": "ma"
+      },
+      {
+        "label": "Finance and Banking (magistratura) 2027/28: 1-oyna",
+        "date": "11.01 – 11.03.2027",
+        "lv": "ma"
+      },
+      {
+        "label": "Economics (magistratura) 2027/28: 2-oyna",
+        "date": "01.03 – 27.05.2027",
+        "lv": "ma"
+      },
+      {
+        "label": "Finance and Banking (magistratura) 2027/28: 2-oyna",
+        "date": "22.03 – 28.05.2027",
+        "lv": "ma"
+      },
+      {
+        "label": "European Economy and Business Law (magistratura) 2027/28",
+        "date": "10.12.2026 – 28.05.2027",
+        "lv": "ma"
       }
     ],
-    "deadlineNote": "Global Governance (bakalavr): 204 joy, shundan 75 tasi viza kerak bo'lgan non-EU talabalarga. 4-raund chet elda yashovchilarga ochiq emas. Saralash to'lovi 100 €. Mechatronics Engineering (magistratura): viza kerak bo'lganlarga 60 joy, ariza to'lovi 30 €. Boshqa dasturlarning chaqiriqlari alohida chiqadi.",
+    "deadlineNote": "Global Governance (bakalavr): 204 joy, shundan 75 tasi viza kerak bo'lgan non-EU talabalarga. 4-raund chet elda yashovchilarga ochiq emas. Saralash to'lovi 100 €. Business Administration & Economics (bakalavr): CEnT-S testini ham 12.01.2027 gacha topshirish kerak, kamida 20 ball. Mechatronics Engineering (magistratura): viza kerak bo'lganlarga 60 joy. Business Administration magistraturasiga qabul 2027-yil fevralda ochiladi.",
     "levels": [
       {
         "name": "Foundation",
@@ -8102,6 +8187,26 @@
       {
         "label": "Tor Vergata: Global Governance 2027/28 chaqirig'i (PDF)",
         "url": "https://economia.uniroma2.it/public/gobalGov24/files/Bandi/27-28/Bando_GLOBAL_GOVERNANCE_a.a_2027-2028_versione_inglese.pdf"
+      },
+      {
+        "label": "Tor Vergata: Business Administration & Economics chaqirig'i 2027/28",
+        "url": "https://economia.uniroma2.it/ba/business-administration-economics/call-for-application/"
+      },
+      {
+        "label": "Tor Vergata: Economics chaqirig'i 2027/28",
+        "url": "https://economia.uniroma2.it/master-science/economics/call-for-applications-a-y-2027-2028"
+      },
+      {
+        "label": "Tor Vergata: Finance and Banking chaqirig'i 2027/28",
+        "url": "https://economia.uniroma2.it/master-science/financeandbanking/call-for-applications-a-y-2027-2028"
+      },
+      {
+        "label": "Tor Vergata: EEBL arizasi 2027/28",
+        "url": "https://economia.uniroma2.it/master-science/eebl/applications/"
+      },
+      {
+        "label": "Tor Vergata: Mechatronics Engineering qabuli 2027/28",
+        "url": "https://mechatronics.uniroma2.it/how-to-apply-for-mechatronics/admission-a-y-2027-28/"
       }
     ],
     "type": "Davlat",
@@ -8273,7 +8378,7 @@
       }
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
-    "admUpdated": "23.12.2026",
+    "admUpdated": "25.12.2026",
     "feeShort": "0–5 250 €",
     "fy": 0,
     "tuition": "2026/27: dastur sinfi va daromadga (ISEE parificato) qarab 0 – 5 250 €, ustiga 156 € viloyat solig'i va gerb yig'imi. Economics, Finance and Banking va Pharmacy 4 250 € gacha. Business Administration 5 250 € gacha, ingliz tilidagi tibbiyot 7 250 € gacha. ISEE nol bo'lsa qabul qilinmaydi va qat'iy to'lov olinadi.",
@@ -8700,6 +8805,11 @@
       {
         "label": "2027/28: vizaga muhtoj non-EU, 3-chaqiriq",
         "date": "08.04 – 08.05.2027"
+      },
+      {
+        "label": "Medicine and Surgery (IMAT) 2027/28",
+        "date": "01.07 – 22.07.2027",
+        "lv": "ba"
       }
     ],
     "deadlineNote": "Universitet chaqiriqni muddatidan oldin yopish huquqini saqlaydi. UniME Foundation Course ham bor.",
@@ -8977,7 +9087,7 @@
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "tuition": "Davlat guruhiga qarab (2025/26 dan): O'zbekiston va Tojikiston 256 €, Qozog'iston va Turkiya 356 € yiliga. Umumiy oraliq 156 – 506 €.",
-    "admUpdated": "24.12.2026",
+    "admUpdated": "25.12.2026",
     "feeShort": "156–506 €",
     "fy": 156,
     "by": {
@@ -9131,11 +9241,11 @@
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "10 € (har bir dastur uchun); qabul qilinsa 75 € tasdiqlash to'lovi",
     "afs": "10 €",
-    "deadlineNote": "10 ta to'liq ingliz tilidagi magistratura. 2027/28 chaqirig'i hali e'lon qilinmagan; o'tgan yil fevral–mart oralig'ida edi. Universitetning o'z stipendiyalari bor (yiliga 150 € umumiy to'lov bilan).",
+    "deadlineNote": "To'liq chaqiriq 2027-yil fevral boshida chiqadi, sanalar o'zgarishi mumkin. Bakalavrning oxirgi kursidagilar ham topshira oladi: diplom 31.07.2027 gacha olinishi kerak. Universitetning o'z stipendiyalari bor (yiliga 150 € umumiy to'lov bilan).",
     "deadlines": [
       {
-        "label": "Ingliz tilidagi magistratura, non-EU, 2026/27 (o'tgan yil)",
-        "date": "10.02 – 17.03.2026",
+        "label": "Ingliz tilidagi 10 ta magistratura 2027/28, non-EU (universitet taxminiy deb yozgan)",
+        "date": "02.02 – 12.03.2027",
         "lv": "ma"
       },
       {
@@ -9153,13 +9263,20 @@
         "url": "https://www.unict.it/en/news-events/university-catania-scholarships-202627"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "25.12.2026",
     "feeShort": "306 €",
     "fy": 306,
     "tuition": "2026/27: chet elda yashovchi non-EU uchun 150 € o'qish to'lovi, 140 € viloyat solig'i va 16 € gerb yig'imi, jami 306 € yiliga.",
-    "req": "Ingliz tili sertifikati",
-    "reqNote": "Ingliz tilidagi magistratura uchun sertifikat nusxasi so'raladi, aniq daraja har yilgi chaqiriqda. Italyan tilidagi dasturlarga italyan tili B2.",
-    "qs": "851–900"
+    "req": "Ingliz tili B2 (IELTS 5.5)",
+    "reqNote": "Ingliz tilidagi magistratura uchun xalqaro sertifikat shart: o'qish ingliz tilida bo'lgani haqidagi ma'lumotnoma (MOI) qabul qilinmaydi. Italyan tilidagi dasturlarga italyan tili B2.",
+    "qs": "851–900",
+    "_m": {
+      "i": {
+        "m": [
+          5.5
+        ]
+      }
+    }
   },
   {
     "id": "unica",
@@ -9413,7 +9530,7 @@
     "web": "https://www.univpm.it/",
     "detailed": false,
     "applyUrl": "https://www.orienta.univpm.it/en/",
-    "applyNote": "MoveIn orqali, har ariza 10 €",
+    "applyNote": "MoveIn orqali, 2 tagacha ariza uchun 30 €",
     "enCount": 20,
     "programmes": [
       {
@@ -9593,8 +9710,8 @@
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
-    "fee": "Har bir ariza 10 €, ko'pi bilan 2 ta ariza",
-    "afs": "10 €",
+    "fee": "30 € (2 tagacha ariza)",
+    "afs": "30 €",
     "deadlineNote": "Sanalar o'zgarishi mumkin. Keyingi oqimlar faqat EU talabalar yoki tibbiyot (IMAT) uchun.",
     "deadlines": [
       {
@@ -9612,12 +9729,17 @@
       {
         "label": "Universitaly pre-enrollment (viza)",
         "date": "15.09.2027"
+      },
+      {
+        "label": "Medicine and Surgery (IMAT) 2027/28",
+        "date": "15.07 – 31.08.2027",
+        "lv": "ba"
       }
     ],
     "sources": [
       {
-        "label": "Qabul ma'lumoti (rasmiy sahifa)",
-        "url": "https://www.international.univpm.it/wp-content/uploads/2025/12/UNIVPM-ADMISSION-GUIDELINES_movein_2026-2027-1.pdf"
+        "label": "Marche: dasturlar talablari 2027/28 (PDF)",
+        "url": "https://www.international.univpm.it/wp-content/uploads/2026/11/UNIVPM-ADMISSION-GUIDELINES_movein_2027-28_def.pdf"
       },
       {
         "label": "Marche: 2027/28 qabul taqvimi",
@@ -9628,7 +9750,7 @@
         "url": "https://www.international.univpm.it/faq/"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "25.12.2026",
     "feeShort": "156 € yoki ISEE bo'yicha",
     "fy": 156,
     "by": {

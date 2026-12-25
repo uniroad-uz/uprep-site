@@ -9,127 +9,181 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ae4d604ee778b5ae9fbd@uniroad
+UID:5d550e92a4b287057912@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Bologna (Unibo): Yüksek lisans 2027/28: 1. dönem (yalnızca AB d
- ışı\, Artificial Intelligence hariç)
-DESCRIPTION:Yüksek lisans 2027/28: 1. dönem (yalnızca AB dışı\, Artif
- icial Intelligence hariç) (26.11.2026 – 12.01.2027)\nBaşvuru: https://
- studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nŞartlar ve belgeler:
-  https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Mühendislik yüksek lisansları 2027/28: 1. döne
+ m (yalnızca AB dışı)
+DESCRIPTION:Mühendislik yüksek lisansları 2027/28: 1. dönem (yalnızca 
+ AB dışı) (26.11.2026 – 12.01.2027)\nBaşvuru: https://studenti.unibo.
+ it/sol/welcome.htm?siteLanguage=en\n\nŞartlar ve belgeler: https://uniroa
+ d-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Yüksek lisans 2027/28: 1. dö
- nem (yalnızca AB dışı\, Artificial Intelligence hariç)
+DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Mühendislik yüksek lisanslar
+ ı 2027/28: 1. dönem (yalnızca AB dışı)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Bologna (Unibo): Yüksek lisans 2027/28: 1. dönem (yal
- nızca AB dışı\, Artificial Intelligence hariç)
+DESCRIPTION:Yarın: Bologna (Unibo): Mühendislik yüksek lisansları 2027/
+ 28: 1. dönem (yalnızca AB dışı)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7bc986e7190dfd2efc19@uniroad
+UID:d38a692f02483414573a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:Bologna (Unibo): Yüksek lisans 2027/28: 2. dönem
-DESCRIPTION:Yüksek lisans 2027/28: 2. dönem (13.01 – 09.03.2027)\nBaşv
- uru: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nŞartlar
-  ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/q
- abul
+SUMMARY:Bologna (Unibo): Mühendislik yüksek lisansları 2027/28: 2. döne
+ m
+DESCRIPTION:Mühendislik yüksek lisansları 2027/28: 2. dönem (13.01 – 
+ 09.03.2027)\nBaşvuru: https://studenti.unibo.it/sol/welcome.htm?siteLangu
+ age=en\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?l
+ ang=tr#uni-unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Yüksek lisans 2027/28: 2. dö
- nem
+DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Mühendislik yüksek lisanslar
+ ı 2027/28: 2. dönem
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Bologna (Unibo): Yüksek lisans 2027/28: 2. dönem
+DESCRIPTION:Yarın: Bologna (Unibo): Mühendislik yüksek lisansları 2027/
+ 28: 2. dönem
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9d268d54a783f7bb1470@uniroad
+UID:894b326c7f7b49ff5a60@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Bologna (Unibo): European Studies (lisans) 2027/28
+DESCRIPTION:European Studies (lisans) 2027/28 (01.04.2027)\nBaşvuru: https
+ ://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nŞartlar ve belgel
+ er: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bologna (Unibo): European Studies (lisans) 2027
+ /28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bologna (Unibo): European Studies (lisans) 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:73b714e8aaf1b87fb6cc@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-SUMMARY:Bologna (Unibo): Yüksek lisans 2027/28: 3. dönem sona eriyor
-DESCRIPTION:Yüksek lisans 2027/28: 3. dönem sona eriyor (08.04.2027)\nBa
- şvuru: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nŞart
- lar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unib
- o/qabul
+SUMMARY:Bologna (Unibo): Mühendislik yüksek lisansları 2027/28: 3. döne
+ m sona eriyor
+DESCRIPTION:Mühendislik yüksek lisansları 2027/28: 3. dönem sona eriyor
+  (08.04.2027)\nBaşvuru: https://studenti.unibo.it/sol/welcome.htm?siteLan
+ guage=en\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/
+ ?lang=tr#uni-unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Yüksek lisans 2027/28: 3. dö
- nem sona eriyor
+DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Mühendislik yüksek lisanslar
+ ı 2027/28: 3. dönem sona eriyor
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Bologna (Unibo): Yüksek lisans 2027/28: 3. dönem sona
-  eriyor
+DESCRIPTION:Yarın: Bologna (Unibo): Mühendislik yüksek lisansları 2027/
+ 28: 3. dönem sona eriyor
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:003151846bf25d83e235@uniroad
+UID:920a9e8813bd84cafc9b@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Bologna (Unibo): Management and Economics (lisans) 2027/28: 1. seç
+ me
+DESCRIPTION:Management and Economics (lisans) 2027/28: 1. seçme (02.02 –
+  15.04.2027)\nBaşvuru: https://studenti.unibo.it/sol/welcome.htm?siteLang
+ uage=en\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?
+ lang=tr#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Management and Economics (lisa
+ ns) 2027/28: 1. seçme
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Bologna (Unibo): Management and Economics (lisans) 2027
+ /28: 1. seçme
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22d01c56566eaff7e722@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
-SUMMARY:Bologna (Unibo): Yüksek lisans 2027/28: 4. dönem sona eriyor
-DESCRIPTION:Yüksek lisans 2027/28: 4. dönem sona eriyor (18.05.2027)\nBa
- şvuru: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nŞart
- lar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unib
- o/qabul
+SUMMARY:Bologna (Unibo): Mühendislik yüksek lisansları 2027/28: 4. döne
+ m sona eriyor
+DESCRIPTION:Mühendislik yüksek lisansları 2027/28: 4. dönem sona eriyor
+  (18.05.2027)\nBaşvuru: https://studenti.unibo.it/sol/welcome.htm?siteLan
+ guage=en\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/
+ ?lang=tr#uni-unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Yüksek lisans 2027/28: 4. dö
- nem sona eriyor
+DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Mühendislik yüksek lisanslar
+ ı 2027/28: 4. dönem sona eriyor
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Bologna (Unibo): Yüksek lisans 2027/28: 4. dönem sona
-  eriyor
+DESCRIPTION:Yarın: Bologna (Unibo): Mühendislik yüksek lisansları 2027/
+ 28: 4. dönem sona eriyor
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:940a31350cc16b5e886e@uniroad
+UID:96e024c07a6dccb93518@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
-SUMMARY:Bologna (Unibo): Yüksek lisans 2027/28: 5. dönem sona eriyor
-DESCRIPTION:Yüksek lisans 2027/28: 5. dönem sona eriyor (01.07.2027)\nBa
- şvuru: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nŞart
- lar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unib
- o/qabul
+SUMMARY:Bologna (Unibo): Mühendislik yüksek lisansları 2027/28: 5. döne
+ m sona eriyor
+DESCRIPTION:Mühendislik yüksek lisansları 2027/28: 5. dönem sona eriyor
+  (01.07.2027)\nBaşvuru: https://studenti.unibo.it/sol/welcome.htm?siteLan
+ guage=en\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/
+ ?lang=tr#uni-unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Yüksek lisans 2027/28: 5. dö
- nem sona eriyor
+DESCRIPTION:1 hafta kaldı: Bologna (Unibo): Mühendislik yüksek lisanslar
+ ı 2027/28: 5. dönem sona eriyor
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Bologna (Unibo): Yüksek lisans 2027/28: 5. dönem sona
-  eriyor
+DESCRIPTION:Yarın: Bologna (Unibo): Mühendislik yüksek lisansları 2027/
+ 28: 5. dönem sona eriyor
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

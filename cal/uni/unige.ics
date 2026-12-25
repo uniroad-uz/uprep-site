@@ -9,27 +9,73 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:3b4de3e8626964f7a498@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Genova: UniGeApply 2027/28 (tugash sanasi hali taxminiy)
-DESCRIPTION:UniGeApply 2027/28 (tugash sanasi hali taxminiy) (14.12.2026 
- – mart oxiri 2027)\nAriza: https://unige.it/en/international-enrolment\n
- \nTalablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-unig
- e/qabul
+UID:2a98d87e65edfe1ac139@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Genova: UniGeApply 2027/28: ariza to'lovining oxirgi kuni
+DESCRIPTION:UniGeApply 2027/28: ariza to'lovining oxirgi kuni (26.03.2027)\
+ nAriza: https://unige.it/en/international-enrolment\n\nTalablar va hujjatl
+ ar: https://uniroad-uz.github.io/uprep-site/#uni-unige/qabul
 URL:https://uniroad-uz.github.io/uprep-site/#uni-unige/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Genova: UniGeApply 2027/28 (tugash sanasi hali t
- axminiy)
+DESCRIPTION:1 hafta qoldi: Genova: UniGeApply 2027/28: ariza to'lovining ox
+ irgi kuni
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Genova: UniGeApply 2027/28 (tugash sanasi hali taxminiy
- )
+DESCRIPTION:Ertaga: Genova: UniGeApply 2027/28: ariza to'lovining oxirgi ku
+ ni
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a44916f9e210caa0fe9@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Genova: UniGeApply 2027/28: ariza (viza kerak bo'lganlar)
+DESCRIPTION:UniGeApply 2027/28: ariza (viza kerak bo'lganlar) (14.12.2026 
+ – 31.03.2027)\nAriza: https://unige.it/en/international-enrolment\n\nTal
+ ablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-unige/qab
+ ul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Genova: UniGeApply 2027/28: ariza (viza kerak bo
+ 'lganlar)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Genova: UniGeApply 2027/28: ariza (viza kerak bo'lganla
+ r)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bcd06e9a41493f6839c8@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Genova: Natijalar
+DESCRIPTION:Natijalar (28.05.2027)\nAriza: https://unige.it/en/internationa
+ l-enrolment\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/uprep-s
+ ite/#uni-unige/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Genova: Natijalar
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Genova: Natijalar
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

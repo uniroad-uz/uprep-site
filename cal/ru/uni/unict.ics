@@ -8,4 +8,35 @@ X-WR-CALDESC:Catania: сроки подачи заявок. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:67a4db4412164c75b4d4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Catania: 10 магистратур на английском 2027/2
+ 8\, non-EU (университет называет даты предва
+ рительными)
+DESCRIPTION:10 магистратур на английском 2027/28\, n
+ on-EU (университет называет даты предварит
+ ельными) (02.02 – 12.03.2027)\nЗаявка: https://www.unict.it
+ /en/education/masters-degree-programmes-taught-english\n\nТребован
+ ия и документы: https://uniroad-uz.github.io/uprep-site/?lang=
+ ru#uni-unict/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unict/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Catania: 10 магистрат
+ ур на английском 2027/28\, non-EU (университет н
+ азывает даты предварительными)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Catania: 10 магистратур на англ
+ ийском 2027/28\, non-EU (университет называет д
+ аты предварительными)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

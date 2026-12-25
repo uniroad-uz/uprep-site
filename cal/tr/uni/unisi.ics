@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:840bec363daeb4ec2d48@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Siena: Economics (yüksek lisans) 2027/28: erken son tarih
@@ -33,26 +33,77 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0d66e514710d7820db1b@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
-SUMMARY:Siena: Economics (yüksek lisans) 2027/28: başvuru son tarihi
-DESCRIPTION:Economics (yüksek lisans) 2027/28: başvuru son tarihi (05.05.
- 2027)\nBaşvuru: https://apply.unisi.it/\n\nŞartlar ve belgeler: https://
- uniroad-uz.github.io/uprep-site/?lang=tr#uni-unisi/qabul
+UID:8b5b131b43977c2f4def@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Siena: Economics and Management (lisans) 2027/28: vizeye ihtiyacı 
+ olanlar
+DESCRIPTION:Economics and Management (lisans) 2027/28: vizeye ihtiyacı ola
+ nlar (18.12.2026 – 05.04.2027)\nBaşvuru: https://apply.unisi.it/\n\nŞa
+ rtlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-un
+ isi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unisi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Siena: Economics (yüksek lisans) 2027/28: baş
- vuru son tarihi
+DESCRIPTION:1 hafta kaldı: Siena: Economics and Management (lisans) 2027/2
+ 8: vizeye ihtiyacı olanlar
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Siena: Economics (yüksek lisans) 2027/28: başvuru son
-  tarihi
+DESCRIPTION:Yarın: Siena: Economics and Management (lisans) 2027/28: vizey
+ e ihtiyacı olanlar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3eb2057f06725ccc1f6c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Diğer lisans ve 5–6 yıllık programlar 2027/28: vizeye i
+ htiyacı olanlar
+DESCRIPTION:Diğer lisans ve 5–6 yıllık programlar 2027/28: vizeye ihti
+ yacı olanlar (05.05.2027)\nBaşvuru: https://apply.unisi.it/\n\nŞartlar 
+ ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unisi/qa
+ bul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unisi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Siena: Diğer lisans ve 5–6 yıllık programl
+ ar 2027/28: vizeye ihtiyacı olanlar
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Siena: Diğer lisans ve 5–6 yıllık programlar 2027/
+ 28: vizeye ihtiyacı olanlar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4ba631d1dba42296ca19@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Yüksek lisans 2027/28: vizeye ihtiyacı olanlar
+DESCRIPTION:Yüksek lisans 2027/28: vizeye ihtiyacı olanlar (05.05.2027)\n
+ Başvuru: https://apply.unisi.it/\n\nŞartlar ve belgeler: https://uniroad
+ -uz.github.io/uprep-site/?lang=tr#uni-unisi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unisi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Siena: Yüksek lisans 2027/28: vizeye ihtiyacı
+  olanlar
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Siena: Yüksek lisans 2027/28: vizeye ihtiyacı olanlar
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

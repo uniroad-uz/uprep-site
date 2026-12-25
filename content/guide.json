@@ -33,7 +33,7 @@
     {
       "when": "10–5 oy oldin",
       "title": "Universitetga ariza (pre-acceptance)",
-      "text": "Har universitetning o'z portali va muddati bor. Ko'p universitetlar arizani kuzda yoki qishda ochadi: masalan Padova 2027/28 uchun 15.09–15.11.2026 va 01.12.2026–01.03.2027. Ariza to'lovi odatda 10–30 €.",
+      "text": "Har universitetning o'z portali va muddati bor. Ko'p universitetlar arizani kuzda yoki qishda ochadi: masalan Padova 2027/28 uchun 15.09–15.11.2026 va 01.12.2026–01.03.2027. Ariza to'lovi odatda 0–70 €.",
       "stage": "s1"
     },
     {
@@ -198,8 +198,8 @@
   "budget": [
     {
       "item": "Universitet arizasi",
-      "cost": "0 – 30 €",
-      "note": "Davlat universitetlarida (Sapienza 30 €, Unical va Politecnica delle Marche 10 €). Xususiylarda 100 – 150 € (Bocconi 100 €, LUISS 150 €)."
+      "cost": "0 – 70 €",
+      "note": "Davlat universitetlarida (Unical va Kataniya 10 €, Sapienza 30 €, Padova 60 €, Torino 70 €). PoliMi magistraturasida dekabrdan keyin 150 €. Xususiylarda 100 – 150 € (Bocconi 100 €, LUISS 150 €)."
     },
     {
       "item": "CIMEA",

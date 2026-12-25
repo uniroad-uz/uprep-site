@@ -156,28 +156,52 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c99ac04095eca26a175f@uniroad
+UID:848d09e62b4e1dda4651@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Bologna: Yüksek lisans 2027/28: 1. dönem sona eriyor (yalnızca A
- B dışı\, Artificial Intelligence hariç\, saat 13:00)
-DESCRIPTION:Yüksek lisans 2027/28: 1. dönem sona eriyor (yalnızca AB dı
- şı\, Artificial Intelligence hariç\, saat 13:00) (12.01.2027)\n\nTüm t
- arihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+SUMMARY:Bologna: Mühendislik yüksek lisansları 2027/28: 1. dönem sona e
+ riyor (saat 13:00)
+DESCRIPTION:Mühendislik yüksek lisansları 2027/28: 1. dönem sona eriyor
+  (saat 13:00) (12.01.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/
+ uprep-site/?lang=tr#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Bologna: Yüksek lisans 2027/28: 1. dönem sona
-  eriyor (yalnızca AB dışı\, Artificial Intelligence hariç\, saat 13:0
- 0)
+DESCRIPTION:1 hafta kaldı: Bologna: Mühendislik yüksek lisansları 2027/
+ 28: 1. dönem sona eriyor (saat 13:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Bologna: Yüksek lisans 2027/28: 1. dönem sona eriyor 
- (yalnızca AB dışı\, Artificial Intelligence hariç\, saat 13:00)
+DESCRIPTION:Yarın: Bologna: Mühendislik yüksek lisansları 2027/28: 1. d
+ önem sona eriyor (saat 13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0347fe7e3f5019d88871@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Tor Vergata: Business Administration & Economics (lisans) 2027/28: 
+ vizeye ihtiyacı olanlar için tek tur sona eriyor
+DESCRIPTION:Business Administration & Economics (lisans) 2027/28: vizeye ih
+ tiyacı olanlar için tek tur sona eriyor (12.01.2027)\n\nTüm tarihler: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Tor Vergata: Business Administration & Economic
+ s (lisans) 2027/28: vizeye ihtiyacı olanlar için tek tur sona eriyor
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Tor Vergata: Business Administration & Economics (lisan
+ s) 2027/28: vizeye ihtiyacı olanlar için tek tur sona eriyor
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -585,27 +609,26 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:62d029816c56f992bae3@uniroad
+UID:1177010f9e9fe654c1f5@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Trento: International Management ve İtalyanca yüksek lisanslar 20
- 27/28 (saat 12:00)
-DESCRIPTION:International Management ve İtalyanca yüksek lisanslar 2027/2
- 8 (saat 12:00) (04.03.2027)\n\nTüm tarihler: https://uniroad-uz.github.io
- /uprep-site/?lang=tr#kalendar
+SUMMARY:Trento: Yüksek lisans 2027/28: başvuru sona eriyor (saat 12:00)
+DESCRIPTION:Yüksek lisans 2027/28: başvuru sona eriyor (saat 12:00) (04.0
+ 3.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr
+ #kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Trento: International Management ve İtalyanca 
- yüksek lisanslar 2027/28 (saat 12:00)
+DESCRIPTION:1 hafta kaldı: Trento: Yüksek lisans 2027/28: başvuru sona e
+ riyor (saat 12:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Trento: International Management ve İtalyanca yüksek 
- lisanslar 2027/28 (saat 12:00)
+DESCRIPTION:Yarın: Trento: Yüksek lisans 2027/28: başvuru sona eriyor (s
+ aat 12:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -660,26 +683,52 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:15799ef08c99d1856d06@uniroad
+UID:964ea50551561a9b2db7@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:Bologna: Yüksek lisans 2027/28: 2. dönem sona eriyor (saat 13:00)
-DESCRIPTION:Yüksek lisans 2027/28: 2. dönem sona eriyor (saat 13:00) (09.
- 03.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=t
- r#kalendar
+SUMMARY:Bologna: Mühendislik yüksek lisansları 2027/28: 2. dönem sona e
+ riyor (saat 13:00)
+DESCRIPTION:Mühendislik yüksek lisansları 2027/28: 2. dönem sona eriyor
+  (saat 13:00) (09.03.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/
+ uprep-site/?lang=tr#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Bologna: Yüksek lisans 2027/28: 2. dönem sona
-  eriyor (saat 13:00)
+DESCRIPTION:1 hafta kaldı: Bologna: Mühendislik yüksek lisansları 2027/
+ 28: 2. dönem sona eriyor (saat 13:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Bologna: Yüksek lisans 2027/28: 2. dönem sona eriyor 
- (saat 13:00)
+DESCRIPTION:Yarın: Bologna: Mühendislik yüksek lisansları 2027/28: 2. d
+ önem sona eriyor (saat 13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:561e271df8598584b35e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Katanya: İngilizce yüksek lisanslar 2027/28: non-EU başvurusu so
+ na eriyor (tahmini tarih)
+DESCRIPTION:İngilizce yüksek lisanslar 2027/28: non-EU başvurusu sona er
+ iyor (tahmini tarih) (12.03.2027)\n\nTüm tarihler: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Katanya: İngilizce yüksek lisanslar 2027/28: 
+ non-EU başvurusu sona eriyor (tahmini tarih)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Katanya: İngilizce yüksek lisanslar 2027/28: non-EU b
+ aşvurusu sona eriyor (tahmini tarih)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -748,6 +797,31 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Yarın: Messina: vize gerekenler için 2. çağrı sona eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4bb992ea49c616178a5d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Cenova: UniGeApply 2027/28: başvuru ücreti için son gün (başvu
+ ru 31.03.2027'ye kadar)
+DESCRIPTION:UniGeApply 2027/28: başvuru ücreti için son gün (başvuru 3
+ 1.03.2027'ye kadar) (26.03.2027)\n\nTüm tarihler: https://uniroad-uz.gith
+ ub.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Cenova: UniGeApply 2027/28: başvuru ücreti i
+ çin son gün (başvuru 31.03.2027'ye kadar)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Cenova: UniGeApply 2027/28: başvuru ücreti için son 
+ gün (başvuru 31.03.2027'ye kadar)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -899,6 +973,54 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:3ad5b9f6ac3e56eece5e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Lisans ve yüksek lisans 2027/28: vizeye ihtiyacı olanlar i
+ çin kabul sona eriyor
+DESCRIPTION:Lisans ve yüksek lisans 2027/28: vizeye ihtiyacı olanlar içi
+ n kabul sona eriyor (05.05.2027)\n\nTüm tarihler: https://uniroad-uz.gith
+ ub.io/uprep-site/?lang=tr#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Siena: Lisans ve yüksek lisans 2027/28: vizeye
+  ihtiyacı olanlar için kabul sona eriyor
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Siena: Lisans ve yüksek lisans 2027/28: vizeye ihtiyac
+ ı olanlar için kabul sona eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:83e0cf29b06de606f112@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Messina: vize gerekenler için 3. çağrı sona eriyor
+DESCRIPTION:Messina: vize gerekenler için 3. çağrı sona eriyor (08.05.2
+ 027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#ka
+ lendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Messina: vize gerekenler için 3. çağrı sona
+  eriyor
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Messina: vize gerekenler için 3. çağrı sona eriyor
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:3fcdf571b3363a80a78c@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270511
@@ -942,6 +1064,30 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Yarın: PoliTo: Lisans 2027/28: CEnT-S sınavı için son gün
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:79193cfbe6f4b1d5daf7@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Marche: 2027/28: 3. dönem sona eriyor (non-EU için sonuncusu)
+DESCRIPTION:2027/28: 3. dönem sona eriyor (non-EU için sonuncusu) (17.05.
+ 2027)\n\nTüm tarihler: https://uniroad-uz.github.io/uprep-site/?lang=tr#k
+ alendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Marche: 2027/28: 3. dönem sona eriyor (non-EU 
+ için sonuncusu)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Marche: 2027/28: 3. dönem sona eriyor (non-EU için so
+ nuncusu)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

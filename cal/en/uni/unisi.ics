@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:840bec363daeb4ec2d48@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Siena: Economics (master's) 2027/28: early deadline
@@ -32,26 +32,77 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0d66e514710d7820db1b@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
-SUMMARY:Siena: Economics (master's) 2027/28: application deadline
-DESCRIPTION:Economics (master's) 2027/28: application deadline (05.05.2027)
- \nApply: https://apply.unisi.it/\n\nRequirements and documents: https://un
- iroad-uz.github.io/uprep-site/?lang=en#uni-unisi/qabul
+UID:8b5b131b43977c2f4def@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Siena: Economics and Management (bachelor's) 2027/28: applicants wh
+ o need a visa
+DESCRIPTION:Economics and Management (bachelor's) 2027/28: applicants who n
+ eed a visa (18.12.2026 – 05.04.2027)\nApply: https://apply.unisi.it/\n\n
+ Requirements and documents: https://uniroad-uz.github.io/uprep-site/?lang=
+ en#uni-unisi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unisi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Siena: Economics (master's) 2027/28: application d
- eadline
+DESCRIPTION:1 week left: Siena: Economics and Management (bachelor's) 2027/
+ 28: applicants who need a visa
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Siena: Economics (master's) 2027/28: application dead
- line
+DESCRIPTION:Tomorrow: Siena: Economics and Management (bachelor's) 2027/28:
+  applicants who need a visa
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4ba631d1dba42296ca19@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Master's 2027/28: applicants who need a visa
+DESCRIPTION:Master's 2027/28: applicants who need a visa (05.05.2027)\nAppl
+ y: https://apply.unisi.it/\n\nRequirements and documents: https://uniroad-
+ uz.github.io/uprep-site/?lang=en#uni-unisi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unisi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Siena: Master's 2027/28: applicants who need a vis
+ a
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Siena: Master's 2027/28: applicants who need a visa
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3eb2057f06725ccc1f6c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Other bachelor's and 5–6-year programmes 2027/28: applican
+ ts who need a visa
+DESCRIPTION:Other bachelor's and 5–6-year programmes 2027/28: applicants 
+ who need a visa (05.05.2027)\nApply: https://apply.unisi.it/\n\nRequiremen
+ ts and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-uni
+ si/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unisi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Siena: Other bachelor's and 5–6-year programmes 
+ 2027/28: applicants who need a visa
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Siena: Other bachelor's and 5–6-year programmes 202
+ 7/28: applicants who need a visa
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

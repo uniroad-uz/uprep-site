@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:e71b6077579f6fb9c527@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Bicocca: 2027/28: программы со свободным при
@@ -36,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b94d2a138509d2a40a28@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Bicocca: Языковой сертификат (1-й набор)
@@ -60,30 +60,58 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c59a374fd6767c9106da@uniroad
-DTSTAMP:20261223T000000Z
+UID:871fa9e63b3faa836438@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:Bicocca: Программы с ограниченным число
- м мест (например\, Scienze biologiche)
+ м мест (например\, Scienze biologiche\, Marketing and Global 
+ Markets)
 DESCRIPTION:Программы с ограниченным числом м
- ест (например\, Scienze biologiche) (11.01 – 08.03.2027)\nЗ
- аявка: https://apply.unimib.it/\n\nТребования и докум
- енты: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unimib/qabu
- l
+ ест (например\, Scienze biologiche\, Marketing and Global Marke
+ ts) (11.01 – 08.03.2027)\nЗаявка: https://apply.unimib.it/\n\nТр
+ ебования и документы: https://uniroad-uz.github.io/uprep
+ -site/?lang=ru#uni-unimib/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unimib/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Осталась 1 неделя: Bicocca: Программы с
   ограниченным числом мест (например\, Scienz
- e biologiche)
+ e biologiche\, Marketing and Global Markets)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Завтра: Bicocca: Программы с ограничен
- ным числом мест (например\, Scienze biologiche)
+ ным числом мест (например\, Scienze biologiche\, Mark
+ eting and Global Markets)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ae02e33e78b4f21c762a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Bicocca: Marine Sciences (магистратура) 2027/28: 2-й 
+ набор
+DESCRIPTION:Marine Sciences (магистратура) 2027/28: 2-й наб
+ ор (15.01 – 16.03.2027)\nЗаявка: https://apply.unimib.it/\n\nТ
+ ребования и документы: https://uniroad-uz.github.io/upr
+ ep-site/?lang=ru#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Bicocca: Marine Sciences (ма
+ гистратура) 2027/28: 2-й набор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Bicocca: Marine Sciences (магистратур
+ а) 2027/28: 2-й набор
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

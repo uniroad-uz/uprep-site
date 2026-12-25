@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:7fd9a28a832ab8fe6387@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Pisa: English-taught master's 2027/28 (many programmes)
@@ -34,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7e77e23bd26430a63852@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Pisa: Results (Computer Science)
@@ -55,24 +55,51 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:444901fed82288d9fe89@uniroad
-DTSTAMP:20261223T000000Z
+UID:9c281b327314a25f1629@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:Pisa: Master's in Economics (foreign degree)
-DESCRIPTION:Master's in Economics (foreign degree) (30.04.2027)\nApply: htt
- ps://applymscenglish.unipi.it/\n\nRequirements and documents: https://unir
- oad-uz.github.io/uprep-site/?lang=en#uni-unipi/qabul
+SUMMARY:Pisa: Economics\, Digital Intelligence and Change Management\, Engi
+ neering of Paper and Cardboard (master's)
+DESCRIPTION:Economics\, Digital Intelligence and Change Management\, Engine
+ ering of Paper and Cardboard (master's) (30.04.2027)\nApply: https://apply
+ mscenglish.unipi.it/\n\nRequirements and documents: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=en#uni-unipi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unipi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Pisa: Master's in Economics (foreign degree)
+DESCRIPTION:1 week left: Pisa: Economics\, Digital Intelligence and Change 
+ Management\, Engineering of Paper and Cardboard (master's)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Pisa: Master's in Economics (foreign degree)
+DESCRIPTION:Tomorrow: Pisa: Economics\, Digital Intelligence and Change Man
+ agement\, Engineering of Paper and Cardboard (master's)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eac7cde2f4378941884e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Pisa: Exploration and Applied Geophysics (master's)
+DESCRIPTION:Exploration and Applied Geophysics (master's) (05.09.2027)\nApp
+ ly: https://applymscenglish.unipi.it/\n\nRequirements and documents: https
+ ://uniroad-uz.github.io/uprep-site/?lang=en#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Pisa: Exploration and Applied Geophysics (master's
+ )
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Pisa: Exploration and Applied Geophysics (master's)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

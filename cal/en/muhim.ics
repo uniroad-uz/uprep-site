@@ -204,27 +204,51 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c99ac04095eca26a175f@uniroad
+UID:848d09e62b4e1dda4651@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Bologna: Master's 2027/28: 1st round closes (non-EU only\, except A
- rtificial Intelligence\, 13:00)
-DESCRIPTION:Master's 2027/28: 1st round closes (non-EU only\, except Artifi
- cial Intelligence\, 13:00) (12.01.2027)\n\nAll deadlines: https://uniroad-
- uz.github.io/uprep-site/?lang=en#kalendar
+SUMMARY:Bologna: Engineering master's 2027/28: round 1 closes (13:00)
+DESCRIPTION:Engineering master's 2027/28: round 1 closes (13:00) (12.01.202
+ 7)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kale
+ ndar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Bologna: Master's 2027/28: 1st round closes (non-E
- U only\, except Artificial Intelligence\, 13:00)
+DESCRIPTION:1 week left: Bologna: Engineering master's 2027/28: round 1 clo
+ ses (13:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bologna: Master's 2027/28: 1st round closes (non-EU o
- nly\, except Artificial Intelligence\, 13:00)
+DESCRIPTION:Tomorrow: Bologna: Engineering master's 2027/28: round 1 closes
+  (13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0347fe7e3f5019d88871@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Tor Vergata: Business Administration & Economics (bachelor's) 2027/
+ 28: the only round for applicants who need a visa closes
+DESCRIPTION:Business Administration & Economics (bachelor's) 2027/28: the o
+ nly round for applicants who need a visa closes (12.01.2027)\n\nAll deadli
+ nes: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Tor Vergata: Business Administration & Economics (
+ bachelor's) 2027/28: the only round for applicants who need a visa closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tor Vergata: Business Administration & Economics (bac
+ helor's) 2027/28: the only round for applicants who need a visa closes
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -814,27 +838,24 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:62d029816c56f992bae3@uniroad
+UID:1177010f9e9fe654c1f5@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Trento: International Management and Italian-taught master's progra
- mmes 2027/28 (at 12:00)
-DESCRIPTION:International Management and Italian-taught master's programmes
-  2027/28 (at 12:00) (04.03.2027)\n\nAll deadlines: https://uniroad-uz.gith
- ub.io/uprep-site/?lang=en#kalendar
+SUMMARY:Trento: Master's 2027/28: applications close (12:00)
+DESCRIPTION:Master's 2027/28: applications close (12:00) (04.03.2027)\n\nAl
+ l deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Trento: International Management and Italian-taugh
- t master's programmes 2027/28 (at 12:00)
+DESCRIPTION:1 week left: Trento: Master's 2027/28: applications close (12:0
+ 0)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Trento: International Management and Italian-taught m
- aster's programmes 2027/28 (at 12:00)
+DESCRIPTION:Tomorrow: Trento: Master's 2027/28: applications close (12:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -889,23 +910,51 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:15799ef08c99d1856d06@uniroad
+UID:964ea50551561a9b2db7@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:Bologna: Master's 2027/28: intake 2 closes (13:00)
-DESCRIPTION:Master's 2027/28: intake 2 closes (13:00) (09.03.2027)\n\nAll d
- eadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+SUMMARY:Bologna: Engineering master's 2027/28: round 2 closes (13:00)
+DESCRIPTION:Engineering master's 2027/28: round 2 closes (13:00) (09.03.202
+ 7)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kale
+ ndar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Bologna: Master's 2027/28: intake 2 closes (13:00)
+DESCRIPTION:1 week left: Bologna: Engineering master's 2027/28: round 2 clo
+ ses (13:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bologna: Master's 2027/28: intake 2 closes (13:00)
+DESCRIPTION:Tomorrow: Bologna: Engineering master's 2027/28: round 2 closes
+  (13:00)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:561e271df8598584b35e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Catania: English-taught master's 2027/28: non-EU applications close
+  (expected date)
+DESCRIPTION:English-taught master's 2027/28: non-EU applications close (exp
+ ected date) (12.03.2027)\n\nAll deadlines: https://uniroad-uz.github.io/up
+ rep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Catania: English-taught master's 2027/28: non-EU a
+ pplications close (expected date)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Catania: English-taught master's 2027/28: non-EU appl
+ ications close (expected date)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -971,6 +1020,31 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: Messina: call 2 closes for applicants who need a visa
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4bb992ea49c616178a5d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Genoa: UniGeApply 2027/28: last day to pay the application fee (app
+ lication by 31.03.2027)
+DESCRIPTION:UniGeApply 2027/28: last day to pay the application fee (applic
+ ation by 31.03.2027) (26.03.2027)\n\nAll deadlines: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Genoa: UniGeApply 2027/28: last day to pay the app
+ lication fee (application by 31.03.2027)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Genoa: UniGeApply 2027/28: last day to pay the applic
+ ation fee (application by 31.03.2027)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1140,6 +1214,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:3ad5b9f6ac3e56eece5e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Bachelor's and master's 2027/28: admission closes for applic
+ ants who need a visa
+DESCRIPTION:Bachelor's and master's 2027/28: admission closes for applicant
+ s who need a visa (05.05.2027)\n\nAll deadlines: https://uniroad-uz.github
+ .io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Siena: Bachelor's and master's 2027/28: admission 
+ closes for applicants who need a visa
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Siena: Bachelor's and master's 2027/28: admission clo
+ ses for applicants who need a visa
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:21bc534d8aa68ff2af51@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270506
@@ -1157,6 +1256,29 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: TR-YÖS: 2027/1 results come out
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:83e0cf29b06de606f112@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Messina: call 3 closes for applicants who need a visa
+DESCRIPTION:Messina: call 3 closes for applicants who need a visa (08.05.20
+ 27)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kal
+ endar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Messina: call 3 closes for applicants who need a v
+ isa
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Messina: call 3 closes for applicants who need a visa
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1205,6 +1327,30 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: PoliTo: Bachelor's 2027/28: last day for the CEnT-S t
  est
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:79193cfbe6f4b1d5daf7@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Marche: 2027/28: intake 3 closes (the last one for non-EU)
+DESCRIPTION:2027/28: intake 3 closes (the last one for non-EU) (17.05.2027)
+ \n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?lang=en#kalend
+ ar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Marche: 2027/28: intake 3 closes (the last one for
+  non-EU)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Marche: 2027/28: intake 3 closes (the last one for no
+ n-EU)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

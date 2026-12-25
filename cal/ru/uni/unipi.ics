@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:7fd9a28a832ab8fe6387@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Pisa: Магистратура на английском 2027/28 (
@@ -36,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7e77e23bd26430a63852@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Pisa: Результаты (Computer Science)
@@ -59,28 +59,56 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:444901fed82288d9fe89@uniroad
-DTSTAMP:20261223T000000Z
+UID:9c281b327314a25f1629@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:Pisa: Магистратура Economics (иностранный д
- иплом)
-DESCRIPTION:Магистратура Economics (иностранный ди
- плом) (30.04.2027)\nЗаявка: https://applymscenglish.unipi.it/\n\
- nТребования и документы: https://uniroad-uz.github.io/
- uprep-site/?lang=ru#uni-unipi/qabul
+SUMMARY:Pisa: Economics\, Digital Intelligence and Change Management\, Engi
+ neering of Paper and Cardboard (магистратура)
+DESCRIPTION:Economics\, Digital Intelligence and Change Management\, Engine
+ ering of Paper and Cardboard (магистратура) (30.04.2027)\nЗа
+ явка: https://applymscenglish.unipi.it/\n\nТребования и д
+ окументы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-uni
+ pi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Pisa: Магистратура
-  Economics (иностранный диплом)
+DESCRIPTION:Осталась 1 неделя: Pisa: Economics\, Digital Inte
+ lligence and Change Management\, Engineering of Paper and Cardboard (ма
+ гистратура)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Pisa: Магистратура Economics (ино
- странный диплом)
+DESCRIPTION:Завтра: Pisa: Economics\, Digital Intelligence and Change
+  Management\, Engineering of Paper and Cardboard (магистратура
+ )
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eac7cde2f4378941884e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Pisa: Exploration and Applied Geophysics (магистратура)
+DESCRIPTION:Exploration and Applied Geophysics (магистратура) (
+ 05.09.2027)\nЗаявка: https://applymscenglish.unipi.it/\n\nТребо
+ вания и документы: https://uniroad-uz.github.io/uprep-site/
+ ?lang=ru#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Pisa: Exploration and Applied 
+ Geophysics (магистратура)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Pisa: Exploration and Applied Geophysics (маг
+ истратура)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:e71b6077579f6fb9c527@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Bicocca: 2027/28: erkin qabul dasturlari\, 1-chaqiriq
@@ -33,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b94d2a138509d2a40a28@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Bicocca: Til sertifikati (1-chaqiriq)
@@ -54,26 +54,52 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c59a374fd6767c9106da@uniroad
-DTSTAMP:20261223T000000Z
+UID:871fa9e63b3faa836438@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
-SUMMARY:Bicocca: Cheklangan joyli dasturlar (masalan Scienze biologiche)
-DESCRIPTION:Cheklangan joyli dasturlar (masalan Scienze biologiche) (11.01 
- – 08.03.2027)\nAriza: https://apply.unimib.it/\n\nTalablar va hujjatlar:
-  https://uniroad-uz.github.io/uprep-site/#uni-unimib/qabul
+SUMMARY:Bicocca: Cheklangan joyli dasturlar (masalan Scienze biologiche\, M
+ arketing and Global Markets)
+DESCRIPTION:Cheklangan joyli dasturlar (masalan Scienze biologiche\, Market
+ ing and Global Markets) (11.01 – 08.03.2027)\nAriza: https://apply.unimi
+ b.it/\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#u
+ ni-unimib/qabul
 URL:https://uniroad-uz.github.io/uprep-site/#uni-unimib/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 hafta qoldi: Bicocca: Cheklangan joyli dasturlar (masalan Sci
- enze biologiche)
+ enze biologiche\, Marketing and Global Markets)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Bicocca: Cheklangan joyli dasturlar (masalan Scienze bi
- ologiche)
+ ologiche\, Marketing and Global Markets)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ae02e33e78b4f21c762a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Bicocca: Marine Sciences (magistratura) 2027/28: 2-chaqiriq
+DESCRIPTION:Marine Sciences (magistratura) 2027/28: 2-chaqiriq (15.01 – 1
+ 6.03.2027)\nAriza: https://apply.unimib.it/\n\nTalablar va hujjatlar: http
+ s://uniroad-uz.github.io/uprep-site/#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Bicocca: Marine Sciences (magistratura) 2027/28:
+  2-chaqiriq
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Bicocca: Marine Sciences (magistratura) 2027/28: 2-chaq
+ iriq
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

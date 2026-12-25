@@ -10,14 +10,66 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ae4d604ee778b5ae9fbd@uniroad
+UID:5d550e92a4b287057912@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Bologna (Unibo): Магистратура 2027/28: 1-й поток 
- (только non-EU\, кроме Artificial Intelligence)
-DESCRIPTION:Магистратура 2027/28: 1-й поток (только
-  non-EU\, кроме Artificial Intelligence) (26.11.2026 – 12.01.2027)\
+SUMMARY:Bologna (Unibo): Инженерные магистратуры 2027
+ /28: 1-й поток (только не из ЕС)
+DESCRIPTION:Инженерные магистратуры 2027/28: 1-й п
+ оток (только не из ЕС) (26.11.2026 – 12.01.2027)\nЗая
+ вка: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nТр
+ ебования и документы: https://uniroad-uz.github.io/uprep
+ -site/?lang=ru#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): Инжене
+ рные магистратуры 2027/28: 1-й поток (только 
+ не из ЕС)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Bologna (Unibo): Инженерные магис
+ тратуры 2027/28: 1-й поток (только не из ЕС)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d38a692f02483414573a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Bologna (Unibo): Инженерные магистратуры 2027
+ /28: 2-й поток
+DESCRIPTION:Инженерные магистратуры 2027/28: 2-й п
+ оток (13.01 – 09.03.2027)\nЗаявка: https://studenti.unibo.it/s
+ ol/welcome.htm?siteLanguage=en\n\nТребования и документ
+ ы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): Инжене
+ рные магистратуры 2027/28: 2-й поток
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Bologna (Unibo): Инженерные магис
+ тратуры 2027/28: 2-й поток
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:894b326c7f7b49ff5a60@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Bologna (Unibo): European Studies (бакалавриат) 2027/28
+DESCRIPTION:European Studies (бакалавриат) 2027/28 (01.04.2027)\
  nЗаявка: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n
  \nТребования и документы: https://uniroad-uz.github.io
  /uprep-site/?lang=ru#uni-unibo/qabul
@@ -25,119 +77,124 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): Магист
- ратура 2027/28: 1-й поток (только non-EU\, кроме Ar
- tificial Intelligence)
+DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): European Stud
+ ies (бакалавриат) 2027/28
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Bologna (Unibo): Магистратура 2027/28
- : 1-й поток (только non-EU\, кроме Artificial Intelligenc
- e)
+DESCRIPTION:Завтра: Bologna (Unibo): European Studies (бакалав
+ риат) 2027/28
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7bc986e7190dfd2efc19@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270310
-SUMMARY:Bologna (Unibo): Магистратура 2027/28: 2-й поток
-DESCRIPTION:Магистратура 2027/28: 2-й поток (13.01 – 09
- .03.2027)\nЗаявка: https://studenti.unibo.it/sol/welcome.htm?siteLan
- guage=en\n\nТребования и документы: https://uniroad-uz
- .github.io/uprep-site/?lang=ru#uni-unibo/qabul
-URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): Магист
- ратура 2027/28: 2-й поток
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Завтра: Bologna (Unibo): Магистратура 2027/28
- : 2-й поток
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:9d268d54a783f7bb1470@uniroad
+UID:73b714e8aaf1b87fb6cc@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-SUMMARY:Bologna (Unibo): Магистратура 2027/28: 3-й поток 
- заканчивается
-DESCRIPTION:Магистратура 2027/28: 3-й поток заканч
- ивается (08.04.2027)\nЗаявка: https://studenti.unibo.it/sol/w
- elcome.htm?siteLanguage=en\n\nТребования и документы: 
- https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Инженерные магистратуры 2027
+ /28: 3-й поток заканчивается
+DESCRIPTION:Инженерные магистратуры 2027/28: 3-й п
+ оток заканчивается (08.04.2027)\nЗаявка: https://st
+ udenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nТребования и
+  документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-
+ unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): Магист
- ратура 2027/28: 3-й поток заканчивается
+DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): Инжене
+ рные магистратуры 2027/28: 3-й поток заканчи
+ вается
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Bologna (Unibo): Магистратура 2027/28
- : 3-й поток заканчивается
+DESCRIPTION:Завтра: Bologna (Unibo): Инженерные магис
+ тратуры 2027/28: 3-й поток заканчивается
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:003151846bf25d83e235@uniroad
+UID:920a9e8813bd84cafc9b@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Bologna (Unibo): Management and Economics (бакалавриат) 
+ 2027/28: 1-й отбор
+DESCRIPTION:Management and Economics (бакалавриат) 2027/28: 1-й
+  отбор (02.02 – 15.04.2027)\nЗаявка: https://studenti.unibo.i
+ t/sol/welcome.htm?siteLanguage=en\n\nТребования и докуме
+ нты: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): Management an
+ d Economics (бакалавриат) 2027/28: 1-й отбор
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Bologna (Unibo): Management and Economics (бак
+ алавриат) 2027/28: 1-й отбор
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22d01c56566eaff7e722@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
-SUMMARY:Bologna (Unibo): Магистратура 2027/28: 4-й поток 
- заканчивается
-DESCRIPTION:Магистратура 2027/28: 4-й поток заканч
- ивается (18.05.2027)\nЗаявка: https://studenti.unibo.it/sol/w
- elcome.htm?siteLanguage=en\n\nТребования и документы: 
- https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Инженерные магистратуры 2027
+ /28: 4-й поток заканчивается
+DESCRIPTION:Инженерные магистратуры 2027/28: 4-й п
+ оток заканчивается (18.05.2027)\nЗаявка: https://st
+ udenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nТребования и
+  документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-
+ unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): Магист
- ратура 2027/28: 4-й поток заканчивается
+DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): Инжене
+ рные магистратуры 2027/28: 4-й поток заканчи
+ вается
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Bologna (Unibo): Магистратура 2027/28
- : 4-й поток заканчивается
+DESCRIPTION:Завтра: Bologna (Unibo): Инженерные магис
+ тратуры 2027/28: 4-й поток заканчивается
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:940a31350cc16b5e886e@uniroad
+UID:96e024c07a6dccb93518@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
-SUMMARY:Bologna (Unibo): Магистратура 2027/28: 5-й поток 
- заканчивается
-DESCRIPTION:Магистратура 2027/28: 5-й поток заканч
- ивается (01.07.2027)\nЗаявка: https://studenti.unibo.it/sol/w
- elcome.htm?siteLanguage=en\n\nТребования и документы: 
- https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Инженерные магистратуры 2027
+ /28: 5-й поток заканчивается
+DESCRIPTION:Инженерные магистратуры 2027/28: 5-й п
+ оток заканчивается (01.07.2027)\nЗаявка: https://st
+ udenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nТребования и
+  документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-
+ unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): Магист
- ратура 2027/28: 5-й поток заканчивается
+DESCRIPTION:Осталась 1 неделя: Bologna (Unibo): Инжене
+ рные магистратуры 2027/28: 5-й поток заканчи
+ вается
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Bologna (Unibo): Магистратура 2027/28
- : 5-й поток заканчивается
+DESCRIPTION:Завтра: Bologna (Unibo): Инженерные магис
+ тратуры 2027/28: 5-й поток заканчивается
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

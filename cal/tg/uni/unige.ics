@@ -9,28 +9,77 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:3b4de3e8626964f7a498@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Genova: UniGeApply 2027/28 (санаи анҷом ҳоло тахм
- инӣ аст)
-DESCRIPTION:UniGeApply 2027/28 (санаи анҷом ҳоло тахмин
- ӣ аст) (14.12.2026 – охири марти 2027)\nАриза: https:
- //unige.it/en/international-enrolment\n\nТалабот ва ҳуҷҷат
- ҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unige/qabul
+UID:2a98d87e65edfe1ac139@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Genova: UniGeApply 2027/28: рӯзи охирини пардохт
+ и ҳаққи ариза
+DESCRIPTION:UniGeApply 2027/28: рӯзи охирини пардохти ҳ
+ аққи ариза (26.03.2027)\nАриза: https://unige.it/en/internat
+ ional-enrolment\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-u
+ z.github.io/uprep-site/?lang=tg#uni-unige/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unige/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Genova: UniGeApply 2027/28 (санаи 
- анҷом ҳоло тахминӣ аст)
+DESCRIPTION:1 ҳафта монд: Genova: UniGeApply 2027/28: рӯзи о
+ хирини пардохти ҳаққи ариза
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Genova: UniGeApply 2027/28 (санаи анҷом 
- ҳоло тахминӣ аст)
+DESCRIPTION:Фардо: Genova: UniGeApply 2027/28: рӯзи охирини
+  пардохти ҳаққи ариза
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a44916f9e210caa0fe9@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Genova: UniGeApply 2027/28: ариза (барои онҳое\, к
+ и раводид лозим доранд)
+DESCRIPTION:UniGeApply 2027/28: ариза (барои онҳое\, ки р
+ аводид лозим доранд) (14.12.2026 – 31.03.2027)\nАри
+ за: https://unige.it/en/international-enrolment\n\nТалабот ва 
+ ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-uni
+ ge/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Genova: UniGeApply 2027/28: ариза (
+ барои онҳое\, ки раводид лозим доранд)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Genova: UniGeApply 2027/28: ариза (барои 
+ онҳое\, ки раводид лозим доранд)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bcd06e9a41493f6839c8@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Genova: Натиҷаҳо
+DESCRIPTION:Натиҷаҳо (28.05.2027)\nАриза: https://unige.it/en/
+ international-enrolment\n\nТалабот ва ҳуҷҷатҳо: https://u
+ niroad-uz.github.io/uprep-site/?lang=tg#uni-unige/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Genova: Натиҷаҳо
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Genova: Натиҷаҳо
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

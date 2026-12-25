@@ -9,133 +9,187 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ae4d604ee778b5ae9fbd@uniroad
+UID:5d550e92a4b287057912@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Bologna (Unibo): Магистратура 2027/28: 1-ағын (те
- к non-EU\, Artificial Intelligence-тен басқа)
-DESCRIPTION:Магистратура 2027/28: 1-ағын (тек non-EU\, A
- rtificial Intelligence-тен басқа) (26.11.2026 – 12.01.2027)\nӨ
- тінім: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\n
- Талаптар мен құжаттар: https://uniroad-uz.github.io/upr
- ep-site/?lang=kk#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Инженерлік магистратурала
+ р 2027/28: 1-ағын (тек non-EU)
+DESCRIPTION:Инженерлік магистратуралар 2027/28: 1-
+ ағын (тек non-EU) (26.11.2026 – 12.01.2027)\nӨтінім: https:
+ //studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nТалаптар м
+ ен құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#un
+ i-unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Bologna (Unibo): Магистратур
- а 2027/28: 1-ағын (тек non-EU\, Artificial Intelligence-тен б
- асқа)
+DESCRIPTION:1 апта қалды: Bologna (Unibo): Инженерлік м
+ агистратуралар 2027/28: 1-ағын (тек non-EU)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Bologna (Unibo): Магистратура 2027/28: 
- 1-ағын (тек non-EU\, Artificial Intelligence-тен басқа)
+DESCRIPTION:Ертең: Bologna (Unibo): Инженерлік магист
+ ратуралар 2027/28: 1-ағын (тек non-EU)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7bc986e7190dfd2efc19@uniroad
+UID:d38a692f02483414573a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:Bologna (Unibo): Магистратура 2027/28: 2-ағым
-DESCRIPTION:Магистратура 2027/28: 2-ағым (13.01 – 09.03.2
- 027)\nӨтінім: https://studenti.unibo.it/sol/welcome.htm?siteLanguage
- =en\n\nТалаптар мен құжаттар: https://uniroad-uz.github
- .io/uprep-site/?lang=kk#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Инженерлік магистратурала
+ р 2027/28: 2-ағын
+DESCRIPTION:Инженерлік магистратуралар 2027/28: 2-
+ ағын (13.01 – 09.03.2027)\nӨтінім: https://studenti.unibo.it/s
+ ol/welcome.htm?siteLanguage=en\n\nТалаптар мен құжаттар
+ : https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Bologna (Unibo): Магистратур
- а 2027/28: 2-ағым
+DESCRIPTION:1 апта қалды: Bologna (Unibo): Инженерлік м
+ агистратуралар 2027/28: 2-ағын
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Bologna (Unibo): Магистратура 2027/28: 
- 2-ағым
+DESCRIPTION:Ертең: Bologna (Unibo): Инженерлік магист
+ ратуралар 2027/28: 2-ағын
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9d268d54a783f7bb1470@uniroad
+UID:894b326c7f7b49ff5a60@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Bologna (Unibo): European Studies (бакалавриат) 2027/28
+DESCRIPTION:European Studies (бакалавриат) 2027/28 (01.04.2027)\
+ nӨтінім: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n
+ \nТалаптар мен құжаттар: https://uniroad-uz.github.io/u
+ prep-site/?lang=kk#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Bologna (Unibo): European Studies (ба
+ калавриат) 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Bologna (Unibo): European Studies (бакалавр
+ иат) 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:73b714e8aaf1b87fb6cc@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-SUMMARY:Bologna (Unibo): Магистратура 2027/28: 3-ағын ая
- қталады
-DESCRIPTION:Магистратура 2027/28: 3-ағын аяқталады
-  (08.04.2027)\nӨтінім: https://studenti.unibo.it/sol/welcome.htm?sit
- eLanguage=en\n\nТалаптар мен құжаттар: https://uniroad-
- uz.github.io/uprep-site/?lang=kk#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Инженерлік магистратурала
+ р 2027/28: 3-ағын аяқталады
+DESCRIPTION:Инженерлік магистратуралар 2027/28: 3-
+ ағын аяқталады (08.04.2027)\nӨтінім: https://studenti.u
+ nibo.it/sol/welcome.htm?siteLanguage=en\n\nТалаптар мен құж
+ аттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unibo/qab
+ ul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Bologna (Unibo): Магистратур
- а 2027/28: 3-ағын аяқталады
+DESCRIPTION:1 апта қалды: Bologna (Unibo): Инженерлік м
+ агистратуралар 2027/28: 3-ағын аяқталады
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Bologna (Unibo): Магистратура 2027/28: 
- 3-ағын аяқталады
+DESCRIPTION:Ертең: Bologna (Unibo): Инженерлік магист
+ ратуралар 2027/28: 3-ағын аяқталады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:003151846bf25d83e235@uniroad
+UID:920a9e8813bd84cafc9b@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Bologna (Unibo): Management and Economics (бакалавриат) 
+ 2027/28: 1-іріктеу
+DESCRIPTION:Management and Economics (бакалавриат) 2027/28: 1-і
+ ріктеу (02.02 – 15.04.2027)\nӨтінім: https://studenti.unibo.
+ it/sol/welcome.htm?siteLanguage=en\n\nТалаптар мен құжатт
+ ар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Bologna (Unibo): Management and Economic
+ s (бакалавриат) 2027/28: 1-іріктеу
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Bologna (Unibo): Management and Economics (бака
+ лавриат) 2027/28: 1-іріктеу
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22d01c56566eaff7e722@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
-SUMMARY:Bologna (Unibo): Магистратура 2027/28: 4-ағын ая
- қталады
-DESCRIPTION:Магистратура 2027/28: 4-ағын аяқталады
-  (18.05.2027)\nӨтінім: https://studenti.unibo.it/sol/welcome.htm?sit
- eLanguage=en\n\nТалаптар мен құжаттар: https://uniroad-
- uz.github.io/uprep-site/?lang=kk#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Инженерлік магистратурала
+ р 2027/28: 4-ағын аяқталады
+DESCRIPTION:Инженерлік магистратуралар 2027/28: 4-
+ ағын аяқталады (18.05.2027)\nӨтінім: https://studenti.u
+ nibo.it/sol/welcome.htm?siteLanguage=en\n\nТалаптар мен құж
+ аттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unibo/qab
+ ul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Bologna (Unibo): Магистратур
- а 2027/28: 4-ағын аяқталады
+DESCRIPTION:1 апта қалды: Bologna (Unibo): Инженерлік м
+ агистратуралар 2027/28: 4-ағын аяқталады
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Bologna (Unibo): Магистратура 2027/28: 
- 4-ағын аяқталады
+DESCRIPTION:Ертең: Bologna (Unibo): Инженерлік магист
+ ратуралар 2027/28: 4-ағын аяқталады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:940a31350cc16b5e886e@uniroad
+UID:96e024c07a6dccb93518@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
-SUMMARY:Bologna (Unibo): Магистратура 2027/28: 5-ағын ая
- қталады
-DESCRIPTION:Магистратура 2027/28: 5-ағын аяқталады
-  (01.07.2027)\nӨтінім: https://studenti.unibo.it/sol/welcome.htm?sit
- eLanguage=en\n\nТалаптар мен құжаттар: https://uniroad-
- uz.github.io/uprep-site/?lang=kk#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Инженерлік магистратурала
+ р 2027/28: 5-ағын аяқталады
+DESCRIPTION:Инженерлік магистратуралар 2027/28: 5-
+ ағын аяқталады (01.07.2027)\nӨтінім: https://studenti.u
+ nibo.it/sol/welcome.htm?siteLanguage=en\n\nТалаптар мен құж
+ аттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unibo/qab
+ ul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Bologna (Unibo): Магистратур
- а 2027/28: 5-ағын аяқталады
+DESCRIPTION:1 апта қалды: Bologna (Unibo): Инженерлік м
+ агистратуралар 2027/28: 5-ағын аяқталады
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Bologna (Unibo): Магистратура 2027/28: 
- 5-ағын аяқталады
+DESCRIPTION:Ертең: Bologna (Unibo): Инженерлік магист
+ ратуралар 2027/28: 5-ағын аяқталады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

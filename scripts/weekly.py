@@ -245,9 +245,42 @@ def ht_progs():
     return bad, old
 
 
+def it_progs():
+    """content/itprog.json (Italy): every row names a programme of that university once, every window is a real one; programmes whose last window has passed"""
+    bad, old, level = [], [], {"b": "Bakalavr", "m": "Magistratura", "c": "Yagona sikl"}
+    G = {u["id"]: u for u in unis("universities")}
+    for i, x in json.loads(Path("content/itprog.json").read_text())["unis"].items():
+        last, seen = {}, set()
+        for k, w in x["w"].items():
+            days = []
+            for r in w.split("|")[0].split(";"):
+                m = re.fullmatch(r"[~+]?(\d\d\.\d\d\.\d{4})?-(\d\d\.\d\d\.\d{4})", r)
+                a, b = (day(m[1]), day(m[2])) if m else (None, None)
+                if not b or (m[1] and not a) or (a and a > b) or (days and b <= days[-1]):
+                    bad.append(f"itprog.json: {i} {k} oynasi noto'g'ri: {r}")
+                    continue
+                days.append(b)
+            if not re.fullmatch(r"[^|]+(\|(\d\d:\d\d)?(\|https://[^|\s]+)?)?", w):
+                bad.append(f"itprog.json: {i} {k} qatori noto'g'ri: {w[:80]}")
+            last[k] = days[-1] if days else None
+        for r in x["p"]:
+            p = r.split("|")
+            name, _, part = (p[1] if len(p) > 2 else "").partition("@")
+            hit = [n for n, q in enumerate((G.get(i) or {}).get("programmes", [])) if q["level"] == level.get(p[0]) and q["name"] == name and part in q.get("url", "")]
+            if len(p) not in (3, 4) or not hit or seen & set(hit) or p[2] not in last:
+                bad.append(f"itprog.json: {i} qator mos emas: {r[:80]}")
+                continue
+            seen |= set(hit)
+            if last[p[2]] and last[p[2]] < TODAY:
+                old.append(f"{i}: {name} {last[p[2]]:%d.%m.%Y}")
+        if not str(x.get("src", "")).startswith("https://") or set(last) - {r.split("|")[2] for r in x["p"] if r.count("|") > 1}:
+            bad.append(f"itprog.json: {i}: manba yo'q yoki ishlatilmagan chaqiriq bor")
+    return bad, old
+
+
 def finish():
     bad = []
-    names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem not in ("photos", "courses", "deprog", "htprog"))
+    names = sorted(p.stem for p in Path("content").glob("*.json") if p.stem not in ("photos", "courses", "deprog", "htprog", "itprog"))
     for p in Path("content").rglob("*.json"):
         try:
             json.loads(p.read_text())
@@ -265,18 +298,20 @@ def finish():
             out, code = i18n(lang, "build")
             if code:
                 bad.append(f"{lang}: build ishlamadi: {out[-200:]}")
-            for n in ("photos", "courses", "deprog", "htprog"):
+            for n in ("photos", "courses", "deprog", "htprog", "itprog"):
                 Path(f"content/{lang}/{n}.json").unlink(missing_ok=True)
         r = subprocess.run([sys.executable, "scripts/build_ics.py"], capture_output=True, text=True)
         print(r.stdout.strip()[-120:])
         if r.returncode:
             bad.append("build_ics ishlamadi: " + r.stderr[-200:])
-    (dbad, dold), (hbad, hold) = de_progs(), ht_progs()
-    bad += grant_dates() + match_numbers() + uni_counts() + fee_examples() + uni_facts() + uk_courses() + dbad + hbad
+    (dbad, dold), (hbad, hold), (ibad, iold) = de_progs(), ht_progs(), it_progs()
+    bad += grant_dates() + match_numbers() + uni_counts() + fee_examples() + uni_facts() + uk_courses() + dbad + hbad + ibad
     if dold:
         print(f"deprog.json: {len(dold)} ta muddat o'tgan, yangi sanani tekshiring: " + "; ".join(dold[:12]))
     if hold:
         print(f"htprog.json: {len(hold)} ta muddat o'tgan, yangi sanani tekshiring: " + "; ".join(hold[:12]))
+    if iold:
+        print(f"itprog.json: {len(iold)} ta dasturning oxirgi oynasi o'tgan, yangi sanani tekshiring: " + "; ".join(iold[:12]))
     if "noindex" not in Path("index.html").read_text():
         bad.append("index.html da noindex yo'q")
     print("\n".join("XATO " + b for b in bad) if bad else "HAMMASI JOYIDA")

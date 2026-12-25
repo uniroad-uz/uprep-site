@@ -8,4 +8,31 @@ X-WR-CALDESC:Catania: application deadlines. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:67a4db4412164c75b4d4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Catania: 10 English-taught master's programmes 2027/28\, non-EU (da
+ tes the university calls expected)
+DESCRIPTION:10 English-taught master's programmes 2027/28\, non-EU (dates t
+ he university calls expected) (02.02 – 12.03.2027)\nApply: https://www.u
+ nict.it/en/education/masters-degree-programmes-taught-english\n\nRequireme
+ nts and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-un
+ ict/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unict/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Catania: 10 English-taught master's programmes 202
+ 7/28\, non-EU (dates the university calls expected)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Catania: 10 English-taught master's programmes 2027/2
+ 8\, non-EU (dates the university calls expected)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

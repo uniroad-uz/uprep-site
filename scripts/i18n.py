@@ -112,7 +112,7 @@ def overlay(o, tm):
 
 
 def files():
-    return sorted(p for p in glob.glob(os.path.join(ROOT, "content", "*.json")) if os.path.basename(p) not in ("photos.json", "courses.json", "deprog.json", "htprog.json"))  # names and licences are not translated
+    return sorted(p for p in glob.glob(os.path.join(ROOT, "content", "*.json")) if os.path.basename(p) not in ("photos.json", "courses.json", "deprog.json", "htprog.json", "itprog.json"))  # names and licences are not translated
 
 
 def name_of(p):

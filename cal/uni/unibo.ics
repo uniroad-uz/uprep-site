@@ -9,119 +9,180 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ae4d604ee778b5ae9fbd@uniroad
+UID:5d550e92a4b287057912@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Bologna (Unibo): Magistratura 2027/28: 1-oqim (faqat non-EU\, Artif
- icial Intelligence'dan tashqari)
-DESCRIPTION:Magistratura 2027/28: 1-oqim (faqat non-EU\, Artificial Intelli
- gence'dan tashqari) (26.11.2026 – 12.01.2027)\nAriza: https://studenti.u
- nibo.it/sol/welcome.htm?siteLanguage=en\n\nTalablar va hujjatlar: https://
- uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Muhandislik magistraturalari 2027/28: 1-oqim (faqa
+ t non-EU)
+DESCRIPTION:Muhandislik magistraturalari 2027/28: 1-oqim (faqat non-EU) (26
+ .11.2026 – 12.01.2027)\nAriza: https://studenti.unibo.it/sol/welcome.htm
+ ?siteLanguage=en\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/up
+ rep-site/#uni-unibo/qabul
 URL:https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Magistratura 2027/28: 1-oqim (f
- aqat non-EU\, Artificial Intelligence'dan tashqari)
+DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Muhandislik magistraturalari 20
+ 27/28: 1-oqim (faqat non-EU)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Bologna (Unibo): Magistratura 2027/28: 1-oqim (faqat no
- n-EU\, Artificial Intelligence'dan tashqari)
+DESCRIPTION:Ertaga: Bologna (Unibo): Muhandislik magistraturalari 2027/28: 
+ 1-oqim (faqat non-EU)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7bc986e7190dfd2efc19@uniroad
+UID:d38a692f02483414573a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:Bologna (Unibo): Magistratura 2027/28: 2-oqim
-DESCRIPTION:Magistratura 2027/28: 2-oqim (13.01 – 09.03.2027)\nAriza: htt
- ps://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nTalablar va hujj
- atlar: https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Muhandislik magistraturalari 2027/28: 2-oqim
+DESCRIPTION:Muhandislik magistraturalari 2027/28: 2-oqim (13.01 – 09.03.2
+ 027)\nAriza: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\n
+ Talablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-unibo/
+ qabul
 URL:https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Magistratura 2027/28: 2-oqim
+DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Muhandislik magistraturalari 20
+ 27/28: 2-oqim
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Bologna (Unibo): Magistratura 2027/28: 2-oqim
+DESCRIPTION:Ertaga: Bologna (Unibo): Muhandislik magistraturalari 2027/28: 
+ 2-oqim
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9d268d54a783f7bb1470@uniroad
+UID:894b326c7f7b49ff5a60@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Bologna (Unibo): European Studies (bakalavr) 2027/28
+DESCRIPTION:European Studies (bakalavr) 2027/28 (01.04.2027)\nAriza: https:
+ //studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nTalablar va hujjatl
+ ar: https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Bologna (Unibo): European Studies (bakalavr) 202
+ 7/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Bologna (Unibo): European Studies (bakalavr) 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:73b714e8aaf1b87fb6cc@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-SUMMARY:Bologna (Unibo): Magistratura 2027/28: 3-oqim tugaydi
-DESCRIPTION:Magistratura 2027/28: 3-oqim tugaydi (08.04.2027)\nAriza: https
- ://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nTalablar va hujjat
- lar: https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Muhandislik magistraturalari 2027/28: 3-oqim tugay
+ di
+DESCRIPTION:Muhandislik magistraturalari 2027/28: 3-oqim tugaydi (08.04.202
+ 7)\nAriza: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nTa
+ lablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-unibo/qa
+ bul
 URL:https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Magistratura 2027/28: 3-oqim tu
- gaydi
+DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Muhandislik magistraturalari 20
+ 27/28: 3-oqim tugaydi
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Bologna (Unibo): Magistratura 2027/28: 3-oqim tugaydi
+DESCRIPTION:Ertaga: Bologna (Unibo): Muhandislik magistraturalari 2027/28: 
+ 3-oqim tugaydi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:003151846bf25d83e235@uniroad
+UID:920a9e8813bd84cafc9b@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Bologna (Unibo): Management and Economics (bakalavr) 2027/28: 1-sar
+ alash
+DESCRIPTION:Management and Economics (bakalavr) 2027/28: 1-saralash (02.02 
+ – 15.04.2027)\nAriza: https://studenti.unibo.it/sol/welcome.htm?siteLang
+ uage=en\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/
+ #uni-unibo/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Management and Economics (bakal
+ avr) 2027/28: 1-saralash
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Bologna (Unibo): Management and Economics (bakalavr) 20
+ 27/28: 1-saralash
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22d01c56566eaff7e722@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
-SUMMARY:Bologna (Unibo): Magistratura 2027/28: 4-oqim tugaydi
-DESCRIPTION:Magistratura 2027/28: 4-oqim tugaydi (18.05.2027)\nAriza: https
- ://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nTalablar va hujjat
- lar: https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Muhandislik magistraturalari 2027/28: 4-oqim tugay
+ di
+DESCRIPTION:Muhandislik magistraturalari 2027/28: 4-oqim tugaydi (18.05.202
+ 7)\nAriza: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nTa
+ lablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-unibo/qa
+ bul
 URL:https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Magistratura 2027/28: 4-oqim tu
- gaydi
+DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Muhandislik magistraturalari 20
+ 27/28: 4-oqim tugaydi
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Bologna (Unibo): Magistratura 2027/28: 4-oqim tugaydi
+DESCRIPTION:Ertaga: Bologna (Unibo): Muhandislik magistraturalari 2027/28: 
+ 4-oqim tugaydi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:940a31350cc16b5e886e@uniroad
+UID:96e024c07a6dccb93518@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
-SUMMARY:Bologna (Unibo): Magistratura 2027/28: 5-oqim tugaydi
-DESCRIPTION:Magistratura 2027/28: 5-oqim tugaydi (01.07.2027)\nAriza: https
- ://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nTalablar va hujjat
- lar: https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
+SUMMARY:Bologna (Unibo): Muhandislik magistraturalari 2027/28: 5-oqim tugay
+ di
+DESCRIPTION:Muhandislik magistraturalari 2027/28: 5-oqim tugaydi (01.07.202
+ 7)\nAriza: https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en\n\nTa
+ lablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-unibo/qa
+ bul
 URL:https://uniroad-uz.github.io/uprep-site/#uni-unibo/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Magistratura 2027/28: 5-oqim tu
- gaydi
+DESCRIPTION:1 hafta qoldi: Bologna (Unibo): Muhandislik magistraturalari 20
+ 27/28: 5-oqim tugaydi
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Bologna (Unibo): Magistratura 2027/28: 5-oqim tugaydi
+DESCRIPTION:Ertaga: Bologna (Unibo): Muhandislik magistraturalari 2027/28: 
+ 5-oqim tugaydi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

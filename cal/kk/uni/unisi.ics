@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:840bec363daeb4ec2d48@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Siena: Economics (магистратура) 2027/28: ерте ме
@@ -35,28 +35,83 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0d66e514710d7820db1b@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
-SUMMARY:Siena: Economics (магистратура) 2027/28: өтініш 
- мерзімі
-DESCRIPTION:Economics (магистратура) 2027/28: өтініш ме
- рзімі (05.05.2027)\nӨтінім: https://apply.unisi.it/\n\nТала
- птар мен құжаттар: https://uniroad-uz.github.io/uprep-site/
- ?lang=kk#uni-unisi/qabul
+UID:8b5b131b43977c2f4def@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Siena: Economics and Management (бакалавриат) 2027/28: 
+ визасы қажеттер
+DESCRIPTION:Economics and Management (бакалавриат) 2027/28: ви
+ засы қажеттер (18.12.2026 – 05.04.2027)\nӨтінім: https
+ ://apply.unisi.it/\n\nТалаптар мен құжаттар: https://un
+ iroad-uz.github.io/uprep-site/?lang=kk#uni-unisi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unisi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Siena: Economics (магистратур
- а) 2027/28: өтініш мерзімі
+DESCRIPTION:1 апта қалды: Siena: Economics and Management (бак
+ алавриат) 2027/28: визасы қажеттер
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Siena: Economics (магистратура) 2027/28
- : өтініш мерзімі
+DESCRIPTION:Ертең: Siena: Economics and Management (бакалаври
+ ат) 2027/28: визасы қажеттер
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3eb2057f06725ccc1f6c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Басқа бакалавриат және 5–6 жылды
+ қ бағдарламалар 2027/28: визасы қажеттер
+DESCRIPTION:Басқа бакалавриат және 5–6 жылдық 
+ бағдарламалар 2027/28: визасы қажеттер (05.05.2
+ 027)\nӨтінім: https://apply.unisi.it/\n\nТалаптар мен қ
+ ұжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unisi
+ /qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unisi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Siena: Басқа бакалавриат
+  және 5–6 жылдық бағдарламалар 2027/28: виза
+ сы қажеттер
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Siena: Басқа бакалавриат және 5
+ –6 жылдық бағдарламалар 2027/28: визасы қаж
+ еттер
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4ba631d1dba42296ca19@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Магистратура 2027/28: визасы қажетт
+ ер
+DESCRIPTION:Магистратура 2027/28: визасы қажеттер
+  (05.05.2027)\nӨтінім: https://apply.unisi.it/\n\nТалаптар 
+ мен құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#
+ uni-unisi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unisi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Siena: Магистратура 2027/28:
+  визасы қажеттер
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Siena: Магистратура 2027/28: визас
+ ы қажеттер
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

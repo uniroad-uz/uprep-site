@@ -8,4 +8,30 @@ X-WR-CALDESC:Catania: ariza muddatlari. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:67a4db4412164c75b4d4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Catania: Ingliz tilidagi 10 ta magistratura 2027/28\, non-EU (unive
+ rsitet taxminiy deb yozgan)
+DESCRIPTION:Ingliz tilidagi 10 ta magistratura 2027/28\, non-EU (universite
+ t taxminiy deb yozgan) (02.02 – 12.03.2027)\nAriza: https://www.unict.it
+ /en/education/masters-degree-programmes-taught-english\n\nTalablar va hujj
+ atlar: https://uniroad-uz.github.io/uprep-site/#uni-unict/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unict/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Catania: Ingliz tilidagi 10 ta magistratura 2027
+ /28\, non-EU (universitet taxminiy deb yozgan)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Catania: Ingliz tilidagi 10 ta magistratura 2027/28\, n
+ on-EU (universitet taxminiy deb yozgan)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

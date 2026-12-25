@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:533bc92ff2bfe3db6950@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Trento: International Management (магистратура\, бо 
@@ -35,8 +35,34 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:576b0bcf8ad5ebe0ac7c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Trento: Дигар магистратураҳои англисиз
+ абон 2027/28
+DESCRIPTION:Дигар магистратураҳои англисизаб
+ он 2027/28 (14.01 – 04.03.2027)\nАриза: https://international.uni
+ tn.it/\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.github.
+ io/uprep-site/?lang=tg#uni-unitn/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unitn/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Trento: Дигар магистрату
+ раҳои англисизабон 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Trento: Дигар магистратураҳои 
+ англисизабон 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:768b6614818f10528e3b@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Trento: Магистратураҳои итолиёизабон 202
@@ -61,8 +87,34 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:61a18ac13e25143e8c9c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Trento: Бакалавриати CEILS (бо забони англ
+ исӣ) 2027/28
+DESCRIPTION:Бакалавриати CEILS (бо забони англис
+ ӣ) 2027/28 (14.01 – 08.03.2027)\nАриза: https://international.unit
+ n.it/\n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.github.i
+ o/uprep-site/?lang=tg#uni-unitn/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#uni-unitn/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Trento: Бакалавриати CEILS (
+ бо забони англисӣ) 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Trento: Бакалавриати CEILS (бо заб
+ они англисӣ) 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b22a13a0024b9f2242b2@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Trento: Бакалавриати итолиёизабон 2027/28

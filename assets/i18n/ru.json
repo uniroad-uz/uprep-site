@@ -1891,7 +1891,6 @@
 "Narxi bor, arzonidan": "С ценой, сначала дешёвые",
 "Muddati yaqinidan": "По ближайшему сроку",
 "Germaniyada 0 € o'qish puli yo'q degani: semestr to'lovi alohida.": "В Германии 0 € значит, что платы за обучение нет: семестровый взнос отдельно.",
-"Germaniya sanalari Yevropa Ittifoqidan tashqaridagi fuqarolar uchun.": "Даты по Германии указаны для граждан стран вне Евросоюза.",
 "bahorda boshlash uchun": "для начала весной",
 "Bahorda boshlash uchun": "Для начала весной",
 "Oxirgi kun": "Последний день",
@@ -1918,7 +1917,21 @@
 "Rasmiy sahifada jadval qaysi yilniki ekani yozilmagan.": "На официальной странице не указано, за какой год эта таблица.",
 "«Narxi topilmadi»: rasmiy sahifalarda aniq narx yo'q, universitetdan so'rang.": "«Цена не найдена»: на официальных страницах нет точной цены, спросите университет.",
 "Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Britaniya va Germaniyaning asosiy dasturlari, Vengriya va Turkiyaning deyarli hamma dasturlari. Italiyada narx oila daromadiga bog'liq: universitet sahifasida.": "Плата за год, порядок по курсу евро. Основные программы Великобритании и Германии, почти все программы Венгрии и Турции. В Италии цена зависит от дохода семьи: смотрите страницу университета.",
-"Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Vengriyaning 9 ta universiteti. Qolganlarida muddat universitet sahifasida.": "Программы, срок подачи на которые ещё не прошёл: основные программы Великобритании и Германии, 9 университетов Венгрии. По остальным срок на странице университета."
+"taxminiy sana": "дата предварительная",
+"faqat joy qolsa": "только если останутся места",
+"keyin faqat joy qolsa ochiladi": "потом откроется, только если останутся места",
+"Tugagan": "Закончился",
+"Hozir ochiq": "Сейчас открыт",
+"Hali ochilmagan": "Ещё не открыт",
+"2027/28 uchun sana hali e'lon qilinmagan yoki dasturning o'z chaqirig'i bor: rasmiy sahifasini kuzating.": "Дата на 2027/28 ещё не объявлена или у программы свой набор: следите за её официальной страницей.",
+"Rasmiy sahifada oxirgi kun soat «12:00 a.m.» gacha deb yozilgan. Bu yarim tun bo'lishi mumkin: bir kun oldin topshiring.": "На официальной странице указано: в последний день до «12:00 a.m.». Это может быть полночь: подайте на день раньше.",
+"Sananing rasmiy sahifasi": "Официальная страница с датой",
+"Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Italiya va Vengriyaning sanasi e'lon qilingan dasturlari. Qolganlarida muddat universitet sahifasida.": "Программы, срок подачи на которые ещё не прошёл: основные программы Великобритании и Германии, программы Италии и Венгрии с объявленной датой. По остальным срок указан на странице университета.",
+"Italiya va Germaniya sanalari Yevropa Ittifoqidan tashqaridan viza bilan keladigan talabalar uchun.": "Даты Италии и Германии даны для студентов не из ЕС, которые едут по визе.",
+"Muddatlar 2027/28 o'quv yili uchun, chet elda yashaydigan va viza kerak bo'lgan talabalarga.": "Сроки на 2027/28 учебный год, для студентов, которые живут за границей и которым нужна виза.",
+"Sanasi ko'rsatilmagan dasturlarda 2027/28 muddati hali e'lon qilinmagan yoki alohida chaqiriq bor.": "Если даты нет, срок на 2027/28 ещё не объявлен или у программы отдельный набор.",
+"Bu dasturlarning 2027/28 ariza muddatlari hali e'lon qilinmagan. O'tgan yilgi sana yuqorida, «Qachongacha?» qismida.": "Сроки подачи на эти программы на 2027/28 ещё не объявлены. Прошлогодняя дата выше, в блоке «До какого числа?».",
+"Muddati ma'lum": "Срок известен"
 },
 "p": [
 [
@@ -2892,6 +2905,18 @@
 [
 "^≈ belgisi: Yevropa Markaziy bankining (\\d\\d\\.\\d\\d\\.\\d{4}) kursi bo'yicha evroda\\.$",
 "Знак ≈: в евро по курсу Европейского центрального банка на $1."
+],
+[
+"^keyin yana (\\d+) marta ochiladi$",
+"потом откроется ещё $1 {1|раз|раза|раз}"
+],
+[
+"^Oxirgi kuni soat (\\d\\d:\\d\\d) gacha \\(Italiya vaqti\\)\\.$",
+"В последний день до $1 (по времени Италии)."
+],
+[
+"^Rasmiy sahifalar tekshirilgan sana: (.+)$",
+"Официальные страницы проверены: $1"
 ]
 ]
 }

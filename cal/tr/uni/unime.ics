@@ -58,4 +58,28 @@ DESCRIPTION:Yarın: Messina (UniMe): 2027/28: vize gereken non-EU\, 3. ça
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:a9a0c5a9a9dccbfecdad@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Messina (UniMe): Medicine and Surgery (IMAT) 2027/28
+DESCRIPTION:Medicine and Surgery (IMAT) 2027/28 (01.07 – 22.07.2027)\nBa
+ şvuru: https://international.unime.it/study-us/application-and-admission\
+ n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#
+ uni-unime/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unime/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Messina (UniMe): Medicine and Surgery (IMAT) 20
+ 27/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Messina (UniMe): Medicine and Surgery (IMAT) 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

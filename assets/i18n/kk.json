@@ -1895,7 +1895,6 @@
 "Narxi bor, arzonidan": "Бағасы бар, арзанынан",
 "Muddati yaqinidan": "Мерзімі жақынынан",
 "Germaniyada 0 € o'qish puli yo'q degani: semestr to'lovi alohida.": "Германияда 0 € оқу ақысы жоқ дегенді білдіреді: семестрлік жарна бөлек төленеді.",
-"Germaniya sanalari Yevropa Ittifoqidan tashqaridagi fuqarolar uchun.": "Германия күндері Еуропалық одақтан тыс елдердің азаматтарына арналған.",
 "bahorda boshlash uchun": "көктемде бастау үшін",
 "Bahorda boshlash uchun": "Көктемде бастау үшін",
 "Oxirgi kun": "Соңғы күн",
@@ -1922,7 +1921,21 @@
 "Rasmiy sahifada jadval qaysi yilniki ekani yozilmagan.": "Ресми бетте кесте қай жылдікі екені жазылмаған.",
 "«Narxi topilmadi»: rasmiy sahifalarda aniq narx yo'q, universitetdan so'rang.": "«Бағасы табылмады»: ресми беттерде нақты баға жоқ, университеттен сұраңыз.",
 "Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Britaniya va Germaniyaning asosiy dasturlari, Vengriya va Turkiyaning deyarli hamma dasturlari. Italiyada narx oila daromadiga bog'liq: universitet sahifasida.": "Бір жылдық оқу ақысы, еуро бағамы бойынша реттелген. Ұлыбритания мен Германияның негізгі бағдарламалары, Мажарстан мен Түркияның барлық дерлік бағдарламасы. Италияда баға отбасы табысына байланысты: университет бетінде.",
-"Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Vengriyaning 9 ta universiteti. Qolganlarida muddat universitet sahifasida.": "Мерзімі әлі өтпеген бағдарламалар: Ұлыбритания мен Германияның негізгі бағдарламалары, Мажарстанның 9 университеті. Қалғандарының мерзімі университет бетінде."
+"taxminiy sana": "шамамен алынған күн",
+"faqat joy qolsa": "тек орын қалса",
+"keyin faqat joy qolsa ochiladi": "кейін тек орын қалса ашылады",
+"Tugagan": "Аяқталған",
+"Hozir ochiq": "Қазір ашық",
+"Hali ochilmagan": "Әлі ашылған жоқ",
+"2027/28 uchun sana hali e'lon qilinmagan yoki dasturning o'z chaqirig'i bor: rasmiy sahifasini kuzating.": "2027/28 күні әлі жарияланбаған немесе бағдарламаның өз хабарландыруы бар: ресми бетін қадағалаңыз.",
+"Rasmiy sahifada oxirgi kun soat «12:00 a.m.» gacha deb yozilgan. Bu yarim tun bo'lishi mumkin: bir kun oldin topshiring.": "Ресми бетте соңғы күні сағат «12:00 a.m.» дейін деп жазылған. Бұл түн ортасы болуы мүмкін: бір күн бұрын тапсырыңыз.",
+"Sananing rasmiy sahifasi": "Күні көрсетілген ресми бет",
+"Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Italiya va Vengriyaning sanasi e'lon qilingan dasturlari. Qolganlarida muddat universitet sahifasida.": "Соңғы күні әлі өтпеген бағдарламалар: Ұлыбритания мен Германияның негізгі бағдарламалары, Италия мен Венгрияның күні жарияланған бағдарламалары. Қалғандарының мерзімі университет бетінде.",
+"Italiya va Germaniya sanalari Yevropa Ittifoqidan tashqaridan viza bilan keladigan talabalar uchun.": "Италия мен Германияның күндері Еуропалық одақтан тыс жерден визамен келетін студенттерге арналған.",
+"Muddatlar 2027/28 o'quv yili uchun, chet elda yashaydigan va viza kerak bo'lgan talabalarga.": "Мерзімдер 2027/28 оқу жылына, шетелде тұратын және визасы қажет студенттерге.",
+"Sanasi ko'rsatilmagan dasturlarda 2027/28 muddati hali e'lon qilinmagan yoki alohida chaqiriq bor.": "Күні көрсетілмеген бағдарламалардың 2027/28 мерзімі әлі жарияланбаған немесе бөлек хабарландыруы бар.",
+"Bu dasturlarning 2027/28 ariza muddatlari hali e'lon qilinmagan. O'tgan yilgi sana yuqorida, «Qachongacha?» qismida.": "Бұл бағдарламалардың 2027/28 өтінім мерзімдері әлі жарияланбаған. Өткен жылғы күн жоғарыда, «Қай күнге дейін?» бөлігінде.",
+"Muddati ma'lum": "Мерзімі белгілі"
 },
 "p": [
 [
@@ -2896,6 +2909,18 @@
 [
 "^≈ belgisi: Yevropa Markaziy bankining (\\d\\d\\.\\d\\d\\.\\d{4}) kursi bo'yicha evroda\\.$",
 "≈ белгісі: Еуропалық орталық банктің $1 күнгі бағамы бойынша еуромен."
+],
+[
+"^keyin yana (\\d+) marta ochiladi$",
+"кейін тағы $1 рет ашылады"
+],
+[
+"^Oxirgi kuni soat (\\d\\d:\\d\\d) gacha \\(Italiya vaqti\\)\\.$",
+"Соңғы күні сағат $1 дейін (Италия уақыты)."
+],
+[
+"^Rasmiy sahifalar tekshirilgan sana: (.+)$",
+"Ресми беттер тексерілген күн: $1"
 ]
 ]
 }

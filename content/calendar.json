@@ -64,7 +64,7 @@
   {
     "date": "12.01.2027",
     "tag": "Bolonya",
-    "text": "Magistratura 2027/28: 1-oqim tugaydi (faqat non-EU, Artificial Intelligence'dan tashqari, soat 13:00)",
+    "text": "Muhandislik magistraturalari 2027/28: 1-oqim tugaydi (soat 13:00)",
     "ctry": "italiya",
     "uni": "unibo"
   },
@@ -184,7 +184,7 @@
   },
   {
     "date": "04.03.2027",
-    "text": "International Management va italyan tilidagi magistraturalar 2027/28 (soat 12:00)",
+    "text": "Magistratura 2027/28: ariza tugaydi (soat 12:00)",
     "tag": "Trento",
     "ctry": "italiya",
     "uni": "unitn"
@@ -213,7 +213,7 @@
   {
     "date": "09.03.2027",
     "tag": "Bolonya",
-    "text": "Magistratura 2027/28: 2-oqim tugaydi (soat 13:00)",
+    "text": "Muhandislik magistraturalari 2027/28: 2-oqim tugaydi (soat 13:00)",
     "ctry": "italiya",
     "uni": "unibo"
   },
@@ -458,5 +458,47 @@
     "tag": "PoliTo",
     "ctry": "italiya",
     "uni": "polito"
+  },
+  {
+    "date": "12.01.2027",
+    "text": "Business Administration & Economics (bakalavr) 2027/28: viza kerak bo'lganlar uchun yagona raund tugaydi",
+    "tag": "Tor Vergata",
+    "ctry": "italiya",
+    "uni": "torvergata"
+  },
+  {
+    "date": "12.03.2027",
+    "text": "Ingliz tilidagi magistraturalar 2027/28: non-EU arizasi tugaydi (taxminiy sana)",
+    "tag": "Kataniya",
+    "ctry": "italiya",
+    "uni": "unict"
+  },
+  {
+    "date": "26.03.2027",
+    "text": "UniGeApply 2027/28: ariza to'lovining oxirgi kuni (ariza 31.03.2027 gacha)",
+    "tag": "Genova",
+    "ctry": "italiya",
+    "uni": "unige"
+  },
+  {
+    "date": "05.05.2027",
+    "text": "Bakalavr va magistratura 2027/28: viza kerak bo'lganlar uchun qabul tugaydi",
+    "tag": "Siena",
+    "ctry": "italiya",
+    "uni": "unisi"
+  },
+  {
+    "date": "08.05.2027",
+    "text": "Messina: vizaga muhtojlar, 3-chaqiriq tugaydi",
+    "tag": "Messina",
+    "ctry": "italiya",
+    "uni": "unime"
+  },
+  {
+    "date": "17.05.2027",
+    "text": "2027/28: 3-oqim tugaydi (non-EU uchun oxirgisi)",
+    "tag": "Marche",
+    "ctry": "italiya",
+    "uni": "univpm"
   }
 ]

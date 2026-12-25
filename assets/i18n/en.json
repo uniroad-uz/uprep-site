@@ -1889,7 +1889,6 @@
 "Narxi bor, arzonidan": "With a price, cheapest first",
 "Muddati yaqinidan": "Nearest deadline first",
 "Germaniyada 0 € o'qish puli yo'q degani: semestr to'lovi alohida.": "In Germany 0 € means there is no tuition fee: the semester contribution is separate.",
-"Germaniya sanalari Yevropa Ittifoqidan tashqaridagi fuqarolar uchun.": "The dates for Germany are for citizens of countries outside the European Union.",
 "bahorda boshlash uchun": "to start in spring",
 "Bahorda boshlash uchun": "To start in spring",
 "Oxirgi kun": "Deadline",
@@ -1916,7 +1915,21 @@
 "Rasmiy sahifada jadval qaysi yilniki ekani yozilmagan.": "The official page does not say which year the table is for.",
 "«Narxi topilmadi»: rasmiy sahifalarda aniq narx yo'q, universitetdan so'rang.": "“Fee not found”: there is no exact fee on the official pages, ask the university.",
 "Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Britaniya va Germaniyaning asosiy dasturlari, Vengriya va Turkiyaning deyarli hamma dasturlari. Italiyada narx oila daromadiga bog'liq: universitet sahifasida.": "Tuition for one year, sorted by the euro rate. The main courses of the UK and Germany, almost all courses of Hungary and Turkey. In Italy the fee depends on family income: see the university page.",
-"Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Vengriyaning 9 ta universiteti. Qolganlarida muddat universitet sahifasida.": "Courses whose deadline has not passed yet: the main courses of the UK and Germany, 9 universities in Hungary. For the others the deadline is on the university page."
+"taxminiy sana": "expected date",
+"faqat joy qolsa": "only if places are left",
+"keyin faqat joy qolsa ochiladi": "reopens only if places are left",
+"Tugagan": "Closed",
+"Hozir ochiq": "Open now",
+"Hali ochilmagan": "Not open yet",
+"2027/28 uchun sana hali e'lon qilinmagan yoki dasturning o'z chaqirig'i bor: rasmiy sahifasini kuzating.": "The 2027/28 date is not announced yet, or the programme has its own call: watch its official page.",
+"Rasmiy sahifada oxirgi kun soat «12:00 a.m.» gacha deb yozilgan. Bu yarim tun bo'lishi mumkin: bir kun oldin topshiring.": "The official page says the last day ends at “12:00 a.m.”. That may mean midnight: apply a day earlier.",
+"Sananing rasmiy sahifasi": "Official page with the date",
+"Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Italiya va Vengriyaning sanasi e'lon qilingan dasturlari. Qolganlarida muddat universitet sahifasida.": "Programmes whose deadline has not passed yet: the main programmes of the UK and Germany, and the programmes of Italy and Hungary with an announced date. For the rest, see the university page.",
+"Italiya va Germaniya sanalari Yevropa Ittifoqidan tashqaridan viza bilan keladigan talabalar uchun.": "The dates for Italy and Germany are for students from outside the EU who come on a visa.",
+"Muddatlar 2027/28 o'quv yili uchun, chet elda yashaydigan va viza kerak bo'lgan talabalarga.": "Dates are for the 2027/28 academic year, for students who live abroad and need a visa.",
+"Sanasi ko'rsatilmagan dasturlarda 2027/28 muddati hali e'lon qilinmagan yoki alohida chaqiriq bor.": "If a programme shows no date, its 2027/28 deadline is not announced yet or it has a separate call.",
+"Bu dasturlarning 2027/28 ariza muddatlari hali e'lon qilinmagan. O'tgan yilgi sana yuqorida, «Qachongacha?» qismida.": "The 2027/28 deadlines for these programmes are not announced yet. Last year's date is above, under “By when?”.",
+"Muddati ma'lum": "Deadline known"
 },
 "p": [
 [
@@ -2894,6 +2907,18 @@
 [
 "^≈ belgisi: Yevropa Markaziy bankining (\\d\\d\\.\\d\\d\\.\\d{4}) kursi bo'yicha evroda\\.$",
 "The ≈ sign: in euros at the European Central Bank rate of $1."
+],
+[
+"^keyin yana (\\d+) marta ochiladi$",
+"opens $1 more {1|time|times|times} later"
+],
+[
+"^Oxirgi kuni soat (\\d\\d:\\d\\d) gacha \\(Italiya vaqti\\)\\.$",
+"Closes at $1 on the last day (Italian time)."
+],
+[
+"^Rasmiy sahifalar tekshirilgan sana: (.+)$",
+"Official pages checked: $1"
 ]
 ]
 }

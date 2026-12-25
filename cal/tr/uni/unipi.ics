@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:7fd9a28a832ab8fe6387@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Pisa: İngilizce yüksek lisans 2027/28 (birçok program)
@@ -34,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7e77e23bd26430a63852@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Pisa: Sonuçlar (Computer Science)
@@ -55,25 +55,52 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:444901fed82288d9fe89@uniroad
-DTSTAMP:20261223T000000Z
+UID:9c281b327314a25f1629@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:Pisa: Economics yüksek lisansı (yabancı diploma)
-DESCRIPTION:Economics yüksek lisansı (yabancı diploma) (30.04.2027)\nBa
- şvuru: https://applymscenglish.unipi.it/\n\nŞartlar ve belgeler: https:/
- /uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipi/qabul
+SUMMARY:Pisa: Economics\, Digital Intelligence and Change Management\, Engi
+ neering of Paper and Cardboard (yüksek lisans)
+DESCRIPTION:Economics\, Digital Intelligence and Change Management\, Engine
+ ering of Paper and Cardboard (yüksek lisans) (30.04.2027)\nBaşvuru: http
+ s://applymscenglish.unipi.it/\n\nŞartlar ve belgeler: https://uniroad-uz.
+ github.io/uprep-site/?lang=tr#uni-unipi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Pisa: Economics yüksek lisansı (yabancı dipl
- oma)
+DESCRIPTION:1 hafta kaldı: Pisa: Economics\, Digital Intelligence and Chan
+ ge Management\, Engineering of Paper and Cardboard (yüksek lisans)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Pisa: Economics yüksek lisansı (yabancı diploma)
+DESCRIPTION:Yarın: Pisa: Economics\, Digital Intelligence and Change Manag
+ ement\, Engineering of Paper and Cardboard (yüksek lisans)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eac7cde2f4378941884e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Pisa: Exploration and Applied Geophysics (yüksek lisans)
+DESCRIPTION:Exploration and Applied Geophysics (yüksek lisans) (05.09.2027
+ )\nBaşvuru: https://applymscenglish.unipi.it/\n\nŞartlar ve belgeler: ht
+ tps://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unipi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Pisa: Exploration and Applied Geophysics (yüks
+ ek lisans)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Pisa: Exploration and Applied Geophysics (yüksek lisan
+ s)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

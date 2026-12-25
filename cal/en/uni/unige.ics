@@ -9,27 +9,75 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:3b4de3e8626964f7a498@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Genova: UniGeApply 2027/28 (closing date is still approximate)
-DESCRIPTION:UniGeApply 2027/28 (closing date is still approximate) (14.12.2
- 026 – end of March 2027)\nApply: https://unige.it/en/international-enrol
- ment\n\nRequirements and documents: https://uniroad-uz.github.io/uprep-sit
- e/?lang=en#uni-unige/qabul
+UID:2a98d87e65edfe1ac139@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Genova: UniGeApply 2027/28: last day to pay the application fee
+DESCRIPTION:UniGeApply 2027/28: last day to pay the application fee (26.03.
+ 2027)\nApply: https://unige.it/en/international-enrolment\n\nRequirements 
+ and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unige/
+ qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unige/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Genova: UniGeApply 2027/28 (closing date is still 
- approximate)
+DESCRIPTION:1 week left: Genova: UniGeApply 2027/28: last day to pay the ap
+ plication fee
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Genova: UniGeApply 2027/28 (closing date is still app
- roximate)
+DESCRIPTION:Tomorrow: Genova: UniGeApply 2027/28: last day to pay the appli
+ cation fee
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a44916f9e210caa0fe9@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Genova: UniGeApply 2027/28: application (applicants who need a visa
+ )
+DESCRIPTION:UniGeApply 2027/28: application (applicants who need a visa) (1
+ 4.12.2026 – 31.03.2027)\nApply: https://unige.it/en/international-enrolm
+ ent\n\nRequirements and documents: https://uniroad-uz.github.io/uprep-site
+ /?lang=en#uni-unige/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Genova: UniGeApply 2027/28: application (applicant
+ s who need a visa)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Genova: UniGeApply 2027/28: application (applicants w
+ ho need a visa)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bcd06e9a41493f6839c8@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Genova: Results
+DESCRIPTION:Results (28.05.2027)\nApply: https://unige.it/en/international-
+ enrolment\n\nRequirements and documents: https://uniroad-uz.github.io/upre
+ p-site/?lang=en#uni-unige/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Genova: Results
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Genova: Results
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

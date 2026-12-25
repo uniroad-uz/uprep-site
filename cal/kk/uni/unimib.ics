@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:e71b6077579f6fb9c527@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Bicocca: 2027/28: еркін қабылдау бағдарлама
@@ -36,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b94d2a138509d2a40a28@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Bicocca: Тіл сертификаты (1-хабарландыру)
@@ -60,28 +60,57 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c59a374fd6767c9106da@uniroad
-DTSTAMP:20261223T000000Z
+UID:871fa9e63b3faa836438@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
-SUMMARY:Bicocca: Шектеулі орынды бағдарламалар (
- мысалы\, Scienze biologiche)
-DESCRIPTION:Шектеулі орынды бағдарламалар (мы
- салы\, Scienze biologiche) (11.01 – 08.03.2027)\nӨтінім: https
- ://apply.unimib.it/\n\nТалаптар мен құжаттар: https://u
- niroad-uz.github.io/uprep-site/?lang=kk#uni-unimib/qabul
+SUMMARY:Bicocca: Орны шектеулі бағдарламалар (мы
+ салы Scienze biologiche\, Marketing and Global Markets)
+DESCRIPTION:Орны шектеулі бағдарламалар (мыса
+ лы Scienze biologiche\, Marketing and Global Markets) (11.01 – 08.03.2
+ 027)\nӨтінім: https://apply.unimib.it/\n\nТалаптар мен қ
+ ұжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unimi
+ b/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unimib/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Bicocca: Шектеулі орынды 
- бағдарламалар (мысалы\, Scienze biologiche)
+DESCRIPTION:1 апта қалды: Bicocca: Орны шектеулі ба
+ ғдарламалар (мысалы Scienze biologiche\, Marketing and Gl
+ obal Markets)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Bicocca: Шектеулі орынды бағдар
- ламалар (мысалы\, Scienze biologiche)
+DESCRIPTION:Ертең: Bicocca: Орны шектеулі бағдарла
+ малар (мысалы Scienze biologiche\, Marketing and Global Markets
+ )
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ae02e33e78b4f21c762a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Bicocca: Marine Sciences (магистратура) 2027/28: 2-ха
+ барландыру
+DESCRIPTION:Marine Sciences (магистратура) 2027/28: 2-хаба
+ рландыру (15.01 – 16.03.2027)\nӨтінім: https://apply.unimi
+ b.it/\n\nТалаптар мен құжаттар: https://uniroad-uz.gith
+ ub.io/uprep-site/?lang=kk#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Bicocca: Marine Sciences (магистр
+ атура) 2027/28: 2-хабарландыру
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Bicocca: Marine Sciences (магистратура)
+  2027/28: 2-хабарландыру
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

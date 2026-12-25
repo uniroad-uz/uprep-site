@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:533bc92ff2bfe3db6950@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Trento: International Management (магистратура на а
@@ -35,8 +35,34 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:576b0bcf8ad5ebe0ac7c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Trento: Другие магистратуры на английск
+ ом 2027/28
+DESCRIPTION:Другие магистратуры на английском
+  2027/28 (14.01 – 04.03.2027)\nЗаявка: https://international.unitn
+ .it/\n\nТребования и документы: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=ru#uni-unitn/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unitn/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Trento: Другие маги
+ стратуры на английском 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Trento: Другие магистратуры н
+ а английском 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:768b6614818f10528e3b@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Trento: Магистратуры на итальянском 2027/2
@@ -61,8 +87,34 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:61a18ac13e25143e8c9c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Trento: Бакалавриат CEILS (на английском) 20
+ 27/28
+DESCRIPTION:Бакалавриат CEILS (на английском) 2027/2
+ 8 (14.01 – 08.03.2027)\nЗаявка: https://international.unitn.it/\n\
+ nТребования и документы: https://uniroad-uz.github.io/
+ uprep-site/?lang=ru#uni-unitn/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#uni-unitn/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Trento: Бакалавриат
+  CEILS (на английском) 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Trento: Бакалавриат CEILS (на анг
+ лийском) 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b22a13a0024b9f2242b2@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Trento: Бакалавриат на итальянском 2027/28

@@ -9,27 +9,73 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:3b4de3e8626964f7a498@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Genova: UniGeApply 2027/28 (kapanış tarihi henüz yaklaşık)
-DESCRIPTION:UniGeApply 2027/28 (kapanış tarihi henüz yaklaşık) (14.12.
- 2026 – Mart sonu 2027)\nBaşvuru: https://unige.it/en/international-enro
- lment\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?la
- ng=tr#uni-unige/qabul
+UID:2a98d87e65edfe1ac139@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Genova: UniGeApply 2027/28: başvuru ücreti için son gün
+DESCRIPTION:UniGeApply 2027/28: başvuru ücreti için son gün (26.03.2027
+ )\nBaşvuru: https://unige.it/en/international-enrolment\n\nŞartlar ve be
+ lgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unige/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unige/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Genova: UniGeApply 2027/28 (kapanış tarihi he
- nüz yaklaşık)
+DESCRIPTION:1 hafta kaldı: Genova: UniGeApply 2027/28: başvuru ücreti i
+ çin son gün
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Genova: UniGeApply 2027/28 (kapanış tarihi henüz yak
- laşık)
+DESCRIPTION:Yarın: Genova: UniGeApply 2027/28: başvuru ücreti için son 
+ gün
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a44916f9e210caa0fe9@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Genova: UniGeApply 2027/28: başvuru (vizeye ihtiyacı olanlar)
+DESCRIPTION:UniGeApply 2027/28: başvuru (vizeye ihtiyacı olanlar) (14.12.
+ 2026 – 31.03.2027)\nBaşvuru: https://unige.it/en/international-enrolmen
+ t\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=t
+ r#uni-unige/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Genova: UniGeApply 2027/28: başvuru (vizeye ih
+ tiyacı olanlar)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Genova: UniGeApply 2027/28: başvuru (vizeye ihtiyacı 
+ olanlar)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bcd06e9a41493f6839c8@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Genova: Sonuçlar
+DESCRIPTION:Sonuçlar (28.05.2027)\nBaşvuru: https://unige.it/en/internati
+ onal-enrolment\n\nŞartlar ve belgeler: https://uniroad-uz.github.io/uprep
+ -site/?lang=tr#uni-unige/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#uni-unige/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Genova: Sonuçlar
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Genova: Sonuçlar
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

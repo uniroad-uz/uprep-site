@@ -9,6 +9,32 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:833e7bcab88b7d4cf9d1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Tor Vergata: Business Administration & Economics (bakalavr) 2027/28
+ : viza kerak bo'lganlar uchun yagona raund
+DESCRIPTION:Business Administration & Economics (bakalavr) 2027/28: viza ke
+ rak bo'lganlar uchun yagona raund (21.12.2026 – 12.01.2027)\nAriza: http
+ s://web.uniroma2.it/en/percorso/admissions\n\nTalablar va hujjatlar: https
+ ://uniroad-uz.github.io/uprep-site/#uni-torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Tor Vergata: Business Administration & Economics
+  (bakalavr) 2027/28: viza kerak bo'lganlar uchun yagona raund
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Tor Vergata: Business Administration & Economics (bakal
+ avr) 2027/28: viza kerak bo'lganlar uchun yagona raund
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:9f3abcdd97140e05fa01@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270121
@@ -86,6 +112,54 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:1802ed2b0354f827cbd4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Tor Vergata: Economics (magistratura) 2027/28: 1-oyna
+DESCRIPTION:Economics (magistratura) 2027/28: 1-oyna (11.01 – 25.02.2027)
+ \nAriza: https://web.uniroma2.it/en/percorso/admissions\n\nTalablar va huj
+ jatlar: https://uniroad-uz.github.io/uprep-site/#uni-torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Tor Vergata: Economics (magistratura) 2027/28: 1
+ -oyna
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Tor Vergata: Economics (magistratura) 2027/28: 1-oyna
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c8f365d335b3d41d2fe@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Tor Vergata: Finance and Banking (magistratura) 2027/28: 1-oyna
+DESCRIPTION:Finance and Banking (magistratura) 2027/28: 1-oyna (11.01 – 1
+ 1.03.2027)\nAriza: https://web.uniroma2.it/en/percorso/admissions\n\nTalab
+ lar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-torvergata/
+ qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Tor Vergata: Finance and Banking (magistratura) 
+ 2027/28: 1-oyna
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Tor Vergata: Finance and Banking (magistratura) 2027/28
+ : 1-oyna
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:a05af3c087c541b84ac9@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270406
@@ -106,6 +180,80 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Tor Vergata: Global Governance (bakalavr) 2027/28: 3-ra
  und
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6369bfdc1d72d4e7c00b@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Tor Vergata: Economics (magistratura) 2027/28: 2-oyna
+DESCRIPTION:Economics (magistratura) 2027/28: 2-oyna (01.03 – 27.05.2027)
+ \nAriza: https://web.uniroma2.it/en/percorso/admissions\n\nTalablar va huj
+ jatlar: https://uniroad-uz.github.io/uprep-site/#uni-torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Tor Vergata: Economics (magistratura) 2027/28: 2
+ -oyna
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Tor Vergata: Economics (magistratura) 2027/28: 2-oyna
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7ed1421262b6dc46dd72@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Tor Vergata: European Economy and Business Law (magistratura) 2027/
+ 28
+DESCRIPTION:European Economy and Business Law (magistratura) 2027/28 (10.12
+ .2026 – 28.05.2027)\nAriza: https://web.uniroma2.it/en/percorso/admissio
+ ns\n\nTalablar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-
+ torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Tor Vergata: European Economy and Business Law (
+ magistratura) 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Tor Vergata: European Economy and Business Law (magistr
+ atura) 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d044ae52bbe4c7b9f617@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Tor Vergata: Finance and Banking (magistratura) 2027/28: 2-oyna
+DESCRIPTION:Finance and Banking (magistratura) 2027/28: 2-oyna (22.03 – 2
+ 8.05.2027)\nAriza: https://web.uniroma2.it/en/percorso/admissions\n\nTalab
+ lar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-torvergata/
+ qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Tor Vergata: Finance and Banking (magistratura) 
+ 2027/28: 2-oyna
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Tor Vergata: Finance and Banking (magistratura) 2027/28
+ : 2-oyna
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

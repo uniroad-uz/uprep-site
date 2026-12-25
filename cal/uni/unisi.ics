@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:840bec363daeb4ec2d48@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Siena: Economics (magistratura) 2027/28: oldindan muddat
@@ -33,25 +33,75 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0d66e514710d7820db1b@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
-SUMMARY:Siena: Economics (magistratura) 2027/28: ariza muddati
-DESCRIPTION:Economics (magistratura) 2027/28: ariza muddati (05.05.2027)\nA
- riza: https://apply.unisi.it/\n\nTalablar va hujjatlar: https://uniroad-uz
- .github.io/uprep-site/#uni-unisi/qabul
+UID:8b5b131b43977c2f4def@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Siena: Economics and Management (bakalavr) 2027/28: viza kerak bo'l
+ ganlar
+DESCRIPTION:Economics and Management (bakalavr) 2027/28: viza kerak bo'lgan
+ lar (18.12.2026 – 05.04.2027)\nAriza: https://apply.unisi.it/\n\nTalabla
+ r va hujjatlar: https://uniroad-uz.github.io/uprep-site/#uni-unisi/qabul
 URL:https://uniroad-uz.github.io/uprep-site/#uni-unisi/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Siena: Economics (magistratura) 2027/28: ariza m
- uddati
+DESCRIPTION:1 hafta qoldi: Siena: Economics and Management (bakalavr) 2027/
+ 28: viza kerak bo'lganlar
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Siena: Economics (magistratura) 2027/28: ariza muddati
+DESCRIPTION:Ertaga: Siena: Economics and Management (bakalavr) 2027/28: viz
+ a kerak bo'lganlar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3eb2057f06725ccc1f6c@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Boshqa bakalavr va 5–6 yillik dasturlar 2027/28: viza kera
+ k bo'lganlar
+DESCRIPTION:Boshqa bakalavr va 5–6 yillik dasturlar 2027/28: viza kerak b
+ o'lganlar (05.05.2027)\nAriza: https://apply.unisi.it/\n\nTalablar va hujj
+ atlar: https://uniroad-uz.github.io/uprep-site/#uni-unisi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unisi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Siena: Boshqa bakalavr va 5–6 yillik dasturlar
+  2027/28: viza kerak bo'lganlar
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Siena: Boshqa bakalavr va 5–6 yillik dasturlar 2027/2
+ 8: viza kerak bo'lganlar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4ba631d1dba42296ca19@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Magistratura 2027/28: viza kerak bo'lganlar
+DESCRIPTION:Magistratura 2027/28: viza kerak bo'lganlar (05.05.2027)\nAriza
+ : https://apply.unisi.it/\n\nTalablar va hujjatlar: https://uniroad-uz.git
+ hub.io/uprep-site/#uni-unisi/qabul
+URL:https://uniroad-uz.github.io/uprep-site/#uni-unisi/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Siena: Magistratura 2027/28: viza kerak bo'lganl
+ ar
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Siena: Magistratura 2027/28: viza kerak bo'lganlar
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

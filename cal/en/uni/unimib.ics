@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:e71b6077579f6fb9c527@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Bicocca: 2027/28: open-admission programmes\, 1st call
@@ -34,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b94d2a138509d2a40a28@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Bicocca: Language certificate (1st call)
@@ -55,28 +55,51 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c59a374fd6767c9106da@uniroad
-DTSTAMP:20261223T000000Z
+UID:871fa9e63b3faa836438@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
-SUMMARY:Bicocca: Programmes with limited places (for example Scienze biolog
- iche)
-DESCRIPTION:Programmes with limited places (for example Scienze biologiche)
-  (11.01 – 08.03.2027)\nApply: https://apply.unimib.it/\n\nRequirements a
- nd documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unimib/
- qabul
+SUMMARY:Bicocca: Programmes with limited places (such as Scienze biologiche
+ \, Marketing and Global Markets)
+DESCRIPTION:Programmes with limited places (such as Scienze biologiche\, Ma
+ rketing and Global Markets) (11.01 – 08.03.2027)\nApply: https://apply.u
+ nimib.it/\n\nRequirements and documents: https://uniroad-uz.github.io/upre
+ p-site/?lang=en#uni-unimib/qabul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unimib/qabul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Bicocca: Programmes with limited places (for examp
- le Scienze biologiche)
+DESCRIPTION:1 week left: Bicocca: Programmes with limited places (such as S
+ cienze biologiche\, Marketing and Global Markets)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bicocca: Programmes with limited places (for example 
- Scienze biologiche)
+DESCRIPTION:Tomorrow: Bicocca: Programmes with limited places (such as Scie
+ nze biologiche\, Marketing and Global Markets)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ae02e33e78b4f21c762a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Bicocca: Marine Sciences (master's) 2027/28: call 2
+DESCRIPTION:Marine Sciences (master's) 2027/28: call 2 (15.01 – 16.03.202
+ 7)\nApply: https://apply.unimib.it/\n\nRequirements and documents: https:/
+ /uniroad-uz.github.io/uprep-site/?lang=en#uni-unimib/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-unimib/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Bicocca: Marine Sciences (master's) 2027/28: call 
+ 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bicocca: Marine Sciences (master's) 2027/28: call 2
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

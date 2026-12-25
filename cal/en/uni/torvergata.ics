@@ -9,6 +9,33 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:833e7bcab88b7d4cf9d1@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Tor Vergata: Business Administration & Economics (bachelor's) 2027/
+ 28: the only round for applicants who need a visa
+DESCRIPTION:Business Administration & Economics (bachelor's) 2027/28: the o
+ nly round for applicants who need a visa (21.12.2026 – 12.01.2027)\nAppl
+ y: https://web.uniroma2.it/en/percorso/admissions\n\nRequirements and docu
+ ments: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-torvergata/qab
+ ul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Tor Vergata: Business Administration & Economics (
+ bachelor's) 2027/28: the only round for applicants who need a visa
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tor Vergata: Business Administration & Economics (bac
+ helor's) 2027/28: the only round for applicants who need a visa
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:9f3abcdd97140e05fa01@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270121
@@ -86,6 +113,55 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:1802ed2b0354f827cbd4@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Tor Vergata: Economics (master's) 2027/28: window 1
+DESCRIPTION:Economics (master's) 2027/28: window 1 (11.01 – 25.02.2027)\n
+ Apply: https://web.uniroma2.it/en/percorso/admissions\n\nRequirements and 
+ documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-torvergata
+ /qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Tor Vergata: Economics (master's) 2027/28: window 
+ 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tor Vergata: Economics (master's) 2027/28: window 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c8f365d335b3d41d2fe@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Tor Vergata: Finance and Banking (master's) 2027/28: window 1
+DESCRIPTION:Finance and Banking (master's) 2027/28: window 1 (11.01 – 11.
+ 03.2027)\nApply: https://web.uniroma2.it/en/percorso/admissions\n\nRequire
+ ments and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-
+ torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Tor Vergata: Finance and Banking (master's) 2027/2
+ 8: window 1
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tor Vergata: Finance and Banking (master's) 2027/28: 
+ window 1
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:a05af3c087c541b84ac9@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270406
@@ -107,6 +183,80 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: Tor Vergata: Global Governance (bachelor's) 2027/28: 
  round 3
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6369bfdc1d72d4e7c00b@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Tor Vergata: Economics (master's) 2027/28: window 2
+DESCRIPTION:Economics (master's) 2027/28: window 2 (01.03 – 27.05.2027)\n
+ Apply: https://web.uniroma2.it/en/percorso/admissions\n\nRequirements and 
+ documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-torvergata
+ /qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Tor Vergata: Economics (master's) 2027/28: window 
+ 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tor Vergata: Economics (master's) 2027/28: window 2
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7ed1421262b6dc46dd72@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Tor Vergata: European Economy and Business Law (master's) 2027/28
+DESCRIPTION:European Economy and Business Law (master's) 2027/28 (10.12.202
+ 6 – 28.05.2027)\nApply: https://web.uniroma2.it/en/percorso/admissions\n
+ \nRequirements and documents: https://uniroad-uz.github.io/uprep-site/?lan
+ g=en#uni-torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Tor Vergata: European Economy and Business Law (ma
+ ster's) 2027/28
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tor Vergata: European Economy and Business Law (maste
+ r's) 2027/28
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d044ae52bbe4c7b9f617@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Tor Vergata: Finance and Banking (master's) 2027/28: window 2
+DESCRIPTION:Finance and Banking (master's) 2027/28: window 2 (22.03 – 28.
+ 05.2027)\nApply: https://web.uniroma2.it/en/percorso/admissions\n\nRequire
+ ments and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#uni-
+ torvergata/qabul
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#uni-torvergata/qabul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Tor Vergata: Finance and Banking (master's) 2027/2
+ 8: window 2
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tor Vergata: Finance and Banking (master's) 2027/28: 
+ window 2
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

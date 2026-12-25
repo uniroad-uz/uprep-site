@@ -168,31 +168,62 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c99ac04095eca26a175f@uniroad
+UID:0347fe7e3f5019d88871@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Болоня: Магистратура 2027/28: ҷараёни 1 б
- а охир мерасад (танҳо non-EU\, ба ғайр аз Artific
- ial Intelligence\, соати 13:00)
-DESCRIPTION:Магистратура 2027/28: ҷараёни 1 ба охи
- р мерасад (танҳо non-EU\, ба ғайр аз Artificial Intel
- ligence\, соати 13:00) (12.01.2027)\n\nҲамаи мӯҳлатҳо: h
- ttps://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+SUMMARY:Tor Vergata: Business Administration & Economics (бакалавр
+ иат) 2027/28: ягона давр барои онҳое\, ки раво
+ дид лозим доранд\, ба охир мерасад
+DESCRIPTION:Business Administration & Economics (бакалавриат) 20
+ 27/28: ягона давр барои онҳое\, ки раводид л
+ озим доранд\, ба охир мерасад (12.01.2027)\n\nҲа
+ маи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#
+ kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Болоня: Магистратура 2
- 027/28: ҷараёни 1 ба охир мерасад (танҳо non-EU\,
-  ба ғайр аз Artificial Intelligence\, соати 13:00)
+DESCRIPTION:1 ҳафта монд: Tor Vergata: Business Administration & E
+ conomics (бакалавриат) 2027/28: ягона давр барои 
+ онҳое\, ки раводид лозим доранд\, ба охир 
+ мерасад
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Болоня: Магистратура 2027/28: ҷ
- араёни 1 ба охир мерасад (танҳо non-EU\, ба ға
- йр аз Artificial Intelligence\, соати 13:00)
+DESCRIPTION:Фардо: Tor Vergata: Business Administration & Economics (
+ бакалавриат) 2027/28: ягона давр барои онҳое
+ \, ки раводид лозим доранд\, ба охир мерас
+ ад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:848d09e62b4e1dda4651@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Болоня: Магистратураҳои муҳандисӣ 202
+ 7/28: ҷараёни 1 ба охир мерасад (соати 13:00)
+DESCRIPTION:Магистратураҳои муҳандисӣ 2027/28: ҷа
+ раёни 1 ба охир мерасад (соати 13:00) (12.01.2027)\
+ n\nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?l
+ ang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Болоня: Магистратураҳ
+ ои муҳандисӣ 2027/28: ҷараёни 1 ба охир мерас
+ ад (соати 13:00)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Болоня: Магистратураҳои муҳ
+ андисӣ 2027/28: ҷараёни 1 ба охир мерасад (со
+ ати 13:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -638,29 +669,27 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:62d029816c56f992bae3@uniroad
+UID:1177010f9e9fe654c1f5@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Trento: International Management ва магистратураҳо
- и итолиёизабон 2027/28 (соати 12:00)
-DESCRIPTION:International Management ва магистратураҳои и
- толиёизабон 2027/28 (соати 12:00) (04.03.2027)\n\nҲама
- и мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kale
- ndar
+SUMMARY:Trento: Магистратура 2027/28: қабули ариза 
+ ба охир мерасад (соати 12:00)
+DESCRIPTION:Магистратура 2027/28: қабули ариза ба 
+ охир мерасад (соати 12:00) (04.03.2027)\n\nҲамаи мӯ
+ ҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Trento: International Management ва м
- агистратураҳои итолиёизабон 2027/28 (соати 
- 12:00)
+DESCRIPTION:1 ҳафта монд: Trento: Магистратура 2027/28
+ : қабули ариза ба охир мерасад (соати 12:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Trento: International Management ва магист
- ратураҳои итолиёизабон 2027/28 (соати 12:00)
+DESCRIPTION:Фардо: Trento: Магистратура 2027/28: қабу
+ ли ариза ба охир мерасад (соати 12:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -719,27 +748,30 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:15799ef08c99d1856d06@uniroad
+UID:964ea50551561a9b2db7@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:Болоня: Магистратура 2027/28: марҳилаи 2 
- анҷом меёбад (соати 13:00)
-DESCRIPTION:Магистратура 2027/28: марҳилаи 2 анҷом
-  меёбад (соати 13:00) (09.03.2027)\n\nҲамаи мӯҳлатҳ
- о: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+SUMMARY:Болоня: Магистратураҳои муҳандисӣ 202
+ 7/28: ҷараёни 2 ба охир мерасад (соати 13:00)
+DESCRIPTION:Магистратураҳои муҳандисӣ 2027/28: ҷа
+ раёни 2 ба охир мерасад (соати 13:00) (09.03.2027)\
+ n\nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?l
+ ang=tg#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Болоня: Магистратура 2
- 027/28: марҳилаи 2 анҷом меёбад (соати 13:00)
+DESCRIPTION:1 ҳафта монд: Болоня: Магистратураҳ
+ ои муҳандисӣ 2027/28: ҷараёни 2 ба охир мерас
+ ад (соати 13:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Болоня: Магистратура 2027/28: м
- арҳилаи 2 анҷом меёбад (соати 13:00)
+DESCRIPTION:Фардо: Болоня: Магистратураҳои муҳ
+ андисӣ 2027/28: ҷараёни 2 ба охир мерасад (со
+ ати 13:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -764,6 +796,35 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: Marche: 2027/28: ҷараёни 2 анҷом меё
  бад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:561e271df8598584b35e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Катания: Магистратураҳои англисизаб
+ он 2027/28: қабули аризаи non-EU ба охир мераса
+ д (санаи тахминӣ)
+DESCRIPTION:Магистратураҳои англисизабон 2027/28
+ : қабули аризаи non-EU ба охир мерасад (сана
+ и тахминӣ) (12.03.2027)\n\nҲамаи мӯҳлатҳо: https://un
+ iroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Катания: Магистратура
+ ҳои англисизабон 2027/28: қабули аризаи non-EU 
+ ба охир мерасад (санаи тахминӣ)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Катания: Магистратураҳои ан
+ глисизабон 2027/28: қабули аризаи non-EU ба охи
+ р мерасад (санаи тахминӣ)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -817,6 +878,33 @@ ACTION:DISPLAY
 DESCRIPTION:Фардо: Messina: Мессина: даъвати 2 баро
  и онҳое\, ки виза лозим доранд\, анҷом меё
  бад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4bb992ea49c616178a5d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Генуя: UniGeApply 2027/28: рӯзи охирини пардо
+ хти ҳаққи ариза (ариза то 31.03.2027)
+DESCRIPTION:UniGeApply 2027/28: рӯзи охирини пардохти ҳ
+ аққи ариза (ариза то 31.03.2027) (26.03.2027)\n\nҲама
+ и мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kale
+ ndar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Генуя: UniGeApply 2027/28: рӯзи
+  охирини пардохти ҳаққи ариза (ариза то 31
+ .03.2027)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Генуя: UniGeApply 2027/28: рӯзи охири
+ ни пардохти ҳаққи ариза (ариза то 31.03.2027)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -980,6 +1068,63 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:3ad5b9f6ac3e56eece5e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Siena: Бакалавриат ва магистратура 2027/28
+ : қабул барои онҳое\, ки раводид лозим дор
+ анд\, ба охир мерасад
+DESCRIPTION:Бакалавриат ва магистратура 2027/28: 
+ қабул барои онҳое\, ки раводид лозим дора
+ нд\, ба охир мерасад (05.05.2027)\n\nҲамаи мӯҳла
+ тҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Siena: Бакалавриат ва ма
+ гистратура 2027/28: қабул барои онҳое\, ки ра
+ водид лозим доранд\, ба охир мерасад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Siena: Бакалавриат ва магистра
+ тура 2027/28: қабул барои онҳое\, ки раводид 
+ лозим доранд\, ба охир мерасад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:83e0cf29b06de606f112@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Messina: Мессина: даъвати 3 барои онҳое\, 
+ ки виза лозим доранд\, анҷом меёбад
+DESCRIPTION:Мессина: даъвати 3 барои онҳое\, ки 
+ виза лозим доранд\, анҷом меёбад (08.05.2027)\n\
+ nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lan
+ g=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Messina: Мессина: даъвати 
+ 3 барои онҳое\, ки виза лозим доранд\, анҷо
+ м меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Messina: Мессина: даъвати 3 баро
+ и онҳое\, ки виза лозим доранд\, анҷом меё
+ бад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:3fcdf571b3363a80a78c@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270511
@@ -1030,6 +1175,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: PoliTo: Бакалавриат 2027/28: рӯзи о
  хирини тести CEnT-S
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:79193cfbe6f4b1d5daf7@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Marche: 2027/28: ҷараёни 3 анҷом меёбад (баро
+ и non-EU охирин)
+DESCRIPTION:2027/28: ҷараёни 3 анҷом меёбад (барои n
+ on-EU охирин) (17.05.2027)\n\nҲамаи мӯҳлатҳо: https://u
+ niroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Marche: 2027/28: ҷараёни 3 анҷ
+ ом меёбад (барои non-EU охирин)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Marche: 2027/28: ҷараёни 3 анҷом меё
+ бад (барои non-EU охирин)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
