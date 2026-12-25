@@ -1,20 +1,6 @@
 {
   "title": "Ota-onalar uchun",
-  "lead": "Farzandingiz Italiyada o'qishni xohlayaptimi? Tabiiyki, sizda ko'p savol bor: qancha pul ketadi, viza qanday olinadi, u yerda kim yordam beradi. Bu sahifada shu savollarga ochiq va halol javob berdik.",
-  "facts": [
-    {
-      "big": "{{viza}}",
-      "small": "viza uchun yiliga ko'rsatiladigan mablag' (sarflanmaydi)"
-    },
-    {
-      "big": "{{stip}}",
-      "small": "davlat stipendiyasining minimumi, yiliga (2026/27)"
-    },
-    {
-      "big": "20 soat",
-      "small": "haftasiga talaba qonuniy ishlashi mumkin"
-    }
-  ],
+  "lead": "Farzandingiz chet elda o'qishni xohlayaptimi? Tabiiyki, sizda ko'p savol bor: qancha pul ketadi, viza qanday olinadi, u yerda kim yordam beradi. Davlatni tanlang: javoblar rasmiy manbalardan.",
   "faq": [
     {
       "q": "Italiyada o'qish qancha turadi?",
@@ -66,7 +52,8 @@
     },
     {
       "q": "Uniroad bilan qanday ishlaymiz? Kafolat berasizmi?",
-      "a": "Qabul va vizaga hech kim halol kafolat bera olmaydi: qarorni universitet va elchixona chiqaradi. Biz har bir qadamni to'g'ri va o'z vaqtida bajarishga yordam beramiz.\n\nSaytdagi ma'lumot va vositalar bepul. Ota-ona sifatida istalgan savolni Telegram'da o'zingiz bera olasiz."
+      "a": "Qabul va vizaga hech kim halol kafolat bera olmaydi: qarorni universitet va elchixona chiqaradi. Biz har bir qadamni to'g'ri va o'z vaqtida bajarishga yordam beramiz.\n\nSaytdagi ma'lumot va vositalar bepul. Ota-ona sifatida istalgan savolni Telegram'da o'zingiz bera olasiz.",
+      "all": true
     }
   ],
   "warnings": [
@@ -93,5 +80,44 @@
       "label": "MUR sirkulyari: 2026/27 va 2027/28 qoidalari (PDF)",
       "url": "https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf"
     }
-  ]
+  ],
+  "warnAll": [
+    "Kimdir «vizani 100% olib beraman» desa, ehtiyot bo'ling: buni hech kim kafolatlay olmaydi.",
+    "Universitet va elchixona to'lovlarini faqat ularning rasmiy sayti yoki kassasi orqali to'lang.",
+    "Asl hujjatlarni (pasport, diplom) begona odamga qoldirmang."
+  ],
+  "by": {
+    "italiya": {
+      "docs": [
+        "Farzandingiz 18 yoshga to'lmagan bo'lsa: D viza anketasini ikkala ota-ona elchixonada o'zi imzolaydi. Ota-ona pasport nusxalari, yozma rozilik, tug'ilganlik guvohnomasi (apostil va tarjima bilan) va Italiyada kim javobgar bo'lishi haqidagi hujjat ham kerak."
+      ]
+    },
+    "germaniya": {
+      "docs": [
+        "Viza puli uchun: bloklangan hisobni siz ham to'ldirishingiz mumkin. Oddiy bank ma'lumotnomasi odatda yetmaydi.",
+        "Germaniyada yashaydigan qarindosh yoki tanish bo'lsa, u kafillik xati (Verpflichtungserklärung) bera oladi.",
+        "Farzandingiz 18 yoshga to'lmagan bo'lsa: ota-onaning notarius tasdiqlagan roziligi va tug'ilganlik guvohnomasi."
+      ]
+    },
+    "vengriya": {
+      "docs": [
+        "O'z hisobidan o'qisa: 3 oylik bank ko'chirmasi, homiylik xati va ish joyingizdan ma'lumotnoma, inglizcha notarial tarjima bilan (Toshkent elchixonasi ro'yxati).",
+        "Stipendiya yutgan bo'lsa: bularning o'rniga stipendiya tasdig'i.",
+        "Farzandingiz 18 yoshga to'lmagan bo'lsa: ikkala ota-onaning notarial ruxsatnomasi. Stipendium Hungaricum uchun esa 31.08.2027 da 18 yoshga to'lgan bo'lishi shart."
+      ]
+    },
+    "buyuk-britaniya": {
+      "docs": [
+        "Pul sizning hisobingizda bo'lsa: rozilik xati va qarindoshlik isboti (tug'ilganlik guvohnomasi, tarjimasi bilan).",
+        "Pul ketma-ket 28 kun hisobda tursin: bir kunga ham kerakli summadan kamaysa, ariza rad etilishi mumkin.",
+        "Farzandingiz 18 yoshga to'lmagan bo'lsa: ikkala ota-onaning yozma roziligi va tug'ilganlik guvohnomasi."
+      ]
+    },
+    "turkiya": {
+      "docs": [
+        "Viza uchun: oxirgi 6 oylik bank ko'chirmasi va butun o'qish davriga pul yetishini ko'rsatadigan hujjatlar.",
+        "Farzandingiz 18 yoshga to'lmagan bo'lsa: ota-ona roziligi. Yashash ruxsati uchun tug'ilganlik guvohnomasi ham kerak: apostil va tarjima bilan."
+      ]
+    }
+  }
 }

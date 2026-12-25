@@ -370,8 +370,9 @@ def guide_page(lang, site):
 def parents_page(lang, site):
     P = fx(content("parents", lang, {}))
     b = [f"<h1>{e(P.get('title'))}</h1>", f'<p class="lead">{e(P.get("lead"))}</p>']
+    b.append(f"<h2>{e(T(lang, 'Italiyada o`qish'.replace('`', chr(39))))}</h2>")  # these answers are about Italy; the app page has all five countries
     for f in P.get("faq") or []:
-        b.append(f"<section><h2>{e(f.get('q'))}</h2>{paras(f.get('a'))}</section>")
+        b.append(f"<section><h3>{e(f.get('q'))}</h3>{paras(f.get('a'))}</section>")
     if P.get("warnings"):
         b.append(f"<section><h2>{e(T(lang, 'Ehtiyot bo`ling'.replace('`', chr(39))))}</h2>" + ul(P["warnings"]) + "</section>")
     b.append(sources(lang, P.get("sources")))
