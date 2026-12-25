@@ -2795,13 +2795,19 @@
       });
       for(var i = L.length; i < 3; i++){ var ad = el("button", "cmp-add"); ad.type = "button"; ad.appendChild(ic("add")); ad.appendChild(el("span", null, "Universitet qo'shish")); ad.onclick = function(){ uniPick(add); }; slots.appendChild(ad); }
       var fv = L.length < 3 ? FAV.map(uniById).filter(function(u){ return u && CMP.indexOf(u.id) < 0; }) : [];
-      if(fv.length){ quick.appendChild(el("p", null, "Saqlanganlardan qo'shing")); var cs = el("div", "chips"); fv.slice(0, 8).forEach(function(u){ var b = el("button", "chipf"); b.type = "button"; b.appendChild(flag(u.c)); b.appendChild(el("span", null, uName(u))); b.appendChild(ic("add")); b.onclick = function(){ add(u.id); }; cs.appendChild(b); }); quick.appendChild(cs); }
+      function offer(title, us){ quick.appendChild(el("p", null, title)); var cs = el("div", "chips"); us.forEach(function(u){ var b = el("button", "chipf"); b.type = "button"; b.appendChild(flag(u.c)); b.appendChild(el("span", null, uName(u))); b.appendChild(ic("add")); b.onclick = function(){ add(u.id); }; cs.appendChild(b); }); quick.appendChild(cs); }
+      if(fv.length) offer("Saqlanganlardan qo'shing", fv.slice(0, 8));
       if(L.length){
         var pad = [null, null].slice(0, 3 - L.length), t = cmpTable(L.map(function(u){ return cmpHead(u.c, uName(u), uHref(u)); }).concat(pad)); t.node.classList.add("un"); t.node.style.setProperty("--n", L.length);
         ROWS.forEach(function(r){ if(r[2] && !L.some(r[2])) return; t.row(r[0] === "Kontrakt" && L.every(function(u){ return u.pg; }) ? "Bakalavr kontrakti" : r[0], L.map(r[1]).concat(pad)); });
         t.row("", L.map(function(u){ var h = uniApplyUrl(u); return h ? btn("gold", "link", "Ariza sahifasi", h) : null; }).concat(pad), "act"); box.appendChild(t.node);
         var rn = rateNote(L, "Narxlar yevroga o'girilgan:"); if(rn) box.appendChild(rn);
-      } else if(!fv.length) quick.appendChild(el("p", "muted-note", "Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi."));
+      }
+      if(!fv.length && L.length < 2) need(REST).then(function(){
+        if(!main.isConnected || CMP.length > 1 || quick.firstChild) return;
+        offer("Har davlatdan bittadan: shulardan boshlashingiz mumkin", COPEN.map(function(x){ return topUnis(x, 1)[0]; }).filter(function(u){ return u && CMP.indexOf(u.id) < 0; }));
+        quick.appendChild(el("p", "muted-note", "QS 2027 reytingida yuqori turganlari. Reyting yagona mezon emas: kontrakt, til va talabni ham solishtiring.")); quick.appendChild(el("p", "muted-note", "Universitet kartasidagi «Taqqoslash» tugmasi ham shu yerga qo'shadi."));
+      }, function(){});
       if(focus){ var f = slots.querySelector(".cmp-add") || slots.querySelector(".cmp-s a"); if(f) f.focus({preventScroll:true}); }
     }
     draw();
