@@ -7,9 +7,11 @@
 
 The site's own data (content/): steps, scholarships, universities and content/viza.json (visa by country
 of residence, papers, refusal, renewal, the time after graduation, what could not be found).
-scripts/qollanma_extra.py adds the cost table.
+scripts/qollanma_extra.py adds the cost table. The chapter of programmes (last day, price, language) comes from
+content/itprog.json, deprog.json, htprog.json and courses.json.
 """
 import os
+import re
 import subprocess
 import sys
 
@@ -22,7 +24,7 @@ E = VIZA["countries"]
 
 
 # a chapter whose last page would hold only a line or two is set a little tighter
-SQUEEZE = {"italiya": ["shart"], "germaniya": ["qadam", "viza"], "buyuk-britaniya": ["qadam"], "turkiya": ["qadam"]}
+SQUEEZE = {"italiya": ["shart"], "germaniya": ["qadam", "viza", "hayot"], "buyuk-britaniya": ["qadam", "viza"], "turkiya": ["qadam"]}
 
 
 def blocks(items):
@@ -78,6 +80,134 @@ def dates(cid):
     if not cal:
         return ""
     return chapter("sana", "Yaqin muddatlar", f"{q.TODAY.strftime('%d.%m.%Y')} dan keyingi asosiy sanalar. Har birini rasmiy sahifada qayta tekshiring.") + table(["Sana", "Nima"], [[f"<b>{e(v['date'])}</b>", e(q.event(v))] for _, _, v in cal], "cal2") + "</section>"
+
+
+def money(v, cur):
+    """the price as it is on the site; other currencies also in euro at the rate of the European Central Bank"""
+    if not v:
+        return ""
+    n = f"{float(v):,.0f}".replace(",", " ")
+    if cur == "EUR":
+        return f"<b>{n} €</b>"
+    t = {"GBP": f"£{n}", "USD": f"{n} $", "TRY": f"{n} TL", "HUF": f"{n} Ft"}[cur]
+    return f"<b>{t}</b>" + ("" if cur == "GBP" else f" <i>≈ {float(v) / q.site['rates'][cur]:,.0f} €</i>".replace(",", " "))
+
+
+def day(w):
+    """the last day of a programme as (date to show, a line under it): ~ of last year, dd.mm every year, - not known"""
+    w = str(w or "")
+    if not w or w == "-":
+        return "", ""
+    if w[0] == "~":
+        return "", f"o'tgan yili: {w[1:]}"
+    if len(w) == 5:
+        d = last_day(f"{w}.{q.TODAY.year}")
+        return f"{w}.{q.TODAY.year + (d < q.TODAY)}", "har yili shu kuni"
+    return (w, "") if last_day(w) >= q.TODAY else ("", f"tugagan: {w}")
+
+
+def uk_day(f, x, ucas):
+    own = f[7] if len(f) > 7 else ""
+    if own:
+        return own.rstrip("r"), "tavsiya etilgan kun" if own.endswith("r") else ""
+    if f[0] == "b":
+        first, last = ucas.split("|")
+        last = x.get("db") or last
+        return (first, "") if last_day(first) >= q.TODAY else (last, "faqat joy qolsa")
+    v, k = (x.get("dm") or "|").split("|")
+    if v and v[0] != "~":
+        return v, {"g": "umumiy muddat", "r": "tavsiya etilgan kun"}[k]
+    return "", {"n": "qat'iy muddat yo'q", "a": "odatda avgust oxirigacha", "w": "hali e'lon qilinmagan" + (f", o'tgan yili: {v[1:]}" if v else ""), "": ""}[k]
+
+
+def rows_of(cid, i, u):
+    """the programmes of one university: level, name, page, (last day, line), price, English, grade"""
+    if cid == "buyuk-britaniya":
+        J = PROG[cid]
+        x = J["unis"].get(i) or {}
+        for r in x.get("t", []):
+            f = r.split("|")
+            yield f[0], f[1], f[6], uk_day(f, x, J["_"]["ucas"]), money(f[2], "GBP"), f[4], f[3]
+    elif cid == "germaniya":
+        for r in PROG[cid]["unis"].get(i, []):
+            f = (r.split("|") + ["", ""])[:8]
+            d, n = day(f[6])
+            if f[7]:
+                n = "; ".join(t for t in (n, f"bahor: {day(f[7])[0]}" if day(f[7])[0] else "") if t)
+            fee = "" if not f[2] else "0 €" if f[2].strip("*") == "0" else money(f[2].strip("*"), "EUR") + ("<small>butun dastur</small>" if f[2][-1] == "*" else "")
+            yield f[0], f[1], f[5], (d, n), fee, f[4], f[3].replace(".", ",")
+    elif cid == "italiya":
+        x = PROG[cid]["unis"].get(i) or {}
+        en = {tuple(r.split("|")[:2]): r.split("|") for r in x.get("r", [])}
+        for r in x.get("p", []):
+            f = r.split("|")
+            w = x["w"][f[2]].split("|")
+            left = [m for m in (re.match(r"([~+]?)(.*)-(.+)$", k) for k in w[0].split(";")) if last_day(m[3]) >= q.TODAY]
+            if not left:
+                continue
+            a, z = left[0], left[-1]
+            n = {"~": "taxminiy sana", "+": "faqat joy qolsa"}.get(a[1], "")
+            if len(left) > 1:
+                n = "; ".join(t for t in (n, f"eng oxirgisi {z[3]}" + (", joy qolsa" if z[1] == "+" and a[1] != "+" else "")) if t)
+            o = en.get((f[0], f[1])) or [""] * 6
+            lang = o[2] or "B2"
+            name, src = f[1].split("@")[0], (f[3] if len(f) > 3 and f[3] else w[2] if len(w) > 2 and w[2] else x["src"])
+            page = next((p.get("url") for p in u.get("programmes", []) if p["name"] == name and (len(f[1].split("@")) < 2 or f[1].split("@")[1] in str(p.get("url")))), "")
+            yield f[0], name, page or src, (a[3], n), "", lang, ""
+    else:
+        x = PROG[cid]["unis"].get(i) or {}
+        for r in x.get("p", []):
+            f = (r.split("|") + [""] * 3)[:5]
+            v = (f[2].split() + ["", ""])[:2]
+            yield f[0], f[1], f[3], day(f[4] or x.get("dl")), money(v[0], v[1] or x["cur"]), "", ""
+
+
+HEADS = {"italiya": ["Eng yaqin oxirgi kun", "Ingliz tili"], "germaniya": ["Oxirgi kun", "O'qish puli, semestriga", "Ingliz tili", "Diplom bahosi"],
+         "vengriya": ["Oxirgi kun", "Narxi, yiliga"], "turkiya": ["Narxi, yiliga"], "buyuk-britaniya": ["Oxirgi kun", "Narxi, yiliga", "IELTS", "Kirish bahosi"]}
+ABOUT = {"italiya": "muddat va til talabi", "germaniya": "muddat, narx va talab", "vengriya": "muddat va narx", "turkiya": "narxlar", "buyuk-britaniya": "muddat, narx va talab"}
+LEVELS = [("b", "Bakalavr"), ("c", "Yagona sikl (5–6 yil)"), ("m", "Magistratura")]
+PNOTE = {
+    "italiya": ["Bu yerda faqat 2027/28 muddati rasmiy sahifada topilgan dasturlar bor. Sana Yevropa Ittifoqidan tashqarida yashab, vizaga topshiradiganlar uchun. Qolgan dasturlarning muddati saytda, universitet sahifasida.",
+                "Kontrakt oila daromadiga qarab hisoblanadi: universitetlar jadvaliga qarang. «IELTS 6.0» kabi yozuv: dastur B2 dan aniq ball so'raydi. «B2»: aniq ball ko'rsatilmagan, odatda IELTS 5.5–6.0.",
+                "Eng yaqin muddatga ulgurmasangiz, keyingi oyna ochilishi mumkin: eng oxirgi sanasi yoniga yozilgan. Viza uchun vaqt kerak, shuning uchun birinchi oynalarni tanlang."],
+    "germaniya": ["Muddat 2027-yil kuzida boshlanadigan o'qish uchun, Yevropa Ittifoqidan tashqaridagi fuqarolarga. Narx faqat o'qish puli, bir semestr uchun; semestr to'lovi alohida. «Bahor»: bahorda boshlash uchun oxirgi kun.",
+                  "B2 IELTS bo'yicha 5.5–6.5, C1 esa 7.0–8.0 ga to'g'ri keladi. Diplom bahosi nemis shkalasida: 1,0 eng yaxshi, 4,0 eng past o'tish bahosi."],
+    "vengriya": ["Narx bir o'quv yili uchun, Yevropa Ittifoqidan tashqaridagi talabaga. Stipendium Hungaricum bilan o'qisangiz, bu pul to'lanmaydi, uning muddati ham boshqa: 15.01.2027."],
+    "turkiya": ["Narx bir o'quv yili uchun, xorijlik talabaga. Ko'p universitet 2027/28 narxi va muddatini hali e'lon qilmagan: qaysi yil narxi va 2026-yilda ariza qachon ochilgani universitet nomi yonida."],
+    "buyuk-britaniya": ["Narx 2027/28 o'quv yili, chet ellik talaba uchun. Har universitetning asosiy kurslari berilgan, to'liq ro'yxat saytda.",
+                        "Bakalavr: UCAS'ning asosiy muddatigacha topshirilgan arizalar teng ko'rib chiqiladi, keyin faqat joy qolgan kurslarga qabul qilinadi (oxirgi sanasi universitet nomi ostida). «Umumiy muddat»: universitetning viza kerak bo'lgan talabalarga umumiy muddati, ayrim kurslar ertaroq yopiladi.",
+                        "* universitetning umumiy ingliz tili talabi: ayrim kurslarda balandroq bo'lishi mumkin. AAB, BBC: A-level baholari. 2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq."],
+}
+PROG = {k: q.load(n) for k, n in (("italiya", "itprog"), ("germaniya", "deprog"), ("vengriya", "htprog"), ("turkiya", "htprog"), ("buyuk-britaniya", "courses"))}
+
+
+def programmes(cid, un):
+    """every programme whose price or last day is known, by university; the name opens its official page"""
+    H, body, total, cols = HEADS[cid], "", 0, len(HEADS[cid]) + 1
+    keep = [0, 2] if cid == "italiya" else list(range(len(H)))
+    for u in un:
+        rows = list(rows_of(cid, u.get("rid") or u["id"], u))
+        if not rows:
+            continue
+        total += len(rows)
+        y = (PROG[cid]["unis"].get(u["id"]) or {}) if cid in ("vengriya", "turkiya") else {}
+        year = ", ".join(t for t in (f"{y['y']} narxi" if y.get("y") else "", f"ariza: {u['dueNote']}" if cid == "turkiya" and u.get("dueNote") else "") if t)
+        year = f" <span>{e(year)}</span>" if year else ""
+        body += f'<tr class="pu"><th colspan="{cols}">{e(u.get("short") or u.get("official") or u["name"])}{year}</th></tr>'
+        for k, name in LEVELS:
+            part = [r for r in rows if r[0] == k]
+            if part:
+                x = PROG[cid]["unis"].get(u["id"]) or {}
+                ucas = f' <span>UCAS, joy qolsa {x.get("db") or PROG[cid]["_"]["ucas"].split("|")[1]} gacha</span>' if cid == "buyuk-britaniya" and k == "b" else ""
+                body += f'<tr class="pl"><td colspan="{cols}">{name}{ucas}</td></tr>'
+            for _, n, page, (d, line), *rest in part:
+                due = (f"<b>{e(d)}</b>" if d else "" if line else "topilmadi") + (f"<small>{e(line)}</small>" if line else "")
+                cells = [rest[0] or "–"] if cid == "turkiya" else [due] + [rest[i - 1] or "–" for i in keep[1:]]
+                body += f"<tr><td>{link(n, page)}</td>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>"
+    size = f"{total:,}".replace(",", " ")
+    head = "".join(f"<th>{e(h)}</th>" for h in ["Kurs" if cid == "buyuk-britaniya" else "Dastur"] + H)
+    note = PNOTE[cid] + ([f"≈ belgisi: Yevropa Markaziy bankining {q.site['rates']['day']} kursi bo'yicha evroda."] if "<i>≈" in body else []) + ["«Topilmadi» yoki «–»: rasmiy sahifada aniq javob topmadik, universitetdan so'rang."]
+    return chapter("dastur", f"Dasturlar: {ABOUT[cid]} ({size} ta)", "Ingliz tilidagi dasturlar universitetlar bo'yicha. Nomini bossangiz, rasmiy sahifasi ochiladi: topshirishdan oldin sanani o'sha yerda tekshiring.") + ul(note) + f'<table class="prog p{len(H)}"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></section>'
 
 
 def end(cid, items, links):
@@ -137,7 +267,7 @@ def build(cid, pages):
     if x.get("order"):
         o, names = x["order"], {u["id"]: u["short"] for u in x["unis"]}
         out += f"<h2>{e(o['title'])}</h2>" + paras(o["lead"]) + table(["", "Universitet", "Talab", "Kontrakt", "Ariza oynasi"], [[str(i), f"<b>{e(names[r['id']])}</b>", e(r["req"]), e(r["fee"]), e(r["win"])] for i, r in enumerate(o["rows"], 1)], "order") + ul(o["tips"]) + paras(o["note"])
-    out += "</section>" + dates(cid)
+    out += "</section>" + programmes(cid, un) + dates(cid)
     if it:
         nol = q.load("noldan")
         out += chapter("xato", "Eng ko'p uchraydigan xatolar", "Boshqalar xatosidan o'rganing: bularning hammasi haqiqiy hayotda takrorlanadi.") + ul(nol["mistakes"]) + "</section>"
@@ -156,6 +286,9 @@ def build(cid, pages):
 q.CSS += """
 .road th:first-child{width:9mm}.road th:last-child{width:58mm}.trio thead{display:none}.trio td:nth-child(1){width:40mm;color:#44566b}.trio td:nth-child(2){width:50mm}
 .cost th:first-child{width:62mm}.where th:nth-child(1){width:26mm}.where th:nth-child(3){width:41mm}.where th:nth-child(4){width:35mm}.cal2 th:first-child{width:48mm}.order th:first-child{width:11mm}
+.prog{font-size:8.4pt;line-height:1.3}.prog td{padding:3pt 5pt}.prog small,.road small{display:block;font-size:7.5pt;color:#5c6d80}.prog td:first-child a{color:#14283F}
+.prog i{font-style:normal;color:#5c6d80;white-space:nowrap}.p1 th:nth-child(2){width:52mm}.p2 th:nth-child(2){width:46mm}.p2 th:nth-child(3){width:38mm}.p4 th:nth-child(2){width:38mm}.p4 th:nth-child(3){width:25mm}.p4 th:nth-child(4){width:22mm}.p4 th:nth-child(5){width:24mm}
+.pu th{padding:9pt 5pt 3pt;background:none;color:#14283F;font:900 11pt/1.3 L;border-bottom:1.2pt solid #007F78}.pu span{font:400 8.4pt L;color:#5c6d80}.pl span{font-weight:400;color:#5c6d80}.pl td{padding:4pt 5pt 2pt;border:0;color:#00655f;font-weight:700}.pu,.pl{break-after:avoid}
 #lugat table{font-size:8.7pt}#lugat td{padding:4pt 6pt}
 """
 
