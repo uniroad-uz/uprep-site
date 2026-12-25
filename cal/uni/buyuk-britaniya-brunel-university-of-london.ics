@@ -31,4 +31,27 @@ DESCRIPTION:Ertaga: Brunel: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:b7d6f5cf600bcbba3e8a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Brunel: Magistratura
+DESCRIPTION:Magistratura (16.07.2027)\n\nTalablar va hujjatlar: https://uni
+ road-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/brunel-univer
+ sity-of-london
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /brunel-university-of-london
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Brunel: Magistratura
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Brunel: Magistratura
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -2031,7 +2031,17 @@
 "Ariza, stipendiya va viza muddatlari": "Başvuru, burs ve vize tarihleri",
 "Shu mavzudagi sahifalar": "Bu konudaki sayfalar",
 "Eng yaqin oxirgi kun": "En yakın son gün",
-"Har davlatdan bittadan: shulardan boshlashingiz mumkin": "Her ülkeden birer tane: bunlarla başlayabilirsiniz"
+"Har davlatdan bittadan: shulardan boshlashingiz mumkin": "Her ülkeden birer tane: bunlarla başlayabilirsiniz",
+"UCAS, asosiy muddat": "UCAS, ana son tarih",
+"universitetning umumiy muddati": "üniversitenin genel son tarihi",
+"tavsiya etilgan kun": "tavsiye edilen tarih",
+"joy tugaguncha qabul qilinadi": "yer dolana kadar açık",
+"Qat'iy muddat yo'q": "Kesin son tarih yok",
+"Avgust oxiri": "Ağustos sonu",
+"odatda shu paytgacha": "genellikle bu zamana kadar",
+"Asosiy kurslar: muddat, narx va talab": "Başlıca bölümler: son tarih, ücret ve şartlar",
+"Bakalavr: UCAS'ga asosiy muddatgacha topshirilgan arizalar teng ko'rib chiqiladi. Undan keyin ariza faqat joy qolgan kurslarga qabul qilinadi.": "Lisans: ana son tarihe kadar UCAS'a yapılan başvurular eşit değerlendirilir. Sonrasında yalnızca yeri kalan bölümler başvuru alır.",
+"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "Üniversitenin genel son tarihi vize gereken öğrenciler içindir. Bazı bölümler daha erken kapanır, bölüm sayfasından kontrol edin."
 },
 "p": [
 [
@@ -3033,6 +3043,14 @@
 [
 "^Rasmiy sahifalar tekshirilgan sana: (.+)$",
 "Resmî sayfaların kontrol tarihi: $1"
+],
+[
+"^Joy qolsa: (\\d\\d\\.\\d\\d\\.\\d{4}) gacha$",
+"Yer kalırsa: $1 tarihine kadar"
+],
+[
+"^Tavsiya etilgan kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Tavsiye edilen tarih: $1"
 ]
 ]
 }

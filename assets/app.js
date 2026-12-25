@@ -460,8 +460,15 @@
       var x = C[u.rid || u.id]; if(!x) return;
       function list(k, level){ return arr(x[k]).map(function(r){ r = r.split("|"); return {name:r[0], level:level, aw:str(r[1]).replace(/\//g, ", "), fl:str(r[2])}; }); }
       var B = list("b", "Bakalavr"), M = list("m", "Magistratura"); function nm(p){ return p.name; }
-      /* the main courses with their price and terms: "b|name|fee for students from abroad|grades|IELTS, * = the general rule of the university|lowest part|page|deadline" */
-      var t = arr(x.t).map(function(r){ r = r.split("|"); var o = {level:r[0] === "b" ? "Bakalavr" : "Magistratura", name:r[1], fee:r[2] ? +r[2] : null, req:str(r[3]), ie:str(r[4]), im:str(r[5]), url:str(r[6]), dl:str(r[7])}, p = (r[0] === "b" ? B : M).filter(function(p){ return p.name === o.name; })[0]; if(p){ p.t = o; o.aw = p.aw; } return o; });
+      /* the main courses with their price and terms: "b|name|fee for students from abroad|grades|IELTS, * = the general rule of the university|lowest part|page|its own last day (r: advised)"; without its own day the course
+         takes the general one: bachelor's the two days of UCAS (after the first only while places are left; db: the university's own second day), master's "dm" of the university: "last day|kind",
+         g general, r advised, n no fixed day, w not announced yet (~ the day of last year), a end of August */
+      function due(o, own){
+        var k = own ? (/r$/.test(own) ? "r" : "") : "", v = own.replace(/r$/, ""), q = str((S.courses._ || {}).ucas).split("|"), g = str(x.dm).split("|");
+        if(own); else if(o.level === "Bakalavr"){ var on = q[0] && deadline(q[0]) >= TODAY; k = on ? "u" : "+"; v = on ? q[0] : str(x.db || q[1]); o.dl2 = on ? str(x.db || q[1]) : ""; } else { v = g[0]; k = str(g[1]); }
+        if(v[0] === "~"){ o.old = v.slice(1); v = ""; } o.dl = v; o.dk = k; return o;
+      }
+      var t = arr(x.t).map(function(r){ r = r.split("|"); var o = {level:r[0] === "b" ? "Bakalavr" : "Magistratura", name:r[1], fee:r[2] ? +r[2] : null, req:str(r[3]), ie:str(r[4]), im:str(r[5]), url:str(r[6])}, p = (r[0] === "b" ? B : M).filter(function(p){ return p.name === o.name; })[0]; if(p){ p.t = o; o.aw = p.aw; } return due(o, str(r[7])); });
       u._p = B.concat(M); u.enb = {n:B.length, list:B.map(nm)}; u.enm = {n:x.mp ? null : M.length, list:M.map(nm)}; u._cs = {b:x.bs, m:x.ms, mp:x.mp, t:t};
     });
   }
@@ -4310,10 +4317,12 @@
   /* the next last day of a course: for autumn, for a start in spring where the course has one, or of the next window in Italy */
   function soonest(t){ if(!t) return null; return (t.w ? t.w.map(function(x){ return [x.to, false, x.fl]; }) : [[t.dl], [t.ap, true]]).map(function(x){ return x[0] && {v:x[0], d:deadline(x[0]), ap:x[1], fl:x[2]}; }).filter(function(x){ return x && x.d && x.d >= TODAY; }).sort(function(a, b){ return a.d - b.d; })[0] || null; }
   /* the same day in one short tag, or the day of last year when the new one is not known */
-  function dueTag(box, t){ var s = soonest(t); if(s) box.appendChild(el("span", "pd", "Oxirgi kun: " + s.v)); else if(t && t.old) box.appendChild(el("span", "pt-0 old", "O'tgan yili: " + t.old)); }
+  function dueWord(t){ return t && t.dk === "r" ? "Tavsiya etilgan kun: " : "Oxirgi kun: "; }
+  function dueTag(box, t){ var s = soonest(t); if(s){ box.appendChild(el("span", "pd", dueWord(t) + s.v)); if(t.dk === "+") box.appendChild(el("span", "pd-a", "faqat joy qolsa")); } else if(t && t.old) box.appendChild(el("span", "pt-0 old", "O'tgan yili: " + t.old)); }
   /* that day on a row of a list, with a word about what kind of day it is */
   function dueTags(box, t){
-    var s = soonest(t); if(!s) return; function a(x){ box.appendChild(el("span", "pd-a", x)); } box.appendChild(el("span", "pd", "Oxirgi kun: " + s.v));
+    var s = soonest(t); if(!s) return; function a(x){ box.appendChild(el("span", "pd-a", x)); } box.appendChild(el("span", "pd", dueWord(t) + s.v));
+    if(t.dk === "u") a("UCAS, asosiy muddat"); if(t.dk === "g") a("universitetning umumiy muddati"); if(t.dk === "+") a("faqat joy qolsa");
     if(s.ap) a("bahorda boshlash uchun"); if(s.fl === "~") a("taxminiy sana"); if(s.fl === "+") a("faqat joy qolsa");
     var L = arr(t.w).filter(function(x){ return deadline(x.to) > s.d; }), n = L.filter(function(x){ return x.fl !== "+"; }).length; if(L.length) a(n ? "keyin yana " + n + " marta ochiladi" : "keyin faqat joy qolsa ochiladi");
   }
@@ -4368,7 +4377,7 @@
       fch = el("button", "chipf"); fch.type = "button"; fch.onclick = function(){ PF.fl = PF.fl ? "" : "f"; max = 8; draw(); };
       var fw = el("div", "chips"); fw.appendChild(fch); bar.appendChild(fw);
     }
-    if(TB){ chips.classList.add("pt-l"); box.appendChild(chips); if(UK){ box.appendChild(top); box.appendChild(el("h3", "pt-h", "Hamma kurslar")); } else top.classList.add("de"); } else bar.appendChild(chips);
+    if(TB){ chips.classList.add("pt-l"); box.appendChild(chips); if(UK){ top.classList.add("uk"); box.appendChild(top); box.appendChild(el("h3", "pt-h", "Hamma kurslar")); } else top.classList.add("de"); } else bar.appendChild(chips);
     if(dips.length > 2){ fsel = pickBox("cap", "Bakalavr diplomingiz", [["", "Bakalavr diplomingiz: hammasi"]].concat(dips), PF.dip || "", function(v){ PF.dip = v; if(v) PF.level = "Magistratura"; max = 8; draw(); }); bar.appendChild(fsel); }
     if(dn){ var dw = el("div", "chips"); fch = el("button", "chipf"); fch.type = "button"; fch.onclick = function(){ PF.fl = PF.fl ? "" : "d"; max = 8; draw(); }; dw.appendChild(fch); bar.appendChild(dw); }
     box.appendChild(bar); count.setAttribute("aria-live", "polite"); box.appendChild(count); if(HT || IT) box.appendChild(hn); if(DE){ box.appendChild(top); box.appendChild(more); box.appendChild(tn); box.appendChild(el("h3", "pt-h", "Tafsiloti topilmagan dasturlar")); } box.appendChild(list); if(!DE) box.appendChild(more); box.appendChild(note);
@@ -4414,18 +4423,22 @@
       /* a cell: [its column, the value, a line under it, "1" = that line is not translated] */
       function due(o){
         var d = deadline(o.dl), end = d && d < TODAY, m = el("span"); function ln(t){ m.appendChild(el("span", null, t)); }
+        if(UK && !end){
+          if(o.dk === "u") ln("UCAS, asosiy muddat"); if(o.dk === "g") ln("universitetning umumiy muddati"); if(o.dk === "r") ln("tavsiya etilgan kun"); if(o.dk === "+") ln("faqat joy qolsa");
+          if(o.dk === "n"){ ln("joy tugaguncha qabul qilinadi"); return ["Oxirgi kun", "Qat'iy muddat yo'q", m, "", "pt-0"]; } if(o.dk === "a"){ ln("odatda shu paytgacha"); return ["Oxirgi kun", "Avgust oxiri", m]; } if(o.dk === "w" && !o.old) return ["Oxirgi kun", "E'lon qilinmagan", null, "", "pt-0"];
+        }
         if(o.old) ln("O'tgan yili: " + o.old); if(end) ln("Tugagan: " + o.dl); if(o.ap && (o.dl || o.old)) ln("Bahorda boshlash uchun: " + o.ap); else if(o.ap) ln("Bahorda boshlash uchun");
         return ["Oxirgi kun", d && !end ? o.dl : o.old ? "E'lon qilinmagan" : end ? "Qabul yopilgan" : o.ap, m.firstChild && m, "", (o.old || end) && "pt-0"];
       }
-      var cells = UK ? function(o){ return [["Narxi, yiliga", o.fee ? feeTag(o) : null], ["Kirish bahosi", o.req], ["IELTS", o.ie, o.im && "min. " + o.im, "1"]]; }
+      var cells = UK ? function(o){ return [due(o), ["Narxi, yiliga", o.fee ? feeTag(o) : null], ["Kirish bahosi", o.req], ["IELTS", o.ie, o.im && "min. " + o.im, "1"]]; }
         : function(o){ return [due(o), ["Narxi, semestriga", o.sem == null ? null : feeTag({eur:true, fee:o.sem}), o.all && "butun dastur uchun"], ["Ingliz tili", o.ie], ["Diplom bahosi", o.req, o.req && "yoki yaxshiroq"]]; };
       /* a fact no course of the list has gets no column */
       var T0 = R.map(cells), keep = T0[0].map(function(x, i){ return UK || i < 2 || T0.some(function(r){ return r[i][1]; }); }), gap = T0.some(function(r){ return r.some(function(x, i){ return keep[i] && !x[1]; }); }); top.dataset.n = keep.filter(Boolean).length;
       var cap = el("div", "pt-c"); cap.setAttribute("aria-hidden", "true"); [UK ? "Kurs" : "Dastur"].concat(T0[0].filter(function(x, i){ return keep[i]; }).map(function(x){ return x[0]; })).forEach(function(t){ cap.appendChild(el("span", null, t)); });
-      top.appendChild(el("h3", null, UK ? "Asosiy kurslar: narx va talab" : "Dasturlar: muddat, narx va talab")); var w = el("div", "pt-w"); w.appendChild(cap);
+      top.appendChild(el("h3", null, UK ? "Asosiy kurslar: muddat, narx va talab" : "Dasturlar: muddat, narx va talab")); var w = el("div", "pt-w"); w.appendChild(cap);
       (DE ? R.slice(0, max) : R).forEach(function(o, k){
         var r = el("div", "pt-r"), n = el("div", "pt-n"), a = el("a"), b = el("b", null, o.name), s = el("small"), d = el("dl"); b.dataset.notr = "1"; a.href = safeUrl(o.url); a.target = "_blank"; a.rel = "noopener"; a.appendChild(b); a.appendChild(ic("link")); n.appendChild(a);
-        if(!PF.level) s.appendChild(el("span", "tag" + (o.level === "Bakalavr" ? "" : " alt"), o.level)); if(o.aw) s.appendChild(award(o)); if(UK && o.dl) s.appendChild(el("span", null, "Oxirgi kun: " + o.dl)); if(s.firstChild) n.appendChild(s); r.appendChild(n);
+        if(!PF.level) s.appendChild(el("span", "tag" + (o.level === "Bakalavr" ? "" : " alt"), o.level)); if(o.aw) s.appendChild(award(o)); if(s.firstChild) n.appendChild(s); r.appendChild(n);
         T0[k].forEach(function(x, i){ if(!keep[i]) return; var c = el("div", DE && i > 1 && !x[1] ? "pt-e" : null), v = el("dd"); c.appendChild(el("dt", null, x[0])); if(x[1] && x[1].nodeType) v.appendChild(x[1]); else v.appendChild(el("span", x[1] ? x[4] || "pt-v" : "pt-0", x[1] || none)); if(x[2]){ var m = el("small", null, x[2].nodeType ? "" : x[2]); if(x[2].nodeType) m.appendChild(x[2]); if(x[3]) m.dataset.notr = "1"; v.appendChild(m); } c.appendChild(v); d.appendChild(c); });
         r.appendChild(d); if(MODE !== "public"){ r.classList.add("hp"); r.appendChild(planHeart(u, {name:o.name, t:o}, hearts)); } w.appendChild(r);
       });
@@ -4435,6 +4448,8 @@
         n1("Narx: faqat o'qish puli. Semestr to'lovi alohida."); if(R.some(function(o){ return /^[BC]\d/.test(o.ie); })) n1("B2 IELTS bo'yicha 5.5–6.5, C1 esa 7.0–8.0 ga to'g'ri keladi. Aniq ball dastur sahifasida."); if(R.some(function(o){ return o.req; })) n1("Diplom bahosi nemis shkalasida: 1,0 eng yaxshi, 4,0 eng past o'tish bahosi. 5 ballik tizimdagi o'rtacha 4,0 taxminan 2,5 ga teng.");
         if(R.some(function(o){ var d = deadline(o.dl); return d && d.getMonth() > 6; })) n1("Muddat avgust yoki sentabrda bo'lsa ham, ertaroq topshiring: viza uchun vaqt kerak."); if(gap) n1("«Ko'rsatilmagan»: universitet sahifasidan aniq javob topmadik, dastur sahifasidan yoki universitetning o'zidan so'rang."); if(keep.indexOf(false) > 0) n1("Yetishmayotgan talablar (til yoki diplom bahosi) dastur sahifasida."); return;
       }
+      if(PF.level !== "Magistratura" && R.some(function(o){ return o.dk === "u"; })) n1("Bakalavr: UCAS'ga asosiy muddatgacha topshirilgan arizalar teng ko'rib chiqiladi. Undan keyin ariza faqat joy qolgan kurslarga qabul qilinadi."); R.some(function(o){ if(o.dl2) n1("Joy qolsa: " + o.dl2 + " gacha"); return o.dl2; });
+      if(PF.level !== "Bakalavr" && R.some(function(o){ return o.dk === "g"; })) n1("Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.");
       n1("Narx: 2027/28 o'quv yili, chet ellik talaba uchun. Kurs nomini bossangiz, rasmiy sahifasi ochiladi.");
       if(PF.level !== "Magistratura") n1("AAB, BBC: Britaniya maktab imtihonlarining (A-level) baholari, UCAS: shu baholardan yig'iladigan ball. Attestat bilan odatda avval foundation yili kerak.");
       if(R.some(function(o){ return /\*$/.test(o.ie); })) n1("* Universitetning umumiy ingliz tili talabi. Ayrim kurslarda balandroq bo'lishi mumkin: kurs sahifasida tekshiring.");

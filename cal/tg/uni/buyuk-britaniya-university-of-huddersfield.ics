@@ -31,4 +31,54 @@ DESCRIPTION:Фардо: Huddersfield: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:a91e6a892bbd503fa1fc@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Huddersfield: Бакалавр: рӯзи охирин барои х
+ ориҷиён
+DESCRIPTION:Бакалавр: рӯзи охирин барои хориҷи
+ ён (11.07.2027)\n\nТалабот ва ҳуҷҷатҳо: https://uniroad
+ -uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/universitetlar/universit
+ y-of-huddersfield
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/university-of-huddersfield
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Huddersfield: Бакалавр: рӯзи
+  охирин барои хориҷиён
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Huddersfield: Бакалавр: рӯзи охири
+ н барои хориҷиён
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37459e0eb3d92994868b@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Huddersfield: Магистратура
+DESCRIPTION:Магистратура (11.07.2027)\n\nТалабот ва ҳ
+ уҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-bri
+ taniya/universitetlar/university-of-huddersfield
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/university-of-huddersfield
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Huddersfield: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Huddersfield: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

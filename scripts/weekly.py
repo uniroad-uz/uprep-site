@@ -210,8 +210,16 @@ def uk_courses():
                 out.append(f"courses.json: {u['id']} qator noto'g'ri: {r[:60]}")
         # the main courses: level|name|fee|grades|IELTS|lowest part|official page|deadline
         for r in (x or {}).get("t", []):
-            if not re.fullmatch(r"[bm]\|[^|]{2,140}\|(\d{5})?\|[^|]{0,40}\|([5-8]\.[05]\*?)?\|[^|]{0,40}\|https://[^|\s]+(\|\d\d\.\d\d\.\d{4})?", r):
+            if not re.fullmatch(r"[bm]\|[^|]{2,140}\|(\d{5})?\|[^|]{0,40}\|([5-8]\.[05]\*?)?\|[^|]{0,40}\|https://[^|\s]+(\|\d\d\.\d\d\.\d{4}r?)?", r):
                 out.append(f"courses.json: {u['id']} asosiy kurs qatori noto'g'ri: {r[:60]}")
+        # the general last days: dm (master's) "date|kind", db (bachelor's, the university's own second day); the ones that have passed must be renewed
+        dm, db = (x or {}).get("dm", ""), (x or {}).get("db", "")
+        if not re.fullmatch(r"(\d\d\.\d\d\.\d{4}\|[gr]|(~\d\d\.\d\d\.\d{4})?\|w|\|[na])?", dm) or not re.fullmatch(r"(\d\d\.\d\d\.\d{4})?", db):
+            out.append(f"courses.json: {u['id']} umumiy muddat noto'g'ri: {dm} {db}")
+        d = dm.split("|")[0]
+        due = [y["date"] for y in u.get("due", []) if y.get("pg")]
+        if d and d[0] != "~" and d not in due:
+            out.append(f"{u['id']}: magistratura muddati ikki joyda har xil: courses.json {d}, uk.json {due}")
     return out
 
 
@@ -341,6 +349,9 @@ def finish():
         print(f"deprog.json: {len(dold)} ta muddat o'tgan, yangi sanani tekshiring: " + "; ".join(dold[:12]))
     if hold:
         print(f"htprog.json: {len(hold)} ta muddat o'tgan, yangi sanani tekshiring: " + "; ".join(hold[:12]))
+    ukw = [i for i, x in json.loads(Path("content/courses.json").read_text())["unis"].items() if x.get("m") and (x.get("dm", "|").endswith("|w") or not x.get("dm"))]
+    if ukw:
+        print(f"courses.json: {len(ukw)} ta universitetning magistratura muddati (dm) hali yo'q, rasmiy sahifani tekshiring: " + ", ".join(ukw))
     if iold:
         print(f"itprog.json: {len(iold)} ta dasturning oxirgi oynasi o'tgan, yangi sanani tekshiring: " + "; ".join(iold[:12]))
     if "noindex" not in Path("index.html").read_text():

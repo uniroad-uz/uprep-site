@@ -31,4 +31,27 @@ DESCRIPTION:Фардо: Essex: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:9c50b28537a9d4439573@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Essex: Магистратура
+DESCRIPTION:Магистратура (27.07.2027)\n\nТалабот ва ҳ
+ уҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-bri
+ taniya/universitetlar/university-of-essex
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/university-of-essex
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Essex: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Essex: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

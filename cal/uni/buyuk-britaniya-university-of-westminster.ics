@@ -31,4 +31,27 @@ DESCRIPTION:Ertaga: Westminster: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:8105f088cba6409dab85@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Westminster: Magistratura
+DESCRIPTION:Magistratura (21.07.2027)\n\nTalablar va hujjatlar: https://uni
+ road-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/university-of
+ -westminster
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /university-of-westminster
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Westminster: Magistratura
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Westminster: Magistratura
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

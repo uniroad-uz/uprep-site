@@ -31,4 +31,55 @@ DESCRIPTION:Завтра: Bradford: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:085e27a4ace809053fa6@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Bradford: Бакалавриат: последний день дл
+ я иностранцев
+DESCRIPTION:Бакалавриат: последний день для ин
+ остранцев (23.07.2027)\n\nТребования и докумен
+ ты: https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/uni
+ versitetlar/university-of-bradford
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/university-of-bradford
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Bradford: Бакалавриа
+ т: последний день для иностранцев
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Bradford: Бакалавриат: последн
+ ий день для иностранцев
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:159c1dba8f30d5cd294e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Bradford: Магистратура
+DESCRIPTION:Магистратура (23.07.2027)\n\nТребования 
+ и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#bu
+ yuk-britaniya/universitetlar/university-of-bradford
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/university-of-bradford
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Bradford: Магистрату
+ ра
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Bradford: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

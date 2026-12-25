@@ -31,4 +31,50 @@ DESCRIPTION:Yarın: Kent: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:d50355576c8467580a1f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Kent: Lisans: yabancılar için son gün
+DESCRIPTION:Lisans: yabancılar için son gün (31.08.2027)\n\nŞartlar ve 
+ belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya
+ /universitetlar/university-of-kent
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/univer
+ sitetlar/university-of-kent
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Kent: Lisans: yabancılar için son gün
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Kent: Lisans: yabancılar için son gün
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:809f33ca32158d81d1dd@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Kent: Yüksek lisans
+DESCRIPTION:Yüksek lisans (31.08.2027)\n\nŞartlar ve belgeler: https://un
+ iroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/universitetlar/univ
+ ersity-of-kent
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/univer
+ sitetlar/university-of-kent
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Kent: Yüksek lisans
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Kent: Yüksek lisans
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

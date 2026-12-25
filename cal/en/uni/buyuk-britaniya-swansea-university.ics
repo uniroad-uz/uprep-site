@@ -31,4 +31,52 @@ DESCRIPTION:Tomorrow: Swansea: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:3af9053850af140fad15@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Swansea: Master's
+DESCRIPTION:Master's (28.07.2027)\n\nRequirements and documents: https://un
+ iroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/universitetlar/swan
+ sea-university
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
+ sitetlar/swansea-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Swansea: Master's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Swansea: Master's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8612f9e40303485e7d24@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Swansea: Bachelor's: last day for international applicants
+DESCRIPTION:Bachelor's: last day for international applicants (27.08.2027)\
+ n\nRequirements and documents: https://uniroad-uz.github.io/uprep-site/?la
+ ng=en#buyuk-britaniya/universitetlar/swansea-university
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
+ sitetlar/swansea-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Swansea: Bachelor's: last day for international ap
+ plicants
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Swansea: Bachelor's: last day for international appli
+ cants
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

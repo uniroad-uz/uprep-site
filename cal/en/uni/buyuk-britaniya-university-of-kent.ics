@@ -31,4 +31,52 @@ DESCRIPTION:Tomorrow: Kent: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:d50355576c8467580a1f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Kent: Bachelor's: last day for international applicants
+DESCRIPTION:Bachelor's: last day for international applicants (31.08.2027)\
+ n\nRequirements and documents: https://uniroad-uz.github.io/uprep-site/?la
+ ng=en#buyuk-britaniya/universitetlar/university-of-kent
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
+ sitetlar/university-of-kent
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Kent: Bachelor's: last day for international appli
+ cants
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Kent: Bachelor's: last day for international applican
+ ts
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:809f33ca32158d81d1dd@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Kent: Master's
+DESCRIPTION:Master's (31.08.2027)\n\nRequirements and documents: https://un
+ iroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/universitetlar/univ
+ ersity-of-kent
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
+ sitetlar/university-of-kent
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Kent: Master's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Kent: Master's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

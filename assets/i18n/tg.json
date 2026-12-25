@@ -2033,7 +2033,17 @@
 "Ariza, stipendiya va viza muddatlari": "Мӯҳлатҳои ариза, стипендия ва виза",
 "Shu mavzudagi sahifalar": "Саҳифаҳо аз рӯи ин мавзӯъ",
 "Eng yaqin oxirgi kun": "Наздиктарин рӯзи охирин",
-"Har davlatdan bittadan: shulardan boshlashingiz mumkin": "Аз ҳар кишвар якто: метавонед аз инҳо оғоз кунед"
+"Har davlatdan bittadan: shulardan boshlashingiz mumkin": "Аз ҳар кишвар якто: метавонед аз инҳо оғоз кунед",
+"UCAS, asosiy muddat": "UCAS, мӯҳлати асосӣ",
+"universitetning umumiy muddati": "мӯҳлати умумии донишгоҳ",
+"tavsiya etilgan kun": "санаи тавсияшуда",
+"joy tugaguncha qabul qilinadi": "то тамом шудани ҷойҳо қабул мекунанд",
+"Qat'iy muddat yo'q": "Мӯҳлати қатъӣ нест",
+"Avgust oxiri": "Охири август",
+"odatda shu paytgacha": "одатан то ин вақт",
+"Asosiy kurslar: muddat, narx va talab": "Курсҳои асосӣ: мӯҳлат, нарх ва талабот",
+"Bakalavr: UCAS'ga asosiy muddatgacha topshirilgan arizalar teng ko'rib chiqiladi. Undan keyin ariza faqat joy qolgan kurslarga qabul qilinadi.": "Бакалавр: аризаҳое, ки то мӯҳлати асосӣ ба UCAS супорида шудаанд, баробар баррасӣ мешаванд. Баъд аз он ариза танҳо ба курсҳое қабул мешавад, ки ҷой доранд.",
+"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "Мӯҳлати умумии донишгоҳ: барои донишҷӯёне, ки раводид лозим доранд. Баъзе курсҳо барвақттар баста мешаванд, дар саҳифаи курс санҷед."
 },
 "p": [
 [
@@ -3035,6 +3045,14 @@
 [
 "^Rasmiy sahifalar tekshirilgan sana: (.+)$",
 "Санаи санҷиши саҳифаҳои расмӣ: $1"
+],
+[
+"^Joy qolsa: (\\d\\d\\.\\d\\d\\.\\d{4}) gacha$",
+"Агар ҷой монад: то $1"
+],
+[
+"^Tavsiya etilgan kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Санаи тавсияшуда: $1"
 ]
 ]
 }

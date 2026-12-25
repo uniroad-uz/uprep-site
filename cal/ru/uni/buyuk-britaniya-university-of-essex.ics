@@ -31,4 +31,28 @@ DESCRIPTION:Завтра: Essex: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:9c50b28537a9d4439573@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Essex: Магистратура
+DESCRIPTION:Магистратура (27.07.2027)\n\nТребования 
+ и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#bu
+ yuk-britaniya/universitetlar/university-of-essex
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/university-of-essex
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Essex: Магистратур
+ а
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Essex: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

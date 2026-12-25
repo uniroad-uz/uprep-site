@@ -31,4 +31,51 @@ DESCRIPTION:Ertaga: Bradford: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:085e27a4ace809053fa6@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Bradford: Bakalavr: chet elliklar uchun oxirgi kun
+DESCRIPTION:Bakalavr: chet elliklar uchun oxirgi kun (23.07.2027)\n\nTalabl
+ ar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/
+ universitetlar/university-of-bradford
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /university-of-bradford
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Bradford: Bakalavr: chet elliklar uchun oxirgi k
+ un
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Bradford: Bakalavr: chet elliklar uchun oxirgi kun
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:159c1dba8f30d5cd294e@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Bradford: Magistratura
+DESCRIPTION:Magistratura (23.07.2027)\n\nTalablar va hujjatlar: https://uni
+ road-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/university-of
+ -bradford
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /university-of-bradford
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Bradford: Magistratura
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Bradford: Magistratura
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

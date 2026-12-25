@@ -31,4 +31,27 @@ DESCRIPTION:Yarın: Brunel: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:b7d6f5cf600bcbba3e8a@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Brunel: Yüksek lisans
+DESCRIPTION:Yüksek lisans (16.07.2027)\n\nŞartlar ve belgeler: https://un
+ iroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/universitetlar/brun
+ el-university-of-london
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/univer
+ sitetlar/brunel-university-of-london
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Brunel: Yüksek lisans
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Brunel: Yüksek lisans
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

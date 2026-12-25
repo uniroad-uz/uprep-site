@@ -31,4 +31,51 @@ DESCRIPTION:Ertaga: Swansea: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:3af9053850af140fad15@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Swansea: Magistratura
+DESCRIPTION:Magistratura (28.07.2027)\n\nTalablar va hujjatlar: https://uni
+ road-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/swansea-unive
+ rsity
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /swansea-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Swansea: Magistratura
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Swansea: Magistratura
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8612f9e40303485e7d24@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Swansea: Bakalavr: chet elliklar uchun oxirgi kun
+DESCRIPTION:Bakalavr: chet elliklar uchun oxirgi kun (27.08.2027)\n\nTalabl
+ ar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/
+ universitetlar/swansea-university
+URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
+ /swansea-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Swansea: Bakalavr: chet elliklar uchun oxirgi ku
+ n
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Swansea: Bakalavr: chet elliklar uchun oxirgi kun
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

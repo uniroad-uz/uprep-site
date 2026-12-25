@@ -31,4 +31,55 @@ DESCRIPTION:Завтра: Swansea: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:3af9053850af140fad15@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Swansea: Магистратура
+DESCRIPTION:Магистратура (28.07.2027)\n\nТребования 
+ и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#bu
+ yuk-britaniya/universitetlar/swansea-university
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/swansea-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Swansea: Магистрату
+ ра
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Swansea: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8612f9e40303485e7d24@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Swansea: Бакалавриат: последний день для
+  иностранцев
+DESCRIPTION:Бакалавриат: последний день для ин
+ остранцев (27.08.2027)\n\nТребования и докумен
+ ты: https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/uni
+ versitetlar/swansea-university
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/swansea-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Swansea: Бакалавриа
+ т: последний день для иностранцев
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Swansea: Бакалавриат: последни
+ й день для иностранцев
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

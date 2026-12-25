@@ -31,4 +31,54 @@ DESCRIPTION:Ертең: Swansea: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:3af9053850af140fad15@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Swansea: Магистратура
+DESCRIPTION:Магистратура (28.07.2027)\n\nТалаптар ме
+ н құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#buyu
+ k-britaniya/universitetlar/swansea-university
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/univer
+ sitetlar/swansea-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Swansea: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Swansea: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8612f9e40303485e7d24@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Swansea: Бакалавриат: шетелдіктер үшін с
+ оңғы күн
+DESCRIPTION:Бакалавриат: шетелдіктер үшін соң
+ ғы күн (27.08.2027)\n\nТалаптар мен құжаттар: http
+ s://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/universitetla
+ r/swansea-university
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/univer
+ sitetlar/swansea-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Swansea: Бакалавриат: шет
+ елдіктер үшін соңғы күн
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Swansea: Бакалавриат: шетелдікт
+ ер үшін соңғы күн
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

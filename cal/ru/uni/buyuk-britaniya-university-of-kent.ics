@@ -31,4 +31,54 @@ DESCRIPTION:Завтра: Kent: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:d50355576c8467580a1f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Kent: Бакалавриат: последний день для и
+ ностранцев
+DESCRIPTION:Бакалавриат: последний день для ин
+ остранцев (31.08.2027)\n\nТребования и докумен
+ ты: https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/uni
+ versitetlar/university-of-kent
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/university-of-kent
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Kent: Бакалавриат: 
+ последний день для иностранцев
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Kent: Бакалавриат: последний 
+ день для иностранцев
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:809f33ca32158d81d1dd@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Kent: Магистратура
+DESCRIPTION:Магистратура (31.08.2027)\n\nТребования 
+ и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#bu
+ yuk-britaniya/universitetlar/university-of-kent
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/university-of-kent
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Kent: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Kent: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -2029,7 +2029,17 @@
 "Ariza, stipendiya va viza muddatlari": "Сроки заявок, стипендий и визы",
 "Shu mavzudagi sahifalar": "Страницы по этой теме",
 "Eng yaqin oxirgi kun": "Ближайший последний день",
-"Har davlatdan bittadan: shulardan boshlashingiz mumkin": "По одному вузу из каждой страны: можно начать с них"
+"Har davlatdan bittadan: shulardan boshlashingiz mumkin": "По одному вузу из каждой страны: можно начать с них",
+"UCAS, asosiy muddat": "UCAS, основной срок",
+"universitetning umumiy muddati": "общий срок университета",
+"tavsiya etilgan kun": "рекомендуемая дата",
+"joy tugaguncha qabul qilinadi": "принимают, пока есть места",
+"Qat'iy muddat yo'q": "Жёсткого срока нет",
+"Avgust oxiri": "Конец августа",
+"odatda shu paytgacha": "обычно до этого времени",
+"Asosiy kurslar: muddat, narx va talab": "Основные курсы: срок, цена и требования",
+"Bakalavr: UCAS'ga asosiy muddatgacha topshirilgan arizalar teng ko'rib chiqiladi. Undan keyin ariza faqat joy qolgan kurslarga qabul qilinadi.": "Бакалавриат: заявки, поданные в UCAS до основного срока, рассматривают наравне. Позже заявку принимают только на курсы, где остались места.",
+"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "Общий срок университета: для студентов, которым нужна виза. Некоторые курсы закрываются раньше, проверьте на странице курса."
 },
 "p": [
 [
@@ -3031,6 +3041,14 @@
 [
 "^Rasmiy sahifalar tekshirilgan sana: (.+)$",
 "Официальные страницы проверены: $1"
+],
+[
+"^Joy qolsa: (\\d\\d\\.\\d\\d\\.\\d{4}) gacha$",
+"Если останутся места: до $1"
+],
+[
+"^Tavsiya etilgan kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Рекомендуемая дата: $1"
 ]
 ]
 }

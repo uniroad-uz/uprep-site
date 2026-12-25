@@ -31,4 +31,55 @@ DESCRIPTION:Завтра: Huddersfield: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:a91e6a892bbd503fa1fc@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Huddersfield: Бакалавриат: последний день 
+ для иностранцев
+DESCRIPTION:Бакалавриат: последний день для ин
+ остранцев (11.07.2027)\n\nТребования и докумен
+ ты: https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/uni
+ versitetlar/university-of-huddersfield
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/university-of-huddersfield
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Huddersfield: Бакалавр
+ иат: последний день для иностранцев
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Huddersfield: Бакалавриат: после
+ дний день для иностранцев
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37459e0eb3d92994868b@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Huddersfield: Магистратура
+DESCRIPTION:Магистратура (11.07.2027)\n\nТребования 
+ и документы: https://uniroad-uz.github.io/uprep-site/?lang=ru#bu
+ yuk-britaniya/universitetlar/university-of-huddersfield
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
+ sitetlar/university-of-huddersfield
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Huddersfield: Магистра
+ тура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Huddersfield: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

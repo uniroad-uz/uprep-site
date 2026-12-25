@@ -31,4 +31,27 @@ DESCRIPTION:Yarın: Westminster: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:8105f088cba6409dab85@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Westminster: Yüksek lisans
+DESCRIPTION:Yüksek lisans (21.07.2027)\n\nŞartlar ve belgeler: https://un
+ iroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/universitetlar/univ
+ ersity-of-westminster
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/univer
+ sitetlar/university-of-westminster
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Westminster: Yüksek lisans
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Westminster: Yüksek lisans
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -1239,7 +1239,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.exeter.ac.uk/undergraduate-degrees/fees/",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "rg": true,
    "feeShort": "£25 700–£32 150",
    "fy": 25700,
@@ -1261,7 +1261,8 @@
     "src": [
      "https://www.exeter.ac.uk/masters-degrees/ma-international-relations/",
      "https://www.exeter.ac.uk/masters-degrees/msc-computer-science/",
-     "https://www.exeter.ac.uk/international-students/uzbekistan/"
+     "https://www.exeter.ac.uk/international-students/uzbekistan/",
+     "https://www.exeter.ac.uk/masters-degrees/apply/application-deadlines/"
     ]
    },
    "fnd": {
@@ -1385,7 +1386,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.ncl.ac.uk/undergraduate/degrees/l250/",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "rg": true,
    "feeShort": "£25 350–£31 500",
    "fy": 25350,
@@ -1401,13 +1402,14 @@
    "pg": {
     "sum": "£31 100–£33 400",
     "fee": "2027/28, masalan: Mechanical Engineering £31 100, International Business £31 900, Data Science £32 800, Computer Science £33 400.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
-    "cost": "Depozit £3 000, 27.08.2027 gacha.",
+    "dl": "Ko'p kursda qat'iy muddat yo'q. Viza kerak bo'lsa, depozitni 30.07.2027 gacha to'lang (ATAS ruxsati kerak kurslarda 13.08.2027).",
+    "cost": "Depozit £3 000.",
     "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS: umumiy 6.5.",
     "src": [
      "https://www.ncl.ac.uk/postgraduate/degrees/4047f/",
      "https://www.ncl.ac.uk/postgraduate/degrees/5055f/",
-     "https://www.ncl.ac.uk/international/fees-funding/"
+     "https://www.ncl.ac.uk/international/fees-funding/",
+     "https://www.ncl.ac.uk/postgraduate/applications-offers/offer-guide/"
     ]
    },
    "fnd": {
@@ -1770,7 +1772,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/fees-and-funding-ug/international-undergraduate-student-fees",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Reading",
    "feeShort": "£26 850–£31 800",
    "fy": 26850,
@@ -1786,10 +1788,11 @@
    "pg": {
     "sum": "£27 450–£32 850",
     "fee": "2027/28: laboratoriyasiz kurslar £27 450, laboratoriya kurslari £32 850. Henley Business School kurslari qimmatroq.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Henley Business School kurslariga 1-iyulgacha topshirish tavsiya qilinadi. Boshqa kurslarda kurs sahifasini tekshiring.",
     "req": "O'zbekiston diplomi: Bakalavr, Specialist yoki Magistr, bahosi 65–75%. IELTS kursga qarab: kurs sahifasini tekshiring.",
     "src": [
-     "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/fees-and-funding-pg/internationalpostgraduatestudentfees"
+     "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/fees-and-funding-pg/internationalpostgraduatestudentfees",
+     "https://www.icmacentre.ac.uk/study/masters/msc-finance"
     ]
    },
    "fnd": {
@@ -1828,7 +1831,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.strath.ac.uk/courses/undergraduate/law/",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Strathclyde",
    "feeShort": "£23 200–£31 100",
    "fy": 23200,
@@ -1844,12 +1847,13 @@
    "pg": {
     "sum": "£29 350–£33 800",
     "fee": "2027/28, masalan: Finance va Data Analytics £29 350, muhandislik kurslari £32 800, Advanced Computer Science £33 800.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Sentyabr 2027 uchun muddat hali e'lon qilinmagan.",
     "req": "O'zbekiston diplomi: Bakalavr, Specialist yoki Magistr, o'rtacha taxminan 4.0/5. IELTS: umumiy 6.5, har qismdan kamida 5.5; tabiiy fanlarda 6.0.",
     "src": [
      "https://www.strath.ac.uk/courses/postgraduatetaught/finance/",
      "https://www.strath.ac.uk/courses/postgraduatetaught/advancedcomputerscience/",
-     "https://www.strath.ac.uk/courses/postgraduatetaught/supplychainlogisticsmanagement/"
+     "https://www.strath.ac.uk/courses/postgraduatetaught/supplychainlogisticsmanagement/",
+     "https://www.strath.ac.uk/studywithus/postgraduatetaught/applicationdeadlines/"
     ]
    },
    "fnd": {
@@ -1994,7 +1998,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://le.ac.uk/study/undergraduates/fees-funding/tuition-fees",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Leicester",
    "feeShort": "£20 950–£26 000",
    "fy": 20950,
@@ -2015,7 +2019,7 @@
    "pg": {
     "sum": "£21 500–£26 000",
     "fee": "2027/28, masalan: Medical Statistics £21 500, Clinical Education £22 750, Finance va Business Analytics £26 000.",
-    "dl": "Viza kerak bo'lsa, 23.07.2027 gacha topshiring (Clinical Education sahifasida shunday). Boshqa kurslarda kurs sahifasini tekshiring.",
+    "dl": "Viza kerak bo'lsa, 23.07.2027 gacha topshiring. Depozit 6.08.2027 gacha.",
     "req": "Universitet talab qiladigan ball kurs sahifasida. O'zbekiston diplomidan qanday ball kerakligini topmadik: arizadan oldin so'rang.",
     "src": [
      "https://le.ac.uk/courses/finance-msc/2027",
@@ -2069,7 +2073,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.swansea.ac.uk/undergraduate/courses/social-sciences/politics-philosophy-international-relations/ba-international-relations/",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Swansea",
    "feeShort": "£19 150–£25 750",
    "fy": 19150,
@@ -2077,6 +2081,15 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "27.08.2027",
+     "label": "Bakalavr: chet elliklar uchun oxirgi kun"
+    },
+    {
+     "date": "28.07.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.0",
@@ -2085,11 +2098,12 @@
    "pg": {
     "sum": "£24 150–£28 950",
     "fee": "Sentyabr 2027, masalan: Finance £24 150, Computer Science £24 600, International Business £25 100, Aerospace Engineering £25 750, Mathematics £28 950.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Chet ellik talabalar uchun oxirgi kun: 28.07.2027. Hujjatlar 16.08.2027, depozit 20.08.2027 gacha.",
     "req": "O'zbekiston bakalavr diplomidagi 85% Britaniyaning 2:1 darajasiga, 75% esa 2:2 darajasiga teng. IELTS: umumiy 6.5, har qismdan kamida 5.5.",
     "src": [
      "https://www.swansea.ac.uk/postgraduate/taught/som/business-management/msc-international-business/",
-     "https://www.swansea.ac.uk/postgraduate/apply/entry-requirements/country-specific/"
+     "https://www.swansea.ac.uk/postgraduate/apply/entry-requirements/country-specific/",
+     "https://www.swansea.ac.uk/admissions/application-deadlines/"
     ]
    },
    "fnd": {
@@ -2145,7 +2159,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.brunel.ac.uk/study/courses/law-llb",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Brunel",
    "feeShort": "£17 920–£22 445",
    "fy": 17920,
@@ -2153,6 +2167,11 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "16.07.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.0–7.0",
@@ -2161,10 +2180,11 @@
    "pg": {
     "sum": "£25 535",
     "fee": "2027/28, masalan: International Business £25 535.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Universitet 16.07.2027 gacha topshirishni tavsiya qiladi. Keyin faqat joy qolsa qabul qilinadi.",
     "req": "Britaniyaning 2:2 darajasiga teng diplom. O'zbekiston diplomidan qanday ball kerakligi yozilmagan: arizadan oldin so'rang. IELTS: umumiy 6.5, har qismdan kamida 6.0.",
     "src": [
-     "https://www.brunel.ac.uk/study/postgraduate/International-Business-MSc"
+     "https://www.brunel.ac.uk/study/postgraduate/International-Business-MSc",
+     "https://www.brunel.ac.uk/study/applicants/postgraduate-courses-how-to-apply/postgraduate-courses"
     ]
    },
    "fnd": {
@@ -2219,7 +2239,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.kent.ac.uk/courses/undergraduate/2027/255/biology",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Kent",
    "feeShort": "£21 950–£23 950",
    "fy": 21950,
@@ -2227,6 +2247,15 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "31.08.2027",
+     "label": "Bakalavr: chet elliklar uchun oxirgi kun"
+    },
+    {
+     "date": "31.08.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "IELTS 6.0–6.5",
@@ -2235,10 +2264,11 @@
    "pg": {
     "sum": "£23 950 (Data Science)",
     "fee": "2027/28, masalan: Data Science £23 950. Boshqa kurslarning sentyabr 2027 narxi kurs sahifasida.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Chet ellik talabalar uchun oxirgi kun: 31.08.2027. Hamma shartlar 8.09.2027 gacha bajarilishi kerak.",
     "req": "Yo'nalishga mos bakalavr diplomi. O'zbekiston diplomidan qanday ball kerakligini topmadik: arizadan oldin so'rang. IELTS: umumiy 6.0–6.5, har qismdan kamida 5.5.",
     "src": [
-     "https://www.kent.ac.uk/courses/postgraduate/5565/data-science"
+     "https://www.kent.ac.uk/courses/postgraduate/5565/data-science",
+     "https://www.kent.ac.uk/international/international-admission-deadlines"
     ]
    },
    "fnd": {
@@ -2290,7 +2320,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.aston.ac.uk/study/courses/law-llb/september-2027",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Aston",
    "feeShort": "£22 575–£23 500",
    "fy": 22575,
@@ -2306,11 +2336,12 @@
    "pg": {
     "sum": "£24 800",
     "fee": "2027/28, masalan: Artificial Intelligence with Business Strategy £24 800.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Sentyabr 2027 uchun muddat hali e'lon qilinmagan.",
     "req": "O'zbekiston diplomi: Bakalavr yoki Specialist, o'rtacha 4 yoki 80%. IELTS kursga qarab: kurs sahifasini tekshiring.",
     "src": [
      "https://www.aston.ac.uk/study/courses/artificial-intelligence-business-strategy-msc/september-2027",
-     "https://www.aston.ac.uk/international/aston-in-your-country/western-and-central-asia"
+     "https://www.aston.ac.uk/international/aston-in-your-country/western-and-central-asia",
+     "https://www.aston.ac.uk/study/postgraduate/how-to-apply/application-deadlines"
     ]
    },
    "fnd": {
@@ -2362,7 +2393,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.essex.ac.uk/undergraduate/fees-and-funding/eu-and-international-fees",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Essex",
    "feeShort": "£22 575–£33 350",
    "fy": 22575,
@@ -2370,6 +2401,11 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "27.07.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "IELTS 6.0",
@@ -2378,11 +2414,12 @@
    "pg": {
     "sum": "£25 075–£25 925",
     "fee": "Oktyabr 2027, masalan: Actuarial Science £25 075, Management Economics £25 925. Keyingi yillarda 5% gacha oshishi mumkin.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Oktyabr 2027 uchun oxirgi kun: 27.07.2027. Ba'zi kurslar ertaroq yopiladi.",
     "req": "Ko'p kursga Britaniyaning 2:2 darajasiga teng diplom. O'zbekiston diplomidan qanday ball kerakligini topmadik: arizadan oldin so'rang. IELTS kursga qarab.",
     "src": [
      "https://www.essex.ac.uk/courses/pg00673/1/msc-management-economics",
-     "https://www.essex.ac.uk/courses/pg01081/1/msc-actuarial-science"
+     "https://www.essex.ac.uk/courses/pg01081/1/msc-actuarial-science",
+     "https://www.essex.ac.uk/postgraduate/masters/applying-to-essex"
     ]
    },
    "fnd": {
@@ -2426,13 +2463,22 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.bradford.ac.uk/money/fees/undergraduate-international-students-including-eu-students",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "feeShort": "£16 500–£17 312",
    "fy": 16500,
    "due": [
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "23.07.2027",
+     "label": "Bakalavr: chet elliklar uchun oxirgi kun"
+    },
+    {
+     "date": "23.07.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation + IELTS 6.0",
@@ -2441,11 +2487,12 @@
    "pg": {
     "sum": "£16 092–£19 988",
     "fee": "2027/28: ma'ruzali kurslar £16 092, tabiiy fanlar va muhandislik £19 988.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Viza kerak bo'lsa, 23.07.2027 gacha topshiring. Depozit 6.08.2027 gacha.",
     "req": "O'zbekiston diplomidagi 80% Britaniyaning 2:1 darajasiga, 70% esa 2:2 darajasiga teng. IELTS: umumiy 6.0.",
     "src": [
      "https://www.bradford.ac.uk/money/fees/pgt-international",
-     "https://www.bradford.ac.uk/international/country/uzbekistan/"
+     "https://www.bradford.ac.uk/international/country/uzbekistan/",
+     "https://www.bradford.ac.uk/international/support/visa-support"
     ]
    },
    "fnd": {
@@ -2490,13 +2537,22 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://courses.hud.ac.uk/2027-28/undergraduate/english-ba-hons/",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "feeShort": "£17 600",
    "fy": 17600,
    "due": [
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "11.07.2027",
+     "label": "Bakalavr: chet elliklar uchun oxirgi kun"
+    },
+    {
+     "date": "11.07.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "IELTS 6.0",
@@ -2505,11 +2561,12 @@
    "pg": {
     "sum": "£18 700",
     "fee": "2027/28: £18 700, MBA £19 690.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Chet ellik talabalar uchun oxirgi kun: 11.07.2027. Hamma shartlar 8.08.2027 gacha bajarilishi kerak.",
     "req": "O'zbekiston diplomi: Bakalavr, kamida 70%. IELTS: umumiy 6.0.",
     "src": [
      "https://www.hud.ac.uk/international/fees-and-funding/",
-     "https://courses.hud.ac.uk/2027-28/postgraduate/management-with-international-business-msc/"
+     "https://courses.hud.ac.uk/2027-28/postgraduate/management-with-international-business-msc/",
+     "https://www.hud.ac.uk/international/applying-to-the-university/"
     ]
    },
    "fnd": {
@@ -2561,7 +2618,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.coventry.ac.uk/course-structure/ug/fbl/business-management-ba-hons/?term=2027-28",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Coventry",
    "feeShort": "£18 045–£21 300",
    "fy": 18045,
@@ -2577,10 +2634,11 @@
    "pg": {
     "sum": "£19 980",
     "fee": "2027/28, masalan: Computer Science, Finance va International Business Management £19 980. Amaliyot yili bo'lsa, yana £1 950.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Sentyabr 2027 uchun muddat hali e'lon qilinmagan.",
     "req": "O'zbekiston diplomi: Specialist, Magistr yoki bakalavr 75% dan. IELTS: umumiy 6.5, har qismdan kamida 5.5.",
     "src": [
-     "https://www.coventry.ac.uk/course-structure/pg/ees/computer-science-msc/?term=2027-28"
+     "https://www.coventry.ac.uk/course-structure/pg/ees/computer-science-msc/?term=2027-28",
+     "https://www.coventry.ac.uk/international-students-hub/apply/"
     ]
    },
    "fnd": {
@@ -2635,7 +2693,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.ulster.ac.uk/student/fees/tuition-fees/international/tuition-fees-202728-international-and-eu-excluding-roi",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Ulster",
    "feeShort": "£18 030",
    "fy": 18030,
@@ -2651,11 +2709,12 @@
    "pg": {
     "sum": "£18 880",
     "fee": "2027/28: ko'p kurslar £18 880, Executive MBA £23 380.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Sentyabr 2027 uchun muddat hali e'lon qilinmagan.",
     "req": "O'zbekiston diplomidagi 80% Britaniyaning 2:1 darajasiga, 70% esa 2:2 darajasiga teng. IELTS: umumiy 6.0, har qismdan kamida 5.5.",
     "src": [
      "https://www.ulster.ac.uk/student/fees/tuition-fees/international/tuition-fees-202728-international-and-eu-excluding-roi",
-     "https://www.ulster.ac.uk/global/apply/country/uzbekistan"
+     "https://www.ulster.ac.uk/global/apply/country/uzbekistan",
+     "https://www.ulster.ac.uk/global/apply"
     ]
    },
    "fnd": {
@@ -2785,7 +2844,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.ntu.ac.uk/international/tuition-fees",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Nottingham Trent",
    "feeShort": "£18 400–£19 150",
    "fy": 18400,
@@ -2801,10 +2860,11 @@
    "pg": {
     "sum": "£18 750–£21 600",
     "fee": "2027/28, masalan: Education £18 750, Computing, AI va Data Science £20 400, biznes kurslari £21 150–£21 600.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Qat'iy muddat yo'q. Universitet kurs boshlanishidan kamida 3 oy oldin topshirishni so'raydi.",
     "req": "Kerakli baho universitet saytida davlat tanlanganda chiqadi. IELTS kursga qarab: kurs sahifasini tekshiring.",
     "src": [
-     "https://www.ntu.ac.uk/international/tuition-fees"
+     "https://www.ntu.ac.uk/international/tuition-fees",
+     "https://www.ntu.ac.uk/international/frequently-asked-questions"
     ]
    },
    "fnd": {
@@ -2854,7 +2914,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.port.ac.uk/study/international-students/tuition-fees",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "feeShort": "£17 750–£20 950",
    "fy": 17750,
    "due": [
@@ -2869,11 +2929,12 @@
    "pg": {
     "sum": "£17 750–£20 950",
     "fee": "2027/28: kursga qarab £17 750–£20 950. Project Management £19 500.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Sentyabr 2027 uchun muddat hali e'lon qilinmagan.",
     "req": "O'zbekiston diplomi uchun alohida talabni topmadik: arizadan oldin qabul bo'limidan so'rang. IELTS, masalan Project Management uchun: 6.5.",
     "src": [
      "https://www.port.ac.uk/study/courses/postgraduate-taught/msc-project-management",
-     "https://www.port.ac.uk/study/international-students/tuition-fees"
+     "https://www.port.ac.uk/study/international-students/tuition-fees",
+     "https://www.port.ac.uk/study/international-students/how-to-apply/application-deadlines"
     ]
    },
    "fnd": {
@@ -2907,7 +2968,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.kingston.ac.uk/study/fees-and-funding/undergraduate-fees",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Kingston",
    "feeShort": "£19 800–£22 900",
    "fy": 19800,
@@ -2923,11 +2984,12 @@
    "pg": {
     "sum": "£21 500–£23 300",
     "fee": "2027/28, masalan: Information Systems £21 500, International Business Management £22 900, Data Science £23 300.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Sentyabr 2027 uchun muddat hali e'lon qilinmagan. O'tgan yili oxirgi kun 7.08.2026 edi.",
     "req": "Yo'nalishga mos bakalavr diplomi. O'zbekiston diplomidan qanday ball kerakligini topmadik: arizadan oldin so'rang. IELTS kursga qarab: kurs sahifasini tekshiring.",
     "src": [
      "https://www.kingston.ac.uk/study/postgraduate/international-business-management-msc",
-     "https://www.kingston.ac.uk/study/postgraduate/information-systems-msc"
+     "https://www.kingston.ac.uk/study/postgraduate/information-systems-msc",
+     "https://www.kingston.ac.uk/study/international-students/international-admissions-timeline"
     ]
    },
    "fnd": {
@@ -2963,7 +3025,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.plymouth.ac.uk/courses/undergraduate/bsc-international-relations",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Plymouth",
    "feeShort": "£18 700–£19 800",
    "fy": 18700,
@@ -2979,11 +3041,12 @@
    "pg": {
     "sum": "£20 100–£21 650",
     "fee": "2027/28, masalan: Finance va International Business £20 100, Artificial Intelligence va Data Science £21 650.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Qat'iy muddat yo'q: joy tugaguncha qabul qilinadi. Viza uchun vaqt qoldirib, ertaroq topshiring.",
     "req": "O'zbekiston diplomidagi 86–89% Britaniyaning 2:1 darajasiga, 75–85% esa 2:2 darajasiga teng. IELTS: umumiy 6.5, har qismdan kamida 5.5.",
     "src": [
      "https://www.plymouth.ac.uk/courses/postgraduate/msc-business-and-management",
-     "https://www.plymouth.ac.uk/international/study/international-students-country-guides/uzbekistan"
+     "https://www.plymouth.ac.uk/international/study/international-students-country-guides/uzbekistan",
+     "https://www.plymouth.ac.uk/international/how-to-apply/international-students-postgraduate-applications"
     ]
    },
    "fnd": {
@@ -3022,7 +3085,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.gre.ac.uk/finance/fees",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Greenwich",
    "note": "Home Office registrida bu universitet \"London and South East University Group\" nomi bilan yozilgan.",
    "feeShort": "£18 525",
@@ -3039,12 +3102,13 @@
    "pg": {
     "sum": "£18 975–£20 750",
     "fee": "2027/28, masalan: Global Environmental Change £18 975, Finance and Investment £19 450, International Banking and Finance £20 750.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Qat'iy muddat yo'q: joy tugasa, kurs yopiladi. Universitet kamida 6 oy oldin topshirishni tavsiya qiladi.",
     "req": "O'zbekiston diplomidagi 80% Britaniyaning 2:1 darajasiga, 70% esa 2:2 darajasiga teng. IELTS: umumiy 6.5.",
     "src": [
      "https://www.gre.ac.uk/postgraduate-courses/bus/ibf",
      "https://www.gre.ac.uk/postgraduate-courses/engsci/glob-envi-change",
-     "https://www.gre.ac.uk/international/countries/uzbekistan"
+     "https://www.gre.ac.uk/international/countries/uzbekistan",
+     "https://www.gre.ac.uk/study/apply/pg"
     ]
    },
    "fnd": {
@@ -3174,7 +3238,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.herts.ac.uk/international/scholarships-and-fees/fees",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "feeShort": "£17 970",
    "fy": 17970,
    "due": [
@@ -3189,11 +3253,12 @@
    "pg": {
     "sum": "£19 025–£21 580",
     "fee": "2027/28: kursga qarab £19 025–£21 580.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Qat'iy muddat yo'q: joy tugaguncha qabul qilinadi. Viza uchun vaqt qoldirib, ertaroq topshiring.",
     "req": "O'zbekiston diplomidagi 80% Britaniyaning 2:1 darajasiga, 70% esa 2:2 darajasiga teng. IELTS kursga qarab 6.0–6.5.",
     "src": [
      "https://www.herts.ac.uk/international/scholarships-and-fees/fees",
-     "https://www.herts.ac.uk/international/guidance-for-your-region/europe-and-central-asia/uzbekistan"
+     "https://www.herts.ac.uk/international/guidance-for-your-region/europe-and-central-asia/uzbekistan",
+     "https://www.herts.ac.uk/courses/postgraduate-masters-study"
     ]
    },
    "fnd": {
@@ -3312,7 +3377,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.westminster.ac.uk/economics-courses/2027-28/september/full-time/economics-bsc-honours",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Westminster",
    "feeShort": "£19 000",
    "fy": 19000,
@@ -3320,6 +3385,11 @@
     {
      "date": "13.01.2027",
      "label": "UCAS, 18:00"
+    },
+    {
+     "date": "21.07.2027",
+     "label": "Magistratura",
+     "pg": true
     }
    ],
    "req": "Foundation 60–65% + IELTS 6.0",
@@ -3328,11 +3398,12 @@
    "pg": {
     "sum": "£14 535–£20 760",
     "fee": "2027/28, masalan: International Development Management £14 535, Public Relations £18 685, Marketing Management £20 760.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Chet ellik talabalar uchun oxirgi kun: 21.07.2027. Ba'zi kurslarda muddat boshqacha.",
     "req": "O'zbekiston bakalavr diplomidagi 85% Britaniyaning 2:1 darajasiga, 75% esa 2:2 darajasiga teng. IELTS: umumiy 6.5, har qismdan kamida 5.5–6.0.",
     "src": [
      "https://www.westminster.ac.uk/business-and-management-marketing-courses/2027-28/september/full-time/marketing-management-ma-msc",
-     "https://www.westminster.ac.uk/business-and-management-economics-courses/2027-28/september/full-time/international-development-management-msc"
+     "https://www.westminster.ac.uk/business-and-management-economics-courses/2027-28/september/full-time/international-development-management-msc",
+     "https://www.westminster.ac.uk/study/postgraduate/how-to-apply"
     ]
    },
    "fnd": {
@@ -3386,7 +3457,7 @@
    "deadline": "UCAS orqali 13.01.2027, 18:00 gacha (asosiy muddat). Tibbiyot va stomatologiya kabi kurslarda muddat 15.10.2026 edi (o'tib ketgan).",
    "apply": "UCAS (ucas.com): bitta arizada 5 tagacha kurs, ariza to'lovi £34.50.",
    "src": "https://www.mdx.ac.uk/international/course-fees-and-costs-for-international-students/",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "short": "Middlesex",
    "feeShort": "£18 300",
    "fy": 18300,
@@ -3402,11 +3473,12 @@
    "pg": {
     "sum": "£18 600–£23 750",
     "fee": "2027/28, masalan: Computer Science £18 600, Global Marketing Management £20 600, dizayn va media kurslari £21 200, Executive MBA £23 750.",
-    "dl": "Muddatni rasmiy sahifadan topmadik: kurs sahifasini tekshiring.",
+    "dl": "Qat'iy muddat yo'q: joy tugaguncha qabul qilinadi. Viza uchun vaqt qoldirib, ertaroq topshiring.",
     "req": "Britaniyaning 2:2 darajasiga teng diplom. O'zbekiston diplomidan qanday ball kerakligini topmadik: arizadan oldin so'rang. IELTS: ko'p kursda 6.0–6.5.",
     "src": [
      "https://www.mdx.ac.uk/international/course-fees-and-costs-for-international-students/",
-     "https://www.mdx.ac.uk/courses/postgraduate/computer-science-msc/"
+     "https://www.mdx.ac.uk/courses/postgraduate/computer-science-msc/",
+     "https://www.mdx.ac.uk/study/postgraduate/apply-for-taught-courses/"
     ]
    },
    "fnd": {

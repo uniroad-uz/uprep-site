@@ -2033,7 +2033,17 @@
 "Ariza, stipendiya va viza muddatlari": "Өтініш, стипендия және виза мерзімдері",
 "Shu mavzudagi sahifalar": "Осы тақырыптағы беттер",
 "Eng yaqin oxirgi kun": "Ең жақын соңғы күн",
-"Har davlatdan bittadan: shulardan boshlashingiz mumkin": "Әр елден бір-бірден: осылардан бастауға болады"
+"Har davlatdan bittadan: shulardan boshlashingiz mumkin": "Әр елден бір-бірден: осылардан бастауға болады",
+"UCAS, asosiy muddat": "UCAS, негізгі мерзім",
+"universitetning umumiy muddati": "университеттің жалпы мерзімі",
+"tavsiya etilgan kun": "ұсынылған күн",
+"joy tugaguncha qabul qilinadi": "орын біткенше қабылданады",
+"Qat'iy muddat yo'q": "Қатаң мерзім жоқ",
+"Avgust oxiri": "Тамыздың соңы",
+"odatda shu paytgacha": "әдетте осы уақытқа дейін",
+"Asosiy kurslar: muddat, narx va talab": "Негізгі курстар: мерзім, баға және талап",
+"Bakalavr: UCAS'ga asosiy muddatgacha topshirilgan arizalar teng ko'rib chiqiladi. Undan keyin ariza faqat joy qolgan kurslarga qabul qilinadi.": "Бакалавриат: UCAS-қа негізгі мерзімге дейін тапсырылған өтінімдер тең қаралады. Одан кейін өтінім тек орны қалған курстарға қабылданады.",
+"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "Университеттің жалпы мерзімі: виза керек студенттерге. Кейбір курстар ертерек жабылады, курс бетінен тексеріңіз."
 },
 "p": [
 [
@@ -3035,6 +3045,14 @@
 [
 "^Rasmiy sahifalar tekshirilgan sana: (.+)$",
 "Ресми беттер тексерілген күн: $1"
+],
+[
+"^Joy qolsa: (\\d\\d\\.\\d\\d\\.\\d{4}) gacha$",
+"Орын қалса: $1 дейін"
+],
+[
+"^Tavsiya etilgan kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Ұсынылған күн: $1"
 ]
 ]
 }

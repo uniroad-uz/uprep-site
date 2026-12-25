@@ -31,4 +31,54 @@ DESCRIPTION:Фардо: Kent: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:d50355576c8467580a1f@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Kent: Бакалавр: рӯзи охирин барои хориҷ
+ иён
+DESCRIPTION:Бакалавр: рӯзи охирин барои хориҷи
+ ён (31.08.2027)\n\nТалабот ва ҳуҷҷатҳо: https://uniroad
+ -uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/universitetlar/universit
+ y-of-kent
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/university-of-kent
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Kent: Бакалавр: рӯзи охи
+ рин барои хориҷиён
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Kent: Бакалавр: рӯзи охирин ба
+ рои хориҷиён
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:809f33ca32158d81d1dd@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Kent: Магистратура
+DESCRIPTION:Магистратура (31.08.2027)\n\nТалабот ва ҳ
+ уҷҷатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-bri
+ taniya/universitetlar/university-of-kent
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
+ sitetlar/university-of-kent
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Kent: Магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Kent: Магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

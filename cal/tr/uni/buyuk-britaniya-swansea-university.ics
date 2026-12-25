@@ -31,4 +31,50 @@ DESCRIPTION:Yarın: Swansea: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:3af9053850af140fad15@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Swansea: Yüksek lisans
+DESCRIPTION:Yüksek lisans (28.07.2027)\n\nŞartlar ve belgeler: https://un
+ iroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/universitetlar/swan
+ sea-university
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/univer
+ sitetlar/swansea-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Swansea: Yüksek lisans
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Swansea: Yüksek lisans
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8612f9e40303485e7d24@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Swansea: Lisans: yabancılar için son gün
+DESCRIPTION:Lisans: yabancılar için son gün (27.08.2027)\n\nŞartlar ve 
+ belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya
+ /universitetlar/swansea-university
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/univer
+ sitetlar/swansea-university
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Swansea: Lisans: yabancılar için son gün
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Swansea: Lisans: yabancılar için son gün
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

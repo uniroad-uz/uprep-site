@@ -31,4 +31,52 @@ DESCRIPTION:Tomorrow: Huddersfield: UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:a91e6a892bbd503fa1fc@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Huddersfield: Bachelor's: last day for international applicants
+DESCRIPTION:Bachelor's: last day for international applicants (11.07.2027)\
+ n\nRequirements and documents: https://uniroad-uz.github.io/uprep-site/?la
+ ng=en#buyuk-britaniya/universitetlar/university-of-huddersfield
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
+ sitetlar/university-of-huddersfield
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Huddersfield: Bachelor's: last day for internation
+ al applicants
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Huddersfield: Bachelor's: last day for international 
+ applicants
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37459e0eb3d92994868b@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Huddersfield: Master's
+DESCRIPTION:Master's (11.07.2027)\n\nRequirements and documents: https://un
+ iroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/universitetlar/univ
+ ersity-of-huddersfield
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
+ sitetlar/university-of-huddersfield
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Huddersfield: Master's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Huddersfield: Master's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -2027,7 +2027,17 @@
 "Ariza, stipendiya va viza muddatlari": "Application, scholarship and visa deadlines",
 "Shu mavzudagi sahifalar": "Pages on this topic",
 "Eng yaqin oxirgi kun": "Nearest last day",
-"Har davlatdan bittadan: shulardan boshlashingiz mumkin": "One from each country: you can start with these"
+"Har davlatdan bittadan: shulardan boshlashingiz mumkin": "One from each country: you can start with these",
+"UCAS, asosiy muddat": "UCAS, main deadline",
+"universitetning umumiy muddati": "the university's general deadline",
+"tavsiya etilgan kun": "advised date",
+"joy tugaguncha qabul qilinadi": "open until places run out",
+"Qat'iy muddat yo'q": "No fixed deadline",
+"Avgust oxiri": "End of August",
+"odatda shu paytgacha": "usually until then",
+"Asosiy kurslar: muddat, narx va talab": "Main courses: deadline, price and requirements",
+"Bakalavr: UCAS'ga asosiy muddatgacha topshirilgan arizalar teng ko'rib chiqiladi. Undan keyin ariza faqat joy qolgan kurslarga qabul qilinadi.": "Bachelor's: applications sent to UCAS by the main deadline are considered equally. After it, only courses with places left accept applications.",
+"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "The university's general deadline is for students who need a visa. Some courses close earlier, so check the course page."
 },
 "p": [
 [
@@ -3033,6 +3043,14 @@
 [
 "^Rasmiy sahifalar tekshirilgan sana: (.+)$",
 "Official pages checked: $1"
+],
+[
+"^Joy qolsa: (\\d\\d\\.\\d\\d\\.\\d{4}) gacha$",
+"If places are left: until $1"
+],
+[
+"^Tavsiya etilgan kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Advised date: $1"
 ]
 ]
 }
