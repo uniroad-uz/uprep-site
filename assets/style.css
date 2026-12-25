@@ -1072,7 +1072,7 @@ main.wrap{padding-bottom:8px}
 
 .pf-sync{display:flex;align-items:center;gap:10px;margin:14px 0;padding:14px 16px;border-radius:var(--r-md);background:var(--gold-soft);color:var(--ink);text-decoration:none;font-weight:600}
 .pf-sync svg{width:20px;height:20px;flex:none}.pf-sync span{flex:1}
-main .loading{min-height:50vh}
+main .loading{min-height:100vh} /* the footer stays below the screen until the page is drawn: nothing jumps */
 .fld-err{display:block;color:#B4361F;font-size:13px;line-height:1.35}
 .fld-err:empty{display:none}
 .fld input.bad{box-shadow:inset 0 0 0 2px #D9573A}

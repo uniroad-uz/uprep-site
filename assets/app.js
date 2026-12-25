@@ -337,7 +337,9 @@
     return b;
   }
   function cfetch(url){ var o = {cache:"no-cache", credentials:"same-origin"}; if(MODE === "app"){ try{ var t = LS.getItem("uniroad-token"); if(t) o.headers = {"X-UR-Token": t}; }catch(e){} } return fetch(url, o); }
+  var EARLY = {}; /* texts of the page being opened: asked for together with the common ones, not after them */
   function load(name, fallback){
+    if(EARLY[name]){ var e0 = EARLY[name]; delete EARLY[name]; return e0; }
     if(MODE === "public" && PUBLIC_FILES.indexOf(name) < 0) return Promise.resolve(fallback);
     var base = cfetch("content/" + name + ".json").then(function(r){ if(!r.ok) throw 0; return r.json(); }).catch(function(){ LOADFAIL.push(name); showLoadFail(); return fallback; });
     if(LANG === "uz" || name === "photos" || name === "courses" || name === "deprog" || name === "htprog" || name === "itprog") return base;
@@ -398,6 +400,7 @@
   }
   appGate().then(function(ok){ if(!ok){ codeGateView(); return; } bootData(); });
   function bootData(){
+  try{ needsFor().forEach(function(n){ if(n !== "countries") EARLY[n] = load(n, LAZY[n]); }); }catch(e){ EARLY = {}; }
   Promise.all([load("site",{}), load("stages",[]), load("calendar",[]), load("cities",[]), load("universities",[]), load("dsu",{agencies:[]}), load("news",[]), load("reviews",[]), load("ambassadors",[]), load("outcomes",[]), load("events",[]), load("countries",[]), startI18n()]).then(function(r){
     S.site = r[0] || {}; S.stages = arr(r[1]); S.calendar = arr(r[2]); S.cities = arr(r[3]); S.unis = arr(r[4]);
     S.dsu = r[5] || {agencies:[]}; S.dsu.agencies = arr(S.dsu.agencies);
@@ -406,7 +409,7 @@
     S.stages.forEach(function(s, i){ if(!str(s.id)) s.id = "b" + (i + 1); s.id = str(s.id).replace(/[^\w-]/g, "-"); });
     S.calendar.forEach(function(c){ c._d = deadline(c.date); });
     return initAuth();
-  }).then(function(){ S.loaded = true; render(false); need(favFiles()).then(updateBell); setTimeout(function(){ need(Object.keys(LAZY).filter(function(n){ return n !== "courses" && (MODE !== "public" || PUBLIC_FILES.indexOf(n) >= 0); })); }, 2500); });
+  }).then(function(){ S.loaded = true; render(false); need(favFiles()).then(updateBell); var nc = navigator.connection || {}; if(!nc.saveData && !/2g/.test(str(nc.effectiveType))) setTimeout(function(){ need(Object.keys(LAZY).filter(function(n){ return n !== "courses" && (MODE !== "public" || PUBLIC_FILES.indexOf(n) >= 0); })); }, 2500); });
   }
   /* app mode, no session yet: the personal code screen (the worker binds a code to the first Telegram account that uses it) */
   function codeGateView(){
