@@ -1997,9 +1997,19 @@
 "Italiya magistraturasi: rasmiy ro'yxatida shu diplom yo'nalishi yozilgan dasturlar. Boshqa dasturlar ham kerakli fanlardan kredit bo'lsa qabul qilishi mumkin.": "İtalya'da yüksek lisans: resmi listesinde bu diploma alanı yazan programlar. Gerekli derslerden krediniz varsa diğer programlar da kabul edebilir.",
 "Oziq-ovqat texnologiyasi": "Gıda bilimi",
 "Tarix fani": "Tarih",
-"Hujjatlardan keyin texnik suhbat": "Belgelerden sonra teknik görüşme"
+"Hujjatlardan keyin texnik suhbat": "Belgelerden sonra teknik görüşme",
+"Bu muddat har yili takrorlanadi, rasmiy sahifada yil yozilmagan.": "Bu tarih her yıl tekrarlanır, resmî sayfada yıl yazmıyor.",
+"Sanasi yozilmagan dasturlarning 2027/28 muddatini rasmiy sahifalardan topmadik.": "Tarihi yazılmayan programların 2027/28 son tarihini resmî sayfalarda bulamadık."
 },
 "p": [
+[
+"^Hamma dasturlar uchun oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Tüm programlar için son gün: $1"
+],
+[
+"^2027/28 muddati hali e'lon qilinmagan\\. O'tgan yili oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"2027/28 son tarihi henüz açıklanmadı. Geçen yılki son gün: $1"
+],
 [
 "^Kamida ([\\d./]+) yoki unga teng baho$",
 "En az $1 ya da dengi not"

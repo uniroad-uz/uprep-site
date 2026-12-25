@@ -880,7 +880,7 @@
         "https://xplore.bme.hu/tuition-fees/",
         "https://www.bme.hu/en/application_and_admission"
       ],
-      "checked": "24.12.2026",
+      "checked": "25.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "2 200–4 000 €/semestr",
@@ -1211,10 +1211,12 @@
       "deadline": "Sentyabr 2027: dasturga qarab 15.03–30.06.2027; ko'pi 30.04 yoki 15.06.2027 gacha. Tibbiyot, stomatologiya, farmatsiya: 01.06.2027.",
       "apply": "DreamApply portali (apply.u-szeged.hu). Ariza to'lovi har bir dastur uchun 79 €; tibbiyot yo'nalishlarida ariza va imtihon birga 300 €.",
       "src": [
+        "https://sci.u-szeged.hu/english/graduate-programs/biology-msc",
+        "https://arts.u-szeged.hu/english/education/application-procedure/application-procedure",
         "https://apply.u-szeged.hu/courses",
         "https://u-szeged.hu/tuition-fees-2025"
       ],
-      "checked": "24.12.2026",
+      "checked": "25.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "1 600–8 000 €/semestr",
@@ -1311,10 +1313,11 @@
       "deadline": "2027/28: ko'p dasturlar 15.06.2027 gacha; boshqalari 15.05–20.06.2027; tibbiyot, stomatologiya va farmatsiya 30.06.2027 gacha.",
       "apply": "DreamApply portali (apply.pte.hu). Ariza to'lovi dasturga qarab 100–200 € yoki 150–200 USD.",
       "src": [
+        "https://international.pte.hu/study-programs",
         "https://apply.pte.hu/courses",
         "https://international.pte.hu/admission/fees"
       ],
-      "checked": "24.12.2026",
+      "checked": "25.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "2 000–5 500 €/semestr",
@@ -1458,9 +1461,10 @@
       "deadline": "2027/28: ko'p dasturlar 30.04.2027 gacha.",
       "apply": "DreamApply portali (apply.uni-mate.hu). Ariza to'lovi 100 €.",
       "src": [
+        "https://en.uni-mate.hu/application-procedure-for-bsc-msc",
         "https://apply.uni-mate.hu/courses"
       ],
-      "checked": "24.12.2026",
+      "checked": "25.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "1 500–3 300 €/semestr",
@@ -1636,13 +1640,14 @@
       "founded": "1968",
       "focus": "Avtomobilsozlik va muhandislik, biznes",
       "fee": "Dastur sahifalarida: bakalavr yiliga 3 400–5 200 €, magistratura yiliga 4 000–7 000 € (yarmi har semestrda).",
-      "deadline": "2027/28 qabuli portalda hali ochilmagan (22.12.2026).",
+      "deadline": "2027/28 muddati hali e'lon qilinmagan (25.12.2026). O'tgan yili bakalavr va magistratura uchun 30.06.2026 edi.",
       "apply": "DreamApply portali (apply.sze.hu). Ariza to'lovi 100 €.",
       "src": [
+        "https://admissions.sze.hu/application-information",
         "https://apply.sze.hu/courses",
         "https://admissions.sze.hu/-study"
       ],
-      "checked": "24.12.2026",
+      "checked": "25.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "3 400–7 000 €/yil",
@@ -1742,7 +1747,7 @@
         "https://apply.uni-miskolc.hu/courses",
         "https://www.uni-miskolc.hu/wp-content/uploads/2026/09/Programme-Guide.pdf"
       ],
-      "checked": "24.12.2026",
+      "checked": "25.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "1 800–3 500 €/semestr",
@@ -1829,7 +1834,7 @@
         "https://htk.uni-pannon.hu/en/for-international-applicants/application-for-admissions",
         "https://www.gtk.uni-pannon.hu/en/for-international-applicants/"
       ],
-      "checked": "24.12.2026",
+      "checked": "25.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "3 000–4 800 €/yil",
@@ -1958,9 +1963,10 @@
       "deadline": "2027/28: 31.05.2027 gacha (bitta dasturda 01.05.2027).",
       "apply": "DreamApply portali (apply.uni-bge.hu). Ariza to'lovi 150 €.",
       "src": [
+        "https://uni-bge.hu/en/how-to-apply",
         "https://apply.uni-bge.hu/courses"
       ],
-      "checked": "24.12.2026",
+      "checked": "25.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "3 000–3 300 €/semestr",
@@ -2111,12 +2117,13 @@
       "web": "https://www.nje.hu",
       "focus": "Informatika, logistika, biznes, turizm",
       "fee": "Semestriga: bakalavr 3 000 €, magistratura 2 750–3 600 €.",
-      "deadline": "Ariza portali (apply.nje.hu) 22.12.2026 da vaqtincha ishlamadi: muddatni portal ochilganda tekshiring.",
+      "deadline": "2027/28: hozircha uchta dasturda 30.07.2027 yozilgan (Mechanical Engineering, Tourism and Catering, MBA). Qolganlarini dastur sahifasida tekshiring. Viza uchun ertaroq topshiring.",
       "apply": "DreamApply portali (apply.nje.hu).",
       "src": [
+        "https://apply.nje.hu/courses/search",
         "https://nje.hu/en/study-programmes/in-english/computer-science-engineering-bsc"
       ],
-      "checked": "24.12.2026",
+      "checked": "25.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "2 750–3 600 €/semestr",
@@ -2175,14 +2182,14 @@
       "web": "https://uni-sopron.hu",
       "focus": "Yog'ochsozlik muhandisligi, iqtisodiyot, pedagogika",
       "fee": "Semestriga: biznes bakalavri 1 850 USD, yog'ochsozlik muhandisligi 3 000 USD, magistratura 2 500–3 000 USD.",
-      "deadline": "Sentyabr qabuli: 1-martdan, Yevropadan tashqari davlatlar uchun 30-maygacha (sahifada yil ko'rsatilmagan).",
+      "deadline": "Sentyabr qabuli har yili 1-martdan. Umumiy sahifada Markaziy Osiyo uchun 30-iyun, ayrim dastur sahifalarida esa 30-may yozilgan: 30-maygacha topshiring.",
       "apply": "Universitetning onlayn arizasi (international.uni-sopron.hu). Ariza to'lovi 150 USD, qaytarilmaydi.",
       "src": [
         "https://international.uni-sopron.hu/application-step-by-step",
         "https://international.uni-sopron.hu/msc-in-international-economy-and-business",
         "https://international.uni-sopron.hu/tuition-fees"
       ],
-      "checked": "24.12.2026",
+      "checked": "25.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "1 850–3 000 $/semestr",
@@ -2383,10 +2390,12 @@
       "deadline": "2027/28: 10.03.2027 yoki 31.03.2027 gacha (dasturga qarab).",
       "apply": "DreamApply portali (apply.ppke.hu). Ariza to'lovi ayrim dasturlarda 200 €.",
       "src": [
+        "https://itk.ppke.hu/en/self-funded-applicants",
+        "https://btk.ppke.hu/en/online-application",
         "https://apply.ppke.hu/courses",
         "https://btk.ppke.hu/en/tuition-fees-2"
       ],
-      "checked": "24.12.2026",
+      "checked": "25.12.2026",
       "sh": true,
       "en": true,
       "feeShort": "800 000–1 700 000 Ft/semestr",

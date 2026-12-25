@@ -246,7 +246,7 @@ def ht_progs():
         u, names = G.get(i) or {}, {"b": [], "m": []}
         for r in x["p"]:
             # level|name|yearly fee[ currency]|page|last day
-            if not re.fullmatch(r"[bmc]\|[^|]{2,140}(\|(\d{2,8}( [A-Z]{3})?)?(\|(https://[^|\s]+)?(\|\d\d\.\d\d\.\d{4})?)?)?", r):
+            if not re.fullmatch(r"[bmc]\|[^|]{2,140}(\|(\d{2,8}( [A-Z]{3})?)?(\|(https://[^|\s]+)?(\|(-|\d\d\.\d\d|~?\d\d\.\d\d\.\d{4}))?)?)?", r):
                 bad.append(f"htprog.json: {i} qator noto'g'ri: {r[:60]}")
                 continue
             p = r.split("|") + [""] * 4
@@ -255,12 +255,14 @@ def ht_progs():
                 v, cur = (p[2].split() + [x["cur"]])[:2]
                 if int(v) / rate[cur] < u["fy"] * 0.5:
                     bad.append(f"htprog.json: {i} {p[1]} narxi universitetning eng past narxidan ancha arzon: {p[2]}")
-            if p[4] and date(int(p[4][6:]), int(p[4][3:5]), int(p[4][:2])) < date.today():
+            if len(p[4]) == 10 and date(int(p[4][6:]), int(p[4][3:5]), int(p[4][:2])) < date.today():
                 old.append(f"{i}: {p[1]} {p[4]}")
         for k, key in (("b", "enb"), ("m", "enm")):
             if sorted(names[k]) != sorted((u.get(key) or {}).get("list") or []):
                 bad.append(f"htprog.json: {i} {key} ro'yxati mos emas: {sorted(set(names[k]) ^ set((u.get(key) or {}).get('list') or []))[:4]}")
-        if x.get("dl") and date(int(x["dl"][6:]), int(x["dl"][3:5]), int(x["dl"][:2])) < date.today():
+        if x.get("dl") and not re.fullmatch(r"\d\d\.\d\d|~?\d\d\.\d\d\.\d{4}", x["dl"]):
+            bad.append(f"htprog.json: {i} dl noto'g'ri: {x['dl']}")
+        if len(x.get("dl") or "") == 10 and date(int(x["dl"][6:]), int(x["dl"][3:5]), int(x["dl"][:2])) < date.today():
             old.append(f"{i}: hamma dasturlar {x['dl']}")
     return bad, old
 

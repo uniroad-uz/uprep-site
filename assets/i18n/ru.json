@@ -1995,9 +1995,19 @@
 "Italiya magistraturasi: rasmiy ro'yxatida shu diplom yo'nalishi yozilgan dasturlar. Boshqa dasturlar ham kerakli fanlardan kredit bo'lsa qabul qilishi mumkin.": "Магистратура в Италии: программы, в официальном списке которых указано это направление диплома. Другие программы тоже могут принять, если есть кредиты по нужным предметам.",
 "Oziq-ovqat texnologiyasi": "Пищевые технологии",
 "Tarix fani": "История",
-"Hujjatlardan keyin texnik suhbat": "После документов — техническое собеседование"
+"Hujjatlardan keyin texnik suhbat": "После документов — техническое собеседование",
+"Bu muddat har yili takrorlanadi, rasmiy sahifada yil yozilmagan.": "Этот срок повторяется каждый год, на официальной странице год не указан.",
+"Sanasi yozilmagan dasturlarning 2027/28 muddatini rasmiy sahifalardan topmadik.": "Если даты нет, срок на 2027/28 мы не нашли на официальных страницах."
 },
 "p": [
+[
+"^Hamma dasturlar uchun oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Последний день для всех программ: $1"
+],
+[
+"^2027/28 muddati hali e'lon qilinmagan\\. O'tgan yili oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Срок на 2027/28 ещё не объявлен. В прошлом году последний день: $1"
+],
 [
 "^Kamida ([\\d./]+) yoki unga teng baho$",
 "Не ниже $1 или равная оценка"

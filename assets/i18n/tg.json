@@ -1999,9 +1999,19 @@
 "Italiya magistraturasi: rasmiy ro'yxatida shu diplom yo'nalishi yozilgan dasturlar. Boshqa dasturlar ham kerakli fanlardan kredit bo'lsa qabul qilishi mumkin.": "Магистратураи Италия: барномаҳое, ки дар рӯйхати расмиашон ҳамин самти диплом навишта шудааст. Барномаҳои дигар ҳам метавонанд қабул кунанд, агар аз фанҳои зарурӣ кредит дошта бошед.",
 "Oziq-ovqat texnologiyasi": "Технологияи хӯрокворӣ",
 "Tarix fani": "Таърих",
-"Hujjatlardan keyin texnik suhbat": "Пас аз ҳуҷҷатҳо суҳбати техникӣ"
+"Hujjatlardan keyin texnik suhbat": "Пас аз ҳуҷҷатҳо суҳбати техникӣ",
+"Bu muddat har yili takrorlanadi, rasmiy sahifada yil yozilmagan.": "Ин мӯҳлат ҳар сол такрор мешавад, дар саҳифаи расмӣ сол навишта нашудааст.",
+"Sanasi yozilmagan dasturlarning 2027/28 muddatini rasmiy sahifalardan topmadik.": "Мӯҳлати 2027/28-и барномаҳои бесанаро дар саҳифаҳои расмӣ наёфтем."
 },
 "p": [
+[
+"^Hamma dasturlar uchun oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Рӯзи охирин барои ҳамаи барномаҳо: $1"
+],
+[
+"^2027/28 muddati hali e'lon qilinmagan\\. O'tgan yili oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Мӯҳлати 2027/28 ҳанӯз эълон нашудааст. Рӯзи охирини соли гузашта: $1"
+],
 [
 "^Kamida ([\\d./]+) yoki unga teng baho$",
 "На камтар аз $1 ё баҳои баробар"

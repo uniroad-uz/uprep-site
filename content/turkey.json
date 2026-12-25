@@ -852,10 +852,11 @@
    "pg": {
     "sum": "33 300 TL",
     "cur": "TRY",
-    "fee": "Bir yilga 33 300 TL (2024–2026 da kirganlar uchun; 2026/27 da kirganlarning narxi alohida yozilmagan).",
+    "fee": "Yiliga 33 300 TL, ikki bo'lib to'lanadi (2026/27).",
     "dl": "Kuzgi va bahorgi qabul bor, sanalar dastur sahifasida.",
     "req": "Bakalavr diplomi. Ingliz tili dasturga qarab.",
     "src": [
+     "https://www.sis.itu.edu.tr/TR/ogrenci/katki-payi-ogrenim-ucreti/ucretler/20271020/ogrenim-ucretleri.php",
      "https://www.sis.itu.edu.tr/EN/student/tuition-fee/fees/20271020/tutionfees.php"
     ]
    },
@@ -865,7 +866,7 @@
     "src": "https://yurtburs.itu.edu.tr/en/dormitory/dormitory-prices"
    },
    "category": "Davlat universiteti",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "en": true,
    "qs": "279",
    "qsrc": "https://uluslararasi.yok.gov.tr/en/news-detail/264",
@@ -989,7 +990,7 @@
     ]
    },
    "category": "Davlat universiteti",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "en": true,
    "qs": "305",
    "qsrc": "https://uluslararasi.yok.gov.tr/en/news-detail/264",
@@ -1036,7 +1037,8 @@
      "Statistics",
      "Urban and Regional Planning"
     ],
-    "src": "https://egitim.yok.gov.tr/tr/page/493"
+    "src": "https://egitim.yok.gov.tr/tr/page/493",
+    "note": "Cyber Security Engineering, Software Engineering, Political Science and International Relations: universitetning Shimoliy Kiprdagi kampusida. Narxga har semestr 500 $ ro'yxat to'lovi qo'shiladi."
    },
    "enm": {
     "n": 103,
@@ -1146,7 +1148,8 @@
      "Urban Planning",
      "Urban Policy Planning and Local Governments"
     ],
-    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=122571"
+    "src": "https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=122571",
+    "note": "Sustainable Environment and Energy Systems: Shimoliy Kiprdagi kampusda. Narxga har semestr 500 $ ro'yxat to'lovi qo'shiladi."
    },
    "acad": {
     "v": "Attestat kamida 90%",
@@ -1173,11 +1176,12 @@
    "cur": "USD",
    "fy": 8000,
    "feeShort": "8 000–10 000 $",
-   "fee": "2026/27, bir yilga: muhandislik, iqtisod va ijtimoiy fanlar 10 000 $, tabiiy fanlar, ta'lim va huquq 8 000 $. Ingliz tili tayyorlov yili ham 10 000 $.",
+   "fee": "2026/27 da kirganlar uchun, bir yilga: muhandislik va iqtisod 10 000 $, qolgan fakultetlar 8 000 $. Ingliz tili tayyorlov yili ham 10 000 $.",
    "deadline": "2026-yilda ariza 6.04–5.06.2026 (17:00) da qabul qilindi. 2027/28 sanalari hali e'lon qilinmagan.",
    "dueNote": "Aprel–iyun (2026 holati)",
    "apply": "Boğaziçi'ning onlayn tizimi (globalstudents.bogazici.edu.tr).",
    "src": [
+    "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/T121621-tuition_fees_for_international_undergraduate_and_graduate_students_2026-2027_intake(1).pdf",
     "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022"
    ],
    "req": "SAT 1350 yoki TR-YÖS 450",
@@ -1199,12 +1203,13 @@
     "src": "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022"
    },
    "pg": {
-    "sum": "1 000 $",
+    "sum": "600 $",
     "cur": "USD",
-    "fee": "Semestriga 500 $, yiliga 1 000 $ (2026/27).",
+    "fee": "2026/27 da kirganlar uchun semestriga 300 $, yiliga 600 $. Qabul sahifasida esa 500 $ yozilgan: to'lovdan oldin so'rang.",
     "dl": "Kuzgi semestr uchun 2026-yilda 15.04–11.06 edi. Bahorgi qabul 21.12.2026 da yopildi.",
     "req": "Bakalavr diplomi. ALES/GRE va ingliz tili balisiz ham topshirsa bo'ladi, lekin ro'yxatdan o'tishgacha kerak.",
     "src": [
+     "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/T121621-tuition_fees_for_international_undergraduate_and_graduate_students_2026-2027_intake(1).pdf",
      "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022",
      "https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/All"
     ]
@@ -1216,7 +1221,7 @@
     ]
    },
    "category": "Davlat universiteti",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "en": true,
    "qs": "345",
    "qsrc": "https://uluslararasi.yok.gov.tr/en/news-detail/264",
@@ -1357,16 +1362,18 @@
     "src": "https://ogi.yildiz.edu.tr/en/node/16731"
    },
    "pg": {
-    "sum": "Narx topilmadi",
-    "fee": "Magistratura uchun 2026/27 narxini rasmiy sahifalardan topmadik: arizadan oldin so'rang.",
+    "sum": "70 000 TL",
+    "fee": "Semestriga 35 000 TL, yiliga 70 000 TL (2026/27 da kirganlar).",
     "dl": "Kuzgi semestr uchun 2026-yilda 1.06–7.07 edi.",
     "req": "Bakalavr diplomi. Boshqa shartlar dastur sahifasida.",
     "src": [
+     "https://sks.yildiz.edu.tr/sites/sks.yildiz.edu.tr/files/2026-08/2026-2027-egitim-ogretim-yili-guz-yariyili-katki-payi-ogrenim-ucretleri-donemlik_1.pdf",
      "https://yildiz.edu.tr/en/university/news/applications-graduate-programs-ytu-2026-2027-fall-semester-are-now-open"
-    ]
+    ],
+    "cur": "TRY"
    },
    "category": "Davlat universiteti",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "en": true,
    "qs": "634",
    "qsrc": "https://uluslararasi.yok.gov.tr/en/news-detail/264",
@@ -1456,12 +1463,13 @@
     "src": "https://internationalstudents.hacettepe.edu.tr/en/application"
    },
    "pg": {
-    "sum": "15 962 TL",
+    "sum": "23 943 TL",
     "cur": "TRY",
-    "fee": "Semestriga 7 981 TL (ijtimoiy fanlar instituti misolida, 2026/27). Chet tilidagi dasturda 1,5 barobar: 11 971,50 TL.",
+    "fee": "Ingliz tilidagi dasturda semestriga 11 971,50 TL, yiliga 23 943 TL (2026/27). Turk tilida semestriga 7 981 TL.",
     "dl": "Har bir institutning o'z sanasi bor.",
     "req": "Bakalavr diplomi. Ingliz tili dasturga qarab.",
     "src": [
+     "https://fs.hacettepe.edu.tr/fenbilimleri/dosyalar/katki-paylari/orgun26-27guz.pdf",
      "https://sosyalbilimler.hacettepe.edu.tr/tr/lisansustu_programlara_kayitli-650"
     ]
    },
@@ -1471,7 +1479,7 @@
     "src": "https://iso.metu.edu.tr/en/cost-living"
    },
    "category": "Davlat universiteti",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "en": true,
    "qs": "570",
    "qsrc": "https://uluslararasi.yok.gov.tr/en/news-detail/264",
@@ -1691,16 +1699,17 @@
     "src": "https://oidb.ege.edu.tr/files/oidb/icerik/2026_7_EGE_UNIVERSITESI_YOS_KILAVUZ_TR_%2006-AGUSTOS.pdf"
    },
    "pg": {
-    "sum": "Narx topilmadi",
-    "fee": "Magistratura uchun 2026/27 narxini rasmiy sahifalardan topmadik: arizadan oldin so'rang.",
+    "sum": "900 $",
+    "fee": "Yiliga 900 $ (tabiiy fanlar instituti) yoki 1 500 $ (ijtimoiy fanlar instituti), 2026/27.",
     "dl": "Tabiiy fanlar institutining qo'shimcha bosqichi 2026-yilda 17–27.08 edi.",
     "req": "Bakalavr diplomi. Boshqa shartlar dastur sahifasida.",
     "src": [
-     "https://oidb.ege.edu.tr/"
-    ]
+     "https://oidb.ege.edu.tr/files/oidb/icerik/2026_2027_lisansustu_katki_payi_ogrenim_ucretleri.pdf"
+    ],
+    "cur": "USD"
    },
    "category": "Davlat universiteti",
-   "checked": "24.12.2026",
+   "checked": "25.12.2026",
    "en": true,
    "qs": "1001–1200",
    "qsrc": "https://www.topuniversities.com/universities/ege-university",

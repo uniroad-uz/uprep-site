@@ -1993,9 +1993,19 @@
 "Italiya magistraturasi: rasmiy ro'yxatida shu diplom yo'nalishi yozilgan dasturlar. Boshqa dasturlar ham kerakli fanlardan kredit bo'lsa qabul qilishi mumkin.": "Master's in Italy: programmes whose official list names this field of degree. Other programmes may also accept you if you have credits in the right subjects.",
 "Oziq-ovqat texnologiyasi": "Food science",
 "Tarix fani": "History",
-"Hujjatlardan keyin texnik suhbat": "A technical interview after the documents"
+"Hujjatlardan keyin texnik suhbat": "A technical interview after the documents",
+"Bu muddat har yili takrorlanadi, rasmiy sahifada yil yozilmagan.": "This deadline repeats every year; the official page does not name the year.",
+"Sanasi yozilmagan dasturlarning 2027/28 muddatini rasmiy sahifalardan topmadik.": "Where there is no date, we did not find the 2027/28 deadline on the official pages."
 },
 "p": [
+[
+"^Hamma dasturlar uchun oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"Last day for all programmes: $1"
+],
+[
+"^2027/28 muddati hali e'lon qilinmagan\\. O'tgan yili oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
+"The 2027/28 deadline is not announced yet. Last day last year: $1"
+],
 [
 "^Kamida ([\\d./]+) yoki unga teng baho$",
 "At least $1 or an equivalent mark"
