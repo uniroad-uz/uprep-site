@@ -290,28 +290,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:38dc7d030468e306877e@uniroad
+UID:84b993eb3f0d950e2dfd@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:UCAS: Приём на осень 2027: основной срок п
- одачи (18:00\, британское время)
-DESCRIPTION:Приём на осень 2027: основной срок по
- дачи (18:00\, британское время) (13.01.2027)\n\nВсе 
- сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+SUMMARY:UCAS: Осенний набор 2027\, большинство ба
+ калаврских курсов: срок подачи (18:00\, брит
+ анское время)
+DESCRIPTION:Осенний набор 2027\, большинство бак
+ алаврских курсов: срок подачи (18:00\, брита
+ нское время) (13.01.2027)\n\nВсе сроки: https://uniroad-
+ uz.github.io/uprep-site/?lang=ru#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: UCAS: Приём на осен
- ь 2027: основной срок подачи (18:00\, британск
- ое время)
+DESCRIPTION:Осталась 1 неделя: UCAS: Осенний набо
+ р 2027\, большинство бакалаврских курсов: с
+ рок подачи (18:00\, британское время)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: UCAS: Приём на осень 2027: основ
- ной срок подачи (18:00\, британское время)
+DESCRIPTION:Завтра: UCAS: Осенний набор 2027\, больш
+ инство бакалаврских курсов: срок подачи 
+ (18:00\, британское время)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -366,31 +369,60 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c543d8e5391a564aff63@uniroad
+UID:4dfcb6ea8974b7038461@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:Венгрия: Stipendium Hungaricum 2027/28: приём заяв
- ок заканчивается (14:00\, центральноевропе
- йское время)
-DESCRIPTION:Stipendium Hungaricum 2027/28: приём заявок зака
- нчивается (14:00\, центральноевропейское в
- ремя) (15.01.2027)\n\nВсе сроки: https://uniroad-uz.github.io/
- uprep-site/?lang=ru#kalendar
+SUMMARY:Венгрия: Stipendium Hungaricum\, граждане Казах
+ стана: заканчивается регистрация в венг
+ ерской системе
+DESCRIPTION:Stipendium Hungaricum\, граждане Казахстана: 
+ заканчивается регистрация в венгерской 
+ системе (15.01.2027)\n\nВсе сроки: https://uniroad-uz.githu
+ b.io/uprep-site/?lang=ru#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Осталась 1 неделя: Венгрия: Stipendium Hun
- garicum 2027/28: приём заявок заканчивается (14:00
- \, центральноевропейское время)
+ garicum\, граждане Казахстана: заканчиваетс
+ я регистрация в венгерской системе
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Венгрия: Stipendium Hungaricum 2027/28: п
- риём заявок заканчивается (14:00\, централь
- ноевропейское время)
+DESCRIPTION:Завтра: Венгрия: Stipendium Hungaricum\, граж
+ дане Казахстана: заканчивается регистра
+ ция в венгерской системе
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b9f483ba458fcaa2994@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Венгрия: Stipendium Hungaricum\, граждане Турци
+ и: заканчивается подача в министерство (M
+ EB) (16:00\, время Турции)
+DESCRIPTION:Stipendium Hungaricum\, граждане Турции: зака
+ нчивается подача в министерство (MEB) (16:00\,
+  время Турции) (15.01.2027)\n\nВсе сроки: https://uniro
+ ad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Венгрия: Stipendium Hun
+ garicum\, граждане Турции: заканчивается под
+ ача в министерство (MEB) (16:00\, время Турции)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Венгрия: Stipendium Hungaricum\, граж
+ дане Турции: заканчивается подача в мини
+ стерство (MEB) (16:00\, время Турции)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -420,6 +452,35 @@ ACTION:DISPLAY
 DESCRIPTION:Завтра: Германия: Летний семестр 202
  7: во многих университетах заканчивается
   приём на бакалавриат
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd685ddcee2e51ccb0d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Венгрия: Stipendium Hungaricum\, граждане Казах
+ стана: заканчивается сдача документов ч
+ ерез eGov или в центр
+DESCRIPTION:Stipendium Hungaricum\, граждане Казахстана: 
+ заканчивается сдача документов через eGov
+  или в центр (19.01.2027)\n\nВсе сроки: https://uniroad-u
+ z.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Венгрия: Stipendium Hun
+ garicum\, граждане Казахстана: заканчиваетс
+ я сдача документов через eGov или в центр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Венгрия: Stipendium Hungaricum\, граж
+ дане Казахстана: заканчивается сдача до
+ кументов через eGov или в центр
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -632,6 +693,35 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Завтра: Pisa: срок для многих магистр
  атур на английском
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3e8a1b9e1f4a31ea211@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Венгрия: Stipendium Hungaricum 2027/28: приём заяв
+ ок заканчивается (14:00\, центральноевропе
+ йское время)
+DESCRIPTION:Stipendium Hungaricum 2027/28: приём заявок зака
+ нчивается (14:00\, центральноевропейское в
+ ремя) (01.02.2027)\n\nВсе сроки: https://uniroad-uz.github.io/
+ uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Венгрия: Stipendium Hun
+ garicum 2027/28: приём заявок заканчивается (14:00
+ \, центральноевропейское время)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Венгрия: Stipendium Hungaricum 2027/28: п
+ риём заявок заканчивается (14:00\, централь
+ ноевропейское время)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

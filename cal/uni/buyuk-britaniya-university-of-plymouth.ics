@@ -9,25 +9,26 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:36ea67333b96b525371a@uniroad
+UID:d672ddf6fc0e1ca3a8fa@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Plymouth: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nTalablar va hujjatlar: https://uni
- road-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/university-of
- -plymouth
+SUMMARY:Plymouth: ko'p kurslar uchun\, UCAS orqali\, 18:00
+DESCRIPTION:ko'p kurslar uchun\, UCAS orqali\, 18:00 (13.01.2027)\n\nTalabl
+ ar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/
+ universitetlar/university-of-plymouth
 URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
  /university-of-plymouth
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Plymouth: UCAS\, 18:00
+DESCRIPTION:1 hafta qoldi: Plymouth: ko'p kurslar uchun\, UCAS orqali\, 18:
+ 00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Plymouth: UCAS\, 18:00
+DESCRIPTION:Ertaga: Plymouth: ko'p kurslar uchun\, UCAS orqali\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

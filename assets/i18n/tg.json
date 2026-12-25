@@ -1400,7 +1400,7 @@
 "Pul homiydan": "пул аз сарпараст",
 "Pul o'zimniki": "пули худам",
 "Stipendiyaga topshiraman": "ба стипендия месупорам",
-"Stipendiyasiz": "бе стипендия",
+"Stipendiyasiz": "Бе стипендия",
 "Qo'shish": "Илова кардан",
 "Saqlangan universitetlaringiz so'raydi": "Донишгоҳҳои нигоҳдоштаи шумо мепурсанд",
 "Shablon": "Намуна",
@@ -2056,9 +2056,41 @@
 "Davlat, universitet, dastur yoki stipendiya nomini yozing.": "Номи кишвар, донишгоҳ, барнома ё стипендияро нависед.",
 "Hamma natijalar": "Ҳамаи натиҷаҳо",
 "Imtihon": "Имтиҳон",
-"Diplomingiz": "Дипломи шумо"
+"Diplomingiz": "Дипломи шумо",
+"Universitet bo'yicha": "Қабули умумии донишгоҳ",
+"Ro'yxatda nomini tekshirganlarimiz.": "Дар рӯйхат онҳое, ки номашонро санҷидем.",
+"Ingliz tilida yagona sikl": "Давраи ягона ба забони англисӣ",
+"Bakalavr va magistratura birlashtirilgan uzluksiz dastur, 5–6 yil.": "Барномаи бефосила, ки бакалавриат ва магистратураро муттаҳид мекунад, 5–6 сол.",
+"Nimani qidiryapsiz?": "Чӣ меҷӯед?",
+"Tanlangan darajada ingliz tilidagi dasturi bor universitetlar. Mahalliy tildagi dasturlar hisobga olinmagan.": "Донишгоҳҳое, ки дар ин зина барномаи англисӣ доранд. Барномаҳои забони маҳаллӣ ҳисоб нашудаанд.",
+"Tanlay olmayapsizmi? Bir necha savolga javob bering, mosini ko'rsatamiz.": "Интихоб карда наметавонед? Ба чанд савол ҷавоб диҳед, мувофиқашро нишон медиҳем.",
+"Dastur yoki grant": "Барнома ё грант",
+"Universitet, dastur, grant": "Донишгоҳ, курс, грант",
+"Viza uchun moliyaviy isbot": "Исботи молиявӣ барои раводид",
+"Vizaga ariza bering va joylashing": "Ба раводид ариза диҳед ва ҷойгир шавед",
+"Stipendiya bilan": "Бо стипендия"
 },
 "p": [
+[
+"^(£[\\d\\s]+), Londonda (£[\\d\\s]+)$",
+"$1, дар Лондон $2"
+],
+[
+"^(\\d+) ta, ro'yxatda (\\d+) tasi$",
+"$1, дар рӯйхат $2"
+],
+[
+"^Kamida (\\d+) ta, ro'yxatda (\\d+) tasi$",
+"На кам аз $1, дар рӯйхат $2"
+],
+[
+"^Shundan (\\d+) tasi onlayn\\.$",
+"Аз онҳо $1-тоаш онлайн."
+],
+[
+"^Barcha muddatlar \\((\\d+)\\)$",
+"Ҳамаи мӯҳлатҳо ($1)"
+],
 [
 "^Saqlangan universitetlarimni ham yuborish \\((\\d+) ta\\)$",
 "Донишгоҳҳои захирашудаамро низ фиристодан ($1)"

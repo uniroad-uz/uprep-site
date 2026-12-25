@@ -286,29 +286,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:38dc7d030468e306877e@uniroad
+UID:84b993eb3f0d950e2dfd@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:UCAS: Қабули тирамоҳи 2027: мӯҳлати асоси
- и дархост (18:00\, вақти Британия)
-DESCRIPTION:Қабули тирамоҳи 2027: мӯҳлати асосии
-  дархост (18:00\, вақти Британия) (13.01.2027)\n\nҲа
- маи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#
- kalendar
+SUMMARY:UCAS: Қабули тирамоҳи 2027\, аксари курсҳ
+ ои бакалавриат: мӯҳлати ариза (18:00\, вақти
+  Британия)
+DESCRIPTION:Қабули тирамоҳи 2027\, аксари курсҳо
+ и бакалавриат: мӯҳлати ариза (18:00\, вақти 
+ Британия) (13.01.2027)\n\nҲамаи мӯҳлатҳо: https://uni
+ road-uz.github.io/uprep-site/?lang=tg#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 ҳафта монд: UCAS: Қабули тирамоҳи 2027
- : мӯҳлати асосии дархост (18:00\, вақти Брит
- ания)
+ \, аксари курсҳои бакалавриат: мӯҳлати ар
+ иза (18:00\, вақти Британия)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: UCAS: Қабули тирамоҳи 2027: мӯҳл
- ати асосии дархост (18:00\, вақти Британия)
+DESCRIPTION:Фардо: UCAS: Қабули тирамоҳи 2027\, акса
+ ри курсҳои бакалавриат: мӯҳлати ариза (18:
+ 00\, вақти Британия)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -363,31 +365,60 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c543d8e5391a564aff63@uniroad
+UID:0b9f483ba458fcaa2994@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:Маҷористон: Stipendium Hungaricum 2027/28: қабули 
- дархост анҷом меёбад (14:00\, вақти Аврупои 
- Марказӣ)
-DESCRIPTION:Stipendium Hungaricum 2027/28: қабули дархост ан
- ҷом меёбад (14:00\, вақти Аврупои Марказӣ) (15
- .01.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/upr
- ep-site/?lang=tg#kalendar
+SUMMARY:Маҷористон: Stipendium Hungaricum\, шаҳрвандон
+ и Туркия: ариза ба вазорат (MEB) анҷом меёб
+ ад (16:00\, вақти Туркия)
+DESCRIPTION:Stipendium Hungaricum\, шаҳрвандони Туркия: а
+ риза ба вазорат (MEB) анҷом меёбад (16:00\, вақ
+ ти Туркия) (15.01.2027)\n\nҲамаи мӯҳлатҳо: https://un
+ iroad-uz.github.io/uprep-site/?lang=tg#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
- cum 2027/28: қабули дархост анҷом меёбад (14:00\, 
- вақти Аврупои Марказӣ)
+ cum\, шаҳрвандони Туркия: ариза ба вазорат 
+ (MEB) анҷом меёбад (16:00\, вақти Туркия)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum 2027/28
- : қабули дархост анҷом меёбад (14:00\, вақти 
- Аврупои Марказӣ)
+DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum\, ша
+ ҳрвандони Туркия: ариза ба вазорат (MEB) ан
+ ҷом меёбад (16:00\, вақти Туркия)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4dfcb6ea8974b7038461@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Маҷористон: Stipendium Hungaricum\, шаҳрвандон
+ и Қазоқистон: сабти ном дар системаи Маҷ
+ ористон анҷом меёбад
+DESCRIPTION:Stipendium Hungaricum\, шаҳрвандони Қазоқист
+ он: сабти ном дар системаи Маҷористон ан
+ ҷом меёбад (15.01.2027)\n\nҲамаи мӯҳлатҳо: https://u
+ niroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
+ cum\, шаҳрвандони Қазоқистон: сабти ном да
+ р системаи Маҷористон анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum\, ша
+ ҳрвандони Қазоқистон: сабти ном дар сист
+ емаи Маҷористон анҷом меёбад
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -417,6 +448,36 @@ ACTION:DISPLAY
 DESCRIPTION:Фардо: Олмон: Семестри тобистонаи 2
  027: дар бисёр донишгоҳҳо қабули дархости 
  бакалаврӣ анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd685ddcee2e51ccb0d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Маҷористон: Stipendium Hungaricum\, шаҳрвандон
+ и Қазоқистон: супоридани ҳуҷҷатҳо тавас
+ сути eGov ё ба марказ анҷом меёбад
+DESCRIPTION:Stipendium Hungaricum\, шаҳрвандони Қазоқист
+ он: супоридани ҳуҷҷатҳо тавассути eGov ё б
+ а марказ анҷом меёбад (19.01.2027)\n\nҲамаи мӯҳ
+ латҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
+ cum\, шаҳрвандони Қазоқистон: супоридани ҳ
+ уҷҷатҳо тавассути eGov ё ба марказ анҷом м
+ еёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum\, ша
+ ҳрвандони Қазоқистон: супоридани ҳуҷҷат
+ ҳо тавассути eGov ё ба марказ анҷом меёбад
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -627,6 +688,35 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Фардо: Pisa: мӯҳлати бисёр магистрат
  ураҳои англисизабон
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3e8a1b9e1f4a31ea211@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Маҷористон: Stipendium Hungaricum 2027/28: қабули 
+ дархост анҷом меёбад (14:00\, вақти Аврупои 
+ Марказӣ)
+DESCRIPTION:Stipendium Hungaricum 2027/28: қабули дархост ан
+ ҷом меёбад (14:00\, вақти Аврупои Марказӣ) (01
+ .02.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/upr
+ ep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
+ cum 2027/28: қабули дархост анҷом меёбад (14:00\, 
+ вақти Аврупои Марказӣ)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum 2027/28
+ : қабули дархост анҷом меёбад (14:00\, вақти 
+ Аврупои Марказӣ)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

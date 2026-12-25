@@ -9,25 +9,29 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:09a919d186d2b8e9805b@uniroad
+UID:6ba0ad66be77d53cd6a7@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Manchester Met: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТалаптар мен құжат
- тар: https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/u
- niversitetlar/manchester-metropolitan-university
+SUMMARY:Manchester Met: курстардың көбіне\, UCAS арқыл
+ ы\, 18:00
+DESCRIPTION:курстардың көбіне\, UCAS арқылы\, 18:00 (
+ 13.01.2027)\n\nТалаптар мен құжаттар: https://uniroad-u
+ z.github.io/uprep-site/?lang=kk#buyuk-britaniya/universitetlar/manchester-
+ metropolitan-university
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/univer
  sitetlar/manchester-metropolitan-university
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Manchester Met: UCAS\, 18:00
+DESCRIPTION:1 апта қалды: Manchester Met: курстардың к
+ өбіне\, UCAS арқылы\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Manchester Met: UCAS\, 18:00
+DESCRIPTION:Ертең: Manchester Met: курстардың көбіне\,
+  UCAS арқылы\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

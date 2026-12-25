@@ -9,25 +9,29 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:8db50e63fd0dcbc85dc1@uniroad
+UID:fa2ede44d722578694d2@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Reading: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТалаптар мен құжат
- тар: https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/u
- niversitetlar/university-of-reading
+SUMMARY:Reading: курстардың көбіне\, UCAS арқылы\, 18
+ :00
+DESCRIPTION:курстардың көбіне\, UCAS арқылы\, 18:00 (
+ 13.01.2027)\n\nТалаптар мен құжаттар: https://uniroad-u
+ z.github.io/uprep-site/?lang=kk#buyuk-britaniya/universitetlar/university-
+ of-reading
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/univer
  sitetlar/university-of-reading
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Reading: UCAS\, 18:00
+DESCRIPTION:1 апта қалды: Reading: курстардың көбін
+ е\, UCAS арқылы\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Reading: UCAS\, 18:00
+DESCRIPTION:Ертең: Reading: курстардың көбіне\, UCAS 
+ арқылы\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

@@ -9,31 +9,35 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:701702da314c1a1ed273@uniroad
-DTSTAMP:20261223T000000Z
+UID:888c5114554f99a2c6b2@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:QMUL: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТребования и докум
- енты: https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya
- /universitetlar/qmul
+SUMMARY:QMUL: для большинства курсов\, через UCAS\
+ , 18:00
+DESCRIPTION:для большинства курсов\, через UCAS\, 
+ 18:00 (13.01.2027)\n\nТребования и документы: https://
+ uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/universitetlar/qm
+ ul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
  sitetlar/qmul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: QMUL: UCAS\, 18:00
+DESCRIPTION:Осталась 1 неделя: QMUL: для большинс
+ тва курсов\, через UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: QMUL: UCAS\, 18:00
+DESCRIPTION:Завтра: QMUL: для большинства курсов\
+ , через UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:da78299c561db0426ddb@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:QMUL: Магистратура

@@ -9,25 +9,27 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ddf435ede07c294fd3e0@uniroad
+UID:b7f9798a0e1caeb4292b@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Coventry: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nŞartlar ve belgeler: https://unir
- oad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/universitetlar/covent
- ry-university
+SUMMARY:Coventry: çoğu bölüm için\, UCAS üzerinden\, 18:00
+DESCRIPTION:çoğu bölüm için\, UCAS üzerinden\, 18:00 (13.01.2027)\n\n
+ Şartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#buy
+ uk-britaniya/universitetlar/coventry-university
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/univer
  sitetlar/coventry-university
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Coventry: UCAS\, 18:00
+DESCRIPTION:1 hafta kaldı: Coventry: çoğu bölüm için\, UCAS üzerinde
+ n\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Coventry: UCAS\, 18:00
+DESCRIPTION:Yarın: Coventry: çoğu bölüm için\, UCAS üzerinden\, 18:0
+ 0
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

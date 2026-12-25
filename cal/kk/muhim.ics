@@ -287,30 +287,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:38dc7d030468e306877e@uniroad
+UID:84b993eb3f0d950e2dfd@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:UCAS: 2027 жылғы күзгі қабылдау: негізгі 
- өтінім мерзімі (18:00\, Британия уақыты)
-DESCRIPTION:2027 жылғы күзгі қабылдау: негізгі ө
- тінім мерзімі (18:00\, Британия уақыты) (13.01.2
- 027)\n\nБарлық мерзімдер: https://uniroad-uz.github.io/upre
- p-site/?lang=kk#kalendar
+SUMMARY:UCAS: 2027 жылғы күзгі қабылдау\, бакалав
+ риат курстарының көбі: өтінім мерзімі (18:
+ 00\, Британия уақыты)
+DESCRIPTION:2027 жылғы күзгі қабылдау\, бакалавр
+ иат курстарының көбі: өтінім мерзімі (18:00
+ \, Британия уақыты) (13.01.2027)\n\nБарлық мерзі
+ мдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 апта қалды: UCAS: 2027 жылғы күзгі қаб
- ылдау: негізгі өтінім мерзімі (18:00\, Брита
- ния уақыты)
+ ылдау\, бакалавриат курстарының көбі: өт
+ інім мерзімі (18:00\, Британия уақыты)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: UCAS: 2027 жылғы күзгі қабылдау: 
- негізгі өтінім мерзімі (18:00\, Британия уа
- қыты)
+DESCRIPTION:Ертең: UCAS: 2027 жылғы күзгі қабылдау\,
+  бакалавриат курстарының көбі: өтінім ме
+ рзімі (18:00\, Британия уақыты)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -365,30 +366,60 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c543d8e5391a564aff63@uniroad
+UID:0b9f483ba458fcaa2994@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:Венгрия: Stipendium Hungaricum 2027/28: өтінім аяқ
- талады (14:00\, Орталық Еуропа уақыты)
-DESCRIPTION:Stipendium Hungaricum 2027/28: өтінім аяқталады 
- (14:00\, Орталық Еуропа уақыты) (15.01.2027)\n\nБар
- лық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=k
- k#kalendar
+SUMMARY:Венгрия: Stipendium Hungaricum\, Түркия азаматт
+ ары: министрлікке (MEB) өтінім аяқталады (16
+ :00\, Түркия уақыты)
+DESCRIPTION:Stipendium Hungaricum\, Түркия азаматтары: ми
+ нистрлікке (MEB) өтінім аяқталады (16:00\, Түр
+ кия уақыты) (15.01.2027)\n\nБарлық мерзімдер: http
+ s://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum 20
- 27/28: өтінім аяқталады (14:00\, Орталық Еуроп
- а уақыты)
+DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum\, 
+ Түркия азаматтары: министрлікке (MEB) өтін
+ ім аяқталады (16:00\, Түркия уақыты)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum 2027/28: өт
- інім аяқталады (14:00\, Орталық Еуропа уақы
- ты)
+DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum\, Түрки
+ я азаматтары: министрлікке (MEB) өтінім ая
+ қталады (16:00\, Түркия уақыты)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4dfcb6ea8974b7038461@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Венгрия: Stipendium Hungaricum\, Қазақстан азам
+ аттары: Венгрия жүйесінде тіркелу аяқта
+ лады
+DESCRIPTION:Stipendium Hungaricum\, Қазақстан азаматтары
+ : Венгрия жүйесінде тіркелу аяқталады (15.
+ 01.2027)\n\nБарлық мерзімдер: https://uniroad-uz.github.io/
+ uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum\, 
+ Қазақстан азаматтары: Венгрия жүйесінде
+  тіркелу аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum\, Қазақ
+ стан азаматтары: Венгрия жүйесінде тірк
+ елу аяқталады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -418,6 +449,35 @@ ACTION:DISPLAY
 DESCRIPTION:Ертең: Германия: 2027 жазғы семестр: 
  көп университетте бакалавриатқа өтінім 
  аяқталады
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd685ddcee2e51ccb0d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Венгрия: Stipendium Hungaricum\, Қазақстан азам
+ аттары: құжаттарды eGov арқылы немесе орта
+ лыққа тапсыру аяқталады
+DESCRIPTION:Stipendium Hungaricum\, Қазақстан азаматтары
+ : құжаттарды eGov арқылы немесе орталыққа 
+ тапсыру аяқталады (19.01.2027)\n\nБарлық мерзі
+ мдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum\, 
+ Қазақстан азаматтары: құжаттарды eGov арқ
+ ылы немесе орталыққа тапсыру аяқталады
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum\, Қазақ
+ стан азаматтары: құжаттарды eGov арқылы не
+ месе орталыққа тапсыру аяқталады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -628,6 +688,34 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ертең: Pisa: ағылшын тіліндегі көп ма
  гистратураның мерзімі
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3e8a1b9e1f4a31ea211@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Венгрия: Stipendium Hungaricum 2027/28: өтінім аяқ
+ талады (14:00\, Орталық Еуропа уақыты)
+DESCRIPTION:Stipendium Hungaricum 2027/28: өтінім аяқталады 
+ (14:00\, Орталық Еуропа уақыты) (01.02.2027)\n\nБар
+ лық мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=k
+ k#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Венгрия: Stipendium Hungaricum 20
+ 27/28: өтінім аяқталады (14:00\, Орталық Еуроп
+ а уақыты)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Венгрия: Stipendium Hungaricum 2027/28: өт
+ інім аяқталады (14:00\, Орталық Еуропа уақы
+ ты)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

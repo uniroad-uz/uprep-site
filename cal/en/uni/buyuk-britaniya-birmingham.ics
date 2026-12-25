@@ -9,31 +9,32 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:f20dde199ccb49940099@uniroad
-DTSTAMP:20261223T000000Z
+UID:6aabd1aaf0932804144a@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Birmingham: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nRequirements and documents: https:
- //uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/universitetlar/
- birmingham
+SUMMARY:Birmingham: for most courses\, through UCAS\, 18:00
+DESCRIPTION:for most courses\, through UCAS\, 18:00 (13.01.2027)\n\nRequire
+ ments and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#buyu
+ k-britaniya/universitetlar/birmingham
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
  sitetlar/birmingham
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Birmingham: UCAS\, 18:00
+DESCRIPTION:1 week left: Birmingham: for most courses\, through UCAS\, 18:0
+ 0
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Birmingham: UCAS\, 18:00
+DESCRIPTION:Tomorrow: Birmingham: for most courses\, through UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cee08951c7a194413974@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:Birmingham: Master's

@@ -274,27 +274,27 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:38dc7d030468e306877e@uniroad
+UID:84b993eb3f0d950e2dfd@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:UCAS: Autumn 2027 entry: main application deadline (18:00\, UK time
- )
-DESCRIPTION:Autumn 2027 entry: main application deadline (18:00\, UK time) 
- (13.01.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?la
- ng=en#kalendar
+SUMMARY:UCAS: Autumn 2027 entry\, most bachelor's courses: application dead
+ line (18:00\, UK time)
+DESCRIPTION:Autumn 2027 entry\, most bachelor's courses: application deadli
+ ne (18:00\, UK time) (13.01.2027)\n\nAll deadlines: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=en#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: UCAS: Autumn 2027 entry: main application deadline
-  (18:00\, UK time)
+DESCRIPTION:1 week left: UCAS: Autumn 2027 entry\, most bachelor's courses:
+  application deadline (18:00\, UK time)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: UCAS: Autumn 2027 entry: main application deadline (1
- 8:00\, UK time)
+DESCRIPTION:Tomorrow: UCAS: Autumn 2027 entry\, most bachelor's courses: ap
+ plication deadline (18:00\, UK time)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -345,27 +345,77 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c543d8e5391a564aff63@uniroad
+UID:4dfcb6ea8974b7038461@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:Hungary: Stipendium Hungaricum 2027/28: applications close (14:00\,
-  Central European Time)
-DESCRIPTION:Stipendium Hungaricum 2027/28: applications close (14:00\, Cent
- ral European Time) (15.01.2027)\n\nAll deadlines: https://uniroad-uz.githu
- b.io/uprep-site/?lang=en#kalendar
+SUMMARY:Hungary: Stipendium Hungaricum\, citizens of Kazakhstan: registrati
+ on in the Hungarian system closes
+DESCRIPTION:Stipendium Hungaricum\, citizens of Kazakhstan: registration in
+  the Hungarian system closes (15.01.2027)\n\nAll deadlines: https://uniroa
+ d-uz.github.io/uprep-site/?lang=en#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Hungary: Stipendium Hungaricum 2027/28: applicatio
- ns close (14:00\, Central European Time)
+DESCRIPTION:1 week left: Hungary: Stipendium Hungaricum\, citizens of Kazak
+ hstan: registration in the Hungarian system closes
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Hungary: Stipendium Hungaricum 2027/28: applications 
- close (14:00\, Central European Time)
+DESCRIPTION:Tomorrow: Hungary: Stipendium Hungaricum\, citizens of Kazakhst
+ an: registration in the Hungarian system closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b9f483ba458fcaa2994@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Hungary: Stipendium Hungaricum\, citizens of Turkey: ministry (MEB)
+  applications close (16:00\, Turkey time)
+DESCRIPTION:Stipendium Hungaricum\, citizens of Turkey: ministry (MEB) appl
+ ications close (16:00\, Turkey time) (15.01.2027)\n\nAll deadlines: https:
+ //uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hungary: Stipendium Hungaricum\, citizens of Turke
+ y: ministry (MEB) applications close (16:00\, Turkey time)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hungary: Stipendium Hungaricum\, citizens of Turkey: 
+ ministry (MEB) applications close (16:00\, Turkey time)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd685ddcee2e51ccb0d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Hungary: Stipendium Hungaricum\, citizens of Kazakhstan: document s
+ ubmission through eGov or to the Center closes
+DESCRIPTION:Stipendium Hungaricum\, citizens of Kazakhstan: document submis
+ sion through eGov or to the Center closes (19.01.2027)\n\nAll deadlines: h
+ ttps://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hungary: Stipendium Hungaricum\, citizens of Kazak
+ hstan: document submission through eGov or to the Center closes
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hungary: Stipendium Hungaricum\, citizens of Kazakhst
+ an: document submission through eGov or to the Center closes
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -528,6 +578,31 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: UniTo: Torino: master's 1st call closes
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3e8a1b9e1f4a31ea211@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Hungary: Stipendium Hungaricum 2027/28: applications close (14:00\,
+  Central European Time)
+DESCRIPTION:Stipendium Hungaricum 2027/28: applications close (14:00\, Cent
+ ral European Time) (01.02.2027)\n\nAll deadlines: https://uniroad-uz.githu
+ b.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hungary: Stipendium Hungaricum 2027/28: applicatio
+ ns close (14:00\, Central European Time)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hungary: Stipendium Hungaricum 2027/28: applications 
+ close (14:00\, Central European Time)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

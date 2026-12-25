@@ -1,8 +1,8 @@
 {
  "title": "Buyuk Britaniyada o'qish",
- "lead": "Buyuk Britaniyada bakalavr odatda 3 yil (Shotlandiyada 4 yil), magistratura ko'pincha 1 yil. O'qish pullik: ro'yxatimizdagi 40 ta universitetda ko'p bakalavr kurslari yiliga taxminan £16 500 dan £34 800 gacha. 2027-yil sentyabr uchun UCAS orqali asosiy ariza muddati 13-yanvar 2027, 18:00 (Buyuk Britaniya vaqti).",
+ "lead": "Buyuk Britaniyada bakalavr odatda 3 yil (Shotlandiyada 4 yil), magistratura ko'pincha 1 yil. O'qish pullik: ro'yxatimizdagi 40 ta universitetda ko'p bakalavr kurslari yiliga taxminan £16 500 dan £34 800 gacha. 2027-yil sentyabr uchun ko'p bakalavr kurslariga UCAS arizasi 13-yanvar 2027, 18:00 gacha (Buyuk Britaniya vaqti).",
  "updated": "24.12.2026",
- "inOne": "Kurs tanlab UCAS orqali 13-yanvar 2027 gacha ariza berasiz, taklif (offer) va CAS raqamini olasiz, kontrakt va yashash uchun pulni 28 kun bankda ko'rsatib, Student visa olasiz: yig'im £558 va yiliga £776 tibbiy yig'im.",
+ "inOne": "Kurs tanlab ariza berasiz (ko'p bakalavr kurslariga UCAS orqali 13-yanvar 2027 gacha, magistraturaga universitetning o'ziga), taklif (offer) va CAS raqamini olasiz, kontrakt va yashash uchun pulni 28 kun bankda ko'rsatib, Student visa arizasini berasiz: yig'im £558 va yiliga £776 tibbiy yig'im.",
  "notice": "1-yanvar 2027 dan Graduate visa (o'qishdan keyin ishlash vizasi) 2 yildan 18 oyga qisqaradi; PhD uchun 3 yil qoladi. Oxford, Cambridge va tibbiyot kurslarining 2027 yilgi UCAS muddati (15-oktyabr 2026) o'tib ketdi.",
  "stats": [
   {
@@ -38,7 +38,7 @@
   {
    "k": "due",
    "big": "13.01.2027",
-   "small": "UCAS asosiy muddati (2027-yil sentyabr uchun)",
+   "small": "UCAS: ko'p bakalavr kurslari, 2027-yil sentyabr uchun",
    "info": {
     "title": "UCAS: 2027 kirish sanalari",
     "lines": [
@@ -804,7 +804,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "02.07.2027",
@@ -876,7 +876,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "30.07.2027",
@@ -946,7 +946,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "26.08.2027",
@@ -1033,7 +1033,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "09.08.2027",
@@ -1102,7 +1102,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "20.09.2027",
@@ -1180,7 +1180,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "18.08.2027",
@@ -1246,7 +1246,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "Foundation + IELTS 6.5",
@@ -1318,7 +1318,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "30.06.2027",
@@ -1393,7 +1393,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "Foundation + IELTS 6.5",
@@ -1471,7 +1471,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "25.08.2027",
@@ -1551,7 +1551,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "28.07.2027",
@@ -1629,7 +1629,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "13.08.2027",
@@ -1699,7 +1699,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "Attestat 4.0/5 + foundation + IELTS 6.5",
@@ -1779,7 +1779,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "Foundation + IELTS 6.5",
@@ -1838,7 +1838,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "Foundation + IELTS 6.0–6.5",
@@ -1925,7 +1925,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "23.07.2027",
@@ -2005,7 +2005,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "23.07.2027",
@@ -2080,7 +2080,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "27.08.2027",
@@ -2166,7 +2166,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "16.07.2027",
@@ -2246,7 +2246,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "31.08.2027",
@@ -2327,7 +2327,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "Foundation + IELTS 6.0–6.5",
@@ -2400,7 +2400,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "27.07.2027",
@@ -2469,7 +2469,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "23.07.2027",
@@ -2543,7 +2543,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "11.07.2027",
@@ -2625,7 +2625,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "O'rta maxsus diplom 4.5/5 va foundation + IELTS 6.0",
@@ -2700,7 +2700,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "Litsey diplomi yoki foundation + IELTS 6.0",
@@ -2781,7 +2781,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "Foundation + IELTS 6.0",
@@ -2851,7 +2851,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "IELTS 6.5",
@@ -2920,7 +2920,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "IELTS 6.0",
@@ -2975,7 +2975,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "IELTS 6.0",
@@ -3032,7 +3032,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "Litsey diplomi va foundation + IELTS kursga qarab",
@@ -3093,7 +3093,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "Kollej diplomi 60% yoki litsey 4.0 + IELTS 6.0",
@@ -3172,7 +3172,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "IELTS 6.0",
@@ -3244,7 +3244,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "IELTS 6.0",
@@ -3308,7 +3308,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "IELTS 6.0–7.0",
@@ -3384,7 +3384,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     },
     {
      "date": "21.07.2027",
@@ -3464,7 +3464,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "IELTS 6.0",
@@ -3532,7 +3532,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "O'rta maxsus diplom va foundation + IELTS 6.0",
@@ -3593,7 +3593,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "Kollej diplomi 70% yoki foundation + IELTS kursga qarab",
@@ -3662,7 +3662,7 @@
    "due": [
     {
      "date": "13.01.2027",
-     "label": "UCAS, 18:00"
+     "label": "ko'p kurslar uchun, UCAS orqali, 18:00"
     }
    ],
    "req": "IELTS 6.0",

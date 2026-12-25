@@ -9,24 +9,26 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:120bc93d055ff50fbf88@uniroad
-DTSTAMP:20261223T000000Z
+UID:6a46a77969f7b3e45d15@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Newcastle: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nTalablar va hujjatlar: https://uni
- road-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/newcastle
+SUMMARY:Newcastle: ko'p kurslar uchun\, UCAS orqali\, 18:00
+DESCRIPTION:ko'p kurslar uchun\, UCAS orqali\, 18:00 (13.01.2027)\n\nTalabl
+ ar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/
+ universitetlar/newcastle
 URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
  /newcastle
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Newcastle: UCAS\, 18:00
+DESCRIPTION:1 hafta qoldi: Newcastle: ko'p kurslar uchun\, UCAS orqali\, 18
+ :00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Newcastle: UCAS\, 18:00
+DESCRIPTION:Ertaga: Newcastle: ko'p kurslar uchun\, UCAS orqali\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

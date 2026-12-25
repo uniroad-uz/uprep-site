@@ -10,16 +10,104 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:c543d8e5391a564aff63@uniroad
-DTSTAMP:20261223T000000Z
+UID:0b9f483ba458fcaa2994@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
+SUMMARY:Маҷористон: Stipendium Hungaricum\, шаҳрвандон
+ и Туркия: ариза ба вазорат (MEB) анҷом меёб
+ ад (16:00\, вақти Туркия)
+DESCRIPTION:Stipendium Hungaricum\, шаҳрвандони Туркия: а
+ риза ба вазорат (MEB) анҷом меёбад (16:00\, вақ
+ ти Туркия) (15.01.2027)\n\nҲамаи мӯҳлатҳо: https://un
+ iroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
+ cum\, шаҳрвандони Туркия: ариза ба вазорат 
+ (MEB) анҷом меёбад (16:00\, вақти Туркия)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum\, ша
+ ҳрвандони Туркия: ариза ба вазорат (MEB) ан
+ ҷом меёбад (16:00\, вақти Туркия)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4dfcb6ea8974b7038461@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Маҷористон: Stipendium Hungaricum\, шаҳрвандон
+ и Қазоқистон: сабти ном дар системаи Маҷ
+ ористон анҷом меёбад
+DESCRIPTION:Stipendium Hungaricum\, шаҳрвандони Қазоқист
+ он: сабти ном дар системаи Маҷористон ан
+ ҷом меёбад (15.01.2027)\n\nҲамаи мӯҳлатҳо: https://u
+ niroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
+ cum\, шаҳрвандони Қазоқистон: сабти ном да
+ р системаи Маҷористон анҷом меёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum\, ша
+ ҳрвандони Қазоқистон: сабти ном дар сист
+ емаи Маҷористон анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd685ddcee2e51ccb0d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Маҷористон: Stipendium Hungaricum\, шаҳрвандон
+ и Қазоқистон: супоридани ҳуҷҷатҳо тавас
+ сути eGov ё ба марказ анҷом меёбад
+DESCRIPTION:Stipendium Hungaricum\, шаҳрвандони Қазоқист
+ он: супоридани ҳуҷҷатҳо тавассути eGov ё б
+ а марказ анҷом меёбад (19.01.2027)\n\nҲамаи мӯҳ
+ латҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
+ cum\, шаҳрвандони Қазоқистон: супоридани ҳ
+ уҷҷатҳо тавассути eGov ё ба марказ анҷом м
+ еёбад
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum\, ша
+ ҳрвандони Қазоқистон: супоридани ҳуҷҷат
+ ҳо тавассути eGov ё ба марказ анҷом меёбад
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3e8a1b9e1f4a31ea211@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
 SUMMARY:Маҷористон: Stipendium Hungaricum 2027/28: қабули 
  дархост анҷом меёбад (14:00\, вақти Аврупои 
  Марказӣ)
 DESCRIPTION:Stipendium Hungaricum 2027/28: қабули дархост ан
- ҷом меёбад (14:00\, вақти Аврупои Марказӣ) (15
- .01.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/upr
+ ҷом меёбад (14:00\, вақти Аврупои Марказӣ) (01
+ .02.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/upr
  ep-site/?lang=tg#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
@@ -40,7 +128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a3ba28a999cc92e2910c@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Маҷористон: Stipendium Hungaricum: натиҷа то ҳа
@@ -65,7 +153,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a5ce3d5e527156298f1d@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Маҷористон: Stipendium Hungaricum: рӯзи охирин
@@ -93,7 +181,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:71ba924facfcd6775d1b@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Маҷористон: Stipendium Hungaricum: рӯзи охирин

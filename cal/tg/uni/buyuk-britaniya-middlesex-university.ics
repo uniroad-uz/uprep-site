@@ -9,25 +9,29 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:e352a3b639f3f5b771f5@uniroad
+UID:dd2ac74667124960da10@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Middlesex: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТалабот ва ҳуҷҷатҳ
- о: https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/unive
- rsitetlar/middlesex-university
+SUMMARY:Middlesex: барои аксари курсҳо\, тавассут
+ и UCAS\, 18:00
+DESCRIPTION:барои аксари курсҳо\, тавассути UCAS\
+ , 18:00 (13.01.2027)\n\nТалабот ва ҳуҷҷатҳо: https://unir
+ oad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/universitetlar/middle
+ sex-university
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
  sitetlar/middlesex-university
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Middlesex: UCAS\, 18:00
+DESCRIPTION:1 ҳафта монд: Middlesex: барои аксари ку
+ рсҳо\, тавассути UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Middlesex: UCAS\, 18:00
+DESCRIPTION:Фардо: Middlesex: барои аксари курсҳо\, 
+ тавассути UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

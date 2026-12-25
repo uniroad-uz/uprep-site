@@ -9,25 +9,29 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ddf435ede07c294fd3e0@uniroad
+UID:b7f9798a0e1caeb4292b@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Coventry: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТребования и докум
- енты: https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya
- /universitetlar/coventry-university
+SUMMARY:Coventry: для большинства курсов\, через U
+ CAS\, 18:00
+DESCRIPTION:для большинства курсов\, через UCAS\, 
+ 18:00 (13.01.2027)\n\nТребования и документы: https://
+ uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/universitetlar/co
+ ventry-university
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
  sitetlar/coventry-university
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Coventry: UCAS\, 18:00
+DESCRIPTION:Осталась 1 неделя: Coventry: для больши
+ нства курсов\, через UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Coventry: UCAS\, 18:00
+DESCRIPTION:Завтра: Coventry: для большинства курс
+ ов\, через UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

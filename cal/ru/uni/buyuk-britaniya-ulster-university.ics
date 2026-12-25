@@ -9,25 +9,29 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:c2233e1ac5e562abfc01@uniroad
+UID:4d5ba135be3401df4895@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Ulster: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТребования и докум
- енты: https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya
- /universitetlar/ulster-university
+SUMMARY:Ulster: для большинства курсов\, через UCA
+ S\, 18:00
+DESCRIPTION:для большинства курсов\, через UCAS\, 
+ 18:00 (13.01.2027)\n\nТребования и документы: https://
+ uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/universitetlar/ul
+ ster-university
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
  sitetlar/ulster-university
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Ulster: UCAS\, 18:00
+DESCRIPTION:Осталась 1 неделя: Ulster: для большин
+ ства курсов\, через UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Ulster: UCAS\, 18:00
+DESCRIPTION:Завтра: Ulster: для большинства курсо
+ в\, через UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

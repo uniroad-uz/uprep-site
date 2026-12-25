@@ -39,27 +39,27 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:38dc7d030468e306877e@uniroad
+UID:84b993eb3f0d950e2dfd@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:UCAS: 2027 güz alımı: ana başvuru tarihi (18:00\, Birleşik Kra
- llık saati)
-DESCRIPTION:2027 güz alımı: ana başvuru tarihi (18:00\, Birleşik Krall
- ık saati) (13.01.2027)\n\nTüm tarihler: https://uniroad-uz.github.io/upr
- ep-site/?lang=tr#kalendar
+SUMMARY:UCAS: 2027 güz alımı\, çoğu lisans bölümü: son başvuru (18
+ :00\, Birleşik Krallık saati)
+DESCRIPTION:2027 güz alımı\, çoğu lisans bölümü: son başvuru (18:0
+ 0\, Birleşik Krallık saati) (13.01.2027)\n\nTüm tarihler: https://uniro
+ ad-uz.github.io/uprep-site/?lang=tr#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: UCAS: 2027 güz alımı: ana başvuru tarihi (1
- 8:00\, Birleşik Krallık saati)
+DESCRIPTION:1 hafta kaldı: UCAS: 2027 güz alımı\, çoğu lisans bölüm
+ ü: son başvuru (18:00\, Birleşik Krallık saati)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: UCAS: 2027 güz alımı: ana başvuru tarihi (18:00\, B
- irleşik Krallık saati)
+DESCRIPTION:Yarın: UCAS: 2027 güz alımı\, çoğu lisans bölümü: son 
+ başvuru (18:00\, Birleşik Krallık saati)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

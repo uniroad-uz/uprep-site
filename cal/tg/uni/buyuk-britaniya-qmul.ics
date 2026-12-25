@@ -9,31 +9,34 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:701702da314c1a1ed273@uniroad
-DTSTAMP:20261223T000000Z
+UID:888c5114554f99a2c6b2@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:QMUL: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТалабот ва ҳуҷҷатҳ
- о: https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/unive
- rsitetlar/qmul
+SUMMARY:QMUL: барои аксари курсҳо\, тавассути UCA
+ S\, 18:00
+DESCRIPTION:барои аксари курсҳо\, тавассути UCAS\
+ , 18:00 (13.01.2027)\n\nТалабот ва ҳуҷҷатҳо: https://unir
+ oad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/universitetlar/qmul
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
  sitetlar/qmul
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: QMUL: UCAS\, 18:00
+DESCRIPTION:1 ҳафта монд: QMUL: барои аксари курсҳ
+ о\, тавассути UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: QMUL: UCAS\, 18:00
+DESCRIPTION:Фардо: QMUL: барои аксари курсҳо\, тав
+ ассути UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:da78299c561db0426ddb@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:QMUL: Магистратура

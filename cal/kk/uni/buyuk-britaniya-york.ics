@@ -9,31 +9,33 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:5e3ae48aea0a50662621@uniroad
-DTSTAMP:20261223T000000Z
+UID:54f704d9601720e45fd5@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:York: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТалаптар мен құжат
- тар: https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/u
- niversitetlar/york
+SUMMARY:York: курстардың көбіне\, UCAS арқылы\, 18:00
+DESCRIPTION:курстардың көбіне\, UCAS арқылы\, 18:00 (
+ 13.01.2027)\n\nТалаптар мен құжаттар: https://uniroad-u
+ z.github.io/uprep-site/?lang=kk#buyuk-britaniya/universitetlar/york
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/univer
  sitetlar/york
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: York: UCAS\, 18:00
+DESCRIPTION:1 апта қалды: York: курстардың көбіне\
+ , UCAS арқылы\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: York: UCAS\, 18:00
+DESCRIPTION:Ертең: York: курстардың көбіне\, UCAS ар
+ қылы\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:acc4121be53727483050@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:York: Магистратура

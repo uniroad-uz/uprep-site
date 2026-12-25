@@ -9,25 +9,29 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:fe79802bb550b9978529@uniroad
+UID:dc47f6c8a6f68abb2a51@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Leicester: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТалабот ва ҳуҷҷатҳ
- о: https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/unive
- rsitetlar/university-of-leicester
+SUMMARY:Leicester: барои аксари курсҳо\, тавассут
+ и UCAS\, 18:00
+DESCRIPTION:барои аксари курсҳо\, тавассути UCAS\
+ , 18:00 (13.01.2027)\n\nТалабот ва ҳуҷҷатҳо: https://unir
+ oad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/universitetlar/univer
+ sity-of-leicester
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
  sitetlar/university-of-leicester
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Leicester: UCAS\, 18:00
+DESCRIPTION:1 ҳафта монд: Leicester: барои аксари ку
+ рсҳо\, тавассути UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Leicester: UCAS\, 18:00
+DESCRIPTION:Фардо: Leicester: барои аксари курсҳо\, 
+ тавассути UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

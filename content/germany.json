@@ -2,7 +2,7 @@
   "title": "Germaniyada o'qish",
   "lead": "Davlat universitetlarida ko'pincha kontrakt yo'q, diplom butun dunyoda tan olinadi, o'qishdan keyin ish qidirish uchun 18 oy beriladi. Biz yo'lni attestatdan Germaniyadagi birinchi haftagacha oddiy tilda tushuntiramiz.",
   "updated": "24.12.2026",
-  "inOne": "Attestat bilan avval Studienkolleg (1 yillik tayyorlov) o'qiysiz yoki vataningizda 1 yil universitetda o'qib, to'g'ridan-to'g'ri universitetga kirasiz; keyin bloklangan hisobga 11 904 € qo'yib, talaba vizasini olasiz.",
+  "inOne": "Attestat bilan avval Studienkolleg (1 yillik tayyorlov) o'qiysiz yoki vataningizda 1 yil universitetda o'qib, to'g'ridan-to'g'ri universitetga kirasiz; keyin birinchi yil uchun pulingiz borligini ko'rsatib (11 904 € bloklangan hisobda, stipendiya yoki kafillik xati), talaba vizasiga ariza berasiz.",
   "stats": [
     {
       "k": "fee",
@@ -328,7 +328,7 @@
     },
     {
       "id": "de7",
-      "title": "Talaba vizasini oling",
+      "title": "Talaba vizasiga ariza bering",
       "sub": "Milliy D toifa viza",
       "when": "Kelishdan 2–4 oy oldin",
       "free": false,

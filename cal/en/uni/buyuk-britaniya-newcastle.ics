@@ -9,25 +9,25 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:120bc93d055ff50fbf88@uniroad
-DTSTAMP:20261223T000000Z
+UID:6a46a77969f7b3e45d15@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Newcastle: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nRequirements and documents: https:
- //uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/universitetlar/
- newcastle
+SUMMARY:Newcastle: for most courses\, through UCAS\, 18:00
+DESCRIPTION:for most courses\, through UCAS\, 18:00 (13.01.2027)\n\nRequire
+ ments and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#buyu
+ k-britaniya/universitetlar/newcastle
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#buyuk-britaniya/univer
  sitetlar/newcastle
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Newcastle: UCAS\, 18:00
+DESCRIPTION:1 week left: Newcastle: for most courses\, through UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Newcastle: UCAS\, 18:00
+DESCRIPTION:Tomorrow: Newcastle: for most courses\, through UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

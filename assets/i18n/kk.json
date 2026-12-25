@@ -1400,7 +1400,7 @@
 "Pul homiydan": "қаражат демеушіден",
 "Pul o'zimniki": "қаражат өзімдікі",
 "Stipendiyaga topshiraman": "стипендияға тапсырамын",
-"Stipendiyasiz": "стипендиясыз",
+"Stipendiyasiz": "Стипендиясыз",
 "Qo'shish": "Қосу",
 "Saqlangan universitetlaringiz so'raydi": "Сақталған университеттеріңіз сұрайды",
 "Shablon": "Үлгі",
@@ -2056,9 +2056,41 @@
 "Davlat, universitet, dastur yoki stipendiya nomini yozing.": "Елдің, университеттің, бағдарламаның немесе стипендияның атауын жазыңыз.",
 "Hamma natijalar": "Барлық нәтижелер",
 "Imtihon": "Емтихан",
-"Diplomingiz": "Дипломыңыз"
+"Diplomingiz": "Дипломыңыз",
+"Universitet bo'yicha": "Университеттің жалпы қабылдауы",
+"Ro'yxatda nomini tekshirganlarimiz.": "Тізімде атауын тексергендеріміз.",
+"Ingliz tilida yagona sikl": "Ағылшын тіліндегі біртұтас цикл",
+"Bakalavr va magistratura birlashtirilgan uzluksiz dastur, 5–6 yil.": "Бакалавриат пен магистратураны біріктіретін үздіксіз бағдарлама, 5–6 жыл.",
+"Nimani qidiryapsiz?": "Не іздеп жүрсіз?",
+"Tanlangan darajada ingliz tilidagi dasturi bor universitetlar. Mahalliy tildagi dasturlar hisobga olinmagan.": "Осы деңгейде ағылшын тіліндегі бағдарламасы бар университеттер. Жергілікті тілдегі бағдарламалар есептелмеген.",
+"Tanlay olmayapsizmi? Bir necha savolga javob bering, mosini ko'rsatamiz.": "Таңдай алмай жүрсіз бе? Бірнеше сұраққа жауап беріңіз, сәйкесін көрсетеміз.",
+"Dastur yoki grant": "Мамандық, грант",
+"Universitet, dastur, grant": "ЖОО, бағдарлама, грант",
+"Viza uchun moliyaviy isbot": "Визаға қаржылық растау",
+"Vizaga ariza bering va joylashing": "Визаға өтінім беріп, орналасыңыз",
+"Stipendiya bilan": "Стипендиямен"
 },
 "p": [
+[
+"^(£[\\d\\s]+), Londonda (£[\\d\\s]+)$",
+"$1, Лондонда $2"
+],
+[
+"^(\\d+) ta, ro'yxatda (\\d+) tasi$",
+"$1, тізімде $2"
+],
+[
+"^Kamida (\\d+) ta, ro'yxatda (\\d+) tasi$",
+"Кемінде $1, тізімде $2"
+],
+[
+"^Shundan (\\d+) tasi onlayn\\.$",
+"Оның $1-і онлайн."
+],
+[
+"^Barcha muddatlar \\((\\d+)\\)$",
+"Барлық мерзімдер ($1)"
+],
 [
 "^Saqlangan universitetlarimni ham yuborish \\((\\d+) ta\\)$",
 "Сақталған университеттерімді де жіберу ($1)"

@@ -9,31 +9,35 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:f03fa879418f54e92d3b@uniroad
-DTSTAMP:20261223T000000Z
+UID:dfe27911ac44121d5d3c@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Nottingham: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТребования и докум
- енты: https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya
- /universitetlar/nottingham
+SUMMARY:Nottingham: для большинства курсов\, через
+  UCAS\, 18:00
+DESCRIPTION:для большинства курсов\, через UCAS\, 
+ 18:00 (13.01.2027)\n\nТребования и документы: https://
+ uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/universitetlar/no
+ ttingham
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
  sitetlar/nottingham
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Nottingham: UCAS\, 18:00
+DESCRIPTION:Осталась 1 неделя: Nottingham: для больш
+ инства курсов\, через UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Nottingham: UCAS\, 18:00
+DESCRIPTION:Завтра: Nottingham: для большинства кур
+ сов\, через UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:33039ca7a5f979403bcd@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270810
 SUMMARY:Nottingham: Магистратура

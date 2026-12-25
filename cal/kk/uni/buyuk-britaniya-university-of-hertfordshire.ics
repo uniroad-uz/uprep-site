@@ -9,25 +9,29 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:c3a231ac2a029014fe6a@uniroad
+UID:ac03f3bfdc2527aedee8@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Hertfordshire: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТалаптар мен құжат
- тар: https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/u
- niversitetlar/university-of-hertfordshire
+SUMMARY:Hertfordshire: курстардың көбіне\, UCAS арқыл
+ ы\, 18:00
+DESCRIPTION:курстардың көбіне\, UCAS арқылы\, 18:00 (
+ 13.01.2027)\n\nТалаптар мен құжаттар: https://uniroad-u
+ z.github.io/uprep-site/?lang=kk#buyuk-britaniya/universitetlar/university-
+ of-hertfordshire
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#buyuk-britaniya/univer
  sitetlar/university-of-hertfordshire
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Hertfordshire: UCAS\, 18:00
+DESCRIPTION:1 апта қалды: Hertfordshire: курстардың кө
+ біне\, UCAS арқылы\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Hertfordshire: UCAS\, 18:00
+DESCRIPTION:Ертең: Hertfordshire: курстардың көбіне\, 
+ UCAS арқылы\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

@@ -1396,7 +1396,7 @@
 "Pul homiydan": "деньги от спонсора",
 "Pul o'zimniki": "деньги свои",
 "Stipendiyaga topshiraman": "подаю на стипендию",
-"Stipendiyasiz": "без стипендии",
+"Stipendiyasiz": "Без стипендии",
 "Qo'shish": "Добавить",
 "Saqlangan universitetlaringiz so'raydi": "Что просят ваши сохранённые университеты",
 "Shablon": "Шаблон",
@@ -2052,9 +2052,41 @@
 "Davlat, universitet, dastur yoki stipendiya nomini yozing.": "Напишите название страны, университета, программы или стипендии.",
 "Hamma natijalar": "Все результаты",
 "Imtihon": "Экзамен",
-"Diplomingiz": "Ваш диплом"
+"Diplomingiz": "Ваш диплом",
+"Universitet bo'yicha": "Общий набор вуза",
+"Ro'yxatda nomini tekshirganlarimiz.": "В списке те, чьи названия мы проверили.",
+"Ingliz tilida yagona sikl": "Единый цикл на английском",
+"Bakalavr va magistratura birlashtirilgan uzluksiz dastur, 5–6 yil.": "Непрерывная программа, объединяющая бакалавриат и магистратуру, 5–6 лет.",
+"Nimani qidiryapsiz?": "Что вы ищете?",
+"Tanlangan darajada ingliz tilidagi dasturi bor universitetlar. Mahalliy tildagi dasturlar hisobga olinmagan.": "Университеты, где на этом уровне есть программы на английском. Программы на местном языке не учтены.",
+"Tanlay olmayapsizmi? Bir necha savolga javob bering, mosini ko'rsatamiz.": "Не можете выбрать? Ответьте на несколько вопросов, и мы покажем подходящие.",
+"Dastur yoki grant": "Курс или грант",
+"Universitet, dastur, grant": "Вуз, программа, грант",
+"Viza uchun moliyaviy isbot": "Финансовое подтверждение для визы",
+"Vizaga ariza bering va joylashing": "Подайте на визу и устройтесь",
+"Stipendiya bilan": "Со стипендией"
 },
 "p": [
+[
+"^(£[\\d\\s]+), Londonda (£[\\d\\s]+)$",
+"$1, в Лондоне $2"
+],
+[
+"^(\\d+) ta, ro'yxatda (\\d+) tasi$",
+"$1, в списке $2"
+],
+[
+"^Kamida (\\d+) ta, ro'yxatda (\\d+) tasi$",
+"Не менее $1, в списке $2"
+],
+[
+"^Shundan (\\d+) tasi onlayn\\.$",
+"Из них $1 онлайн."
+],
+[
+"^Barcha muddatlar \\((\\d+)\\)$",
+"Все сроки ($1)"
+],
 [
 "^Saqlangan universitetlarimni ham yuborish \\((\\d+) ta\\)$",
 "Отправить и мои сохранённые университеты ($1)"

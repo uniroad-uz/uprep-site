@@ -1399,7 +1399,7 @@
 "Pul homiydan": "para sponsordan",
 "Pul o'zimniki": "para kendimin",
 "Stipendiyaga topshiraman": "bursa başvuruyorum",
-"Stipendiyasiz": "burssuz",
+"Stipendiyasiz": "Burssuz",
 "Qo'shish": "Ekle",
 "Saqlangan universitetlaringiz so'raydi": "Kaydettiğiniz üniversiteler ne istiyor",
 "Shablon": "Şablon",
@@ -2054,9 +2054,41 @@
 "Davlat, universitet, dastur yoki stipendiya nomini yozing.": "Ülke, üniversite, program veya burs adını yazın.",
 "Hamma natijalar": "Tüm sonuçlar",
 "Imtihon": "Sınav",
-"Diplomingiz": "Diplomanız"
+"Diplomingiz": "Diplomanız",
+"Universitet bo'yicha": "Üniversite geneli",
+"Ro'yxatda nomini tekshirganlarimiz.": "Listede adını kontrol ettiklerimiz var.",
+"Ingliz tilida yagona sikl": "İngilizce tek kademeli program",
+"Bakalavr va magistratura birlashtirilgan uzluksiz dastur, 5–6 yil.": "Lisans ve yüksek lisansı birleştiren kesintisiz program, 5–6 yıl.",
+"Nimani qidiryapsiz?": "Ne arıyorsunuz?",
+"Tanlangan darajada ingliz tilidagi dasturi bor universitetlar. Mahalliy tildagi dasturlar hisobga olinmagan.": "Bu düzeyde İngilizce programı olan üniversiteler. Yerel dildeki programlar sayılmadı.",
+"Tanlay olmayapsizmi? Bir necha savolga javob bering, mosini ko'rsatamiz.": "Seçemiyor musunuz? Birkaç soruyu yanıtlayın, uygun olanları gösterelim.",
+"Dastur yoki grant": "Program veya burs",
+"Universitet, dastur, grant": "Üniversite, program, burs",
+"Viza uchun moliyaviy isbot": "Vize için mali kanıt",
+"Vizaga ariza bering va joylashing": "Vizeye başvurun ve yerleşin",
+"Stipendiya bilan": "Bursla"
 },
 "p": [
+[
+"^(£[\\d\\s]+), Londonda (£[\\d\\s]+)$",
+"$1, Londra'da $2"
+],
+[
+"^(\\d+) ta, ro'yxatda (\\d+) tasi$",
+"$1, listede $2"
+],
+[
+"^Kamida (\\d+) ta, ro'yxatda (\\d+) tasi$",
+"En az $1, listede $2"
+],
+[
+"^Shundan (\\d+) tasi onlayn\\.$",
+"Bunların $1'i çevrim içi."
+],
+[
+"^Barcha muddatlar \\((\\d+)\\)$",
+"Tüm tarihler ($1)"
+],
 [
 "^Saqlangan universitetlarimni ham yuborish \\((\\d+) ta\\)$",
 "Kayıtlı üniversitelerimi de gönder ($1)"

@@ -9,25 +9,29 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:44d8bdf8855bb7f6ed8b@uniroad
+UID:dd0e767985901dc34a29@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Portsmouth: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТалабот ва ҳуҷҷатҳ
- о: https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/unive
- rsitetlar/university-of-portsmouth
+SUMMARY:Portsmouth: барои аксари курсҳо\, тавассут
+ и UCAS\, 18:00
+DESCRIPTION:барои аксари курсҳо\, тавассути UCAS\
+ , 18:00 (13.01.2027)\n\nТалабот ва ҳуҷҷатҳо: https://unir
+ oad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/universitetlar/univer
+ sity-of-portsmouth
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
  sitetlar/university-of-portsmouth
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Portsmouth: UCAS\, 18:00
+DESCRIPTION:1 ҳафта монд: Portsmouth: барои аксари ку
+ рсҳо\, тавассути UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Portsmouth: UCAS\, 18:00
+DESCRIPTION:Фардо: Portsmouth: барои аксари курсҳо\, 
+ тавассути UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

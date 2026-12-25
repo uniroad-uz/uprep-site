@@ -199,7 +199,7 @@ PNOTE = {
                 "Eng yaqin muddatga ulgurmasangiz, keyingi oyna ochilishi mumkin: eng oxirgi sanasi yoniga yozilgan. Viza uchun vaqt kerak, shuning uchun birinchi oynalarni tanlang."],
     "germaniya": ["Muddat 2027-yil kuzida boshlanadigan o'qish uchun, Yevropa Ittifoqidan tashqaridagi fuqarolarga. Narx faqat o'qish puli, bir semestr uchun; semestr to'lovi alohida. «Bahor»: bahorda boshlash uchun oxirgi kun.",
                   "B2 IELTS bo'yicha 5.5–6.5, C1 esa 7.0–8.0 ga to'g'ri keladi. Diplom bahosi nemis shkalasida: 1,0 eng yaxshi, 4,0 eng past o'tish bahosi."],
-    "vengriya": ["Narx bir o'quv yili uchun, Yevropa Ittifoqidan tashqaridagi talabaga. Stipendium Hungaricum bilan o'qisangiz, bu pul to'lanmaydi, uning muddati ham boshqa: 15.01.2027."],
+    "vengriya": ["Narx bir o'quv yili uchun, Yevropa Ittifoqidan tashqaridagi talabaga. Stipendium Hungaricum bilan o'qisangiz, bu pul to'lanmaydi, uning muddati ham boshqa: 1.02.2027, 14:00 (CET)."],
     "turkiya": ["Narx bir o'quv yili uchun, xorijlik talabaga. Ko'p universitet 2027/28 narxi va muddatini hali e'lon qilmagan: qaysi yil narxi va 2026-yilda ariza qachon ochilgani universitet nomi yonida."],
     "buyuk-britaniya": ["Narx 2027/28 o'quv yili, chet ellik talaba uchun. Har universitetning asosiy kurslari berilgan, to'liq ro'yxat saytda.",
                         "Bakalavr: UCAS'ning asosiy muddatigacha topshirilgan arizalar teng ko'rib chiqiladi, keyin faqat joy qolgan kurslarga qabul qilinadi (oxirgi sanasi universitet nomi ostida). «Umumiy muddat»: universitetning viza kerak bo'lgan talabalarga umumiy muddati, ayrim kurslar ertaroq yopiladi.",

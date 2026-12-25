@@ -1,8 +1,8 @@
 {
  "title": "Turkiyada o'qish",
- "lead": "Turkiyada davlat universitetiga TR-YÖS yoki SAT natijasi bilan kiriladi. Kontrakt ko'p universitetda yiliga taxminan 600–2 600 €, muhandislik bo'yicha eng qimmatlari Boğaziçi va Hacettepe. Bu bo'limda siz uchun tanlangan 12 ta asosiy davlat universiteti bor.",
+ "lead": "Turkiyada davlat universitetiga odatda TR-YÖS yoki SAT natijasi bilan kiriladi, ayrimlariga yaxshi baholi attestat ham yetadi. Kontrakt ko'p universitetda yiliga taxminan 600–2 600 €, muhandislik bo'yicha eng qimmatlari Boğaziçi va Hacettepe. Bu bo'limda siz uchun tanlangan 12 ta asosiy davlat universiteti bor.",
  "updated": "24.12.2026",
- "inOne": "TR-YÖS imtihonini topshirasiz (Toshkent, Olmaota, Turkiston va Dushanbeda ham bor), har bir universitetga alohida ariza berasiz va qabul xati bilan talaba vizasini olasiz.",
+ "inOne": "Avval dasturingiz qaysi imtihonni qabul qilishini tekshirasiz (TR-YÖS, SAT yoki attestat), kerak bo'lsa imtihon topshirasiz, har bir universitetga alohida ariza berasiz va qabul xati bilan talaba vizasiga ariza berasiz.",
  "base": {
   "acad": {
    "n": "Oxirgi sinfda o'qiyotgan yoki maktabni bitirgan chet elliklar topshira oladi. Universitetga yozilishda attestatni tan olish hujjati (denklik) kerak. 11 yillik O'zbekiston attestati uchun alohida rasmiy qoidani topmadik: universitetdan va Turkiyaning ta'lim maslahatchisidan so'rang.",
@@ -25,7 +25,7 @@
   {
    "k": "after",
    "big": "TR-YÖS",
-   "small": "asosiy kirish imtihoni, yiliga 2 marta",
+   "small": "kirish imtihoni, yiliga 2 marta. 12 universitetdan 9 tasida SAT ham o'tadi",
    "info": {
     "title": "TR-YÖS: qachon va qayerda",
     "lines": [
@@ -216,7 +216,7 @@
      "style": "bullets",
      "items": [
       "O'qish tili: inglizcha dasturlar METU va Boğaziçi'da deyarli hammasi, boshqalarida qisman. Qolganlari turkcha: turk tili C1 kerak, bo'lmasa 1 yil til kursi.",
-      "Imtihon: TR-YÖS yoki SAT. Natijasi 2 yil amal qiladi.",
+      "Imtihon: avval dasturingiz sahifasida qaysi natija qabul qilinishini tekshiring. TR-YÖS hammasida, SAT ko'pchiligida o'tadi, METU va Erciyes'da baholari yuqori attestat ham yetishi mumkin. TR-YÖS natijasi 2 yil amal qiladi.",
       "Byudjet: muhandislik Yıldız Teknik'da 70 000 TL, Boğaziçi'da 10 000 $ (bir yilga).",
       "Stipendiya: Türkiye Bursları arizasi 10-yanvarda ochilib, 20-fevralda yopiladi."
      ]
@@ -367,7 +367,7 @@
   },
   {
    "id": "tr6",
-   "title": "Talaba vizasini oling",
+   "title": "Talaba vizasiga ariza bering",
    "sub": "jo'nashdan oldin",
    "when": "Iyul–sentyabr",
    "free": false,

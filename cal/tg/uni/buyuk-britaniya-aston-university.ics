@@ -9,25 +9,29 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:17235bd82f1542b52c2a@uniroad
+UID:333f6f1412e77d0133f3@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Aston: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТалабот ва ҳуҷҷатҳ
- о: https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/unive
- rsitetlar/aston-university
+SUMMARY:Aston: барои аксари курсҳо\, тавассути UC
+ AS\, 18:00
+DESCRIPTION:барои аксари курсҳо\, тавассути UCAS\
+ , 18:00 (13.01.2027)\n\nТалабот ва ҳуҷҷатҳо: https://unir
+ oad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/universitetlar/aston-
+ university
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#buyuk-britaniya/univer
  sitetlar/aston-university
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Aston: UCAS\, 18:00
+DESCRIPTION:1 ҳафта монд: Aston: барои аксари курс
+ ҳо\, тавассути UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Aston: UCAS\, 18:00
+DESCRIPTION:Фардо: Aston: барои аксари курсҳо\, та
+ вассути UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

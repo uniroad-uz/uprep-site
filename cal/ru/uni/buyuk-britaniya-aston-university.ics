@@ -9,25 +9,29 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:17235bd82f1542b52c2a@uniroad
+UID:333f6f1412e77d0133f3@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Aston: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nТребования и докум
- енты: https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya
- /universitetlar/aston-university
+SUMMARY:Aston: для большинства курсов\, через UCAS
+ \, 18:00
+DESCRIPTION:для большинства курсов\, через UCAS\, 
+ 18:00 (13.01.2027)\n\nТребования и документы: https://
+ uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/universitetlar/as
+ ton-university
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#buyuk-britaniya/univer
  sitetlar/aston-university
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Aston: UCAS\, 18:00
+DESCRIPTION:Осталась 1 неделя: Aston: для большинс
+ тва курсов\, через UCAS\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Aston: UCAS\, 18:00
+DESCRIPTION:Завтра: Aston: для большинства курсов
+ \, через UCAS\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

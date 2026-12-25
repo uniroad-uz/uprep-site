@@ -9,31 +9,33 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:f03fa879418f54e92d3b@uniroad
-DTSTAMP:20261223T000000Z
+UID:dfe27911ac44121d5d3c@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Nottingham: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nŞartlar ve belgeler: https://unir
- oad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/universitetlar/nottin
- gham
+SUMMARY:Nottingham: çoğu bölüm için\, UCAS üzerinden\, 18:00
+DESCRIPTION:çoğu bölüm için\, UCAS üzerinden\, 18:00 (13.01.2027)\n\n
+ Şartlar ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#buy
+ uk-britaniya/universitetlar/nottingham
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#buyuk-britaniya/univer
  sitetlar/nottingham
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Nottingham: UCAS\, 18:00
+DESCRIPTION:1 hafta kaldı: Nottingham: çoğu bölüm için\, UCAS üzerin
+ den\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Nottingham: UCAS\, 18:00
+DESCRIPTION:Yarın: Nottingham: çoğu bölüm için\, UCAS üzerinden\, 18
+ :00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:33039ca7a5f979403bcd@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270810
 SUMMARY:Nottingham: Yüksek lisans

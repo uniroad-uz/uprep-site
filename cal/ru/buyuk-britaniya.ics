@@ -42,28 +42,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:38dc7d030468e306877e@uniroad
+UID:84b993eb3f0d950e2dfd@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:UCAS: Приём на осень 2027: основной срок п
- одачи (18:00\, британское время)
-DESCRIPTION:Приём на осень 2027: основной срок по
- дачи (18:00\, британское время) (13.01.2027)\n\nВсе 
- сроки: https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+SUMMARY:UCAS: Осенний набор 2027\, большинство ба
+ калаврских курсов: срок подачи (18:00\, брит
+ анское время)
+DESCRIPTION:Осенний набор 2027\, большинство бак
+ алаврских курсов: срок подачи (18:00\, брита
+ нское время) (13.01.2027)\n\nВсе сроки: https://uniroad-
+ uz.github.io/uprep-site/?lang=ru#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: UCAS: Приём на осен
- ь 2027: основной срок подачи (18:00\, британск
- ое время)
+DESCRIPTION:Осталась 1 неделя: UCAS: Осенний набо
+ р 2027\, большинство бакалаврских курсов: с
+ рок подачи (18:00\, британское время)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: UCAS: Приём на осень 2027: основ
- ной срок подачи (18:00\, британское время)
+DESCRIPTION:Завтра: UCAS: Осенний набор 2027\, больш
+ инство бакалаврских курсов: срок подачи 
+ (18:00\, британское время)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

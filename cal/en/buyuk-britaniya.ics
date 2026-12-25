@@ -35,27 +35,27 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:38dc7d030468e306877e@uniroad
+UID:84b993eb3f0d950e2dfd@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:UCAS: Autumn 2027 entry: main application deadline (18:00\, UK time
- )
-DESCRIPTION:Autumn 2027 entry: main application deadline (18:00\, UK time) 
- (13.01.2027)\n\nAll deadlines: https://uniroad-uz.github.io/uprep-site/?la
- ng=en#kalendar
+SUMMARY:UCAS: Autumn 2027 entry\, most bachelor's courses: application dead
+ line (18:00\, UK time)
+DESCRIPTION:Autumn 2027 entry\, most bachelor's courses: application deadli
+ ne (18:00\, UK time) (13.01.2027)\n\nAll deadlines: https://uniroad-uz.git
+ hub.io/uprep-site/?lang=en#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: UCAS: Autumn 2027 entry: main application deadline
-  (18:00\, UK time)
+DESCRIPTION:1 week left: UCAS: Autumn 2027 entry\, most bachelor's courses:
+  application deadline (18:00\, UK time)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: UCAS: Autumn 2027 entry: main application deadline (1
- 8:00\, UK time)
+DESCRIPTION:Tomorrow: UCAS: Autumn 2027 entry\, most bachelor's courses: ap
+ plication deadline (18:00\, UK time)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

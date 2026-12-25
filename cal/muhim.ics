@@ -282,27 +282,27 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:38dc7d030468e306877e@uniroad
+UID:84b993eb3f0d950e2dfd@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:UCAS: 2027-yil kuzgi qabul: asosiy ariza muddati (18:00\, Britaniya
-  vaqti)
-DESCRIPTION:2027-yil kuzgi qabul: asosiy ariza muddati (18:00\, Britaniya v
- aqti) (13.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github.io/uprep
- -site/#kalendar
+SUMMARY:UCAS: 2027-yil kuzgi qabul\, ko'p bakalavr kurslari: ariza muddati 
+ (18:00\, Britaniya vaqti)
+DESCRIPTION:2027-yil kuzgi qabul\, ko'p bakalavr kurslari: ariza muddati (1
+ 8:00\, Britaniya vaqti) (13.01.2027)\n\nBarcha muddatlar: https://uniroad-
+ uz.github.io/uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: UCAS: 2027-yil kuzgi qabul: asosiy ariza muddati
-  (18:00\, Britaniya vaqti)
+DESCRIPTION:1 hafta qoldi: UCAS: 2027-yil kuzgi qabul\, ko'p bakalavr kursl
+ ari: ariza muddati (18:00\, Britaniya vaqti)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: UCAS: 2027-yil kuzgi qabul: asosiy ariza muddati (18:00
- \, Britaniya vaqti)
+DESCRIPTION:Ertaga: UCAS: 2027-yil kuzgi qabul\, ko'p bakalavr kurslari: ar
+ iza muddati (18:00\, Britaniya vaqti)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -354,27 +354,77 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c543d8e5391a564aff63@uniroad
+UID:4dfcb6ea8974b7038461@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:Vengriya: Stipendium Hungaricum 2027/28: ariza tugaydi (14:00\, Mar
- kaziy Yevropa vaqti)
-DESCRIPTION:Stipendium Hungaricum 2027/28: ariza tugaydi (14:00\, Markaziy 
- Yevropa vaqti) (15.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github
- .io/uprep-site/#kalendar
+SUMMARY:Vengriya: Stipendium Hungaricum\, Qozog'iston fuqarolari: Vengriya 
+ tizimida ro'yxatdan o'tish tugaydi
+DESCRIPTION:Stipendium Hungaricum\, Qozog'iston fuqarolari: Vengriya tizimi
+ da ro'yxatdan o'tish tugaydi (15.01.2027)\n\nBarcha muddatlar: https://uni
+ road-uz.github.io/uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum 2027/28: ariza t
- ugaydi (14:00\, Markaziy Yevropa vaqti)
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum\, Qozog'iston fu
+ qarolari: Vengriya tizimida ro'yxatdan o'tish tugaydi
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum 2027/28: ariza tugaydi 
- (14:00\, Markaziy Yevropa vaqti)
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum\, Qozog'iston fuqarolar
+ i: Vengriya tizimida ro'yxatdan o'tish tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b9f483ba458fcaa2994@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Vengriya: Stipendium Hungaricum\, Turkiya fuqarolari: vazirlik (MEB
+ ) arizasi tugaydi (16:00\, Turkiya vaqti)
+DESCRIPTION:Stipendium Hungaricum\, Turkiya fuqarolari: vazirlik (MEB) ariz
+ asi tugaydi (16:00\, Turkiya vaqti) (15.01.2027)\n\nBarcha muddatlar: http
+ s://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum\, Turkiya fuqaro
+ lari: vazirlik (MEB) arizasi tugaydi (16:00\, Turkiya vaqti)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum\, Turkiya fuqarolari: v
+ azirlik (MEB) arizasi tugaydi (16:00\, Turkiya vaqti)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd685ddcee2e51ccb0d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Vengriya: Stipendium Hungaricum\, Qozog'iston fuqarolari: hujjatlar
+ ni eGov yoki markazga topshirish tugaydi
+DESCRIPTION:Stipendium Hungaricum\, Qozog'iston fuqarolari: hujjatlarni eGo
+ v yoki markazga topshirish tugaydi (19.01.2027)\n\nBarcha muddatlar: https
+ ://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum\, Qozog'iston fu
+ qarolari: hujjatlarni eGov yoki markazga topshirish tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum\, Qozog'iston fuqarolar
+ i: hujjatlarni eGov yoki markazga topshirish tugaydi
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -560,6 +610,31 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ertaga: Pisa: ingliz tilidagi ko'p magistraturalar muddati
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3e8a1b9e1f4a31ea211@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Vengriya: Stipendium Hungaricum 2027/28: ariza tugaydi (14:00\, Mar
+ kaziy Yevropa vaqti)
+DESCRIPTION:Stipendium Hungaricum 2027/28: ariza tugaydi (14:00\, Markaziy 
+ Yevropa vaqti) (01.02.2027)\n\nBarcha muddatlar: https://uniroad-uz.github
+ .io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum 2027/28: ariza t
+ ugaydi (14:00\, Markaziy Yevropa vaqti)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum 2027/28: ariza tugaydi 
+ (14:00\, Markaziy Yevropa vaqti)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

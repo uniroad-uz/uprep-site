@@ -42,30 +42,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:38dc7d030468e306877e@uniroad
+UID:84b993eb3f0d950e2dfd@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:UCAS: 2027 жылғы күзгі қабылдау: негізгі 
- өтінім мерзімі (18:00\, Британия уақыты)
-DESCRIPTION:2027 жылғы күзгі қабылдау: негізгі ө
- тінім мерзімі (18:00\, Британия уақыты) (13.01.2
- 027)\n\nБарлық мерзімдер: https://uniroad-uz.github.io/upre
- p-site/?lang=kk#kalendar
+SUMMARY:UCAS: 2027 жылғы күзгі қабылдау\, бакалав
+ риат курстарының көбі: өтінім мерзімі (18:
+ 00\, Британия уақыты)
+DESCRIPTION:2027 жылғы күзгі қабылдау\, бакалавр
+ иат курстарының көбі: өтінім мерзімі (18:00
+ \, Британия уақыты) (13.01.2027)\n\nБарлық мерзі
+ мдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 апта қалды: UCAS: 2027 жылғы күзгі қаб
- ылдау: негізгі өтінім мерзімі (18:00\, Брита
- ния уақыты)
+ ылдау\, бакалавриат курстарының көбі: өт
+ інім мерзімі (18:00\, Британия уақыты)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: UCAS: 2027 жылғы күзгі қабылдау: 
- негізгі өтінім мерзімі (18:00\, Британия уа
- қыты)
+DESCRIPTION:Ертең: UCAS: 2027 жылғы күзгі қабылдау\,
+  бакалавриат курстарының көбі: өтінім ме
+ рзімі (18:00\, Британия уақыты)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

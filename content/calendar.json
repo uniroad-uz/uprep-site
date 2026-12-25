@@ -305,11 +305,35 @@
     "ctry": "germaniya"
   },
   {
-    "date": "15.01.2027",
+    "date": "01.02.2027",
     "tag": "Vengriya",
     "text": "Stipendium Hungaricum 2027/28: ariza tugaydi (14:00, Markaziy Yevropa vaqti)",
     "ctry": "vengriya",
     "grant": true
+  },
+  {
+    "date": "15.01.2027",
+    "tag": "Vengriya",
+    "text": "Stipendium Hungaricum, Turkiya fuqarolari: vazirlik (MEB) arizasi tugaydi (16:00, Turkiya vaqti)",
+    "ctry": "vengriya",
+    "grant": true,
+    "cit": "TR"
+  },
+  {
+    "date": "15.01.2027",
+    "tag": "Vengriya",
+    "text": "Stipendium Hungaricum, Qozog'iston fuqarolari: Vengriya tizimida ro'yxatdan o'tish tugaydi",
+    "ctry": "vengriya",
+    "grant": true,
+    "cit": "KZ"
+  },
+  {
+    "date": "19.01.2027",
+    "tag": "Vengriya",
+    "text": "Stipendium Hungaricum, Qozog'iston fuqarolari: hujjatlarni eGov yoki markazga topshirish tugaydi",
+    "ctry": "vengriya",
+    "grant": true,
+    "cit": "KZ"
   },
   {
     "date": "15.07.2027",
@@ -335,7 +359,7 @@
   {
     "date": "13.01.2027",
     "tag": "UCAS",
-    "text": "2027-yil kuzgi qabul: asosiy ariza muddati (18:00, Britaniya vaqti)",
+    "text": "2027-yil kuzgi qabul, ko'p bakalavr kurslari: ariza muddati (18:00, Britaniya vaqti)",
     "ctry": "buyuk-britaniya"
   },
   {

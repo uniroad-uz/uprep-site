@@ -220,7 +220,7 @@ def sources(lang, src):
     return f"<section><h2>{e(T(lang, 'Rasmiy manbalar'))}</h2><ul class=\"src\">" + "".join(f'<li><a href="{e(safe(s["url"]))}" rel="noopener">{e(s.get("label") or s["url"])}</a></li>' for s in src) + "</ul></section>"
 
 
-FACT_NAMES = [("fee", "Yillik kontrakt"), ("grant", "Stipendiya"), ("due", "Ariza muddati"), ("funds", "Ko'rsatiladigan mablag'"), ("tongue", "O'qish tili"), ("after", "Attestat bilan kirish"), ("work", "O'qish vaqtida ishlash"), ("stay", "O'qishdan keyin qolish")]
+FACT_NAMES = [("fee", "Yillik kontrakt"), ("grant", "Stipendiya"), ("due", "Ariza muddati"), ("funds", "Viza uchun moliyaviy isbot"), ("tongue", "O'qish tili"), ("after", "Attestat bilan kirish"), ("work", "O'qish vaqtida ishlash"), ("stay", "O'qishdan keyin qolish")]
 
 
 def overview(lang, cid, D):

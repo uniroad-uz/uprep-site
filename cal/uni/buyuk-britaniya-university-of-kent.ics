@@ -9,25 +9,25 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:715a662177e82ba740cd@uniroad
+UID:29aafc7ab32cc1ff8929@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Kent: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nTalablar va hujjatlar: https://uni
- road-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/university-of
- -kent
+SUMMARY:Kent: ko'p kurslar uchun\, UCAS orqali\, 18:00
+DESCRIPTION:ko'p kurslar uchun\, UCAS orqali\, 18:00 (13.01.2027)\n\nTalabl
+ ar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/
+ universitetlar/university-of-kent
 URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
  /university-of-kent
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Kent: UCAS\, 18:00
+DESCRIPTION:1 hafta qoldi: Kent: ko'p kurslar uchun\, UCAS orqali\, 18:00
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Kent: UCAS\, 18:00
+DESCRIPTION:Ertaga: Kent: ko'p kurslar uchun\, UCAS orqali\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

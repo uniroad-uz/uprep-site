@@ -9,24 +9,26 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:2590773263f8bb5c8217@uniroad
-DTSTAMP:20261223T000000Z
+UID:6ca475e17035c5c588e1@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Cardiff: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nTalablar va hujjatlar: https://uni
- road-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/cardiff
+SUMMARY:Cardiff: ko'p kurslar uchun\, UCAS orqali\, 18:00
+DESCRIPTION:ko'p kurslar uchun\, UCAS orqali\, 18:00 (13.01.2027)\n\nTalabl
+ ar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/
+ universitetlar/cardiff
 URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
  /cardiff
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Cardiff: UCAS\, 18:00
+DESCRIPTION:1 hafta qoldi: Cardiff: ko'p kurslar uchun\, UCAS orqali\, 18:0
+ 0
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Cardiff: UCAS\, 18:00
+DESCRIPTION:Ertaga: Cardiff: ko'p kurslar uchun\, UCAS orqali\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

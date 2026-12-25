@@ -13,7 +13,7 @@
    },
    "funds": {
     "v": "10 179,85 €",
-    "n": "Bir yilga ko'rsatiladigan mablag' (2026/27 va 2027/28).",
+    "n": "Birinchi yil uchun. Summa 2026/27 va 2027/28 o'quv yillari uchun bir xil.",
     "src": "https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf"
    },
    "tongue": {
@@ -48,7 +48,8 @@
    },
    "live": {
     "v": "848 €",
-    "n": "Viza me'yori"
+    "n": "Viza me'yori",
+    "src": "https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf"
    }
   },
   "cover": {
@@ -73,7 +74,7 @@
    },
    "funds": {
     "v": "11 904 €",
-    "n": "Bir yilga bloklangan hisobda: oyiga 992 €.",
+    "n": "Birinchi yil uchun, oyiga 992 €: 2026 va 2027 yillar uchun rasman e'lon qilingan. Bloklangan hisob, stipendiya yoki kafillik xati bilan ko'rsatiladi.",
     "src": "#germaniya/yol/de6"
    },
    "tongue": {
@@ -108,7 +109,8 @@
    },
    "live": {
     "v": "992 €",
-    "n": "Viza me'yori"
+    "n": "Viza me'yori",
+    "src": "#germaniya/yol/de6"
    }
   },
   "cover": {
@@ -162,13 +164,24 @@
     "src": "#vengriya/stipendiya"
    },
    "due": {
-    "v": "15.01.2027",
-    "n": "Stipendium Hungaricum arizasi, 14:00 (Markaziy Yevropa vaqti).",
-    "src": "#vengriya/yol/hu4"
+    "v": "01.02.2027",
+    "n": "Stipendium Hungaricum onlayn arizasi, 14:00 (Markaziy Yevropa vaqti).",
+    "src": "#vengriya/yol/hu4",
+    "by": {
+     "TR": {
+      "v": "15.01.2027",
+      "n": "Stipendium Hungaricum: Turkiya vazirligiga (MEB) ariza 16:00 gacha (Turkiya vaqti). Vengriya tizimida onlayn ariza 1.02.2027 gacha."
+     },
+     "KZ": {
+      "v": "15.01.2027",
+      "n": "Stipendium Hungaricum: Qozog'iston fuqarolari shu kungacha Vengriya tizimida ro'yxatdan o'tadi, hujjatlarni 19.01.2027 gacha topshiradi."
+     }
+    }
    },
    "live": {
     "v": "500–600 €",
-    "n": "Yevropa Komissiyasi hisobi"
+    "n": "Yevropa Komissiyasi hisobi",
+    "src": "https://education.ec.europa.eu/study-in-europe/country-profiles/hungary"
    }
   },
   "cover": {
@@ -192,8 +205,8 @@
     "src": "#buyuk-britaniya/universitetlar"
    },
    "funds": {
-    "v": "£10 827",
-    "n": "9 oy yashash uchun (Londonda £14 130) va kontraktning to'lanmagan qismi.",
+    "v": "£10 827, Londonda £14 130",
+    "n": "Oyiga £1 203 yoki £1 570, ko'pi bilan 9 oy uchun. Kontraktning to'lanmagan qismi bunga alohida qo'shiladi.",
     "src": "https://www.gov.uk/student-visa/money"
    },
    "tongue": {
@@ -223,13 +236,14 @@
    },
    "due": {
     "v": "13.01.2027",
-    "n": "UCAS arizasi, 18:00 (Britaniya vaqti).",
+    "n": "Ko'p bakalavr kurslari uchun UCAS arizasi, 18:00 (Britaniya vaqti). Oxford, Cambridge va tibbiyot muddati 15.10.2026 edi, magistratura muddati har universitetda boshqa.",
     "src": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
    },
    "live": {
     "v": "£1 203",
     "lon": "£1 570",
-    "n": "Viza me'yori"
+    "n": "Viza me'yori",
+    "src": "https://www.gov.uk/student-visa/money"
    }
   },
   "cover": {
@@ -289,7 +303,8 @@
    },
    "live": {
     "v": "12 000–18 000 TL",
-    "n": "Universitet yotoqxonasida, Anqara misolida (METU, 2026)"
+    "n": "Universitet yotoqxonasida, Anqara misolida (METU, 2026)",
+    "src": "https://iso.metu.edu.tr/en/cost-living"
    }
   },
   "cover": {

@@ -10,16 +10,103 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:c543d8e5391a564aff63@uniroad
-DTSTAMP:20261223T000000Z
+UID:4dfcb6ea8974b7038461@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
+SUMMARY:Венгрия: Stipendium Hungaricum\, граждане Казах
+ стана: заканчивается регистрация в венг
+ ерской системе
+DESCRIPTION:Stipendium Hungaricum\, граждане Казахстана: 
+ заканчивается регистрация в венгерской 
+ системе (15.01.2027)\n\nВсе сроки: https://uniroad-uz.githu
+ b.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Венгрия: Stipendium Hun
+ garicum\, граждане Казахстана: заканчиваетс
+ я регистрация в венгерской системе
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Венгрия: Stipendium Hungaricum\, граж
+ дане Казахстана: заканчивается регистра
+ ция в венгерской системе
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b9f483ba458fcaa2994@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Венгрия: Stipendium Hungaricum\, граждане Турци
+ и: заканчивается подача в министерство (M
+ EB) (16:00\, время Турции)
+DESCRIPTION:Stipendium Hungaricum\, граждане Турции: зака
+ нчивается подача в министерство (MEB) (16:00\,
+  время Турции) (15.01.2027)\n\nВсе сроки: https://uniro
+ ad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Венгрия: Stipendium Hun
+ garicum\, граждане Турции: заканчивается под
+ ача в министерство (MEB) (16:00\, время Турции)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Венгрия: Stipendium Hungaricum\, граж
+ дане Турции: заканчивается подача в мини
+ стерство (MEB) (16:00\, время Турции)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd685ddcee2e51ccb0d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Венгрия: Stipendium Hungaricum\, граждане Казах
+ стана: заканчивается сдача документов ч
+ ерез eGov или в центр
+DESCRIPTION:Stipendium Hungaricum\, граждане Казахстана: 
+ заканчивается сдача документов через eGov
+  или в центр (19.01.2027)\n\nВсе сроки: https://uniroad-u
+ z.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Венгрия: Stipendium Hun
+ garicum\, граждане Казахстана: заканчиваетс
+ я сдача документов через eGov или в центр
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Венгрия: Stipendium Hungaricum\, граж
+ дане Казахстана: заканчивается сдача до
+ кументов через eGov или в центр
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3e8a1b9e1f4a31ea211@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
 SUMMARY:Венгрия: Stipendium Hungaricum 2027/28: приём заяв
  ок заканчивается (14:00\, центральноевропе
  йское время)
 DESCRIPTION:Stipendium Hungaricum 2027/28: приём заявок зака
  нчивается (14:00\, центральноевропейское в
- ремя) (15.01.2027)\n\nВсе сроки: https://uniroad-uz.github.io/
+ ремя) (01.02.2027)\n\nВсе сроки: https://uniroad-uz.github.io/
  uprep-site/?lang=ru#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
 TRANSP:TRANSPARENT
@@ -40,7 +127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a3ba28a999cc92e2910c@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Венгрия: Stipendium Hungaricum: результаты объ
@@ -65,7 +152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a5ce3d5e527156298f1d@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Венгрия: Stipendium Hungaricum: последний день 
@@ -92,7 +179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:71ba924facfcd6775d1b@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Венгрия: Stipendium Hungaricum: последний день 

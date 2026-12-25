@@ -1394,7 +1394,7 @@
 "Pul homiydan": "money from a sponsor",
 "Pul o'zimniki": "my own money",
 "Stipendiyaga topshiraman": "applying for a scholarship",
-"Stipendiyasiz": "no scholarship",
+"Stipendiyasiz": "Without the scholarship",
 "Qo'shish": "Add",
 "Saqlangan universitetlaringiz so'raydi": "What your saved universities ask for",
 "Shablon": "Template",
@@ -2050,9 +2050,41 @@
 "Davlat, universitet, dastur yoki stipendiya nomini yozing.": "Type a country, university, programme or scholarship.",
 "Hamma natijalar": "All results",
 "Imtihon": "Exam",
-"Diplomingiz": "Your degree"
+"Diplomingiz": "Your degree",
+"Universitet bo'yicha": "University-wide call",
+"Ro'yxatda nomini tekshirganlarimiz.": "The list has the ones whose names we checked.",
+"Ingliz tilida yagona sikl": "Single-cycle degrees in English",
+"Bakalavr va magistratura birlashtirilgan uzluksiz dastur, 5–6 yil.": "One continuous programme that combines the bachelor's and the master's, 5–6 years.",
+"Nimani qidiryapsiz?": "What are you looking for?",
+"Tanlangan darajada ingliz tilidagi dasturi bor universitetlar. Mahalliy tildagi dasturlar hisobga olinmagan.": "Universities with English-taught programmes at this level. Programmes in the local language are not counted.",
+"Tanlay olmayapsizmi? Bir necha savolga javob bering, mosini ko'rsatamiz.": "Can't decide? Answer a few questions and we'll show what fits.",
+"Dastur yoki grant": "Course or grant",
+"Universitet, dastur, grant": "University, course, grant",
+"Viza uchun moliyaviy isbot": "Proof of funds for the visa",
+"Vizaga ariza bering va joylashing": "Apply for the visa and settle in",
+"Stipendiya bilan": "With the scholarship"
 },
 "p": [
+[
+"^(£[\\d\\s]+), Londonda (£[\\d\\s]+)$",
+"$1, in London $2"
+],
+[
+"^(\\d+) ta, ro'yxatda (\\d+) tasi$",
+"$1, $2 in the list"
+],
+[
+"^Kamida (\\d+) ta, ro'yxatda (\\d+) tasi$",
+"At least $1, $2 in the list"
+],
+[
+"^Shundan (\\d+) tasi onlayn\\.$",
+"$1 of them online."
+],
+[
+"^Barcha muddatlar \\((\\d+)\\)$",
+"All deadlines ($1)"
+],
 [
 "^Saqlangan universitetlarimni ham yuborish \\((\\d+) ta\\)$",
 "Also send my saved universities ($1)"

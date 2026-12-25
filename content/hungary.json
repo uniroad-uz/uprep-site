@@ -1,8 +1,8 @@
 {
   "title": "Vengriyada o'qish",
-  "lead": "Vengriya hukumatining Stipendium Hungaricum dasturi kontraktni to'liq yopadi, oylik stipendiya, yotoqxona yoki ijara puli va tibbiy sug'urta beradi. O'zbekiston, Qozog'iston, Tojikiston va Turkiya fuqarolari ariza bera oladi. 2027/28 o'quv yili uchun ariza 15-yanvar 2027 gacha.",
-  "updated": "24.12.2026",
-  "inOne": "Stipendium Hungaricum'ga 15-yanvar 2027 gacha onlayn ariza berasiz va o'z davlatingiz vazirligidan tavsiya (nominatsiya) olasiz; bahorda universitet imtihoni yoki suhbati bo'ladi, natija 15-iyulgacha, o'qish sentyabrda.",
+  "lead": "Vengriya hukumatining Stipendium Hungaricum dasturi kontraktni to'liq yopadi, oylik stipendiya, yotoqxona yoki ijara puli va tibbiy sug'urta beradi. O'zbekiston, Qozog'iston, Tojikiston va Turkiya fuqarolari ariza bera oladi. 2027/28 o'quv yili uchun onlayn ariza 1-fevral 2027 gacha (14:00, Markaziy Yevropa vaqti).",
+  "updated": "25.12.2026",
+  "inOne": "Stipendium Hungaricum'ga 1-fevral 2027 gacha onlayn ariza berasiz va o'z davlatingiz vazirligidan tavsiya (nominatsiya) olasiz; bahorda universitet imtihoni yoki suhbati bo'ladi, natija 15-iyulgacha, o'qish sentyabrda.",
   "stats": [
     {
       "k": "grant",
@@ -34,12 +34,15 @@
     },
     {
       "k": "due",
-      "big": "15-yanvar",
+      "big": "1-fevral",
       "small": "2027/28 uchun ariza muddati (14:00, Markaziy Yevropa vaqti)",
       "info": {
         "title": "2027/28 ariza jadvali",
         "lines": [
-          "15-yanvar 2027, 14:00 CET: ariza Tempus fondi tizimiga va davlatingizdagi yuboruvchi tashkilotga topshiriladi.",
+          "1-fevral 2027, 14:00 CET: onlayn ariza Tempus fondi tizimida tugaydi. Dastur 22.12.2026 da muddatni 15-yanvardan shu kungacha uzaytirdi.",
+          "Turkiya fuqarolari: vazirlik (MEB) arizasi 15-yanvar 2027, 16:00 (Turkiya vaqti) da tugaydi.",
+          "Qozog'iston fuqarolari: 15-yanvargacha Vengriya tizimida ro'yxatdan o'tish, 19-yanvargacha hujjatlarni topshirish kerak.",
+          "Quyidagi sanalar dastlabki chaqiruvdan: muddat uzaytirilgani uchun o'zgarishi mumkin.",
           "28-fevral: texnik tekshiruv va davlatingiz vazirligining nominatsiyasi.",
           "Mart o'rtasidan may oxirigacha: universitet imtihoni yoki suhbati (odatda onlayn).",
           "31-may: universitet qabul qarori. 15-iyul: natija e'lon qilinadi.",
@@ -75,35 +78,35 @@
     {
       "country": "O'zbekiston",
       "body": "Oliy ta'lim, fan va innovatsiyalar vazirligi (edu.uz)",
-      "note": "Bakalavr: huquq, sport, san'at va san'at ta'limi yo'nalishlaridan tashqari barcha yo'nalishlar. Magistratura, uzluksiz magistratura (tibbiyot ham) va doktorantura: barcha yo'nalishlar.",
+      "note": "Bakalavr: huquq, sport, san'at va san'at ta'limi yo'nalishlaridan tashqari barcha yo'nalishlar. Magistratura, uzluksiz magistratura (tibbiyot ham) va doktorantura: barcha yo'nalishlar. Vazirlikning alohida muddatini topmadik: ariza berishdan oldin undan so'rang.",
       "code": "UZ"
     },
     {
       "country": "Qozog'iston",
       "body": "\"Bolashak\" xalqaro dasturlar markazi (bolashak.gov.kz)",
-      "note": "Bakalavr, magistratura, uzluksiz magistratura va doktorantura: istalgan yo'nalish.",
+      "note": "Bakalavr, magistratura, uzluksiz magistratura va doktorantura: istalgan yo'nalish. 15-yanvar 2027 gacha Vengriya tizimida ro'yxatdan o'tish, 19-yanvar 2027 gacha hujjatlarni eGov orqali yoki markazga topshirish kerak. Vengriya muddati uzaygan, lekin markazning yangi sanasini topmadik.",
       "code": "KZ"
     },
     {
       "country": "Tojikiston",
       "body": "Tojikiston Respublikasi Ta'lim vazirligi (maorif.tj)",
-      "note": "Bakalavr, magistratura, uzluksiz magistratura va doktorantura: dasturda mavjud yo'nalishlar.",
+      "note": "Bakalavr, magistratura, uzluksiz magistratura va doktorantura: dasturda mavjud yo'nalishlar. Vazirlikning alohida muddatini topmadik: ariza berishdan oldin undan so'rang.",
       "code": "TJ"
     },
     {
       "country": "Turkiya",
       "body": "Milliy ta'lim vazirligining Yevropa Ittifoqi va tashqi aloqalar bosh boshqarmasi (abdigm.meb.gov.tr)",
-      "note": "Vazirlikka ariza basvuru.meb.gov.tr orqali, e-Devlet bilan kirib topshiriladi; muddat 15-yanvar 2027, 17:00 (Turkiya vaqti). Uzluksiz magistratura faqat tibbiyot va sog'liqni saqlash yo'nalishida.",
+      "note": "Vazirlikka ariza basvuru.meb.gov.tr orqali, e-Devlet bilan kirib topshiriladi; muddat 15-yanvar 2027, 16:00 (Turkiya vaqti). Vengriya muddati uzaygan, lekin vazirlik hujjatida shu sana turibdi. Uzluksiz magistratura faqat tibbiyot va sog'liqni saqlash yo'nalishida.",
       "code": "TR"
     }
   ],
-  "partnersNote": "Manba: stipendiumhungaricum.hu, yuboruvchi tashkilotlar sahifasi (22.12.2026 holati). Har bir tashkilotning o'z qo'shimcha talablari va muddati bo'lishi mumkin: ularning saytini albatta tekshiring.",
+  "partnersNote": "Manba: stipendiumhungaricum.hu, yuboruvchi tashkilotlar sahifasi (22.12.2026 holati); Turkiya muddati vazirlik hujjatidan, Qozog'iston muddati markaz e'loni haqidagi qyzyq.kz xabaridan (25.12.2026 da tekshirildi). Har bir tashkilotning o'z qo'shimcha talablari va muddati bo'lishi mumkin: ularning saytini albatta tekshiring.",
   "steps": [
     {
       "id": "hu1",
       "title": "Yo'lni tanlang",
       "sub": "Stipendiya yoki o'z hisobidan",
-      "when": "Hozir: 2027/28 uchun ariza 15-yanvargacha",
+      "when": "Hozir: 2027/28 uchun ariza 1-fevralgacha",
       "free": true,
       "blocks": [
         {
@@ -145,7 +148,7 @@
         {
           "type": "callout",
           "style": "tip",
-          "text": "Ikkinchi tanlovni bo'sh qoldirmang: rasmiy hujjat 2 ta dastur tanlash imkoniyatni oshiradi deb yozadi. Dasturlarni 15-yanvargacha o'zgartirish mumkin, keyin mumkin emas."
+          "text": "Ikkinchi tanlovni bo'sh qoldirmang: rasmiy hujjat 2 ta dastur tanlash imkoniyatni oshiradi deb yozadi. Dasturlarni ariza muddati tugaguncha o'zgartirish mumkin, keyin mumkin emas."
         }
       ]
     },
@@ -153,7 +156,7 @@
       "id": "hu3",
       "title": "Hujjatlarni tayyorlang",
       "sub": "Hammasi onlayn yuklanadi",
-      "when": "15-yanvargacha",
+      "when": "1-fevralgacha",
       "free": false,
       "blocks": [
         {
@@ -179,7 +182,7 @@
             "Bakalavr diplomi: agar oxirgi semestrda bo'lsangiz (attestatni hozir yuklaysiz).",
             "Til sertifikati: agar natijani kutayotgan bo'lsangiz.",
             "Pasport: agar hali tayyorlanayotgan bo'lsa (ID karta nusxasini hozir yuklaysiz).",
-            "Har birida 15-yanvargacha o'zingiz yozib imzolagan bayonot yuklanadi."
+            "Har birida ariza muddatigacha o'zingiz yozib imzolagan bayonot yuklanadi."
           ]
         },
         {
@@ -203,7 +206,7 @@
       "id": "hu4",
       "title": "Ariza bering va nominatsiya oling",
       "sub": "Tempus fondi + davlatingiz vazirligi",
-      "when": "15-yanvar 2027, 14:00 CET gacha",
+      "when": "1-fevral 2027, 14:00 CET gacha",
       "free": false,
       "blocks": [
         {
@@ -212,14 +215,14 @@
           "style": "steps",
           "items": [
             "apply.stipendiumhungaricum.hu tizimida ro'yxatdan o'ting, hujjatlarni yuklang va \"Submit\" tugmasini bosing. Faqat saqlangan (yuborilmagan) ariza ko'rib chiqilmaydi.",
-            "Davlatingizdagi yuboruvchi tashkilotning talablariga ko'ra ularga ham topshiring (Turkiyada basvuru.meb.gov.tr orqali, 15-yanvar 17:00 gacha).",
+            "Davlatingizdagi yuboruvchi tashkilotning talablariga ko'ra ularga ham topshiring (Turkiyada basvuru.meb.gov.tr orqali, 15-yanvar 16:00 gacha; Qozog'istonda 19-yanvargacha).",
             "28-fevralgacha vazirlik nominatsiya qiladi: nominatsiyasiz ariza keyingi bosqichga o'tmaydi."
           ]
         },
         {
           "type": "callout",
           "style": "warn",
-          "text": "Muddatdan keyin hech qanday ariza qabul qilinmaydi. Har bir fayl 4 MB dan oshmasligi kerak: skanerlashda buni hisobga oling."
+          "text": "Yuboruvchi tashkilotning muddati Vengriya muddatidan ertaroq bo'lishi mumkin: ikkalasidan qaysi biri oldin tugasa, shunga ulguring. Har bir fayl 4 MB dan oshmasligi kerak: skanerlashda buni hisobga oling."
         },
         {
           "type": "list",
@@ -462,7 +465,7 @@
         {
           "type": "text",
           "title": "Hozir 11-sinfdaman, attestatim yo'q. Ariza bersam bo'ladimi?",
-          "body": "Ha. Agar maktabning oxirgi yilida bo'lsangiz, 15-yanvargacha attestatni keyinroq yuklashingiz haqida o'zingiz yozgan bayonotni yuklaysiz, attestatni esa 1-avgust 2027 gacha yuklaysiz."
+          "body": "Ha. Agar maktabning oxirgi yilida bo'lsangiz, ariza muddatigacha attestatni keyinroq yuklashingiz haqida o'zingiz yozgan bayonotni yuklaysiz, attestatni esa 1-avgust 2027 gacha yuklaysiz."
         },
         {
           "type": "text",
@@ -597,15 +600,15 @@
       "name": "Stipendium Hungaricum",
       "amount": "Kontrakt 0, oyiga 43 700 Ft, yotoqxona yoki oyiga 40 000 Ft, tibbiy sug'urta",
       "who": "Bakalavr, magistratura, uzluksiz magistratura, doktorantura; davlatingiz vazirligining nominatsiyasi bilan",
-      "when": "2027/28 uchun: 15.01.2027, 14:00 CET gacha",
-      "url": "https://stipendiumhungaricum.hu/apply/",
+      "when": "2027/28 uchun: 1.02.2027, 14:00 CET gacha. Turkiya fuqarolari uchun vazirlik muddati 15.01.2027, 16:00; Qozog'iston fuqarolari uchun 15.01.2027 (ro'yxatdan o'tish) va 19.01.2027 (hujjatlar)",
+      "url": "https://apply.stipendiumhungaricum.hu/",
       "how": {
         "steps": [
           "Study Finder'da davlatingiz uchun ochiq dasturlardan ko'pi bilan 2 tasini tanlang.",
           "Onlayn tizimda ro'yxatdan o'ting va arizani ingliz tilida to'ldiring.",
           "Hujjatlarni tarjimasi bilan yuklang, har bir fayl 4 MB dan kichik bo'lsin.",
-          "15.01.2027, 14:00 (CET) gacha «Submit» tugmasini bosing.",
-          "Davlatingizdagi yuboruvchi tashkilotga ham uning talabiga ko'ra topshiring: nominatsiyani u beradi.",
+          "1.02.2027, 14:00 (CET) gacha «Submit» tugmasini bosing.",
+          "Davlatingizdagi yuboruvchi tashkilotga ham uning talabiga ko'ra topshiring: nominatsiyani u beradi. Uning muddati ertaroq bo'lishi mumkin.",
           "Mart–may: universitet imtihoni yoki suhbati. Natija 15.07.2027 gacha."
         ],
         "docs": [
@@ -618,21 +621,41 @@
         "tips": [
           "Ariza bepul. Vositachi pul so'rasa, rad eting: rasmiy chaqiruv agentliksiz topshirishni maslahat beradi.",
           "Ikkita dasturni ham to'ldiring: imkoniyat oshadi.",
-          "To'liq tartib «Qadamlar» bo'limida: 1–6-qadamlar."
+          "To'liq tartib «Qadamlar» bo'limida: 1–6-qadamlar.",
+          "stipendiumhungaricum.hu sayti 23.12.2026 dan 4.01.2027 gacha vaqtincha yopiq. Ariza tizimi (apply.stipendiumhungaricum.hu) ishlayapti."
         ],
         "links": [
           {
             "label": "Stipendium Hungaricum: chaqiruv va qo'llanma",
             "url": "https://stipendiumhungaricum.hu/"
+          },
+          {
+            "label": "Muddat 1.02.2027 gacha uzaytirildi: rasmiy xabar (22.12.2026)",
+            "url": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants"
+          },
+          {
+            "label": "Turkiya: vazirlik (MEB) e'loni, 2027/28",
+            "url": "https://abdigm.meb.gov.tr/meb_iys_dosyalar/2026_12/6b28edcce2665573067303_Macaristan_Duyuru_27-28.pdf"
+          },
+          {
+            "label": "Qozog'iston: muddatlar haqida xabar (qyzyq.kz, 23.12.2026)",
+            "url": "https://qyzyq.kz/news/qazaqstan/24033-vengrija-granty-kazahstancam-stipendium-hungaricum-2027-2028-sroki.html"
           }
         ],
-        "checked": "24.12.2026"
+        "checked": "25.12.2026"
       },
       "_g": [
         {
           "l": "bmp",
           "k": "full",
-          "d": "15.01.2027"
+          "d": "1.02.2027"
+        },
+        {
+          "l": "bmp",
+          "k": "full",
+          "d": "15.01.2027",
+          "c": "KZ TR",
+          "own": 1
         }
       ]
     },
@@ -2467,6 +2490,18 @@
       "url": "https://stipendiumhungaricum.hu/apply/"
     },
     {
+      "label": "Muddat 1.02.2027 gacha uzaytirildi: rasmiy xabar (22.12.2026)",
+      "url": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants"
+    },
+    {
+      "label": "Turkiya: vazirlik (MEB) e'loni, 2027/28",
+      "url": "https://abdigm.meb.gov.tr/meb_iys_dosyalar/2026_12/6b28edcce2665573067303_Macaristan_Duyuru_27-28.pdf"
+    },
+    {
+      "label": "Qozog'iston: muddatlar haqida xabar (qyzyq.kz, 23.12.2026)",
+      "url": "https://qyzyq.kz/news/qazaqstan/24033-vengrija-granty-kazahstancam-stipendium-hungaricum-2027-2028-sroki.html"
+    },
+    {
       "label": "Stipendium Hungaricum onlayn ariza tizimi",
       "url": "https://apply.stipendiumhungaricum.hu"
     },
@@ -2521,8 +2556,16 @@
     "sch": {
       "v": "Kontrakt 0 + oyiga 43 700 Ft",
       "n": "Stipendium Hungaricum: yotoqxona yoki oyiga 40 000 Ft va tibbiy sug'urta ham bor. Davlatingiz vazirligining nominatsiyasi kerak.",
-      "dl": "15.01.2027, 14:00",
-      "src": "https://stipendiumhungaricum.hu/apply/"
+      "dl": "01.02.2027, 14:00",
+      "src": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants",
+      "by": {
+        "TR": {
+          "dl": "15.01.2027, 16:00"
+        },
+        "KZ": {
+          "dl": "15.01.2027"
+        }
+      }
     },
     "after": {
       "v": "≈ 380–480 €",

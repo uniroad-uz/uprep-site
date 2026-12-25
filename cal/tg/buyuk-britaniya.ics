@@ -42,29 +42,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:38dc7d030468e306877e@uniroad
+UID:84b993eb3f0d950e2dfd@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:UCAS: Қабули тирамоҳи 2027: мӯҳлати асоси
- и дархост (18:00\, вақти Британия)
-DESCRIPTION:Қабули тирамоҳи 2027: мӯҳлати асосии
-  дархост (18:00\, вақти Британия) (13.01.2027)\n\nҲа
- маи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#
- kalendar
+SUMMARY:UCAS: Қабули тирамоҳи 2027\, аксари курсҳ
+ ои бакалавриат: мӯҳлати ариза (18:00\, вақти
+  Британия)
+DESCRIPTION:Қабули тирамоҳи 2027\, аксари курсҳо
+ и бакалавриат: мӯҳлати ариза (18:00\, вақти 
+ Британия) (13.01.2027)\n\nҲамаи мӯҳлатҳо: https://uni
+ road-uz.github.io/uprep-site/?lang=tg#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:1 ҳафта монд: UCAS: Қабули тирамоҳи 2027
- : мӯҳлати асосии дархост (18:00\, вақти Брит
- ания)
+ \, аксари курсҳои бакалавриат: мӯҳлати ар
+ иза (18:00\, вақти Британия)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: UCAS: Қабули тирамоҳи 2027: мӯҳл
- ати асосии дархост (18:00\, вақти Британия)
+DESCRIPTION:Фардо: UCAS: Қабули тирамоҳи 2027\, акса
+ ри курсҳои бакалавриат: мӯҳлати ариза (18:
+ 00\, вақти Британия)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

@@ -9,14 +9,89 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:c543d8e5391a564aff63@uniroad
-DTSTAMP:20261223T000000Z
+UID:4dfcb6ea8974b7038461@uniroad
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
+SUMMARY:Vengriya: Stipendium Hungaricum\, Qozog'iston fuqarolari: Vengriya 
+ tizimida ro'yxatdan o'tish tugaydi
+DESCRIPTION:Stipendium Hungaricum\, Qozog'iston fuqarolari: Vengriya tizimi
+ da ro'yxatdan o'tish tugaydi (15.01.2027)\n\nBarcha muddatlar: https://uni
+ road-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum\, Qozog'iston fu
+ qarolari: Vengriya tizimida ro'yxatdan o'tish tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum\, Qozog'iston fuqarolar
+ i: Vengriya tizimida ro'yxatdan o'tish tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b9f483ba458fcaa2994@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Vengriya: Stipendium Hungaricum\, Turkiya fuqarolari: vazirlik (MEB
+ ) arizasi tugaydi (16:00\, Turkiya vaqti)
+DESCRIPTION:Stipendium Hungaricum\, Turkiya fuqarolari: vazirlik (MEB) ariz
+ asi tugaydi (16:00\, Turkiya vaqti) (15.01.2027)\n\nBarcha muddatlar: http
+ s://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum\, Turkiya fuqaro
+ lari: vazirlik (MEB) arizasi tugaydi (16:00\, Turkiya vaqti)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum\, Turkiya fuqarolari: v
+ azirlik (MEB) arizasi tugaydi (16:00\, Turkiya vaqti)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd685ddcee2e51ccb0d@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Vengriya: Stipendium Hungaricum\, Qozog'iston fuqarolari: hujjatlar
+ ni eGov yoki markazga topshirish tugaydi
+DESCRIPTION:Stipendium Hungaricum\, Qozog'iston fuqarolari: hujjatlarni eGo
+ v yoki markazga topshirish tugaydi (19.01.2027)\n\nBarcha muddatlar: https
+ ://uniroad-uz.github.io/uprep-site/#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Vengriya: Stipendium Hungaricum\, Qozog'iston fu
+ qarolari: hujjatlarni eGov yoki markazga topshirish tugaydi
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Vengriya: Stipendium Hungaricum\, Qozog'iston fuqarolar
+ i: hujjatlarni eGov yoki markazga topshirish tugaydi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3e8a1b9e1f4a31ea211@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
 SUMMARY:Vengriya: Stipendium Hungaricum 2027/28: ariza tugaydi (14:00\, Mar
  kaziy Yevropa vaqti)
 DESCRIPTION:Stipendium Hungaricum 2027/28: ariza tugaydi (14:00\, Markaziy 
- Yevropa vaqti) (15.01.2027)\n\nBarcha muddatlar: https://uniroad-uz.github
+ Yevropa vaqti) (01.02.2027)\n\nBarcha muddatlar: https://uniroad-uz.github
  .io/uprep-site/#kalendar
 URL:https://uniroad-uz.github.io/uprep-site/#kalendar
 TRANSP:TRANSPARENT
@@ -35,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a3ba28a999cc92e2910c@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Vengriya: Stipendium Hungaricum: natija shu sanagacha e'lon qilinad
@@ -60,7 +135,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a5ce3d5e527156298f1d@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Vengriya: Stipendium Hungaricum: kechiktirilgan hujjatlarni yuklash
@@ -85,7 +160,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:71ba924facfcd6775d1b@uniroad
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Vengriya: Stipendium Hungaricum: viza arizasi uchun oxirgi kun

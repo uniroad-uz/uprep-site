@@ -9,25 +9,26 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:2d788d41b3fcddf897db@uniroad
+UID:0c5bb29f93dfa2b0618a@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Lincoln: UCAS\, 18:00
-DESCRIPTION:UCAS\, 18:00 (13.01.2027)\n\nTalablar va hujjatlar: https://uni
- road-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar/university-of
- -lincoln
+SUMMARY:Lincoln: ko'p kurslar uchun\, UCAS orqali\, 18:00
+DESCRIPTION:ko'p kurslar uchun\, UCAS orqali\, 18:00 (13.01.2027)\n\nTalabl
+ ar va hujjatlar: https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/
+ universitetlar/university-of-lincoln
 URL:https://uniroad-uz.github.io/uprep-site/#buyuk-britaniya/universitetlar
  /university-of-lincoln
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Lincoln: UCAS\, 18:00
+DESCRIPTION:1 hafta qoldi: Lincoln: ko'p kurslar uchun\, UCAS orqali\, 18:0
+ 0
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Lincoln: UCAS\, 18:00
+DESCRIPTION:Ertaga: Lincoln: ko'p kurslar uchun\, UCAS orqali\, 18:00
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
