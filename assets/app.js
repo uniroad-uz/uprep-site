@@ -457,7 +457,7 @@
       var x = C[u.rid || u.id]; if(!x) return;
       function list(k, level){ return arr(x[k]).map(function(r){ r = r.split("|"); return {name:r[0], level:level, aw:str(r[1]).replace(/\//g, ", "), fl:str(r[2])}; }); }
       var B = list("b", "Bakalavr"), M = list("m", "Magistratura"); function nm(p){ return p.name; }
-      /* the main courses with their price and terms: "b|name|fee for students from abroad|grades|IELTS|lowest part|page|deadline" */
+      /* the main courses with their price and terms: "b|name|fee for students from abroad|grades|IELTS, * = the general rule of the university|lowest part|page|deadline" */
       var t = arr(x.t).map(function(r){ r = r.split("|"); var o = {level:r[0] === "b" ? "Bakalavr" : "Magistratura", name:r[1], fee:r[2] ? +r[2] : null, req:str(r[3]), ie:str(r[4]), im:str(r[5]), url:str(r[6]), dl:str(r[7])}, p = (r[0] === "b" ? B : M).filter(function(p){ return p.name === o.name; })[0]; if(p){ p.t = o; o.aw = p.aw; } return o; });
       u._p = B.concat(M); u.enb = {n:B.length, list:B.map(nm)}; u.enm = {n:x.mp ? null : M.length, list:M.map(nm)}; u._cs = {b:x.bs, m:x.ms, mp:x.mp, t:t};
     });
@@ -4285,6 +4285,7 @@
       }
       n1("Narx: 2027/28 o'quv yili, chet ellik talaba uchun. Kurs nomini bossangiz, rasmiy sahifasi ochiladi.");
       if(PF.level !== "Magistratura") n1("AAB, BBC: Britaniya maktab imtihonlarining (A-level) baholari, UCAS: shu baholardan yig'iladigan ball. Attestat bilan odatda avval foundation yili kerak.");
+      if(R.some(function(o){ return /\*$/.test(o.ie); })) n1("* Universitetning umumiy ingliz tili talabi. Ayrim kurslarda balandroq bo'lishi mumkin: kurs sahifasida tekshiring.");
       if(PF.level !== "Bakalavr") n1("2:1 va 2:2: Britaniya diplomining baho darajalari, 2:1 yuqoriroq. Second class: shu ikki darajadan biri.");
     }
     /* Hungary, Turkey: what the price on the rows means */
