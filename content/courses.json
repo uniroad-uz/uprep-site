@@ -3953,8 +3953,8 @@
 "t": [
 "b|Computer Science|31700|ABB–BBC|6.5|5.5|https://www.cardiff.ac.uk/study/undergraduate/courses/course/computer-science-bsc",
 "b|Mechanical Engineering|31700|AAB–BBB|6.5|5.5|https://www.cardiff.ac.uk/study/undergraduate/courses/course/mechanical-engineering-beng",
-"b|Accounting and Finance||AAB–BBB|6.5|5.5|https://www.cardiff.ac.uk/study/undergraduate/courses/course/accounting-and-finance-bsc",
-"b|Economics|25450||6.5*|5.5|https://www.cardiff.ac.uk/study/undergraduate/courses/course/economics-bsc",
+"b|Accounting and Finance|25450|AAB–BBB|6.5|5.5|https://www.cardiff.ac.uk/study/undergraduate/courses/course/accounting-and-finance-bsc",
+"b|Economics|25450|AAB–BBB|6.5*|5.5|https://www.cardiff.ac.uk/study/undergraduate/courses/course/economics-bsc",
 "b|Law|25450|AAA–ABB|6.5*|5.5|https://www.cardiff.ac.uk/study/undergraduate/courses/course/law-llb",
 "m|Computing|33950|2:2|6.5|6.0|https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/computing-msc",
 "m|Data Science and Analytics|32450|2:2|6.5|5.5|https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/data-science-and-analytics-msc-full-time-september-start",
