@@ -2394,3 +2394,5 @@ main > .row{margin-top:28px}
 .it-r{font-weight:700}.it-k{display:flex;flex-wrap:wrap;gap:0 10px;color:var(--muted)}.it-w .left{font-weight:700;color:var(--ink-2)}.it-w .left.soon{color:var(--red)}
 .it-w .past .it-r{font-weight:400;color:var(--muted)}.it-w .now .it-k > :first-child{font-weight:700;color:var(--green)}
 .it-w p{margin:8px 0 0;color:var(--ink-2)}.it-f{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin-top:10px}.it-f .caladd{margin:0}.it-f .src{margin:0;min-height:44px}
+.it-q p{margin:0}.it-q ul+p{margin-top:12px}.it-q ul{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0;list-style:none}.it-q li{padding:3px 10px;border-radius:999px;background:var(--surface-2);font-size:14px;line-height:1.45}
+.it-q .it-0{margin-top:4px;font-weight:400;color:var(--muted)}.it-e{display:flex;flex-wrap:wrap;gap:0 10px}.it-e span+span{color:var(--ink-2)}

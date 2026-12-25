@@ -293,6 +293,15 @@ def it_progs():
             seen |= set(hit)
             if last[p[2]] and last[p[2]] < TODAY:
                 old.append(f"{i}: {name} {last[p[2]]:%d.%m.%Y}")
+        seen = set()  # "r": who can apply, one row per programme
+        for r in x.get("r", []):
+            p = (r.split("|") + [""] * 6)[:6]
+            name, _, part = p[1].partition("@")
+            hit = [n for n, q in enumerate((G.get(i) or {}).get("programmes", [])) if q["level"] == level.get(p[0]) and q["name"] == name and part in q.get("url", "")]
+            fine = re.fullmatch(r"(C1, )?(IELTS \d\.\d)?|C1", p[2]) and re.fullmatch(r"~|((g[12346]|[1-9]\d?)\.?)*(k((g[12346]|[1-9]\d?)\.?)+)?", p[3]) and re.fullmatch(r"(\*?\d+(\.\d)?/(110|30|10))?", p[4]) and re.fullmatch(r"(https://\S+)?", p[5])
+            if r.count("|") > 5 or not hit or seen & set(hit) or not fine or any(int(n) > 43 for n in re.findall(r"(?<!g)\b\d+", p[3])):
+                bad.append(f"itprog.json: {i} talab qatori mos emas: {r[:90]}")
+            seen |= set(hit)
         if not str(x.get("src", "")).startswith("https://") or set(last) - {r.split("|")[2] for r in x["p"] if r.count("|") > 1}:
             bad.append(f"itprog.json: {i}: manba yo'q yoki ishlatilmagan chaqiriq bor")
     return bad, old

@@ -486,6 +486,7 @@
     }); });
   }
   /* Italy (content/itprog.json): when someone who lives abroad and needs a visa can apply to each programme: "b|name[@part of its address]|call|page with the date";
+     "r": who can apply: "m|name|English above B2, or the IELTS score|fields of the bachelor's degree (after k: subjects with credits, ~: a related field)|mark, * = with it there is no interview|page";
      a call is "from-to;from-to|hour on the last day, Italian time|page": "~" expected, not final; "+" only if places are left */
   function itProgs(){
     var C = S.itprog.unis || {}, LV = {b:"Bakalavr", m:"Magistratura", c:"Yagona sikl"};
@@ -495,8 +496,18 @@
         r = r.split("|"); var n = r[1].split("@"), k = str(x.w[r[2]]).split("|"), t = {hr:str(k[1]), src:str(r[3]) || str(k[2]) || x.src, w:k[0].split(";").map(function(s){ var m = /^([~+]?)(.*)-(.+)$/.exec(s); return {fl:m[1], from:m[2], to:m[3]}; })};
         arr(u.programmes).forEach(function(p){ if(p.level === LV[r[0]] && p.name === n[0] && (!n[1] || str(p.url).indexOf(n[1]) >= 0)) p.t = t; });
       });
+      arr(x.r).forEach(function(r){
+        r = r.split("|"); var n = r[1].split("@"), f = str(r[3]), i = f.indexOf("k"), q = {en:str(r[2]), near:f === "~", a:f === "~" ? [] : (i < 0 ? f : f.slice(0, i)).split(".").filter(Boolean), k:i < 0 ? [] : f.slice(i + 1).split("."), mk:str(r[4]), src:str(r[5])};
+        arr(u.programmes).forEach(function(p){ if(p.level === LV[r[0]] && p.name === n[0] && (!n[1] || str(p.url).indexOf(n[1]) >= 0)) p.q = q; });
+      });
     });
   }
+  /* the Italian classes of bachelor's degrees (L-1 … L-43) by the name of the field; g: a whole group of fields */
+  var DIP = {1:"Madaniy meros", 2:"Biotexnologiya", 3:"San'at, musiqa va kino", 4:"Dizayn", 5:"Falsafa", 6:"Geografiya", 7:"Qurilish va ekologiya muhandisligi", 8:"Axborot muhandisligi", 9:"Sanoat muhandisligi", 10:"Adabiyot va filologiya", 11:"Chet tillari", 12:"Tarjimonlik", 13:"Biologiya", 14:"Huquq", 15:"Turizm", 16:"Davlat boshqaruvi", 17:"Arxitektura", 18:"Biznes va menejment", 19:"Pedagogika", 20:"Kommunikatsiya", 21:"Shaharsozlik", 22:"Sport", 23:"Bino qurilishi", 24:"Psixologiya", 25:"Qishloq xo'jaligi", 26:"Oziq-ovqat texnologiyasi", 27:"Kimyo", 28:"Dengiz va havo navigatsiyasi", 29:"Farmatsevtika", 30:"Fizika", 31:"Informatika", 32:"Tabiat va ekologiya", 33:"Iqtisodiyot", 34:"Geologiya", 35:"Matematika", 36:"Siyosat va xalqaro munosabatlar", 37:"Xalqaro hamkorlik", 38:"Chorvachilik", 39:"Ijtimoiy ish", 40:"Sotsiologiya", 41:"Statistika", 42:"Tarix fani", 43:"Yodgorliklarni ta'mirlash", g1:"Gumanitar fanlar", g2:"Ijtimoiy fanlar", g3:"Tabiiy fanlar", g4:"Muhandislik", g6:"Tibbiyot va sog'liqni saqlash"},
+    DIPG = {g1:[1, 3, 5, 10, 11, 12, 42], g2:[24, 36, 37, 39, 40], g3:[2, 13, 27, 30, 32, 34, 35], g4:[7, 8, 9]};
+  /* is that field on the official list of the programme? */
+  function takesDip(p, d){ return !!p.q && p.q.a.some(function(x){ return x === d || arr(DIPG[x]).indexOf(+d) >= 0; }); }
+  function dipOpts(P){ return Object.keys(DIP).filter(function(k){ return k.charAt(0) !== "g" && P.some(function(p){ return takesDip(p, k); }); }).map(function(k){ return [k, DIP[k]]; }).sort(function(a, b){ return T(a[1]).localeCompare(T(b[1])); }); }
   /* which page texts a hash needs before it can be drawn */
   function needsFor(){
     var h = (location.hash || "").replace(/^#/, "").split("?")[0]; if(ALIAS.hasOwnProperty(h)) h = ALIAS[h];
@@ -2037,16 +2048,18 @@
   /* ================= PROGRAMME SEARCH (all universities) ================= */
   var PQ = {q:"", level:"", field:"", free:false};
   function progSearchView(main){
-    var Q = hashQuery(), ALL = [], KEYS = ["q", "davlat", "daraja", "soha", "imtihon", "narx", "muddat"], F = {q:str(Q.q), davlat:str(Q.davlat), daraja:"daraja" in Q ? str(Q.daraja) : PQ.level, soha:"soha" in Q ? str(Q.soha) : PQ.field, imtihon:str(Q.imtihon), narx:str(Q.narx), muddat:str(Q.muddat)}, shown = 40, sel = {};
+    var Q = hashQuery(), ALL = [], KEYS = ["q", "davlat", "daraja", "soha", "imtihon", "diplom", "narx", "muddat"], F = {diplom:str(Q.diplom), q:str(Q.q), davlat:str(Q.davlat), daraja:"daraja" in Q ? str(Q.daraja) : PQ.level, soha:"soha" in Q ? str(Q.soha) : PQ.field, imtihon:str(Q.imtihon), narx:str(Q.narx), muddat:str(Q.muddat)}, shown = 40, sel = {};
     COPEN.forEach(function(c){ cUnis(c).forEach(function(u, i){ enProgs(u).forEach(function(p){ ALL.push({p:p, u:u, c:c, k:i}); }); }); });
     ALL.sort(function(x, y){ return x.k - y.k; }); /* one university from each country in turn */
     var H = hero({cls:"compact"}); H.appendChild(heroTitle("Dastur qidirish")); H.appendChild(el("p", "lead", "5 davlatdagi " + amt(ALL.length) + " ta ingliz tilidagi dastur. O'zbekcha yozsangiz ham bo'ladi: «tibbiyot», «kompyuter», «huquq»."));
     var pane = el("div", "fpane"), row = el("div", "fp-row"), tb = textBox("search", "Yo'nalish: masalan, Data Science yoki iqtisod", F.q, function(v){ F.q = v; draw(); }); pane.setAttribute("role", "search"); pane.appendChild(tb); pane.appendChild(row);
-    function pick(icon, label, k, opts){ if(!opts.some(function(o){ return o[0] === F[k]; })) F[k] = ""; var w = pickBox(icon, label, opts, F[k], function(v){ F[k] = v; draw(); }); sel[k] = w.querySelector("select"); row.appendChild(w); }
+    function put(k, v){ F[k] = v; if(sel[k]) sel[k].value = v; }
+    function pick(icon, label, k, opts){ if(!opts.some(function(o){ return o[0] === F[k]; })) F[k] = ""; var w = pickBox(icon, label, opts, F[k], function(v){ F[k] = v; if(k === "diplom" && v){ put("davlat", "italiya"); put("daraja", "Magistratura"); } else if(k === "davlat" && v && v !== "italiya" || k === "daraja" && v && v !== "Magistratura") put("diplom", ""); draw(); }); sel[k] = w.querySelector("select"); row.appendChild(w); }
     pick("globe", "Mamlakat", "davlat", countryOpts());
     pick("cap", "Ta'lim darajasi", "daraja", [["", "Har qanday daraja"], ["Bakalavr", "Bakalavr"], ["Magistratura", "Magistratura"], ["Yagona sikl", "Yagona sikl (5–6 yil)"]]);
     pick("book", "Yo'nalish", "soha", [["", "Hamma yo'nalishlar"]].concat(Object.keys(FIELDS).map(function(k){ return [k, FIELDS[k].t]; })));
     pick("checklist", "Kirish imtihoni", "imtihon", [["", "Imtihon: farqi yo'q"], ["yoq", "Imtihonsiz (Italiya)"]]);
+    pick("star", "Bakalavr diplomingiz", "diplom", [["", "Diplomim: farqi yo'q"]].concat(dipOpts(ALL.map(function(x){ return x.p; }))));
     main.appendChild(pane);
     var head = el("div", "res-head"), hl = el("div", "rh-l"), count = el("h2"), clear = el("button", "textbtn", "Tozalash"); count.setAttribute("aria-live", "polite"); clear.type = "button"; hl.appendChild(count); hl.appendChild(clear); head.appendChild(hl); main.appendChild(head);
     clear.onclick = function(){ KEYS.forEach(function(k){ F[k] = ""; if(sel[k]) sel[k].value = ""; }); tb.querySelector("input").value = ""; draw(); };
@@ -2058,14 +2071,14 @@
       if(!keep) shown = 40; var h = "#dasturlar?" + KEYS.filter(function(k){ return F[k].trim() || k === "daraja" || k === "soha"; }).map(function(k){ return k + "=" + encodeURIComponent(F[k].trim()); }).join("&"); if(location.hash !== h) try{ history.replaceState(history.state, "", h); }catch(e){} curKey = "#dasturlar";
       PQ.level = F.daraja; PQ.field = F.soha;
       var q = norm(F.q).trim(), test = wordTest(F.q), G = FIELDS[F.soha], R = ALL.filter(function(x){
-        var p = x.p; if((F.davlat && x.c !== F.davlat) || (F.daraja && p.level !== F.daraja) || (F.imtihon && p.access !== "Erkin qabul") || (F.narx && (p.t || {}).fee == null) || (F.muddat && !soonest(p.t))) return false;
+        var p = x.p; if((F.davlat && x.c !== F.davlat) || (F.daraja && p.level !== F.daraja) || (F.imtihon && p.access !== "Erkin qabul") || (F.diplom && !takesDip(p, F.diplom)) || (F.narx && (p.t || {}).fee == null) || (F.muddat && !soonest(p.t))) return false;
         return (!G || G.re.test(str(p.name).toLowerCase())) && (!q || test(p.name) || (q.length > 2 && norm(uName(x.u) + " " + uPlace(x.u) + " " + T(uPlace(x.u))).indexOf(q) >= 0));
       });
       /* best matches first, then one course from each university in turn */
       var seen = {}; R = R.map(function(x, i){ var s = q ? -test(x.p.name) : 0, k = x.u.id + s; seen[k] = (seen[k] || 0) + 1; return [s, seen[k], i, x]; }).sort(function(a, b){ return a[0] - b[0] || a[1] - b[1] || a[2] - b[2]; }).map(function(x){ return x[3]; });
       if(F.narx) R.sort(function(a, b){ return yearEur(a.p.t) - yearEur(b.p.t); }); else if(F.muddat) R.sort(function(a, b){ return soonest(a.p.t).d - soonest(b.p.t).d; });
       [[pr, F.narx], [dd, F.muddat]].forEach(function(x){ x[0].classList.toggle("on", !!x[1]); x[0].setAttribute("aria-pressed", x[1] ? "true" : "false"); });
-      hint.hidden = !F.narx && !F.muddat; hint.textContent = ""; (F.narx ? ["Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Britaniya va Germaniyaning asosiy dasturlari, Vengriya va Turkiyaning deyarli hamma dasturlari. Italiyada narx oila daromadiga bog'liq: universitet sahifasida.", "Germaniyada 0 € o'qish puli yo'q degani: semestr to'lovi alohida."] : F.muddat ? ["Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Italiya va Vengriyaning sanasi e'lon qilingan dasturlari. Qolganlarida muddat universitet sahifasida.", "Italiya va Germaniya sanalari Yevropa Ittifoqidan tashqaridan viza bilan keladigan talabalar uchun."] : []).forEach(function(t){ hint.appendChild(el("span", null, t)); });
+      hint.hidden = !F.narx && !F.muddat && !F.diplom; hint.textContent = ""; (F.narx ? ["Bir yillik o'qish puli, evro kursi bo'yicha saralangan. Britaniya va Germaniyaning asosiy dasturlari, Vengriya va Turkiyaning deyarli hamma dasturlari. Italiyada narx oila daromadiga bog'liq: universitet sahifasida.", "Germaniyada 0 € o'qish puli yo'q degani: semestr to'lovi alohida."] : F.muddat ? ["Oxirgi kuni hali kelmagan dasturlar: Britaniya va Germaniyaning asosiy dasturlari, Italiya va Vengriyaning sanasi e'lon qilingan dasturlari. Qolganlarida muddat universitet sahifasida.", "Italiya va Germaniya sanalari Yevropa Ittifoqidan tashqaridan viza bilan keladigan talabalar uchun."] : []).concat(F.diplom ? ["Italiya magistraturasi: rasmiy ro'yxatida shu diplom yo'nalishi yozilgan dasturlar. Boshqa dasturlar ham kerakli fanlardan kredit bo'lsa qabul qilishi mumkin."] : []).forEach(function(t){ hint.appendChild(el("span", null, t)); });
       count.textContent = R.length + " ta dastur"; clear.hidden = !KEYS.some(function(k){ return F[k]; }); list.textContent = "";
       R.slice(0, shown).forEach(function(x){
         var a = el("a", "lrow"), t = el("span", "txt"), s = el("small"), tg = el("span", "u-tags"); progLink(a, x.u, x.p); a.appendChild(flag(x.c)); t.appendChild(el("b", null, x.p.name));
@@ -3912,7 +3925,7 @@
   }
   function factTable(rows){
     var t = el("dl", "facts");
-    rows.forEach(function(r){ if(!str(r[1])) return; var d = el("div", "fact"); d.appendChild(el("dt", "k", r[0])); d.appendChild(el("dd", "v", r[1])); t.appendChild(d); });
+    rows.forEach(function(r){ var n = r[1] && r[1].nodeType, v; if(!n && !str(r[1])) return; var d = el("div", "fact"); d.appendChild(el("dt", "k", r[0])); v = el("dd", "v", n ? "" : r[1]); if(n) v.appendChild(r[1]); d.appendChild(v); t.appendChild(d); });
     return t;
   }
 
@@ -4161,6 +4174,17 @@
     w.appendChild(ul); if(t.hr) w.appendChild(el("p", null, t.hr === "00:00" ? "Rasmiy sahifada oxirgi kun soat «12:00 a.m.» gacha deb yozilgan. Bu yarim tun bo'lishi mumkin: bir kun oldin topshiring." : "Oxirgi kuni soat " + t.hr + " gacha (Italiya vaqti)."));
     var f = el("div", "it-f"), l = srcLink(t.src, "Sananing rasmiy sahifasi"); if(s) f.appendChild(calAdd({title:p.name + ": " + uName(u), d:s.d, details:T("Oxirgi kun: " + s.v) + "\n" + t.src})); if(l) f.appendChild(l); w.appendChild(f); return w;
   }
+  /* who can apply to an Italian programme: the fields of the bachelor's degree, English, the mark of the diploma */
+  function itWho(p){
+    var q = p.q || {a:[], k:[]}, w = el("div", "it-q"); if(p.req) return p.req; if(p.level !== "Magistratura") return "12 yillik ta'lim (11 yillik attestat bilan: Foundation yoki 1 yil OTM)";
+    function list(t, L){ w.appendChild(el("p", null, t)); var u = el("ul"); L.forEach(function(x){ u.appendChild(el("li", null, DIP[x])); }); w.appendChild(u); }
+    if(q.a.length) list("Shu yo'nalishlardan birida bakalavr diplomi:", q.a); if(q.k.length) list(q.a.length ? "Yoki bakalavrda shu fanlardan yetarli kredit:" : "Bakalavr diplomi va shu fanlardan yetarli kredit:", q.k);
+    if(!w.firstChild) w.appendChild(el("p", null, q.near ? "Dasturga yaqin yo'nalishdagi bakalavr diplomi" : "Mos yo'nalishdagi bakalavr diplomi (odatda 3+ yil)")); if(!q.near && w.childNodes.length < 2) w.appendChild(el("p", "it-0", "Aniq ro'yxatini rasmiy sahifada topmadik: universitetdan so'rang.")); return w;
+  }
+  function itEng(p){
+    if(!/Ingliz/i.test(p.lang)) return ""; var e = (p.q || {}).en || "", c = /^C1/.test(e), i = /IELTS ([\d.]+)/.exec(e), w = el("span", "it-e"); w.appendChild(el("span", null, c ? "C1 sertifikat" : "B2 sertifikat")); if(i){ var s = el("span", null, "IELTS " + i[1] + "+"); s.dataset.notr = "1"; w.appendChild(s); } return w;
+  }
+  function itMark(p){ var m = (p.q || {}).mk || ""; return !m ? "" : m.charAt(0) === "*" ? m.slice(1) + " va undan yuqori bo'lsa, odatda qo'shimcha suhbat yo'q" : "Kamida " + m + " yoki unga teng baho"; }
   /* the UK lists are a separate file: the page is shown first, the courses come a moment later */
   function programmesPanel(u){
     if(u.c !== "buyuk-britaniya" || u._p) return progPanel(u);
@@ -4181,8 +4205,8 @@
     function cnt(L){ return L ? ALL.filter(function(p){ return p.level === L; }).length : ALL.length; }
     function deflt(ma){ var L = ma ? "Magistratura" : "Bakalavr"; return cnt(L) ? L : DE ? ma ? "Bakalavr" : "Magistratura" : ""; }
     if(PF.level == null) PF.level = deflt(lvlPref() === "ma");
-    var chips = el("div", "chips"), sb = searchBox("Yo'nalish nomi (masalan Economics, Data)", PF.q, function(v){ PF.q = v; max = 8; draw(); }), bar = el("div", "filters"), count = el("p", "count-line"), list = el("div", "progs two"), more = btn("line more-b", "down", "Yana ko'rsatish", null, function(){ max += 40; draw(); }), note = el("p", "note"), fsel = null, fch = null, lk = el("p", "pg-src"), top = el("div", "pt"), hn = el("p", "note ht-n"), dn = IT && CS.i ? ALL.filter(function(p){ return soonest(p.t); }).length : 0;
-    (DE && !(cnt("Bakalavr") && cnt("Magistratura")) ? ["Bakalavr", "Magistratura"] : ["", "Bakalavr", "Yagona sikl", "Magistratura", "Foundation"]).filter(cnt).forEach(function(L){ var b = el("button", "chipf", (L || "Hammasi") + " (" + cnt(L) + ")"); b.type = "button"; b.dataset.v = L; b.onclick = function(){ PF.level = L; max = 8; draw(); }; chips.appendChild(b); });
+    var chips = el("div", "chips"), sb = searchBox("Yo'nalish nomi (masalan Economics, Data)", PF.q, function(v){ PF.q = v; max = 8; draw(); }), bar = el("div", "filters"), count = el("p", "count-line"), list = el("div", "progs two"), more = btn("line more-b", "down", "Yana ko'rsatish", null, function(){ max += 40; draw(); }), note = el("p", "note"), fsel = null, fch = null, dips = IT ? dipOpts(ALL) : [], lk = el("p", "pg-src"), top = el("div", "pt"), hn = el("p", "note ht-n"), dn = IT && CS.i ? ALL.filter(function(p){ return soonest(p.t); }).length : 0;
+    (DE && !(cnt("Bakalavr") && cnt("Magistratura")) ? ["Bakalavr", "Magistratura"] : ["", "Bakalavr", "Yagona sikl", "Magistratura", "Foundation"]).filter(cnt).forEach(function(L){ var b = el("button", "chipf", (L || "Hammasi") + " (" + cnt(L) + ")"); b.type = "button"; b.dataset.v = L; b.onclick = function(){ PF.level = L; if(L !== "Magistratura" && PF.dip){ PF.dip = ""; fsel.querySelector("select").value = ""; } max = 8; draw(); }; chips.appendChild(b); });
     if(ALL.length > 8) bar.appendChild(sb.node);
     if(UK){
       fsel = pickBox("book", "Yo'nalish", [["", "Hamma yo'nalishlar"]].concat(Object.keys(FIELDS).map(function(k){ return [k, FIELDS[k].t]; })), PF.field || "", function(v){ PF.field = v; max = 8; draw(); }); bar.appendChild(fsel);
@@ -4190,9 +4214,10 @@
       var fw = el("div", "chips"); fw.appendChild(fch); bar.appendChild(fw);
     }
     if(TB){ chips.classList.add("pt-l"); if(DE) top.classList.add("de"); box.appendChild(chips); box.appendChild(top); box.appendChild(el("h3", "pt-h", UK ? "Hamma kurslar" : "Hamma ingliz tilidagi dasturlar")); } else bar.appendChild(chips);
+    if(dips.length > 2){ fsel = pickBox("cap", "Bakalavr diplomingiz", [["", "Bakalavr diplomingiz: hammasi"]].concat(dips), PF.dip || "", function(v){ PF.dip = v; if(v) PF.level = "Magistratura"; max = 8; draw(); }); bar.appendChild(fsel); }
     if(dn){ var dw = el("div", "chips"); fch = el("button", "chipf"); fch.type = "button"; fch.onclick = function(){ PF.fl = PF.fl ? "" : "d"; max = 8; draw(); }; dw.appendChild(fch); bar.appendChild(dw); }
     box.appendChild(bar); count.setAttribute("aria-live", "polite"); box.appendChild(count); if(HT || IT) box.appendChild(hn); box.appendChild(list); box.appendChild(more); box.appendChild(note);
-    if(IT) link("Rasmiy yo'nalishlar katalogi", u.programmesUrl); else if(UK) box.appendChild(lk); else { var ls = (u.enm || {}).src || (u.enb || {}).src; if(HT) link(ls === HT.src ? "Rasmiy ro'yxat va narx" : "Rasmiy narx jadvali", HT.src); if(!HT || ls !== HT.src) link("Rasmiy ro'yxat", ls); }
+    if(IT){ link("Rasmiy yo'nalishlar katalogi", u.programmesUrl); link("Vazirlik qoidasi, 2026/27 va 2027/28", "https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf"); } else if(UK) box.appendChild(lk); else { var ls = (u.enm || {}).src || (u.enb || {}).src; if(HT) link(ls === HT.src ? "Rasmiy ro'yxat va narx" : "Rasmiy narx jadvali", HT.src); if(!HT || ls !== HT.src) link("Rasmiy ro'yxat", ls); }
     function row(p){
       if(UK){
         var k = el("div", "prog pn uk"), kn = el("b", null, p.name), km = el("small"); kn.dataset.notr = "1"; k.appendChild(kn); if(!PF.level) km.appendChild(el("span", "tag" + (p.level === "Bakalavr" ? "" : " alt"), p.level)); if(p.aw) km.appendChild(award(p)); if((p.t || {}).fee) km.appendChild(feeTag(p.t));
@@ -4206,15 +4231,16 @@
       if(!IT){ var r = el("div", "prog pn"), nm = el("b", null, p.name); nm.dataset.notr = "1"; r.appendChild(nm); if(!PF.level) r.appendChild(el("span", "tag" + (p.level === "Bakalavr" ? "" : " alt"), p.level)); return r; }
       var d = el("details", "prog"), s = el("summary"), t = el("span", "txt"), m = el("small"); t.appendChild(el("b", null, p.name)); if(!PF.level) m.appendChild(el("span", "tag" + (p.level === "Bakalavr" ? "" : " alt"), p.level)); if(p.lang !== "Ingliz") m.appendChild(el("span", "tag lang", p.lang)); if(p.access) m.appendChild(el("span", "tag" + (p.access === "Erkin qabul" ? " ok" : " hot"), p.access)); if(p.online) m.appendChild(el("span", "tag", "Onlayn")); if(soonest(p.t)) dueTags(m, p.t); else if(p.t) m.appendChild(el("span", "pt-0", "Qabul yopilgan")); if(m.firstChild) t.appendChild(m); s.appendChild(t);
       s.appendChild(ic("down", "chev")); d.appendChild(s); d.appendChild(itWhen(u, p));
-      d.appendChild(factTable([["Kim topshira oladi", p.req || (p.level === "Magistratura" ? "Mos yo'nalishdagi bakalavr diplomi (odatda 3+ yil)" : "12 yillik ta'lim (11 yillik attestat bilan: Foundation yoki 1 yil OTM)")], ["Davomiyligi", p.years ? p.years + " yil" : ""], ["Qabul turi", p.access ? p.access + (p.access === "Erkin qabul" ? ": hujjatlar asosida" : p.access === "Kirish testi" ? ": test natijasiga qarab" : ": joylar soni cheklangan") : ""], ["Minimal GPA", p.gpa ? p.gpa + " / 100" : ""], ["Test yoki suhbat", p.test], ["Kampus", p.campus], ["Ariza to'lovi", u.fee], ["Sinf kodi", p.code]]));
+      d.appendChild(factTable([["Kim topshira oladi", itWho(p)], ["Ingliz tili", itEng(p)], ["Diplom bahosi", itMark(p)], ["Davomiyligi", p.years ? p.years + " yil" : ""], ["Qabul turi", p.access ? p.access + (p.access === "Erkin qabul" ? ": hujjatlar asosida" : p.access === "Kirish testi" ? ": test natijasiga qarab" : ": joylar soni cheklangan") : ""], ["Minimal GPA", p.gpa ? p.gpa + " / 100" : ""], ["Test yoki suhbat", p.test], ["Kampus", p.campus], ["Ariza to'lovi", u.fee], ["Sinf kodi", p.code]]));
       var pu = safeUrl(p.url); if(pu){ var la = el("a", "src prog-link"); la.href = pu; la.target = "_blank"; la.rel = "noopener"; la.appendChild(ic("link")); la.appendChild(el("span", null, "Dasturning rasmiy sahifasi")); d.appendChild(la); }
+      var qu = safeUrl((p.q || {}).src); if(qu){ var qa = el("a", "src prog-link"); qa.href = qu; qa.target = "_blank"; qa.rel = "noopener"; qa.appendChild(ic("link")); qa.appendChild(el("span", null, "Talablarning rasmiy sahifasi")); d.appendChild(qa); }
       return d;
     }
     function draw(){
       var q = norm(PF.q).trim(), test = q.length > 2 ? wordTest(PF.q) : null, G = UK && FIELDS[PF.field], fn = 0, res;
       if(UK){ fn = PF.level === "Magistratura" ? 0 : ALL.filter(function(p){ return p.fl.indexOf("f") >= 0; }).length; if(!fn) PF.fl = ""; fch.hidden = !fn; fch.textContent = "Foundation yili bor (" + fn + ")"; }
       if(dn){ var days = {}, LL = ALL.filter(function(p){ return !PF.level || p.level === PF.level; }); LL.forEach(function(p){ var s = soonest(p.t); if(s){ fn++; days[s.v] = 1; } }); fch.hidden = !fn || (fn === LL.length && Object.keys(days).length < 2); if(fch.hidden) PF.fl = ""; fch.textContent = "Muddati ma'lum (" + fn + ")"; }
-      res = ALL.filter(function(p){ return (!PF.level || p.level === PF.level) && (!q || norm(p.name).indexOf(q) >= 0 || (test && test(p.name))) && (!G || G.re.test(p.name.toLowerCase())) && (!PF.fl || (dn ? soonest(p.t) : (p.fl || "").indexOf(PF.fl) >= 0)); }); if(dn && PF.fl) res.sort(function(a, b){ return soonest(a.t).d - soonest(b.t).d; });
+      res = ALL.filter(function(p){ return (!PF.level || p.level === PF.level) && (!q || norm(p.name).indexOf(q) >= 0 || (test && test(p.name))) && (!G || G.re.test(p.name.toLowerCase())) && (!PF.dip || !IT || takesDip(p, PF.dip)) && (!PF.fl || (dn ? soonest(p.t) : (p.fl || "").indexOf(PF.fl) >= 0)); }); if(dn && PF.fl) res.sort(function(a, b){ return soonest(a.t).d - soonest(b.t).d; });
       if(fch){ fch.classList.toggle("on", !!PF.fl); fch.setAttribute("aria-pressed", PF.fl ? "true" : "false"); } if(TB) drawTop();
       Array.prototype.forEach.call(chips.children, function(b){ var on = b.dataset.v === PF.level; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
       list.textContent = ""; count.textContent = res.length + (UK ? " ta kurs" : " ta yo'nalish"); more.hidden = res.length <= max; list.hidden = !res.length && !q;
@@ -4263,6 +4289,8 @@
     function itNote(R){
       hn.textContent = ""; function ln(t){ hn.appendChild(el("span", null, t)); } var y = R.filter(function(p){ return p.t; }).length, c = str((S.itprog || {}).checked);
       if(y) ln("Muddatlar 2027/28 o'quv yili uchun, chet elda yashaydigan va viza kerak bo'lgan talabalarga."); if(R.length && y < R.length) ln(y ? "Sanasi ko'rsatilmagan dasturlarda 2027/28 muddati hali e'lon qilinmagan yoki alohida chaqiriq bor." : "Bu dasturlarning 2027/28 ariza muddatlari hali e'lon qilinmagan. O'tgan yilgi sana yuqorida, «Qachongacha?» qismida.");
+      if(PF.dip) ln("Rasmiy ro'yxatida shu diplom yo'nalishi yozilgan dasturlar. Boshqa dasturlar ham kerakli fanlardan kredit bo'lsa qabul qilishi mumkin.");
+      if(R.length) ln("Ingliz tili: chet eldan viza bilan keladigan talabadan vazirlik qoidasi bo'yicha kamida B2 sertifikat so'raladi. O'qish ingliz tilida bo'lgani haqidagi ma'lumotnoma (MOI) bu qoidada yo'q.");
       if(c && R.length) ln("Rasmiy sahifalar tekshirilgan sana: " + c); hn.hidden = !hn.firstChild;
     }
     /* where the two lists come from; the licence of the national dataset asks for its name, a link and a word about our changes */
