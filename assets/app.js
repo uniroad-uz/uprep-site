@@ -4144,8 +4144,8 @@
     clear.onclick = function(){ F = {q:"", narx:"", joy:"", tur:"", daraja:"", belgi:"", saralash:F.saralash}; tb.querySelector("input").value = ""; sel.forEach(function(x){ x.value = ""; }); draw(); };
     var hl = el("div", "rh-l"); hl.appendChild(count); hl.appendChild(clear); head.appendChild(hl); head.appendChild(tools);
     if(!pub){ var sv = mark("saqlangan", ""); sv.appendChild(ic("heart")); sv.appendChild(el("span", "sv-t", "Saqlangan")); tools.appendChild(sv); }
-    var SORTS = [["", "Odatiy tartib"], ["arzon", "Avval arzoni"]].concat(pub && (IT || !c) ? [] : [["yaqin", "Muddati yaqin"]]).concat([["nom", "Nomi bo'yicha"]]); if(!SORTS.some(function(x){ return x[0] === F.saralash; })) F.saralash = "";
-    var so = pickBox("text", "Saralash", SORTS, F.saralash, function(v){ F.saralash = v; draw(); }); so.classList.add("sort"); tools.appendChild(so);
+    var SORTS = [["", narrow() ? "Tartib" : "Odatiy tartib"], ["arzon", "Avval arzoni"]].concat(pub && (IT || !c) ? [] : [["yaqin", "Muddati yaqin"]]).concat([["nom", "Nomi bo'yicha"]]); if(!SORTS.some(function(x){ return x[0] === F.saralash; })) F.saralash = "";
+    var so = pickBox("text", "Saralash", SORTS, F.saralash, function(v){ F.saralash = v; tools.classList.toggle("own", !!v); draw(); }); so.classList.add("sort"); tools.classList.toggle("own", !!F.saralash); tools.appendChild(so);
     var cl = null; if(!pub){ cl = el("a", "chipf"); cl.href = "#taqqoslash"; cl.appendChild(ic("list")); cl.appendChild(el("span")); tools.appendChild(cl); }
     var tp = el("div", "tp"); tp.setAttribute("aria-live", "polite"); main.appendChild(tp);
     main.appendChild(head);

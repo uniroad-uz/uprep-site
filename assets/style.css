@@ -2461,7 +2461,7 @@ main > .row.g{margin-top:18px}
   .fpane.cat .fp-row > .fi-f:nth-child(3):last-child{grid-column:1/-1}
   .fp-fold:not(.open) ~ .fp-ex{display:none}
   .hero.cat .hero-in{padding-top:14px;padding-bottom:0}
-  .res-head.cat-h{margin:10px 0;gap:0 10px}.cat-h h2{font-size:17px}.cat-h .rh-t{flex:1 1 172px;flex-wrap:nowrap}.cat-h .sort{flex:1 1 0;min-width:0}.cat-h .sort select{width:100%;text-overflow:ellipsis}
+  .res-head.cat-h{margin:10px 0;gap:0 10px}.cat-h h2{font-size:17px}.cat-h .rh-t{flex:1 1 172px;flex-wrap:nowrap}.cat-h .rh-t.own{flex-basis:100%}.cat-h .sort{flex:1 1 0;min-width:0}.cat-h .sort select{width:100%;text-overflow:ellipsis}
   .cat-h .sv-t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .ucards:not(.top) .uc-i{aspect-ratio:auto;height:112px}
   .ucards:not(.top) .uc-t{padding-top:11px}.ucards:not(.top) .uc-p{margin-bottom:7px}
