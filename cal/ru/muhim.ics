@@ -1143,8 +1143,8 @@ UID:2e040727cd96249486ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina: Мессина: завершается 2-й набор д
- ля тех\, кому нужна виза
+SUMMARY:Мессина: завершается 2-й набор для те
+ х\, кому нужна виза
 DESCRIPTION:Мессина: завершается 2-й набор для 
  тех\, кому нужна виза (19.03.2027)\n\nВсе сроки: h
  ttps://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
@@ -1152,15 +1152,14 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Messina: Мессина: за
- вершается 2-й набор для тех\, кому нужна в
- иза
+DESCRIPTION:Осталась 1 неделя: Мессина: заверша
+ ется 2-й набор для тех\, кому нужна виза
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Messina: Мессина: завершается 2
- -й набор для тех\, кому нужна виза
+DESCRIPTION:Завтра: Мессина: завершается 2-й на
+ бор для тех\, кому нужна виза
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1430,8 +1429,8 @@ UID:83e0cf29b06de606f112@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:Messina: Мессина: завершается 3-й набор д
- ля тех\, кому нужна виза
+SUMMARY:Мессина: завершается 3-й набор для те
+ х\, кому нужна виза
 DESCRIPTION:Мессина: завершается 3-й набор для 
  тех\, кому нужна виза (08.05.2027)\n\nВсе сроки: h
  ttps://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
@@ -1439,15 +1438,14 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Messina: Мессина: за
- вершается 3-й набор для тех\, кому нужна в
- иза
+DESCRIPTION:Осталась 1 неделя: Мессина: заверша
+ ется 3-й набор для тех\, кому нужна виза
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Завтра: Messina: Мессина: завершается 3
- -й набор для тех\, кому нужна виза
+DESCRIPTION:Завтра: Мессина: завершается 3-й на
+ бор для тех\, кому нужна виза
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

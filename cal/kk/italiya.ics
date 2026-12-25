@@ -233,8 +233,8 @@ UID:bb23de426988cf1a6516@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Siena: Economics магистратурасы 2027/28: ерте м
- ерзім
+SUMMARY:Сиена: Economics магистратурасы 2027/28: ерт
+ е мерзім
 DESCRIPTION:Economics магистратурасы 2027/28: ерте мер
  зім (13.01.2027)\n\nБарлық мерзімдер: https://uniroad-uz
  .github.io/uprep-site/?lang=kk#kalendar
@@ -242,14 +242,14 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Siena: Economics магистратур
- асы 2027/28: ерте мерзім
+DESCRIPTION:1 апта қалды: Сиена: Economics магистрат
+ урасы 2027/28: ерте мерзім
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Siena: Economics магистратурасы 2027/
- 28: ерте мерзім
+DESCRIPTION:Ертең: Сиена: Economics магистратурасы 
+ 2027/28: ерте мерзім
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -515,8 +515,8 @@ UID:559e9a13b8ddfaa8b8c4@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:L'Aquila: халықаралық студенттер хабарл
- андыруы аяқталады (13:00)
+SUMMARY:Л'Акуила: L'Aquila: халықаралық студентт
+ ер хабарландыруы аяқталады (13:00)
 DESCRIPTION:L'Aquila: халықаралық студенттер хаба
  рландыруы аяқталады (13:00) (17.02.2027)\n\nБарлық
   мерзімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kale
@@ -525,14 +525,15 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: L'Aquila: халықаралық сту
- денттер хабарландыруы аяқталады (13:00)
+DESCRIPTION:1 апта қалды: Л'Акуила: L'Aquila: халықа
+ ралық студенттер хабарландыруы аяқтала
+ ды (13:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: L'Aquila: халықаралық студентте
- р хабарландыруы аяқталады (13:00)
+DESCRIPTION:Ертең: Л'Акуила: L'Aquila: халықаралық 
+ студенттер хабарландыруы аяқталады (13:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -673,8 +674,8 @@ UID:1177010f9e9fe654c1f5@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Trento: Магистратура 2027/28: өтінім қабылд
- ау аяқталады (сағат 12:00)
+SUMMARY:Тренто: Магистратура 2027/28: өтінім қаб
+ ылдау аяқталады (сағат 12:00)
 DESCRIPTION:Магистратура 2027/28: өтінім қабылдау
   аяқталады (сағат 12:00) (04.03.2027)\n\nБарлық мер
  зімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
@@ -682,14 +683,15 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Trento: Магистратура 2027/28
- : өтінім қабылдау аяқталады (сағат 12:00)
+DESCRIPTION:1 апта қалды: Тренто: Магистратура 2
+ 027/28: өтінім қабылдау аяқталады (сағат 12:00
+ )
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Trento: Магистратура 2027/28: өтін
- ім қабылдау аяқталады (сағат 12:00)
+DESCRIPTION:Ертең: Тренто: Магистратура 2027/28: ө
+ тінім қабылдау аяқталады (сағат 12:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -833,8 +835,8 @@ UID:25a57247eab01b456c4c@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
-SUMMARY:Palermo: Магистратура 2027/28: 1-хабарландыр
- у аяқталады (non-EU)
+SUMMARY:Палермо: Магистратура 2027/28: 1-хабарла
+ ндыру аяқталады (non-EU)
 DESCRIPTION:Магистратура 2027/28: 1-хабарландыру а
  яқталады (non-EU) (15.03.2027)\n\nБарлық мерзімдер:
   https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
@@ -842,14 +844,14 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Palermo: Магистратура 2027/2
- 8: 1-хабарландыру аяқталады (non-EU)
+DESCRIPTION:1 апта қалды: Палермо: Магистратура
+  2027/28: 1-хабарландыру аяқталады (non-EU)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Palermo: Магистратура 2027/28: 1-хаб
- арландыру аяқталады (non-EU)
+DESCRIPTION:Ертең: Палермо: Магистратура 2027/28: 1
+ -хабарландыру аяқталады (non-EU)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -858,8 +860,8 @@ UID:2e040727cd96249486ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina: Мессина: виза қажет талапкерлер
- ге 2-қабылдау аяқталады
+SUMMARY:Мессина: виза қажет талапкерлерге 2-қ
+ абылдау аяқталады
 DESCRIPTION:Мессина: виза қажет талапкерлерге 
  2-қабылдау аяқталады (19.03.2027)\n\nБарлық мер
  зімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
@@ -867,14 +869,14 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Messina: Мессина: виза қаж
- ет талапкерлерге 2-қабылдау аяқталады
+DESCRIPTION:1 апта қалды: Мессина: виза қажет та
+ лапкерлерге 2-қабылдау аяқталады
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Messina: Мессина: виза қажет тал
- апкерлерге 2-қабылдау аяқталады
+DESCRIPTION:Ертең: Мессина: виза қажет талапке
+ рлерге 2-қабылдау аяқталады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1064,9 +1066,9 @@ UID:3ad5b9f6ac3e56eece5e@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
-SUMMARY:Siena: Бакалавриат және магистратура 202
- 7/28: визасы қажеттерге қабылдау аяқталад
- ы
+SUMMARY:Сиена: Бакалавриат және магистратур
+ а 2027/28: визасы қажеттерге қабылдау аяқта
+ лады
 DESCRIPTION:Бакалавриат және магистратура 2027/2
  8: визасы қажеттерге қабылдау аяқталады (
  05.05.2027)\n\nБарлық мерзімдер: https://uniroad-uz.github.
@@ -1075,16 +1077,16 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Siena: Бакалавриат және 
- магистратура 2027/28: визасы қажеттерге қаб
- ылдау аяқталады
+DESCRIPTION:1 апта қалды: Сиена: Бакалавриат жә
+ не магистратура 2027/28: визасы қажеттерге 
+ қабылдау аяқталады
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Siena: Бакалавриат және магист
- ратура 2027/28: визасы қажеттерге қабылдау 
- аяқталады
+DESCRIPTION:Ертең: Сиена: Бакалавриат және маг
+ истратура 2027/28: визасы қажеттерге қабылд
+ ау аяқталады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1093,8 +1095,8 @@ UID:83e0cf29b06de606f112@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:Messina: Мессина: виза қажет талапкерлер
- ге 3-қабылдау аяқталады
+SUMMARY:Мессина: виза қажет талапкерлерге 3-қ
+ абылдау аяқталады
 DESCRIPTION:Мессина: виза қажет талапкерлерге 
  3-қабылдау аяқталады (08.05.2027)\n\nБарлық мер
  зімдер: https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
@@ -1102,14 +1104,14 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Messina: Мессина: виза қаж
- ет талапкерлерге 3-қабылдау аяқталады
+DESCRIPTION:1 апта қалды: Мессина: виза қажет та
+ лапкерлерге 3-қабылдау аяқталады
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Messina: Мессина: виза қажет тал
- апкерлерге 3-қабылдау аяқталады
+DESCRIPTION:Ертең: Мессина: виза қажет талапке
+ рлерге 3-қабылдау аяқталады
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

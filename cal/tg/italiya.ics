@@ -232,8 +232,8 @@ UID:bb23de426988cf1a6516@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Siena: Магистратураи Economics 2027/28: мӯҳлати
-  барвақт
+SUMMARY:Сиена: Магистратураи Economics 2027/28: мӯҳл
+ ати барвақт
 DESCRIPTION:Магистратураи Economics 2027/28: мӯҳлати б
  арвақт (13.01.2027)\n\nҲамаи мӯҳлатҳо: https://uniroad-
  uz.github.io/uprep-site/?lang=tg#kalendar
@@ -241,14 +241,14 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Siena: Магистратураи Econom
- ics 2027/28: мӯҳлати барвақт
+DESCRIPTION:1 ҳафта монд: Сиена: Магистратураи E
+ conomics 2027/28: мӯҳлати барвақт
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Siena: Магистратураи Economics 2027/28
- : мӯҳлати барвақт
+DESCRIPTION:Фардо: Сиена: Магистратураи Economics 20
+ 27/28: мӯҳлати барвақт
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -515,8 +515,8 @@ UID:559e9a13b8ddfaa8b8c4@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:L'Aquila: даъвати донишҷӯёни байналмила
- лӣ анҷом меёбад (13:00)
+SUMMARY:Л'Акуила: L'Aquila: даъвати донишҷӯёни ба
+ йналмилалӣ анҷом меёбад (13:00)
 DESCRIPTION:L'Aquila: даъвати донишҷӯёни байналми
  лалӣ анҷом меёбад (13:00) (17.02.2027)\n\nҲамаи мӯҳ
  латҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
@@ -524,14 +524,15 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: L'Aquila: даъвати донишҷӯ
- ёни байналмилалӣ анҷом меёбад (13:00)
+DESCRIPTION:1 ҳафта монд: Л'Акуила: L'Aquila: даъват
+ и донишҷӯёни байналмилалӣ анҷом меёбад (
+ 13:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: L'Aquila: даъвати донишҷӯёни ба
- йналмилалӣ анҷом меёбад (13:00)
+DESCRIPTION:Фардо: Л'Акуила: L'Aquila: даъвати дони
+ шҷӯёни байналмилалӣ анҷом меёбад (13:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -673,8 +674,8 @@ UID:1177010f9e9fe654c1f5@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Trento: Магистратура 2027/28: қабули ариза 
- ба охир мерасад (соати 12:00)
+SUMMARY:Тренто: Магистратура 2027/28: қабули ари
+ за ба охир мерасад (соати 12:00)
 DESCRIPTION:Магистратура 2027/28: қабули ариза ба 
  охир мерасад (соати 12:00) (04.03.2027)\n\nҲамаи мӯ
  ҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
@@ -682,14 +683,15 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Trento: Магистратура 2027/28
- : қабули ариза ба охир мерасад (соати 12:00)
+DESCRIPTION:1 ҳафта монд: Тренто: Магистратура 2
+ 027/28: қабули ариза ба охир мерасад (соати 1
+ 2:00)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Trento: Магистратура 2027/28: қабу
- ли ариза ба охир мерасад (соати 12:00)
+DESCRIPTION:Фардо: Тренто: Магистратура 2027/28: қ
+ абули ариза ба охир мерасад (соати 12:00)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -833,8 +835,8 @@ UID:25a57247eab01b456c4c@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
-SUMMARY:Palermo: Магистратура 2027/28: даъвати 1 анҷ
- ом меёбад (non-EU)
+SUMMARY:Палермо: Магистратура 2027/28: даъвати 1 
+ анҷом меёбад (non-EU)
 DESCRIPTION:Магистратура 2027/28: даъвати 1 анҷом 
  меёбад (non-EU) (15.03.2027)\n\nҲамаи мӯҳлатҳо: https:/
  /uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
@@ -842,14 +844,14 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Palermo: Магистратура 2027/2
- 8: даъвати 1 анҷом меёбад (non-EU)
+DESCRIPTION:1 ҳафта монд: Палермо: Магистратура
+  2027/28: даъвати 1 анҷом меёбад (non-EU)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Palermo: Магистратура 2027/28: даъв
- ати 1 анҷом меёбад (non-EU)
+DESCRIPTION:Фардо: Палермо: Магистратура 2027/28: 
+ даъвати 1 анҷом меёбад (non-EU)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -858,8 +860,8 @@ UID:2e040727cd96249486ff@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Messina: Мессина: даъвати 2 барои онҳое\, 
- ки виза лозим доранд\, анҷом меёбад
+SUMMARY:Мессина: даъвати 2 барои онҳое\, ки ви
+ за лозим доранд\, анҷом меёбад
 DESCRIPTION:Мессина: даъвати 2 барои онҳое\, ки 
  виза лозим доранд\, анҷом меёбад (19.03.2027)\n\
  nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lan
@@ -868,16 +870,15 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Messina: Мессина: даъвати 
- 2 барои онҳое\, ки виза лозим доранд\, анҷо
- м меёбад
+DESCRIPTION:1 ҳафта монд: Мессина: даъвати 2 бар
+ ои онҳое\, ки виза лозим доранд\, анҷом ме
+ ёбад
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Messina: Мессина: даъвати 2 баро
- и онҳое\, ки виза лозим доранд\, анҷом меё
- бад
+DESCRIPTION:Фардо: Мессина: даъвати 2 барои онҳ
+ ое\, ки виза лозим доранд\, анҷом меёбад
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1072,9 +1073,9 @@ UID:3ad5b9f6ac3e56eece5e@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
-SUMMARY:Siena: Бакалавриат ва магистратура 2027/28
- : қабул барои онҳое\, ки раводид лозим дор
- анд\, ба охир мерасад
+SUMMARY:Сиена: Бакалавриат ва магистратура 20
+ 27/28: қабул барои онҳое\, ки раводид лозим 
+ доранд\, ба охир мерасад
 DESCRIPTION:Бакалавриат ва магистратура 2027/28: 
  қабул барои онҳое\, ки раводид лозим дора
  нд\, ба охир мерасад (05.05.2027)\n\nҲамаи мӯҳла
@@ -1083,16 +1084,16 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Siena: Бакалавриат ва ма
- гистратура 2027/28: қабул барои онҳое\, ки ра
- водид лозим доранд\, ба охир мерасад
+DESCRIPTION:1 ҳафта монд: Сиена: Бакалавриат ва 
+ магистратура 2027/28: қабул барои онҳое\, ки 
+ раводид лозим доранд\, ба охир мерасад
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Siena: Бакалавриат ва магистра
- тура 2027/28: қабул барои онҳое\, ки раводид 
- лозим доранд\, ба охир мерасад
+DESCRIPTION:Фардо: Сиена: Бакалавриат ва магис
+ тратура 2027/28: қабул барои онҳое\, ки равод
+ ид лозим доранд\, ба охир мерасад
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1101,8 +1102,8 @@ UID:83e0cf29b06de606f112@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:Messina: Мессина: даъвати 3 барои онҳое\, 
- ки виза лозим доранд\, анҷом меёбад
+SUMMARY:Мессина: даъвати 3 барои онҳое\, ки ви
+ за лозим доранд\, анҷом меёбад
 DESCRIPTION:Мессина: даъвати 3 барои онҳое\, ки 
  виза лозим доранд\, анҷом меёбад (08.05.2027)\n\
  nҲамаи мӯҳлатҳо: https://uniroad-uz.github.io/uprep-site/?lan
@@ -1111,16 +1112,15 @@ URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Messina: Мессина: даъвати 
- 3 барои онҳое\, ки виза лозим доранд\, анҷо
- м меёбад
+DESCRIPTION:1 ҳафта монд: Мессина: даъвати 3 бар
+ ои онҳое\, ки виза лозим доранд\, анҷом ме
+ ёбад
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Фардо: Messina: Мессина: даъвати 3 баро
- и онҳое\, ки виза лозим доранд\, анҷом меё
- бад
+DESCRIPTION:Фардо: Мессина: даъвати 3 барои онҳ
+ ое\, ки виза лозим доранд\, анҷом меёбад
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
