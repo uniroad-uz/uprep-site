@@ -1998,7 +1998,27 @@
 "Hujjatlardan keyin texnik suhbat": "После документов — техническое собеседование",
 "Bu muddat har yili takrorlanadi, rasmiy sahifada yil yozilmagan.": "Этот срок повторяется каждый год, на официальной странице год не указан.",
 "Sanasi yozilmagan dasturlarning 2027/28 muddatini rasmiy sahifalardan topmadik.": "Если даты нет, срок на 2027/28 мы не нашли на официальных страницах.",
-"* Universitetning umumiy ingliz tili talabi. Ayrim kurslarda balandroq bo'lishi mumkin: kurs sahifasida tekshiring.": "* Общее требование университета по английскому. У отдельных курсов оно может быть выше: проверьте на странице курса."
+"* Universitetning umumiy ingliz tili talabi. Ayrim kurslarda balandroq bo'lishi mumkin: kurs sahifasida tekshiring.": "* Общее требование университета по английскому. У отдельных курсов оно может быть выше: проверьте на странице курса.",
+"Til, ta'lim va san'at": "Языки, образование и искусство",
+"Byudjetingizga to'g'ri keladigan dasturlar:": "Программ в пределах бюджета:",
+"Kontraktsiz dasturlar:": "Программ без платы за обучение:",
+"Bu yo'nalishda bizga narxi ma'lum dasturlar byudjetingizdan baland: qolganlarini sahifasidan tekshiring": "Программы этого направления, цену которых мы знаем, выше бюджета: остальные проверьте на их страницах",
+"Mos dasturlar kontrakti, yiliga": "Плата за подходящие программы, в год",
+"Shu javoblar bo'yicha hamma dasturlar": "Все программы по этим ответам",
+"Yo'nalish, daraja va narx tanlangan holda": "Направление, уровень и цена уже выбраны",
+"Endi aniq universitet va dasturni toping": "Теперь найдите университет и программу",
+"Yana bir necha savol: bahoingiz, ingliz tilingiz, yo'nalishingiz. Bu yerdagi javoblar qayta so'ralmaydi.": "Ещё несколько вопросов: оценки, английский, направление. Ответы отсюда повторно не спросим.",
+"Universitetlarni topish": "Найти университеты",
+"Kontraktsiz (0 €)": "Без платы (0 €)",
+"Bir yillik kontrakt": "Плата за год",
+"Faqat narxi ma'lum dasturlar ko'rsatiladi. Italiyada universitetning eng past kontrakti olingan: aniq summa oila daromadiga bog'liq.": "Показаны только программы с известной ценой. В Италии взята самая низкая плата университета: точная сумма зависит от дохода семьи.",
+"Rejaga qo'shish": "Добавить в план",
+"Rejadan olib tashlash": "Убрать из плана",
+"Rejada bor": "В плане",
+"Dastur rejadan olib tashlandi": "Программа убрана из плана",
+"Dastur va muddati «Mening rejam»ga qo'shildi": "Программа и её срок добавлены в «Мой план»",
+"Dastur «Mening rejam»ga qo'shildi": "Программа добавлена в «Мой план»",
+"Dastur yonidagi yurakchani bossangiz, u va muddati «Mening rejam»ga tushadi.": "Нажмите на сердечко рядом с программой: она и её срок появятся в «Мой план»."
 },
 "p": [
 [
