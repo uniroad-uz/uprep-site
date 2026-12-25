@@ -1639,7 +1639,8 @@
     var sp = m.K.length ? feeSpan(m.K) : null, vf = (cInfo(m.c).facts || {}).funds || {}; if(sp) ln("Mos dasturlar kontrakti, yiliga", sp); else if(f) ln("Kontrakt", f); if(/\d/.test(vf.v)) ln("Viza uchun ko'rsatiladigan pul", vf.v);
     m.R.forEach(function(x){ var li = el("li", x[0]), s = el("span"); li.appendChild(ic({ok:"check", need:"clock", no:"x", ask:"help"}[x[0]])); s.appendChild(el("span", null, x[1])); if(x[2]){ s.appendChild(document.createTextNode(" ")); s.appendChild(el("b", null, x[2])); } li.appendChild(s); ul.appendChild(li); });
     k.appendChild(ul);
-    if(m.ps.length){ var pl = el("ul", "mq-p"); m.ps.filter(function(p, i, A){ return A.map(function(x){ return x.name; }).indexOf(p.name) === i; }).slice(0, 3).forEach(function(p){ var li = el("li"), x = el("a", null, p.name), s = el("small"), t = p.t || {}; x.dataset.notr = "1"; progLink(x, u, p); li.appendChild(x); if(t.fee != null) s.appendChild(feeTag(t)); dueTag(s, t); if(s.firstChild) li.appendChild(s); pl.appendChild(li); }); k.appendChild(pl); }
+    if(m.ps.length){ /* a course above the budget is named only when there is nothing cheaper to name */
+      var pl = el("ul", "mq-p"), cheap = a.pay !== "x" && m.ps.some(function(p){ return !(tEur(p.t) > +a.pay); }); m.ps.filter(function(p, i, A){ return A.map(function(x){ return x.name; }).indexOf(p.name) === i && !(cheap && tEur(p.t) > +a.pay); }).slice(0, 3).forEach(function(p){ var li = el("li"), x = el("a", null, p.name), s = el("small"), t = p.t || {}; x.dataset.notr = "1"; progLink(x, u, p); li.appendChild(x); if(t.fee != null) s.appendChild(feeTag(t)); dueTag(s, t); if(s.firstChild) li.appendChild(s); pl.appendChild(li); }); k.appendChild(pl); }
     k.appendChild(outLinkIn("Universitet sahifasi", uHref(u))); return k;
   }
   function outLinkIn(label, href){ var a = el("a", "res-link"); a.href = href; a.appendChild(el("span", null, label)); a.appendChild(ic("next")); return a; }
@@ -3201,7 +3202,7 @@
         add("Ism", str(F.name)); add("Yashaydi", ORIGINS[F.live]); add("Daraja", CLV[F.lvl]); add("Ingliz tili", CENG[F.eng]); add("Bahosi", CGR[F.gr]);
         add("Davlat", F.c ? CM[F.c].name : "hali tanlamagan"); add("Yo'nalish", (FIELDS[F.field] || {}).t); add("Yillik byudjet", CPAY[F.pay]); add("Stipendiya kerakmi", CGNT[F.grant]); add("Qabul yili", F.year);
         add("Qulay kunlar", F.days.slice().sort(function(a, b){ return deadline(a) - deadline(b); }).join(", ")); if(F.time.length) add("Qulay payt", Object.keys(CTIME).filter(function(k){ return F.time.indexOf(k) >= 0; }).map(function(k){ return CTIME[k].join(" "); }).join(", ") + " (" + tzText() + ")");
-        if(F.favs) add("Rejasida", FAV.map(uniById).filter(Boolean).slice(0, 15).map(uName).join(", "));
+        if(F.favs) add("Rejasida", FAV.map(uniById).filter(Boolean).slice(0, 15).map(function(u){ var L = plOf(trOf(u.id)).slice(0, 3).map(function(y){ return y.n; }).join("; "); return uName(u) + (L ? " (" + L + ")" : ""); }).join(", ").slice(0, 1200));
       }
       if(LANG !== "uz") add("Sayt tili", LANG); add("Savol", str(F.q)); if(full && str(F.ct)) add("Aloqa", via2() + " " + str(F.ct)); return L.join("\n");
     }
