@@ -63,6 +63,8 @@ def listing(n, countries):
         print(f"\n== {title}: {len(rows)}")
         for d, c, i, t in sorted(rows, key=lambda r: r[:3]):
             print(f"{d:%d.%m.%Y} | {c} | {i} | {t}")
+    if "italiya" in countries:
+        it_listing()
     order.sort(key=lambda r: r[0])
     print(f"\n== NAVBATDAGI {min(n, len(order))} TA UNIVERSITET (eng eski tekshirilgani birinchi)")
     for d, c, u in order[:n]:
@@ -78,6 +80,24 @@ def listing(n, countries):
         for r in x.get("rules", []):
             if r.get("fees"):
                 print(f"{c} | {PAGES[c]}.json rules {r['code']} | " + ", ".join(f"{f['uni']} {f['v']}" for f in r["fees"]))
+
+
+def it_listing():
+    """what to re-check in content/itprog.json: calls that close soon, expected dates, universities that have not published theirs"""
+    D = json.loads(Path("content/itprog.json").read_text())
+    print(f"\n== ITALIYA DASTURLARI MUDDATI (content/itprog.json, tekshirilgan {D['checked']})")
+    print("shakl: w = {chaqiriq: 'dan-gacha;dan-gacha|soat|rasmiy sahifa'}, ~ taxminiy, + joy qolsa; p = ['b/m/c|dastur nomi|chaqiriq']. Faqat chet elda yashaydigan, viza kerak bo'lgan talabalar uchun sanalar. O'zgarsa universities.json deadlines ham birga yangilanadi")
+    for i, x in D["unis"].items():
+        for k, w in x["w"].items():
+            q = (w.split("|") + ["", ""])[:3]
+            for r in q[0].split(";"):
+                d = day(r.split("-")[-1])
+                if d and (r[0] == "~" or TODAY <= d <= TODAY + timedelta(days=60)):
+                    n = sum(y.split("|")[2] == k for y in x["p"])
+                    print(f"{d:%d.%m.%Y} | {i} {k} | {n} ta dastur{' | taxminiy sana, tasdiqlang' if r[0] == '~' else ''} | {q[2] or x['src']}")
+    for u in unis("universities"):
+        if u["id"] not in D["unis"]:
+            print(f"sanasi hali yo'q | {u['id']} | " + " ".join(urls(u)[:2]))
 
 
 def fee_examples():
