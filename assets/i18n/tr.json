@@ -1598,7 +1598,6 @@
 "Yo'nalish: masalan, Data Science yoki iqtisod": "Alan: örneğin Data Science veya ekonomi",
 "Hamma yo'nalishlar": "Tüm alanlar",
 "Kirish imtihoni": "Giriş sınavı",
-"Imtihon: farqi yo'q": "Sınav: fark etmez",
 "Imtihonsiz (Italiya)": "Sınavsız (İtalya)",
 "Shu universitet so'ragan hujjatlar": "Bu üniversitenin istediği belgeler",
 "Saqlandi": "Kaydedildi",
@@ -1632,7 +1631,6 @@
 "Ismingiz (ixtiyoriy)": "Adınız (isteğe bağlı)",
 "Telegram yoki telefon": "Telegram veya telefon",
 "Shu orqali siz bilan bog'lanamiz": "Size buradan ulaşacağız",
-"Rejamdagi universitetlar ro'yxatini ham qo'shish": "Planımdaki üniversite listesini de ekle",
 "Nima yuboriladi?": "Ne gönderilecek?",
 "Shu matn va aloqa ma'lumotingiz faqat Uniroad jamoasining Telegramiga boradi. Birga texnik ma'lumot ham ketadi: sayt versiyasi, qurilma turi, brauzer, til va ochiq sahifa.": "Bu metin ve iletişim bilginiz yalnızca Uniroad ekibinin Telegram'ına gider. Birlikte teknik bilgiler de gönderilir: site sürümü, cihaz türü, tarayıcı, dil ve açık sayfa.",
 "So'rovni yuborish": "Talebi gönder",
@@ -1990,7 +1988,6 @@
 "Talablarning rasmiy sahifasi": "Koşulların resmi sayfası",
 "Bakalavr diplomingiz": "Lisans diplomanız",
 "Bakalavr diplomingiz: hammasi": "Lisans diplomanız: hepsi",
-"Diplomim: farqi yo'q": "Diplomam: fark etmez",
 "Rasmiy ro'yxatida shu diplom yo'nalishi yozilgan dasturlar. Boshqa dasturlar ham kerakli fanlardan kredit bo'lsa qabul qilishi mumkin.": "Resmi listesinde bu diploma alanı yazan programlar. Gerekli derslerden krediniz varsa diğer programlar da kabul edebilir.",
 "Ingliz tili: chet eldan viza bilan keladigan talabadan vazirlik qoidasi bo'yicha kamida B2 sertifikat so'raladi. O'qish ingliz tilida bo'lgani haqidagi ma'lumotnoma (MOI) bu qoidada yo'q.": "İngilizce: yurt dışından vizeyle gelen öğrenciden bakanlık kuralına göre en az B2 sertifikası istenir. Eğitimin İngilizce olduğunu gösteren yazı (MOI) bu kuralda yer almaz.",
 "Vazirlik qoidasi, 2026/27 va 2027/28": "Bakanlık kuralı, 2026/27 ve 2027/28",
@@ -2041,9 +2038,33 @@
 "odatda shu paytgacha": "genellikle bu zamana kadar",
 "Asosiy kurslar: muddat, narx va talab": "Başlıca bölümler: son tarih, ücret ve şartlar",
 "Bakalavr: UCAS'ga asosiy muddatgacha topshirilgan arizalar teng ko'rib chiqiladi. Undan keyin ariza faqat joy qolgan kurslarga qabul qilinadi.": "Lisans: ana son tarihe kadar UCAS'a yapılan başvurular eşit değerlendirilir. Sonrasında yalnızca yeri kalan bölümler başvuru alır.",
-"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "Üniversitenin genel son tarihi vize gereken öğrenciler içindir. Bazı bölümler daha erken kapanır, bölüm sayfasından kontrol edin."
+"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "Üniversitenin genel son tarihi vize gereken öğrenciler içindir. Bazı bölümler daha erken kapanır, bölüm sayfasından kontrol edin.",
+"Davlat sahifasini ochish": "Ülke sayfasını aç",
+"Uniroad bilan bog'lanish": "Uniroad ile iletişim",
+"Savol berish yoki konsultatsiya": "Soru sor veya danışmanlık al",
+"Hozir qayerda yashaysiz?": "Şu anda nerede yaşıyorsunuz?",
+"Universitet yoki dastur": "Üniversite veya program",
+"Masalan, Data Science": "Örneğin, Data Science",
+"Stipendiya nomi": "Burs adı",
+"Barcha filtrlar": "Tüm filtreler",
+"Filtrlarni yig'ish": "Filtreleri gizle",
+"Qidiruv": "Arama",
+"Sahifalar": "Sayfalar",
+"Shu yerdan boshlang": "Buradan başlayın",
+"Davlat, universitet, dastur yoki stipendiya nomini yozing.": "Ülke, üniversite, program veya burs adını yazın.",
+"Hamma natijalar": "Tüm sonuçlar",
+"Imtihon": "Sınav",
+"Diplomingiz": "Diplomanız"
 },
 "p": [
+[
+"^Saqlangan universitetlarimni ham yuborish \\((\\d+) ta\\)$",
+"Kayıtlı üniversitelerimi de gönder ($1)"
+],
+[
+"^Barcha filtrlar \\((\\d+)\\)$",
+"Tüm filtreler ($1)"
+],
 [
 "^Hamma dasturlar uchun oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
 "Tüm programlar için son gün: $1"
@@ -2633,7 +2654,7 @@
 "$1 İngilizce program"
 ],
 [
-"^(\\d+) ta dastur$",
+"^([\\d ]+) ta dastur$",
 "$1 program"
 ],
 [

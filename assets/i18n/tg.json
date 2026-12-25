@@ -1600,7 +1600,6 @@
 "Yo'nalish: masalan, Data Science yoki iqtisod": "Самт: масалан, Data Science ё иқтисод",
 "Hamma yo'nalishlar": "Ҳамаи самтҳо",
 "Kirish imtihoni": "Имтиҳони қабул",
-"Imtihon: farqi yo'q": "Имтиҳон: фарқ надорад",
 "Imtihonsiz (Italiya)": "Бе имтиҳон (Италия)",
 "Shu universitet so'ragan hujjatlar": "Ҳуҷҷатҳое, ки ин донишгоҳ мепурсад",
 "Saqlandi": "Нигоҳ дошта шуд",
@@ -1634,7 +1633,6 @@
 "Ismingiz (ixtiyoriy)": "Номи шумо (ихтиёрӣ)",
 "Telegram yoki telefon": "Telegram ё телефон",
 "Shu orqali siz bilan bog'lanamiz": "Мо бо шумо аз ин тариқ тамос мегирем",
-"Rejamdagi universitetlar ro'yxatini ham qo'shish": "Рӯйхати донишгоҳҳои нақшаамро низ илова кардан",
 "Nima yuboriladi?": "Чӣ фиристода мешавад?",
 "Shu matn va aloqa ma'lumotingiz faqat Uniroad jamoasining Telegramiga boradi. Birga texnik ma'lumot ham ketadi: sayt versiyasi, qurilma turi, brauzer, til va ochiq sahifa.": "Ин матн ва тамоси шумо танҳо ба Telegram-и дастаи Uniroad меравад. Ҳамроҳи он маълумоти техникӣ низ меравад: версияи сомона, навъи дастгоҳ, браузер, забон ва саҳифаи кушода.",
 "So'rovni yuborish": "Фиристодани дархост",
@@ -1992,7 +1990,6 @@
 "Talablarning rasmiy sahifasi": "Саҳифаи расмии талабот",
 "Bakalavr diplomingiz": "Дипломи бакалаври шумо",
 "Bakalavr diplomingiz: hammasi": "Дипломи бакалаври шумо: ҳама",
-"Diplomim: farqi yo'q": "Дипломам: фарқ надорад",
 "Rasmiy ro'yxatida shu diplom yo'nalishi yozilgan dasturlar. Boshqa dasturlar ham kerakli fanlardan kredit bo'lsa qabul qilishi mumkin.": "Барномаҳое, ки дар рӯйхати расмиашон ҳамин самти диплом навишта шудааст. Барномаҳои дигар ҳам метавонанд қабул кунанд, агар аз фанҳои зарурӣ кредит дошта бошед.",
 "Ingliz tili: chet eldan viza bilan keladigan talabadan vazirlik qoidasi bo'yicha kamida B2 sertifikat so'raladi. O'qish ingliz tilida bo'lgani haqidagi ma'lumotnoma (MOI) bu qoidada yo'q.": "Забони англисӣ: аз донишҷӯе, ки аз хориҷ бо раводид меояд, тибқи қоидаи вазорат сертификати на камтар аз B2 талаб мешавад. Маълумотнома дар бораи таҳсил ба забони англисӣ (MOI) дар ин қоида нест.",
 "Vazirlik qoidasi, 2026/27 va 2027/28": "Қоидаи вазорат, 2026/27 ва 2027/28",
@@ -2043,9 +2040,33 @@
 "odatda shu paytgacha": "одатан то ин вақт",
 "Asosiy kurslar: muddat, narx va talab": "Курсҳои асосӣ: мӯҳлат, нарх ва талабот",
 "Bakalavr: UCAS'ga asosiy muddatgacha topshirilgan arizalar teng ko'rib chiqiladi. Undan keyin ariza faqat joy qolgan kurslarga qabul qilinadi.": "Бакалавр: аризаҳое, ки то мӯҳлати асосӣ ба UCAS супорида шудаанд, баробар баррасӣ мешаванд. Баъд аз он ариза танҳо ба курсҳое қабул мешавад, ки ҷой доранд.",
-"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "Мӯҳлати умумии донишгоҳ: барои донишҷӯёне, ки раводид лозим доранд. Баъзе курсҳо барвақттар баста мешаванд, дар саҳифаи курс санҷед."
+"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "Мӯҳлати умумии донишгоҳ: барои донишҷӯёне, ки раводид лозим доранд. Баъзе курсҳо барвақттар баста мешаванд, дар саҳифаи курс санҷед.",
+"Davlat sahifasini ochish": "Кушодани саҳифаи кишвар",
+"Uniroad bilan bog'lanish": "Тамос бо Uniroad",
+"Savol berish yoki konsultatsiya": "Савол додан ё машварат",
+"Hozir qayerda yashaysiz?": "Ҳоло дар куҷо зиндагӣ мекунед?",
+"Universitet yoki dastur": "Донишгоҳ ё барнома",
+"Masalan, Data Science": "Масалан, Data Science",
+"Stipendiya nomi": "Номи стипендия",
+"Barcha filtrlar": "Ҳамаи филтрҳо",
+"Filtrlarni yig'ish": "Пӯшидани филтрҳо",
+"Qidiruv": "Ҷустуҷӯ",
+"Sahifalar": "Саҳифаҳо",
+"Shu yerdan boshlang": "Аз ин ҷо оғоз кунед",
+"Davlat, universitet, dastur yoki stipendiya nomini yozing.": "Номи кишвар, донишгоҳ, барнома ё стипендияро нависед.",
+"Hamma natijalar": "Ҳамаи натиҷаҳо",
+"Imtihon": "Имтиҳон",
+"Diplomingiz": "Дипломи шумо"
 },
 "p": [
+[
+"^Saqlangan universitetlarimni ham yuborish \\((\\d+) ta\\)$",
+"Донишгоҳҳои захирашудаамро низ фиристодан ($1)"
+],
+[
+"^Barcha filtrlar \\((\\d+)\\)$",
+"Ҳамаи филтрҳо ($1)"
+],
 [
 "^Hamma dasturlar uchun oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
 "Рӯзи охирин барои ҳамаи барномаҳо: $1"
@@ -2635,7 +2656,7 @@
 "$1 барномаи англисизабон"
 ],
 [
-"^(\\d+) ta dastur$",
+"^([\\d ]+) ta dastur$",
 "$1 барнома"
 ],
 [

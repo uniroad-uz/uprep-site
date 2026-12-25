@@ -1145,7 +1145,7 @@
 "Mart": "March",
 "Masalan: IELTS imtihoni": "For example: IELTS exam",
 "May": "May",
-"Menga mos davlat": "Which country suits me",
+"Menga mos davlat": "Country match",
 "Muddati yaqin": "Deadline soon",
 "Muddatlarga bir marta obuna bo'ling: sanalar kalendaringizda o'zi yangilanadi.": "Subscribe once: the dates in your calendar update by themselves.",
 "Muddatlarni telefoningiz kalendariga ulash": "Link deadlines to your phone calendar",
@@ -1594,7 +1594,6 @@
 "Yo'nalish: masalan, Data Science yoki iqtisod": "Field: for example, Data Science or economics",
 "Hamma yo'nalishlar": "All fields",
 "Kirish imtihoni": "Entrance exam",
-"Imtihon: farqi yo'q": "Exam: any",
 "Imtihonsiz (Italiya)": "No exam (Italy)",
 "Shu universitet so'ragan hujjatlar": "Documents this university asks for",
 "Saqlandi": "Saved",
@@ -1628,7 +1627,6 @@
 "Ismingiz (ixtiyoriy)": "Your name (optional)",
 "Telegram yoki telefon": "Telegram or phone",
 "Shu orqali siz bilan bog'lanamiz": "This is how we will contact you",
-"Rejamdagi universitetlar ro'yxatini ham qo'shish": "Add the list of universities from my plan",
 "Nima yuboriladi?": "What will be sent?",
 "Shu matn va aloqa ma'lumotingiz faqat Uniroad jamoasining Telegramiga boradi. Birga texnik ma'lumot ham ketadi: sayt versiyasi, qurilma turi, brauzer, til va ochiq sahifa.": "This text and your contact go only to the Uniroad team's Telegram. Technical details are sent with them: site version, device type, browser, language and the open page.",
 "So'rovni yuborish": "Send the request",
@@ -1986,7 +1984,6 @@
 "Talablarning rasmiy sahifasi": "Official page of the requirements",
 "Bakalavr diplomingiz": "Your bachelor's degree",
 "Bakalavr diplomingiz: hammasi": "Your bachelor's degree: all",
-"Diplomim: farqi yo'q": "My degree: any",
 "Rasmiy ro'yxatida shu diplom yo'nalishi yozilgan dasturlar. Boshqa dasturlar ham kerakli fanlardan kredit bo'lsa qabul qilishi mumkin.": "Programmes whose official list names this field of degree. Other programmes may also accept you if you have credits in the right subjects.",
 "Ingliz tili: chet eldan viza bilan keladigan talabadan vazirlik qoidasi bo'yicha kamida B2 sertifikat so'raladi. O'qish ingliz tilida bo'lgani haqidagi ma'lumotnoma (MOI) bu qoidada yo'q.": "English: under the ministry's rules, a student who comes from abroad on a visa needs a certificate of at least B2. A letter saying your studies were in English (MOI) is not in these rules.",
 "Vazirlik qoidasi, 2026/27 va 2027/28": "Ministry rules, 2026/27 and 2027/28",
@@ -2037,9 +2034,33 @@
 "odatda shu paytgacha": "usually until then",
 "Asosiy kurslar: muddat, narx va talab": "Main courses: deadline, price and requirements",
 "Bakalavr: UCAS'ga asosiy muddatgacha topshirilgan arizalar teng ko'rib chiqiladi. Undan keyin ariza faqat joy qolgan kurslarga qabul qilinadi.": "Bachelor's: applications sent to UCAS by the main deadline are considered equally. After it, only courses with places left accept applications.",
-"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "The university's general deadline is for students who need a visa. Some courses close earlier, so check the course page."
+"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "The university's general deadline is for students who need a visa. Some courses close earlier, so check the course page.",
+"Davlat sahifasini ochish": "Open the country page",
+"Uniroad bilan bog'lanish": "Contact Uniroad",
+"Savol berish yoki konsultatsiya": "Ask a question or request a consultation",
+"Hozir qayerda yashaysiz?": "Where do you live now?",
+"Universitet yoki dastur": "University or programme",
+"Masalan, Data Science": "E.g. Data Science",
+"Stipendiya nomi": "Scholarship name",
+"Barcha filtrlar": "All filters",
+"Filtrlarni yig'ish": "Hide filters",
+"Qidiruv": "Search",
+"Sahifalar": "Pages",
+"Shu yerdan boshlang": "Start here",
+"Davlat, universitet, dastur yoki stipendiya nomini yozing.": "Type a country, university, programme or scholarship.",
+"Hamma natijalar": "All results",
+"Imtihon": "Exam",
+"Diplomingiz": "Your degree"
 },
 "p": [
+[
+"^Saqlangan universitetlarimni ham yuborish \\((\\d+) ta\\)$",
+"Also send my saved universities ($1)"
+],
+[
+"^Barcha filtrlar \\((\\d+)\\)$",
+"All filters ($1)"
+],
 [
 "^Hamma dasturlar uchun oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
 "Last day for all programmes: $1"
@@ -2174,7 +2195,7 @@
 ],
 [
 "^(\\d+) ta stipendiya$",
-"$1 scholarships"
+"$1 {1|scholarship|scholarships|scholarships}"
 ],
 [
 "^5 davlatdagi ([\\d ]+) ta stipendiya va chegirma bitta ro'yxatda\\. O'zingizga mosini tanlang\\.$",
@@ -2633,7 +2654,7 @@
 "$1 English-taught {1|programme|programmes|programmes}"
 ],
 [
-"^(\\d+) ta dastur$",
+"^([\\d ]+) ta dastur$",
 "$1 {1|programme|programmes|programmes}"
 ],
 [

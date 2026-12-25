@@ -1600,7 +1600,6 @@
 "Yo'nalish: masalan, Data Science yoki iqtisod": "Бағыт: мысалы, Data Science немесе экономика",
 "Hamma yo'nalishlar": "Барлық бағыттар",
 "Kirish imtihoni": "Түсу емтиханы",
-"Imtihon: farqi yo'q": "Емтихан: бәрібір",
 "Imtihonsiz (Italiya)": "Емтихансыз (Италия)",
 "Shu universitet so'ragan hujjatlar": "Осы университет сұраған құжаттар",
 "Saqlandi": "Сақталды",
@@ -1634,7 +1633,6 @@
 "Ismingiz (ixtiyoriy)": "Атыңыз (міндетті емес)",
 "Telegram yoki telefon": "Telegram немесе телефон",
 "Shu orqali siz bilan bog'lanamiz": "Сізбен осы арқылы байланысамыз",
-"Rejamdagi universitetlar ro'yxatini ham qo'shish": "Жоспарымдағы университеттер тізімін де қосу",
 "Nima yuboriladi?": "Не жіберіледі?",
 "Shu matn va aloqa ma'lumotingiz faqat Uniroad jamoasining Telegramiga boradi. Birga texnik ma'lumot ham ketadi: sayt versiyasi, qurilma turi, brauzer, til va ochiq sahifa.": "Бұл мәтін мен байланыс дерегіңіз тек Uniroad командасының Telegram-ына барады. Бірге техникалық дерек те жіберіледі: сайт нұсқасы, құрылғы түрі, браузер, тіл және ашық бет.",
 "So'rovni yuborish": "Сұрауды жіберу",
@@ -1992,7 +1990,6 @@
 "Talablarning rasmiy sahifasi": "Талаптардың ресми беті",
 "Bakalavr diplomingiz": "Бакалавр дипломыңыз",
 "Bakalavr diplomingiz: hammasi": "Бакалавр дипломыңыз: барлығы",
-"Diplomim: farqi yo'q": "Дипломым: маңызды емес",
 "Rasmiy ro'yxatida shu diplom yo'nalishi yozilgan dasturlar. Boshqa dasturlar ham kerakli fanlardan kredit bo'lsa qabul qilishi mumkin.": "Ресми тізімінде осы диплом бағыты жазылған бағдарламалар. Басқа бағдарламалар да қажетті пәндерден кредит болса қабылдауы мүмкін.",
 "Ingliz tili: chet eldan viza bilan keladigan talabadan vazirlik qoidasi bo'yicha kamida B2 sertifikat so'raladi. O'qish ingliz tilida bo'lgani haqidagi ma'lumotnoma (MOI) bu qoidada yo'q.": "Ағылшын тілі: шетелден визамен келетін студенттен министрлік ережесі бойынша кемінде B2 сертификаты сұралады. Оқу ағылшын тілінде болғаны туралы анықтама (MOI) бұл ережеде жоқ.",
 "Vazirlik qoidasi, 2026/27 va 2027/28": "Министрлік ережесі, 2026/27 және 2027/28",
@@ -2043,9 +2040,33 @@
 "odatda shu paytgacha": "әдетте осы уақытқа дейін",
 "Asosiy kurslar: muddat, narx va talab": "Негізгі курстар: мерзім, баға және талап",
 "Bakalavr: UCAS'ga asosiy muddatgacha topshirilgan arizalar teng ko'rib chiqiladi. Undan keyin ariza faqat joy qolgan kurslarga qabul qilinadi.": "Бакалавриат: UCAS-қа негізгі мерзімге дейін тапсырылған өтінімдер тең қаралады. Одан кейін өтінім тек орны қалған курстарға қабылданады.",
-"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "Университеттің жалпы мерзімі: виза керек студенттерге. Кейбір курстар ертерек жабылады, курс бетінен тексеріңіз."
+"Universitetning umumiy muddati: viza kerak bo'lgan talabalarga. Ayrim kurslar ertaroq yopiladi, kurs sahifasida tekshiring.": "Университеттің жалпы мерзімі: виза керек студенттерге. Кейбір курстар ертерек жабылады, курс бетінен тексеріңіз.",
+"Davlat sahifasini ochish": "Ел бетін ашу",
+"Uniroad bilan bog'lanish": "Uniroad-пен байланысу",
+"Savol berish yoki konsultatsiya": "Сұрақ қою немесе кеңес алу",
+"Hozir qayerda yashaysiz?": "Қазір қайда тұрасыз?",
+"Universitet yoki dastur": "ЖОО, бағдарлама",
+"Masalan, Data Science": "Мысалы, Data Science",
+"Stipendiya nomi": "Стипендия атауы",
+"Barcha filtrlar": "Барлық сүзгілер",
+"Filtrlarni yig'ish": "Сүзгілерді жию",
+"Qidiruv": "Іздеу",
+"Sahifalar": "Беттер",
+"Shu yerdan boshlang": "Осы жерден бастаңыз",
+"Davlat, universitet, dastur yoki stipendiya nomini yozing.": "Елдің, университеттің, бағдарламаның немесе стипендияның атауын жазыңыз.",
+"Hamma natijalar": "Барлық нәтижелер",
+"Imtihon": "Емтихан",
+"Diplomingiz": "Дипломыңыз"
 },
 "p": [
+[
+"^Saqlangan universitetlarimni ham yuborish \\((\\d+) ta\\)$",
+"Сақталған университеттерімді де жіберу ($1)"
+],
+[
+"^Barcha filtrlar \\((\\d+)\\)$",
+"Барлық сүзгілер ($1)"
+],
 [
 "^Hamma dasturlar uchun oxirgi kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
 "Барлық бағдарламалар үшін соңғы күн: $1"
@@ -2635,7 +2656,7 @@
 "Ағылшын тіліндегі $1 бағдарлама"
 ],
 [
-"^(\\d+) ta dastur$",
+"^([\\d ]+) ta dastur$",
 "$1 бағдарлама"
 ],
 [
