@@ -17,12 +17,69 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "dist", "qollanma")
 PDF = os.path.join(OUT, "uniroad-toliq-qollanma.pdf")
 SITE = "https://uniroad-uz.github.io/uprep-site/"
+LANG = os.environ.get("QLANG", "uz")  # uz, or ru: the site's translations + scripts/qollanma_<lang>.json for the words of the guide itself
 TODAY = datetime.date.today()
 
 
-def load(name):
-    with open(os.path.join(ROOT, "content", name + ".json"), encoding="utf-8") as f:
+def read(*path):
+    with open(os.path.join(ROOT, *path), encoding="utf-8") as f:
         return json.load(f)
+
+
+def overlay(b, o):
+    """the same merge as overlay() in assets/app.js: a translated string takes the place of the Uzbek one"""
+    if o is None:
+        return b
+    if isinstance(b, str):
+        return o if isinstance(o, str) and o.strip() else b
+    if isinstance(b, list):
+        if not isinstance(o, list):
+            return b
+        ids = {x["id"]: x for x in o if isinstance(x, dict) and x.get("id") is not None} if any(isinstance(x, dict) and x.get("id") is not None for x in b) else None
+        return [overlay(x, ids.get(x["id"]) if ids is not None and isinstance(x, dict) and x.get("id") is not None else o[i] if i < len(o) else None) for i, x in enumerate(b)]
+    if isinstance(b, dict) and isinstance(o, dict):
+        return {k: overlay(v, o.get(k)) for k, v in b.items()}
+    return b
+
+
+def load(name):
+    base = read("content", name + ".json")
+    path = ("content", LANG, name + ".json")
+    return overlay(base, read(*path)) if LANG != "uz" and os.path.exists(os.path.join(ROOT, *path)) else base
+
+
+WORDS = {"s": {}, "p": [], "swap": []} if LANG == "uz" else read("scripts", f"qollanma_{LANG}.json")
+if LANG != "uz":
+    UI = read("assets", "i18n", LANG + ".json")
+    WORDS["s"] = {**UI["s"], **WORDS["s"]}
+    WORDS["p"] = [(re.compile(a), b) for a, b in WORDS["p"]]
+
+
+def tr(s):
+    """a piece of text written in these scripts, in the language of the guide"""
+    if LANG == "uz" or not s.strip():
+        return s
+    t = html.unescape(s).strip()
+    v = WORDS["s"].get(t)
+    if v is None:
+        v = next((re.sub(r"\$(\d)", lambda g, m=m: tr(m[int(g[1])]).strip(), b) for a, b in WORDS["p"] for m in [a.fullmatch(t)] if m), None)
+    if v is None:
+        if not re.search("[а-яё]{2}", t, re.I) or re.search(r"[og]'|\b(va|uchun|bilan|dan|gacha|kerak|yiliga|narxi|ariza|qadam|sahifa\w*)\b", t):
+            MISS.add(t)
+        return s
+    lead = len(s) - len(s.lstrip())
+    return s[:lead] + html.escape(v) + s[len(s.rstrip()):]
+
+
+MISS = set()
+
+
+def localize(page):
+    """the content is translated already; what the scripts themselves wrote is translated here, text by text"""
+    if LANG == "uz":
+        return page
+    head, body = page.split("<body>", 1)
+    return re.sub(r"<title>(.*?)</title>", lambda m: f"<title>{tr(m[1])}</title>", head).replace('lang="uz"', f'lang="{LANG}"') + "<body>" + re.sub(r">([^<]+)<", lambda m: f">{tr(m[1])}<", body)
 
 
 site, dsu = load("site"), load("dsu")
@@ -47,7 +104,7 @@ SWAP = [
 
 def fx(s):
     s = re.sub(r"\{\{(\w+)\}\}", lambda m: FACTS[m.group(1)], str(s or ""))
-    for a, b in SWAP:
+    for a, b in SWAP if LANG == "uz" else WORDS["swap"]:
         s = s.replace(a, b)
     return s
 
@@ -184,7 +241,7 @@ def living(x):
 def due(u):
     """only the dates that are still ahead; otherwise what the data says about them"""
     rows = [f"{d['date']}: {d['label']}" for d in (u.get("due") or u.get("deadlines") or [])
-            if (last_day(d["date"]) or TODAY) >= TODAY and "o'tgan yil" not in d["label"]]
+            if (last_day(d["date"]) or TODAY) >= TODAY and not re.search("o'tgan yil|прошл", d["label"])]
     return "<br>".join(e(r) for r in rows) or e(u.get("dueNote") or u.get("deadline") or u.get("deadlineNote"))
 
 
@@ -209,7 +266,7 @@ STAGES = load("stages")
 def event(x):
     """the tag in front of the text, unless the text names it already"""
     tag, text = x.get("tag") or "", x["text"]
-    return text if tag in ("", "Germaniya", "Vengriya", "Viza") or tag.split(",")[0] in text else f"{tag}: {text}"
+    return text if tag in ("", "Germaniya", "Vengriya", "Viza", "Германия", "Венгрия", "Виза") or tag.split(",")[0] in text else f"{tag}: {text}"
 
 
 def overview():
@@ -328,7 +385,8 @@ CSS = """
 @page :first{margin:0}
 """ + "".join(
     f"@font-face{{font-family:L;font-weight:{w};src:url(file://{ROOT}/media/fonts/lato-{s}-{w}-normal.woff2);unicode-range:{r}}}"
-    for w in (400, 700, 900) for s, r in (("latin-ext", "U+0100-02BA,U+02BD-02C5,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0"), ("latin", "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+2000-206F,U+20AC,U+2122,U+2212"))) + """
+    for w in (400, 700, 900) for s, r in (("latin-ext", "U+0100-02BA,U+02BD-02C5,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0"), ("latin", "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+2000-206F,U+20AC,U+2122,U+2212"))) + "".join(
+    f"@font-face{{font-family:L;font-weight:{w};src:url(file://{ROOT}/scripts/fonts/lato-cyrillic-{w}.woff2);unicode-range:U+0400-04FF,U+2116,U+2248}}" for w in (400, 700, 900)) + """
 *{box-sizing:border-box}body{margin:0;font:10.5pt/1.5 L,sans-serif;color:#14283F}
 a{color:#00655f;text-decoration:none}p{margin:0 0 6pt;orphans:3;widows:3}
 .cover{height:297mm;padding:34mm 24mm;background:#14283F;color:#fff;display:flex;flex-direction:column;-webkit-print-color-adjust:exact}
@@ -357,7 +415,7 @@ footerTemplate:'<div style="width:100%;padding:0 16mm;font:8pt sans-serif;color:
 def render(pages, make, pdf):
     src = pdf[:-4] + ".html"
     with open(src, "w", encoding="utf-8") as f:
-        f.write(make(pages))
+        f.write(localize(make(pages)))
     subprocess.run(["node", "-e", PRINT, src, pdf], check=True)
     os.remove(src)
     return subprocess.run(["pdftotext", "-layout", pdf, "-"], check=True, capture_output=True, text=True).stdout.split("\f")
@@ -369,7 +427,7 @@ def find(text):
     for cid, title in CHAPTERS:
         for n, page in enumerate(text, 1):
             first = " ".join(page.split())
-            if n > 2 and first.replace("’", "'").startswith(title):
+            if n > 2 and first.replace("’", "'").startswith(html.unescape(tr(title))):
                 got.setdefault(cid, n)
     missing = [c for c, _ in CHAPTERS if c not in got]
     if missing:
@@ -384,6 +442,9 @@ def publish(make, pdf):
     if find(text) != pages:
         raise SystemExit("page numbers moved between the two passes")
     left = [x for x in ("{{", "None", "undefined") if any(x in p for p in text)]
+    if MISS:
+        with open(pdf[:-4] + ".miss.txt", "w", encoding="utf-8") as f:
+            f.write("\n".join(sorted(MISS)))
     print(pdf, len([p for p in text if p.strip()]), "bet", "| boblar:", pages, "| shubhali matn:", left or "yo'q")
 
 

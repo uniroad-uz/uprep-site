@@ -25,6 +25,9 @@ E = VIZA["countries"]
 
 # a chapter whose last page would hold only a line or two is set a little tighter
 SQUEEZE = {"italiya": ["shart"], "germaniya": ["qadam", "viza", "hayot"], "buyuk-britaniya": ["qadam", "viza"], "turkiya": ["qadam"]}
+TIGHT = {"germaniya": "#viza{font-size:9.7pt;line-height:1.38}#viza td{padding:1.2mm 2mm}#dastur .prog td{line-height:1.27}", "buyuk-britaniya": "#viza{font-size:9.4pt;line-height:1.33}#viza td{padding:1mm 2mm}#viza li{margin-bottom:.6mm}", "turkiya": "#qadam{font-size:9.8pt;line-height:1.4}"}
+if q.LANG == "ru":  # Russian runs longer
+    SQUEEZE = {**SQUEEZE, "germaniya": ["qadam", "viza", "hayot", "stip"], "buyuk-britaniya": ["qadam", "viza", "hayot"], "turkiya": ["qadam", "viza"]}
 
 
 def blocks(items):
@@ -276,7 +279,7 @@ def build(cid, pages):
     else:
         links = x["sources"] + x["uniSources"] + liv["sources"]
     out += end(cid, items, links)
-    out = "<style>" + "".join(f"#{i}{{font-size:10pt;line-height:1.43}}#{i} h2{{margin-top:13pt}}#{i} h3{{margin-top:11pt}}#{i} h4{{margin-top:7pt}}" for i in SQUEEZE.get(cid, [])) + "</style>" + out
+    out = "<style>" + "".join(f"#{i}{{font-size:10pt;line-height:1.43}}#{i} h2{{margin-top:13pt}}#{i} h3{{margin-top:11pt}}#{i} h4{{margin-top:7pt}}" for i in SQUEEZE.get(cid, [])) + (TIGHT.get(cid, "") if q.LANG == "ru" else "") + "</style>" + out
     name = C[cid]["name"]
     return q.frame(out, pages, f"{name}: 0 dan diplomgacha", "Yo'l tanlash, ariza, stipendiya, viza, kelgandan keyingi ishlar va diplomdan keyingi yo'llar. O'zbekiston, Qozog'iston, Tojikiston va Turkiyadan topshiruvchilar uchun.",
                    "Avval «Butun yo'l bir qarashda» bobini o'qing va o'z yo'lingizni tanlang. Keyin qadamlarni tartib bilan bajaring; viza bobida o'zingiz yashaydigan davlat qatoriga qarang.",
@@ -295,7 +298,7 @@ q.CSS += """
 if __name__ == "__main__":
     ids = sys.argv[1:]
     if ids and ids[0] in E:
-        q.publish(lambda p: build(ids[0], p), os.path.join(q.OUT, f"uniroad-{FILES[ids[0]]}.pdf"))
+        q.publish(lambda p: build(ids[0], p), os.path.join(q.OUT, f"uniroad-{FILES[ids[0]]}{'' if q.LANG == 'uz' else '-' + q.LANG}.pdf"))
     else:
         runs = [subprocess.Popen([sys.executable, __file__, c]) for c in E]
         sys.exit(max(r.wait() for r in runs))
