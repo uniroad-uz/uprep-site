@@ -2359,6 +2359,7 @@ main > .row{margin-top:28px}
 @media (min-width:760px){ .pt-c,.pt-r{display:grid;grid-template-columns:minmax(0,3fr) repeat(3,minmax(0,1.15fr));gap:0 24px;align-items:center;padding:12px 0}.pt-c{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}.pt-r dl{display:contents}.pt-r dt{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)} }
 /* Germany: four facts, so two by two on a phone */
 .pt.de .pt-r dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}.pt-r dd small span{display:block}
+@media (max-width:759px){ .pt-r .pt-e{display:none} }.pt.de{margin-bottom:0}.pt.de + .more-b{margin-top:16px}.sec > div > .note.pt-nt{margin-bottom:30px}
 @media (min-width:760px){ .pt.de .pt-c,.pt.de .pt-r{grid-template-columns:minmax(0,2.5fr) minmax(0,1.6fr) minmax(0,1.15fr) repeat(2,minmax(0,.95fr));gap:0 18px;align-items:start}.pt.de[data-n="3"] .pt-c,.pt.de[data-n="3"] .pt-r{grid-template-columns:minmax(0,2.5fr) minmax(0,1.6fr) repeat(2,minmax(0,1.15fr))}.pt.de[data-n="2"] .pt-c,.pt.de[data-n="2"] .pt-r{grid-template-columns:minmax(0,2.5fr) minmax(0,1.6fr) minmax(0,1.15fr)}.pt.de .pt-r dl{display:contents} }
 .pd{font-weight:700;font-size:14px;color:var(--ink);align-self:center}.pd-a{font-size:13px;color:var(--muted);align-self:center}
 .res-head + .note{display:grid;gap:4px}.res-head + .note[hidden]{display:none}

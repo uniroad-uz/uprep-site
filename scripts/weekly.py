@@ -223,7 +223,7 @@ def de_progs():
     for i, rows in C.items():
         for r in rows:
             # level|name|tuition per semester (* = whole course)|lowest German grade|English|page|deadline autumn (~ = last year)|deadline spring
-            if not re.fullmatch(r"[bm]\|[^|]{2,140}\|(\d{1,5}\*?)?\|([1-4]\.\d{1,2})?\|(IELTS [4-9]\.[05]|A2|B1|B2|C1)?\|https://[^|\s]+(\|(~?\d\d\.\d\d\.\d{4})?(\|\d\d\.\d\d(\.\d{4})?)?)?", r):
+            if not re.fullmatch(r"[bm]\|[^|]{2,140}\|(\d{1,5}\*?)?\|([1-4]\.\d{1,2})?\|(IELTS [4-9]\.[05]|A2|B1|B2|C1|C2)?\|https://[^|\s]+(\|(~?\d\d\.\d\d\.\d{4})?(\|\d\d\.\d\d(\.\d{4})?)?)?", r):
                 bad.append(f"deprog.json: {i} qator noto'g'ri: {r[:60]}")
                 continue
             p = r.split("|") + ["", ""]
