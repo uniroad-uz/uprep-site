@@ -1087,16 +1087,16 @@
     ["huquq yurist yurid юрид право юрист құқық заң ҳуқуқ hukuk", "\\blaws?\\b|legal|\\bll\\.?m"], ["xalqaro международн халықаралық байналмилал uluslararası", "international|global"], ["munosabat отношен қатынас муносибат ilişkiler", "relation"], ["siyosat siyosiy полит саяс сиёс siyaset", "politic|governance"], ["diplomat дипломат", "diploma|international relation"], ["sotsiolog социолог жамиятшинос sosyoloji", "sociolog|social"],
     ["arxitektura arxitektor архитект сәулет меъмор mimar", "architect"], ["dizayn дизайн tasarım", "design"], ["shaharsoz градостро şehir", "urban|planning"], ["sanat искусств өнер санъат", "\\barts?\\b"], ["musiqa музык müzik мусиқ", "music"], ["kino animatsiya анимац кино sinema", "film|animation|cinema|motion picture"],
     ["muhandis injener инженер муҳандис mühendis", "engineer"], ["qurilish строител құрылыс сохтмон inşaat", "civil|construction|building|structur"], ["mashinasoz mexanik машиностр механик makine", "mechanic|automotive"], ["elektr электр", "electr"], ["elektronika электроник elektronik", "electronic"], ["energetika energiya энерг enerji", "energy"], ["aviatsiya samolyot kosmik авиац аэрокосм космос ғарыш кайҳон havacılık uzay", "aero|aviation|astro|space"], ["sanoat промышл өнеркәсіп саноат endüstri", "industrial"], ["neft gaz нефт мұнай petrol", "petrol|\\bgas\\b"], ["tekstil текстил toqimachilik", "textile"],
-    ["tarix истори тарих tarih", "histor"], ["filolog lingvist tilshunos филолог лингвист забоншинос filoloji dilbilim", "language|linguist|philolog|literature"], ["tarjima перевод аударма тарҷума çeviri mütercim", "translat|interpret"], ["jurnalist media журналист медиа gazetecilik", "journal|media|communicat"], ["falsafa философ фалсафа felsefe", "philosoph"], ["arxeolog археолог бостоншинос arkeoloji", "archaeolog"],
+    ["tarix истори тарих tarih", "histor"], ["filolog lingvist tilshunos филолог лингвист забоншинос filoloji dilbilim", "language|linguist|philolog|literature"], ["ish работа жұмыс кор iş", "\\bwork\\b"], ["tarjima tarjimon перевод аударма тарҷума çeviri mütercim", "translat|interpret"], ["jurnalist media журналист медиа gazetecilik", "journal|media|communicat"], ["falsafa философ фалсафа felsefe", "philosoph"], ["arxeolog археолог бостоншинос arkeoloji", "archaeolog"],
     ["pedagog oqituvchi talim педагог образован мұғалім омӯзгор öğretmen eğitim", "educat|teach|pedagog"], ["sport спорт варзиш spor", "sport|human movement|exercise"], ["qishloq agro сельск агро ауыл кишоварз tarım ziraat", "agri|agro|horticult|crop"], ["oziq ovqat пищев питани тағам хӯрок gıda beslenme", "food|nutrition"], ["ekolog atrof эколог окружающ қоршаған экология çevre", "environment|ecolog|sustainab"], ["geolog геолог jeoloji", "geolog|geoscien|earth"], ["iqlim климат iklim", "climat"], ["nanotexnolog нанотехнолог", "nano"], ["material материал malzeme", "material"]
   ].map(function(x){ return [norm(x[0]).split(" "), new RegExp(x[1])]; });
   /* a test for a course name: every word of the query must be met, as typed or through the list above (2 = the name begins with it) */
   function wordTest(q){
     var W = norm(q).split(/[\s,.;:()«»"\/-]+/).filter(function(w){ return w.length > 1 && !/^(va|и|and|және|ва|ve|bo.?yicha|fani|fakulteti|ishi|дело|ісі|кори|hekimligi)$/.test(w); }).map(function(w){
       var re = w.length < 3 ? [] : WORDS.filter(function(x){ return x[0].some(function(k){ return (k.length < 4 ? w === k : w.indexOf(k) === 0) || (w.length > 3 && k.indexOf(w) === 0); }); }).map(function(x){ return x[1]; });
-      return {w:w, re:re};
+      return {w:w, re:w.length < 4 ? re.concat(new RegExp("\\b" + w.replace(/[^\w\u0400-\u04ff]/g, ""))) : re, s:w.length < 4};
     });
-    return function(name){ var n = norm(name); if(!W.length || !W.every(function(x){ return n.indexOf(x.w) >= 0 || x.re.some(function(r){ return r.test(n); }); })) return 0; return n.indexOf(W[0].w) === 0 || W[0].re.some(function(r){ return n.search(r) === 0; }) ? 2 : 1; };
+    return function(name){ var n = norm(name); if(!W.length || !W.every(function(x){ return !x.s && n.indexOf(x.w) >= 0 || x.re.some(function(r){ return r.test(n); }); })) return 0; return n.indexOf(W[0].w) === 0 || W[0].re.some(function(r){ return n.search(r) === 0; }) ? 2 : 1; };
   }
   /* every English-taught course of a university in one shape */
   function enProgs(u){
@@ -1104,7 +1104,39 @@
     return u._p || (u._p = arr((u.enb || {}).list).map(function(n){ return {name:n, level:"Bakalavr"}; }).concat(arr((u.enm || {}).list).map(function(n){ return {name:n, level:"Magistratura"}; })));
   }
   var REST = ["germany", "hungary", "uk", "turkey"];
-  function uniHit(u, q){ return norm([u.short, u.official, u.name, uPlace(u), T(uPlace(u)), u.city, u.land].join(" ")).indexOf(q) >= 0; }
+  /* the way people write the cities in the site's languages; the first word is how the data has it */
+  var CITY = ("munchen myunxen munich мюнхен munih|koln kyoln cologne кельн|frankfurt франкфурт|berlin берлин|hamburg gamburg гамбург|stuttgart shtutgart штутгарт|dresden дрезден|leipzig leyptsig лейпциг|heidelberg xaydelberg geydelberg гейдельберг|freiburg frayburg фрайбург|bremen бремен|bonn бонн|mainz mayns майнц|mannheim mangeym manxaym мангейм маннгейм|hannover gannover ганновер|gottingen gyottingen геттинген|tubingen tyubingen тюбинген|karlsruhe karlsrue карлсруэ|jena yena йена|aachen axen аахен ахен|bochum boxum бохум|munster myunster мюнстер|magdeburg магдебург|braunschweig braunshveyg брауншвейг|darmstadt darmshtadt дармштадт|potsdam потсдам|kiel kil киль|wurzburg vyursburg вюрцбург|erlangen эрланген|saarbrucken saarbryukken саарбрюккен|" +
+    "london лондон londra|manchester манчестер|birmingham birmingem бирмингем|liverpool liverpul ливерпуль|glasgow glazgo глазго|leeds lids лидс|sheffield sheffild шеффилд|nottingham nottingem ноттингем|southampton sautgempton саутгемптон|cardiff kardiff кардифф|belfast белфаст|leicester lester лестер|exeter ekseter эксетер|york йорк|reading reding рединг|coventry koventri ковентри|portsmouth portsmut портсмут|plymouth plimut плимут|newcastle nyukasl ньюкасл|swansea suonsi суонси|bradford брэдфорд брадфорд|lincoln linkoln линкольн|lancaster lankaster ланкастер|" +
+    "budapesht budapest будапешт budapeste|debretsen debrecen дебрецен|seged szeged сегед|pech pecs печ|dyor gyor дьер|mishkolts miskolc мишкольц|shopron sopron шопрон|veszprem веспрем|kechkemet kecskemet кечкемет|istanbul istambul stambul стамбул истанбул|anqara ankara анкара|izmir измир|antalya antaliya анталья анталия|bursa бурса|kayseri кайсери|sakarya сакарья|" +
+    "roma rim rome рим|milano milan милан|bologna bolonya болонья|firenze florensiya florence флоренция floransa|torino turin турин|napoli neapol naples неаполь|venezia venetsiya venice венеция venedik|padova padua падуя|pisa piza пиза|siena сиена|genova genuya genoa генуя cenova|palermo палермо|catania katanya катания|perugia peruja перуджа|trieste triyest триест|verona верона|trento тренто|parma парма|pavia paviya павия|messina мессина|cagliari kalyari кальяри").split("|").map(function(x){ return norm(x).split(" "); });
+  function uniHit(u, q){
+    var h = norm([u.short, u.official, u.name, uPlace(u), T(uPlace(u)), u.city, u.land].join(" "));
+    if(u._ct == null) u._ct = CITY.filter(function(x){ return h.indexOf(x[0]) >= 0; }).map(function(x){ return x.slice(1).join(" "); }).join(" ");
+    return (h + " " + u._ct).indexOf(q) >= 0;
+  }
+  /* words that ask for a page and not for a university: "viza", "IELTS", "yotoqxona" */
+  var TOPICS = [
+    ["viza visa виза vize", function(C){ return C.map(function(x){ return ["shield", CM[x].vizaT, "Hujjatlar, to'lov va rad javobi", x + "/viza"]; }); }],
+    ["stipendiya grant scholarship bursary стипенд грант шәкіртақы burslar bursu dsu isee", function(C, c){ return [c ? ["coin", CM[c].grantsT, "Kim oladi va qachon topshiriladi", CM[c].grants] : ["coin", "Stipendiyalar", "Kim oladi va qachon topshiriladi", "stipendiyalar"]]; }],
+    ["ielts toefl duolingo sertifikat certificate til imtihon exam test sat tolc cent сертификат язык экзамен тест емтихан тіл имтиҳон забон sınav dil", function(){ return [["checklist", "Testlar", "IELTS, CEnT-S, TOLC, SAT", "testlar"]]; }],
+    ["foundation studienkolleg tayyorlov подготовит дайындық тайёрӣ hazırlık", function(C){ return C.filter(function(x){ return x === "italiya" || x === "germaniya"; }).map(function(x){ return x === "italiya" ? ["cap", "Foundation", "11 yillik attestat bilan", "foundation"] : ["cap", "Studienkolleg", "Tayyorlov kurslari ro'yxati (" + arr((S.germany || {}).kollegs).length + ")", "germaniya/studienkolleg"]; }); }],
+    ["xarajat narx pul byudjet kalkulyator kontrakt cost budget price money tuition расход стоимость цена деньги бюджет калькулятор контракт шығын ақша харҷ нарх maliyet masraf bütçe para ücret", function(C, c){ return [["wallet", "Xarajatlar kalkulyatori", "Bir yilga qancha pul kerak", "kalkulyator" + (c ? "/" + c : "")]]; }],
+    ["yotoqxona turar uy kvartira ijara yashash housing dormitory accommodation rent общежит жилье аренд квартир жатақхана пәтер хобгоҳ хона yurt konut kira sugurta insurance страховк сақтандыру суғурта sigorta ish ishlash job работа жұмыс çalışma", function(C){ return C.map(function(x){ return ["home2", x === "italiya" ? "Italiyada yashash" : ((S[CM[x].file] || {}).living || {}).title || CM[x].name, "Uy, sug'urta, ish va kundalik to'lovlar", x === "italiya" ? "yashash" : x + "/yashash"]; }); }],
+    ["muddat deadline kalendar calendar taqvim срок дедлайн календар мерзім күнтізбе мӯҳлат тақвим tarih takvim", function(){ return [["cal", "Kalendar", "Ariza, stipendiya va viza muddatlari", "kalendar"]]; }],
+    ["hujjat document apostil документ апостил құжат ҳуҷҷат belge evrak", function(C, c){ return [["doc", "Hujjatlarim", "Sizga kerakli ro'yxat", "hujjatlarim" + (c ? "/" + c : "")], ["folder", "Hujjat shablonlari", "CV, homiylik xati", "shablonlar"]]; }],
+    ["motivatsion motivatsiya motivation xat letter мотивац письмо хат мактуб niyet mektup", function(){ return [["text", "Motivatsion xat", "Savollarga javob bering, qoralama tayyor", "xat"]]; }],
+    ["cv rezyume resume резюме özgeçmiş түйіндеме", function(){ return [["folder", "Hujjat shablonlari", "CV, homiylik xati", "shablonlar"]]; }],
+    ["ota onalar parents родител ата волидайн ebeveyn veli", function(){ return [["users", "Ota-onalar uchun", "Xarajatlar, viza puli, stipendiya va xavfsizlik", "ota-onalar"]]; }],
+    ["konsultatsiya maslahat consultation консультац кеңес маслиҳат danışmanlık", function(){ return [["send", "Konsultatsiya", "", "konsultatsiya"]]; }]
+  ].map(function(x){ return [norm(x[0]).split(" "), x[1]]; });
+  function starts(w, k){ return (k.length < 4 ? w === k : w.indexOf(k) === 0) || (w.length > 3 && k.indexOf(w) === 0); }
+  function topics(q, c){
+    var W = norm(q).split(/[\s,.;:()«»\/-]+/).filter(function(w){ return w.length > 1; }), o = [];
+    var N = COPEN.filter(function(x){ return norm([CM[x].name, T(CM[x].name), CM[x].file, x === "italiya" ? "italy" : ""].join(" ")).split(" ").some(function(n){ return n.length > 1 && W.some(function(w){ return w === n || (w.length > 4 && n.length > 3 && w.indexOf(n) === 0); }); }); })[0] || c, C = N ? [N] : COPEN;
+    TOPICS.forEach(function(t){ if(W.some(function(w){ return t[0].some(function(k){ return starts(w, k); }); })) t[1](C, N).forEach(function(x){ if(!o.some(function(y){ return y[3] === x[3]; })) o.push(x); }); });
+    if(MODE === "public"){ var n = o.length; o = o.filter(function(x){ return /^(stipendiyalar|ota-onalar|konsultatsiya)$/.test(x[3]); }); if(n && !o.length) o = [["users", "Ota-onalar uchun", "Xarajatlar, viza puli, stipendiya va xavfsizlik", "ota-onalar"], ["list", "Davlatlarni taqqoslash", "", "davlatlar"]]; }
+    return o;
+  }
   /* suggestions under the home search: countries, universities, courses, scholarships */
   function suggest(w, input, getC){
     var box = el("div", "sugg"), ready = false, timer = 0; box.hidden = true; w.appendChild(box); w.classList.add("has-sg"); input.setAttribute("aria-controls", "sugg"); box.id = "sugg"; box.setAttribute("aria-label", T("Takliflar"));
@@ -1114,13 +1146,15 @@
       if(!ready){ box.appendChild(el("p", "sg-n", "Yuklanmoqda…")); return; }
       COPEN.filter(function(x){ return norm(T(CM[x].name) + " " + CM[x].name).split(" ").some(function(n){ return n.indexOf(q) === 0; }); }).slice(0, 2).forEach(function(x){ row(flag(x), CM[x].name, CM[x].t, "#" + x); });
       var U = [], P = 0, PU = 0, t = wordTest(raw); CS.forEach(function(x){ cUnis(x).forEach(function(u){ if(uniHit(u, q)) U.push(u); if(q.length > 2){ var n = enProgs(u).filter(function(p){ return t(p.name); }).length; P += n; if(n) PU++; } }); });
+      var Z = !P || q.indexOf(" ") < 0 ? topics(raw, c) : [];
+      Z.slice(0, 5).forEach(function(x){ row(x[0], x[1], x[2], "#" + x[3]); });
       U.sort(function(a, b){ return (norm(uName(a)).indexOf(q) === 0 ? 0 : 1) - (norm(uName(b)).indexOf(q) === 0 ? 0 : 1); });
       U.slice(0, 4).forEach(function(u){ row(flag(u.c || "italiya"), uName(u), uPlace(u), uHref(u)); });
       if(U.length > 4) row("uni", "Hamma universitetlar", U.length + " ta universitet", "#" + unisHash(c, {q:raw}));
       if(P && MODE !== "public") row("cap", "Dasturlar", P + " ta dastur, " + PU + " ta universitetda", "#dasturlar?" + (c ? "davlat=" + c + "&" : "") + "daraja=&soha=&q=" + e);
       else if(P) row("cap", "Shu yo'nalishi bor universitetlar", PU + " ta universitet", "#" + unisHash(c, {q:raw}));
-      var G = grantItems().filter(function(g){ return (!c || g.c === c) && norm(g.t + " " + T(g.t)).indexOf(q) >= 0; }).length; if(G) row("coin", "Stipendiyalar", G + " ta stipendiya", "#stipendiyalar?fuqarolik=&" + (c ? "davlat=" + c + "&" : "") + "q=" + e);
-      if(!box.firstChild) box.appendChild(el("p", "sg-n", "Topilmadi. Boshqa so'z yozib ko'ring."));
+      var G = grantItems().filter(function(g){ return (!c || g.c === c) && norm(g.t + " " + T(g.t)).indexOf(q) >= 0; }).length; if(G && !Z.some(function(x){ return x[0] === "coin"; })) row("coin", "Stipendiyalar", G + " ta stipendiya", "#stipendiyalar?fuqarolik=&" + (c ? "davlat=" + c + "&" : "") + "q=" + e);
+      if(!box.querySelector("a")) box.appendChild(el("p", "sg-n", "Topilmadi. Boshqa so'z yozib ko'ring."));
     }
     function load(){ if(ready) return; need(REST.concat("courses")).then(function(){ ready = true; if(!box.hidden) draw(); }, function(){}); }
     input.setAttribute("role", "combobox"); input.setAttribute("aria-autocomplete", "list"); input.setAttribute("aria-expanded", "false");
@@ -3904,6 +3938,7 @@
     var SORTS = [["", "Odatiy tartib"], ["arzon", "Avval arzoni"]].concat(pub && (IT || !c) ? [] : [["yaqin", "Muddati yaqin"]]).concat([["nom", "Nomi bo'yicha"]]); if(!SORTS.some(function(x){ return x[0] === F.saralash; })) F.saralash = "";
     var so = pickBox("text", "Saralash", SORTS, F.saralash, function(v){ F.saralash = v; draw(); }); so.classList.add("sort"); tools.appendChild(so);
     var cl = null; if(!pub){ cl = el("a", "chipf"); cl.href = "#taqqoslash"; cl.appendChild(ic("list")); cl.appendChild(el("span")); tools.appendChild(cl); }
+    var tp = el("div", "tp"); tp.setAttribute("aria-live", "polite"); main.appendChild(tp);
     main.appendChild(head);
     var box = el("div"), more = btn("line more-b", "down", "Yana ko'rsatish", null, function(){ USHOWN[key] = shown() + 24; draw(true); }); main.appendChild(box); main.appendChild(more);
     function shown(){ return USHOWN[key] || 24; }
@@ -3924,13 +3959,17 @@
         return false;
       });
       function by(f){ L = L.map(function(u, i){ return [f(u), i, u]; }).sort(function(a, b){ return a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] - b[1]; }).map(function(x){ return x[2]; }); }
+      if(q && !F.saralash) by(function(u){ return found[u.id] ? 2 : norm([uName(u), u.official, uPlace(u), T(uPlace(u))].join(" ")).split(/[^a-z0-9\u0400-\u04ff]+/).some(function(w){ return w.indexOf(q) === 0; }) ? 0 : 1; });
       if(F.saralash === "arzon") by(function(u){ var f = feeEur(u); return f == null ? 1e9 : f; });
       if(F.saralash === "yaqin") by(function(u){ var n = uniNext(u); return n ? +n.d : 1e15; });
       if(F.saralash === "nom") by(function(u){ return norm(uName(u)); });
       count.textContent = L.length + " ta universitet"; clear.hidden = !(F.q || F.narx || F.joy || F.tur || F.daraja || F.belgi);
-      box.textContent = "";
-      if(!L.length) box.appendChild(el("div", "empty", F.belgi === "saqlangan" ? "Hali hech narsa saqlanmagan. Kartadagi «Saqlash»ni bosing." : "Bunday universitet topilmadi. Boshqa nom yozing yoki «Tozalash»ni bosing."));
-      else { var g = el("div", "ucards"); L.slice(0, shown()).forEach(function(u){ g.appendChild(uniCard(u, {mixed:!c, progs:found[u.id], onpick:paintCmp})); }); box.appendChild(g); }
+      box.textContent = ""; tp.textContent = "";
+      var Z = q.length > 1 && (q.indexOf(" ") < 0 || !Object.keys(found).length) ? topics(F.q, c) : [];
+      if(Z.length){ var tz = tiles(Z); tz.classList.add("mini"); tp.appendChild(el("h2", null, "Shu mavzudagi sahifalar")); tp.appendChild(tz); }
+      head.hidden = !L.length && !!Z.length;
+      if(!L.length && !Z.length) box.appendChild(el("div", "empty", F.belgi === "saqlangan" ? "Hali hech narsa saqlanmagan. Kartadagi «Saqlash»ni bosing." : "Bunday universitet topilmadi. Boshqa nom yozing yoki «Tozalash»ni bosing."));
+      else if(L.length){ var g = el("div", "ucards"); L.slice(0, shown()).forEach(function(u){ g.appendChild(uniCard(u, {mixed:!c, progs:found[u.id], onpick:paintCmp})); }); box.appendChild(g); }
       more.hidden = L.length <= shown(); paintCmp();
       if(test && !LZok.courses && (!c || c === "buyuk-britaniya")) need(["courses"]).then(function(){ if(LZok.courses && arr((all.filter(function(u){ return u.c === "buyuk-britaniya"; })[0] || {})._p).length && document.contains(box)) draw(true); });
     }
