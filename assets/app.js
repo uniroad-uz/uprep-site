@@ -2210,14 +2210,14 @@
   var PLN = "Dastur yonidagi yurakchani bossangiz, u va muddati «Mening rejam»ga tushadi.";
   function planHeart(u, p, all){
     var b = el("button", "heart pl"); b.type = "button";
-    function on(){ return isFav(u.id) && str(trOf(u.id).p) === p.name; }
+    function on(){ return isFav(u.id) && plOf(trOf(u.id)).some(function(x){ return x.n === p.name; }); }
     b.paint = function(){ var o = on(); b.classList.toggle("on", o); b.setAttribute("aria-pressed", o ? "true" : "false"); b.setAttribute("aria-label", T(o ? "Rejadan olib tashlash" : "Rejaga qo'shish") + ": " + p.name); b.title = T(o ? "Rejadan olib tashlash" : "Rejaga qo'shish"); var l = b.querySelector("span"); if(l) l.textContent = T(o ? "Rejada bor" : "Rejaga qo'shish"); };
     b.appendChild(ic("heart")); all.push(b);
     b.onclick = function(){
-      var x = trOf(u.id), s = soonest(p.t), v = s ? s.v : ""; x.d = x.d || {};
-      if(on()){ delete x.p; if(v && x.due === v) delete x.due; toast("Dastur rejadan olib tashlandi"); }
-      else { if(!isFav(u.id)) toggleFav(u.id); if(x.auto && x.due === x.auto) delete x.due; delete x.auto; x.p = p.name; if(v) x.due = x.auto = v; toast(x.due ? "Dastur va muddati «Mening rejam»ga qo'shildi" : "Dastur «Mening rejam»ga qo'shildi"); }
-      TR[u.id] = x; saveTR(); all.forEach(function(h){ h.paint(); }); Array.prototype.forEach.call(document.querySelectorAll(".btn.fav"), function(f){ if(f.paint) f.paint(); });
+      var x = trOf(u.id), s = soonest(p.t), v = s ? s.v : "";
+      if(on()){ plSet(u.id, plOf(x).filter(function(y){ return y.n !== p.name; })); toast("Dastur rejadan olib tashlandi"); }
+      else { if(!isFav(u.id)) toggleFav(u.id); plSet(u.id, plOf(x).concat([{n:p.name, d:v}])); toast(v ? "Dastur va muddati «Mening rejam»ga qo'shildi" : "Dastur «Mening rejam»ga qo'shildi"); }
+      all.forEach(function(h){ h.paint(); }); Array.prototype.forEach.call(document.querySelectorAll(".btn.fav"), function(f){ if(f.paint) f.paint(); });
     };
     b.paint(); return b;
   }
@@ -2278,6 +2278,14 @@
   function todayStr(){ var t = new Date(); return String(t.getDate()).padStart(2, "0") + "." + String(t.getMonth() + 1).padStart(2, "0") + "." + t.getFullYear(); }
   function trOf(id){ return TR[id] || {s:0, d:{}}; }
   /* the date the student wrote for one application; it wins over the general date of the university */
+  /* the courses saved at one university: ps = [{n:name, d:last day}]; p keeps their names as text, due the nearest day unless the student set another */
+  function plOf(x){ var L = arr(x.ps).filter(function(y){ return y && str(y.n); }); return L.length ? L : str(x.p) ? [{n:str(x.p), d:str(x.due)}] : []; }
+  function plSet(id, L){
+    var x = trOf(id), D = L.map(function(y){ var d = y.d && deadline(y.d); return d && {d:d, v:y.d}; }).filter(Boolean).sort(function(a, b){ return a.d - b.d; }), v = (D.filter(function(y){ return daysLeft(y.d) >= 0; })[0] || D[0] || {}).v || "";
+    x.d = x.d || {}; if(L.length){ x.ps = L; x.p = L.map(function(y){ return y.n; }).join(", "); } else { delete x.ps; delete x.p; }
+    if(!x.due || x.due === x.auto){ if(v) x.due = x.auto = v; else { delete x.due; delete x.auto; } }
+    TR[id] = x; saveTR();
+  }
   function myDue(u){ var x = str(trOf(u.id).due), d = x && deadline(x); return d ? {d:d, date:x} : null; }
   /* which papers matter at each status: ids of the step checklists of that country */
   var PHASE = { italiya:[["s1"], ["s2"], ["s2"], ["s3"], ["s4"], ["s5", "s6"]], germaniya:[["de4"], ["de7"], ["de7"], ["de8"]], vengriya:[["hu3"], ["hu7"], ["hu6", "hu7"], ["hu8"]], "buyuk-britaniya":[["uk3"], ["uk7"], ["uk7"]], turkiya:[["tr3"], ["tr6"], ["tr6"], ["tr7"]] };
@@ -2292,7 +2300,7 @@
   function appFold(u, paints, again){
     var w = el("details", "mu-f"), sm = el("summary"), st = el("span", "mf-t"), num = el("span", "mf-n"), bd = el("div", "mf-b"), t = trOf(u.id), D = appDocs(u); w.open = !!TOPEN[u.id]; w.addEventListener("toggle", function(){ TOPEN[u.id] = w.open; });
     sm.appendChild(st); sm.appendChild(num); sm.appendChild(ic("down", "chev")); w.appendChild(sm); w.appendChild(bd);
-    function save(k, v){ var x = trOf(u.id); x.d = x.d || {}; if(v) x[k] = v; else delete x[k]; TR[u.id] = x; saveTR(); toast("Saqlandi"); }
+    function save(k, v){ var x = trOf(u.id); x.d = x.d || {}; if(v) x[k] = v; else delete x[k]; if(k === "p" && x.ps){ x.ps = x.ps.filter(function(y){ return v.indexOf(y.n) >= 0; }); if(!x.ps.length || x.ps.map(function(y){ return y.n; }).join(", ") !== v) delete x.ps; } TR[u.id] = x; saveTR(); toast("Saqlandi"); }
     paints.push(function(){
       var A = appDocs(u); w.classList.toggle("ok", A.all > 0 && !A.left); num.textContent = A.all ? (A.all - A.left) + " / " + A.all : "";
       st.textContent = !A.all ? "Dastur, muddat va hujjatlar" : A.left ? "Hozir " + A.left + " ta hujjat yetishmayapti" : "Bu bosqich hujjatlari tayyor";
@@ -2311,11 +2319,19 @@
     var f = el("form", "docs-own"), i = el("input"), b = el("button", "btn line", "Qo'shish"); i.type = "text"; i.maxLength = 120; i.name = "own"; i.autocomplete = "off"; i.placeholder = "Universitet so'ragan yana bir hujjat"; i.setAttribute("aria-label", T("Universitet so'ragan yana bir hujjat") + ": " + uName(u)); b.type = "submit"; f.appendChild(i); f.appendChild(b); bd.appendChild(f);
     f.onsubmit = function(e){ e.preventDefault(); var v = str(i.value); if(!v){ i.focus(); return; } STATE.ownDocs = arr(STATE.ownDocs).concat([{id:String(Date.now()), c:u.c, u:u.id, text:v}]); stSave(); TOPEN[u.id] = true; again(); };
     var g = el("div", "mf-x"), l1 = el("label", "fld"), p = el("input"), l2 = el("label", "fld"), q = el("input"), dl = el("datalist"), id = "pl-" + u.id.replace(/\W/g, "-"), iso = str(t.due).split(".").reverse().join("-");
-    l1.appendChild(el("span", null, "Tanlagan dasturim")); p.type = "text"; p.maxLength = 120; p.name = "course"; p.autocomplete = "off"; p.value = str(t.p); p.placeholder = "Masalan: Computer Science"; dl.id = id; enProgs(u).slice(0, 200).forEach(function(x){ var o = el("option"); o.value = x.name; dl.appendChild(o); }); p.setAttribute("list", id); l1.appendChild(p); l1.appendChild(dl);
-    l2.appendChild(el("span", null, "Shu dasturning oxirgi kuni")); q.type = "date"; q.name = "due"; q.value = iso; l2.appendChild(q); g.appendChild(l1); g.appendChild(l2); bd.appendChild(g);
+    l1.appendChild(el("span", null, "Tanlagan dasturim")); p.type = "text"; p.maxLength = 400; p.name = "course"; p.autocomplete = "off"; p.value = str(t.p); p.placeholder = "Masalan: Computer Science"; dl.id = id; enProgs(u).slice(0, 200).forEach(function(x){ var o = el("option"); o.value = x.name; dl.appendChild(o); }); p.setAttribute("list", id); l1.appendChild(p); l1.appendChild(dl);
+    l2.appendChild(el("span", null, arr(t.ps).length > 1 ? "Eng yaqin oxirgi kun" : "Shu dasturning oxirgi kuni")); q.type = "date"; q.name = "due"; q.value = iso; l2.appendChild(q); g.appendChild(l1); g.appendChild(l2); bd.appendChild(g);
     p.onchange = function(){ save("p", str(p.value)); again(); }; q.onchange = function(){ var x = q.value.split("-"); if(q.value && (x.length !== 3 || +x[0] < 2025 || +x[0] > 2100)) return; save("due", q.value ? x.reverse().join(".") : ""); again(); };
     var n = el("p", "muted-note", "Ro'yxat umumiy: universitet yana hujjat so'rashi mumkin. Belgilar shu davlatdagi hamma universitetlaringiz uchun umumiy."), lk = el("div", "mf-l"); bd.appendChild(n);
     [["Hujjatlar ro'yxati", "#hujjatlarim/" + u.c], ["Universitet sahifasi", uHref(u)]].forEach(function(x){ var a = el("a", "textbtn", x[0]); a.href = x[1]; lk.appendChild(a); }); bd.appendChild(lk);
+    return w;
+  }
+  function plList(u, again){
+    var L = arr(trOf(u.id).ps), w = el("ul", "mu-pl");
+    L.forEach(function(y){
+      var li = el("li"), b = el("b", null, y.n), x = el("button", "iconbtn"); b.setAttribute("data-notr", ""); li.appendChild(b); if(y.d) li.appendChild(el("span", null, y.d));
+      x.type = "button"; x.title = T("Rejadan olib tashlash"); x.setAttribute("aria-label", T("Rejadan olib tashlash") + ": " + y.n); x.appendChild(ic("trash")); x.onclick = function(){ plSet(u.id, L.filter(function(z){ return z !== y; })); toast("Dastur rejadan olib tashlandi"); again(); }; li.appendChild(x); w.appendChild(li);
+    });
     return w;
   }
   /* application status: one select, the date it changed and the next thing to do */
@@ -2377,7 +2393,12 @@
     return {all:all, done:all - left.length, next:left[0] || null, href:"hujjatlarim/" + c};
   }
   function favDeadlines(){
-    var L = []; FAV.map(uniById).filter(Boolean).forEach(function(u){ arr(u.deadlines).forEach(function(d){ var dd = !d.open && deadline(d.date); if(dd && daysLeft(dd) >= 0) L.push({u:u, d:dd, x:d}); }); var m = myDue(u), t = trOf(u.id); if(m && !t.s && !t.rej && daysLeft(m.d) >= 0) L.push({u:u, d:m.d, x:{date:m.date, label:"Tanlagan dasturimning oxirgi kuni"}}); });
+    var L = []; FAV.map(uniById).filter(Boolean).forEach(function(u){ arr(u.deadlines).forEach(function(d){ var dd = !d.open && deadline(d.date); if(dd && daysLeft(dd) >= 0) L.push({u:u, d:dd, x:d}); }); var m = myDue(u), t = trOf(u.id), ps = arr(t.ps), many = ps.length > 1; if(t.s || t.rej) return;
+      if(many) ps.forEach(function(y, i){
+        var d = y.d && deadline(y.d); if(!d || daysLeft(d) < 0 || ps.some(function(z, j){ return j < i && z.d === y.d; })) return;
+        L.push({u:u, d:d, x:{date:y.d, label:T("Tanlagan dasturimning oxirgi kuni") + ": " + ps.filter(function(z){ return z.d === y.d; }).map(function(z){ return z.n; }).join(", ")}});
+      });
+      if(m && daysLeft(m.d) >= 0 && !(many && ps.some(function(y){ return y.d === m.date; }))) L.push({u:u, d:m.d, x:{date:m.date, label:"Tanlagan dasturimning oxirgi kuni"}}); });
     return L.sort(function(a, b){ return a.d - b.d; });
   }
   function lvlName(v){ return v === "fy" ? "Foundation" : v === "ma" ? "Magistratura" : "Bakalavr"; }
@@ -2416,7 +2437,7 @@
       Object.keys(cnt).forEach(function(k){ var x = el("span"); x.appendChild(el("span", null, k)); x.appendChild(el("b", null, String(cnt[k]))); sum.appendChild(x); });
       favs.forEach(function(u){
         var k = el("li", "mine-u"), pic = el("div", "mu-i"), t = el("div", "txt"), h3 = el("h3"), a = el("a", null, uName(u)), q = uniNext(u), my = myDue(u), cp = str(trOf(u.id).p); if(my) q = daysLeft(my.d) >= 0 ? my : null; a.href = uHref(u); h3.appendChild(a); pic.appendChild(uniPic(u)); pic.appendChild(flag(u.c)); k.appendChild(pic);
-        t.appendChild(h3); t.appendChild(el("small", null, uPlace(u))); if(cp){ var pe = el("p", "mu-p", cp); pe.setAttribute("data-notr", ""); t.appendChild(pe); } var st = trOf(u.id), du = el("p", "mu-d"); du.appendChild(el("span", null, "Ariza muddati")); du.appendChild(el("b", null, my ? my.date : uDue(u))); if(my && !q) du.appendChild(el("span", "left soon", "Muddat o'tgan")); if(q) du.appendChild(el("span", "left" + (daysLeft(q.d) <= 14 ? " soon" : ""), leftLabel(daysLeft(q.d)))); if(!st.s && !st.rej) t.appendChild(du); k.appendChild(t); k.appendChild(statusNext(u));
+        t.appendChild(h3); t.appendChild(el("small", null, uPlace(u))); var many = arr(trOf(u.id).ps).length > 1; if(cp && !many){ var pe = el("p", "mu-p", cp); pe.setAttribute("data-notr", ""); t.appendChild(pe); } var st = trOf(u.id), du = el("p", "mu-d"); du.appendChild(el("span", null, "Ariza muddati")); du.appendChild(el("b", null, my ? my.date : uDue(u))); if(my && !q) du.appendChild(el("span", "left soon", "Muddat o'tgan")); if(q) du.appendChild(el("span", "left" + (daysLeft(q.d) <= 14 ? " soon" : ""), leftLabel(daysLeft(q.d)))); if(!st.s && !st.rej) t.appendChild(du); k.appendChild(t); if(many) k.appendChild(plList(u, again)); k.appendChild(statusNext(u));
         k.appendChild(statusPick(u, again)); var hb2 = heartBtn(u); hb2.addEventListener("click", again); k.appendChild(hb2); k.appendChild(appFold(u, paints, again)); g.appendChild(k);
       });
       var s = sec(secHead("Universitetlarim (" + favs.length + ")", "Universitet qo'shish", c ? CM[c].unis : "qidiruv"), g); if(favs.length > 1){ s.insertBefore(sum, g); s.appendChild(btn("line below", "list", "Saqlanganlarni taqqoslash", null, function(){ CMP = FAV.slice(0, 3); saveCmp(); go("taqqoslash"); })); } main.appendChild(s);
