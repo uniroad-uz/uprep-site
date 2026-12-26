@@ -2062,16 +2062,23 @@
 "Ingliz tilida yagona sikl": "Ағылшын тіліндегі біртұтас цикл",
 "Bakalavr va magistratura birlashtirilgan uzluksiz dastur, 5–6 yil.": "Бакалавриат пен магистратураны біріктіретін үздіксіз бағдарлама, 5–6 жыл.",
 "Nimani qidiryapsiz?": "Не іздеп жүрсіз?",
-"Tanlangan darajada ingliz tilidagi dasturi bor universitetlar. Mahalliy tildagi dasturlar hisobga olinmagan.": "Осы деңгейде ағылшын тіліндегі бағдарламасы бар университеттер. Жергілікті тілдегі бағдарламалар есептелмеген.",
 "Tanlay olmayapsizmi? Bir necha savolga javob bering, mosini ko'rsatamiz.": "Таңдай алмай жүрсіз бе? Бірнеше сұраққа жауап беріңіз, сәйкесін көрсетеміз.",
 "Dastur yoki grant": "Мамандық, грант",
 "Universitet, dastur, grant": "ЖОО, бағдарлама, грант",
 "Viza uchun moliyaviy isbot": "Визаға қаржылық растау",
 "Vizaga ariza bering va joylashing": "Визаға өтінім беріп, орналасыңыз",
 "Stipendiya bilan": "Стипендиямен",
-"Tartib": "Реті"
+"Tartib": "Реті",
+"Fuqaroligingizni tanlasangiz, sizga mos grantlarni ko'rsatamiz.": "Азаматтығыңызды таңдасаңыз, сізге сай гранттарды көрсетеміз.",
+"Faqat ingliz tilidagi dasturlar hisobga olingan.": "Тек ағылшын тіліндегі бағдарламалар есептелген.",
+"/ yil": "/ жыл",
+"Davlat bo'yicha umumiy muddat": "Ел бойынша жалпы мерзім"
 },
 "p": [
+[
+"^Saqlanganlar: (\\d+) ta$",
+"Сақталғандар: $1"
+],
 [
 "^(£[\\d\\s]+), Londonda (£[\\d\\s]+)$",
 "$1, Лондонда $2"

@@ -10,35 +10,6 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:0b9f483ba458fcaa2994@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Маҷористон: Stipendium Hungaricum\, шаҳрвандон
- и Туркия: ариза ба вазорат (MEB) анҷом меёб
- ад (16:00\, вақти Туркия)
-DESCRIPTION:Stipendium Hungaricum\, шаҳрвандони Туркия: а
- риза ба вазорат (MEB) анҷом меёбад (16:00\, вақ
- ти Туркия) (15.01.2027)\n\nҲамаи мӯҳлатҳо: https://un
- iroad-uz.github.io/uprep-site/?lang=tg#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
- cum\, шаҳрвандони Туркия: ариза ба вазорат 
- (MEB) анҷом меёбад (16:00\, вақти Туркия)
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum\, ша
- ҳрвандони Туркия: ариза ба вазорат (MEB) ан
- ҷом меёбад (16:00\, вақти Туркия)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:4dfcb6ea8974b7038461@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -123,6 +94,35 @@ ACTION:DISPLAY
 DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum 2027/28
  : қабули дархост анҷом меёбад (14:00\, вақти 
  Аврупои Марказӣ)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b7881f0c0fe200ebf7f5@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Маҷористон: Stipendium Hungaricum\, шаҳрвандон
+ и Туркия: ариза ба вазорат (MEB) анҷом меёб
+ ад (15:59\, вақти Туркия)
+DESCRIPTION:Stipendium Hungaricum\, шаҳрвандони Туркия: а
+ риза ба вазорат (MEB) анҷом меёбад (15:59\, вақ
+ ти Туркия) (01.02.2027)\n\nҲамаи мӯҳлатҳо: https://un
+ iroad-uz.github.io/uprep-site/?lang=tg#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Маҷористон: Stipendium Hungari
+ cum\, шаҳрвандони Туркия: ариза ба вазорат 
+ (MEB) анҷом меёбад (15:59\, вақти Туркия)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Маҷористон: Stipendium Hungaricum\, ша
+ ҳрвандони Туркия: ариза ба вазорат (MEB) ан
+ ҷом меёбад (15:59\, вақти Туркия)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

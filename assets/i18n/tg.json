@@ -2062,16 +2062,23 @@
 "Ingliz tilida yagona sikl": "Давраи ягона ба забони англисӣ",
 "Bakalavr va magistratura birlashtirilgan uzluksiz dastur, 5–6 yil.": "Барномаи бефосила, ки бакалавриат ва магистратураро муттаҳид мекунад, 5–6 сол.",
 "Nimani qidiryapsiz?": "Чӣ меҷӯед?",
-"Tanlangan darajada ingliz tilidagi dasturi bor universitetlar. Mahalliy tildagi dasturlar hisobga olinmagan.": "Донишгоҳҳое, ки дар ин зина барномаи англисӣ доранд. Барномаҳои забони маҳаллӣ ҳисоб нашудаанд.",
 "Tanlay olmayapsizmi? Bir necha savolga javob bering, mosini ko'rsatamiz.": "Интихоб карда наметавонед? Ба чанд савол ҷавоб диҳед, мувофиқашро нишон медиҳем.",
 "Dastur yoki grant": "Барнома ё грант",
 "Universitet, dastur, grant": "Донишгоҳ, курс, грант",
 "Viza uchun moliyaviy isbot": "Исботи молиявӣ барои раводид",
 "Vizaga ariza bering va joylashing": "Ба раводид ариза диҳед ва ҷойгир шавед",
 "Stipendiya bilan": "Бо стипендия",
-"Tartib": "Тартиб"
+"Tartib": "Тартиб",
+"Fuqaroligingizni tanlasangiz, sizga mos grantlarni ko'rsatamiz.": "Шаҳрвандиатонро интихоб кунед, грантҳои мувофиқро нишон медиҳем.",
+"Faqat ingliz tilidagi dasturlar hisobga olingan.": "Танҳо барномаҳои англисӣ ба ҳисоб гирифта шудаанд.",
+"/ yil": "/ сол",
+"Davlat bo'yicha umumiy muddat": "Мӯҳлати умумии кишвар"
 },
 "p": [
+[
+"^Saqlanganlar: (\\d+) ta$",
+"Захирашуда: $1"
+],
 [
 "^(£[\\d\\s]+), Londonda (£[\\d\\s]+)$",
 "$1, дар Лондон $2"

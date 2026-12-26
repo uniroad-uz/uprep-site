@@ -1,7 +1,7 @@
 {
   "title": "Vengriyada o'qish",
   "lead": "Vengriya hukumatining Stipendium Hungaricum dasturi kontraktni to'liq yopadi, oylik stipendiya, yotoqxona yoki ijara puli va tibbiy sug'urta beradi. O'zbekiston, Qozog'iston, Tojikiston va Turkiya fuqarolari ariza bera oladi. 2027/28 o'quv yili uchun onlayn ariza 1-fevral 2027 gacha (14:00, Markaziy Yevropa vaqti).",
-  "updated": "25.12.2026",
+  "updated": "26.12.2026",
   "inOne": "Stipendium Hungaricum'ga 1-fevral 2027 gacha onlayn ariza berasiz va o'z davlatingiz vazirligidan tavsiya (nominatsiya) olasiz; bahorda universitet imtihoni yoki suhbati bo'ladi, natija 15-iyulgacha, o'qish sentyabrda.",
   "stats": [
     {
@@ -40,7 +40,7 @@
         "title": "2027/28 ariza jadvali",
         "lines": [
           "1-fevral 2027, 14:00 CET: onlayn ariza Tempus fondi tizimida tugaydi. Dastur 22.12.2026 da muddatni 15-yanvardan shu kungacha uzaytirdi.",
-          "Turkiya fuqarolari: vazirlik (MEB) arizasi 15-yanvar 2027, 16:00 (Turkiya vaqti) da tugaydi.",
+          "Turkiya fuqarolari: vazirlik (MEB) arizasi 1-fevral 2027, 15:59 (Turkiya vaqti) da tugaydi.",
           "Qozog'iston fuqarolari: 15-yanvargacha Vengriya tizimida ro'yxatdan o'tish, 19-yanvargacha hujjatlarni topshirish kerak.",
           "Quyidagi sanalar dastlabki chaqiruvdan: muddat uzaytirilgani uchun o'zgarishi mumkin.",
           "28-fevral: texnik tekshiruv va davlatingiz vazirligining nominatsiyasi.",
@@ -96,11 +96,11 @@
     {
       "country": "Turkiya",
       "body": "Milliy ta'lim vazirligining Yevropa Ittifoqi va tashqi aloqalar bosh boshqarmasi (abdigm.meb.gov.tr)",
-      "note": "Vazirlikka ariza basvuru.meb.gov.tr orqali, e-Devlet bilan kirib topshiriladi; muddat 15-yanvar 2027, 16:00 (Turkiya vaqti). Vengriya muddati uzaygan, lekin vazirlik hujjatida shu sana turibdi. Uzluksiz magistratura faqat tibbiyot va sog'liqni saqlash yo'nalishida.",
+      "note": "Vazirlikka ariza basvuru.meb.gov.tr orqali, e-Devlet bilan kirib topshiriladi; muddat 1-fevral 2027, 15:59 (Turkiya vaqti). Vazirlikning avvalgi PDF hujjatida 15-yanvar yozilgan: topshirishdan oldin portaldagi sanani tekshiring. Uzluksiz magistratura faqat tibbiyot va sog'liqni saqlash yo'nalishida.",
       "code": "TR"
     }
   ],
-  "partnersNote": "Manba: stipendiumhungaricum.hu, yuboruvchi tashkilotlar sahifasi (22.12.2026 holati); Turkiya muddati vazirlik hujjatidan, Qozog'iston muddati markaz e'loni haqidagi qyzyq.kz xabaridan (25.12.2026 da tekshirildi). Har bir tashkilotning o'z qo'shimcha talablari va muddati bo'lishi mumkin: ularning saytini albatta tekshiring.",
+  "partnersNote": "Manba: stipendiumhungaricum.hu, yuboruvchi tashkilotlar sahifasi (22.12.2026 holati); Turkiya muddati vazirlik hujjatidan, Qozog'iston muddati markaz e'loni haqidagi qyzyq.kz xabaridan (26.12.2026 da tekshirildi). Har bir tashkilotning o'z qo'shimcha talablari va muddati bo'lishi mumkin: ularning saytini albatta tekshiring.",
   "steps": [
     {
       "id": "hu1",
@@ -215,7 +215,7 @@
           "style": "steps",
           "items": [
             "apply.stipendiumhungaricum.hu tizimida ro'yxatdan o'ting, hujjatlarni yuklang va \"Submit\" tugmasini bosing. Faqat saqlangan (yuborilmagan) ariza ko'rib chiqilmaydi.",
-            "Davlatingizdagi yuboruvchi tashkilotning talablariga ko'ra ularga ham topshiring (Turkiyada basvuru.meb.gov.tr orqali, 15-yanvar 16:00 gacha; Qozog'istonda 19-yanvargacha).",
+            "Davlatingizdagi yuboruvchi tashkilotning talablariga ko'ra ularga ham topshiring (Turkiyada basvuru.meb.gov.tr orqali, 1-fevral 15:59 gacha; Qozog'istonda 19-yanvargacha).",
             "28-fevralgacha vazirlik nominatsiya qiladi: nominatsiyasiz ariza keyingi bosqichga o'tmaydi."
           ]
         },
@@ -600,7 +600,7 @@
       "name": "Stipendium Hungaricum",
       "amount": "Kontrakt 0, oyiga 43 700 Ft, yotoqxona yoki oyiga 40 000 Ft, tibbiy sug'urta",
       "who": "Bakalavr, magistratura, uzluksiz magistratura, doktorantura; davlatingiz vazirligining nominatsiyasi bilan",
-      "when": "2027/28 uchun: 1.02.2027, 14:00 CET gacha. Turkiya fuqarolari uchun vazirlik muddati 15.01.2027, 16:00; Qozog'iston fuqarolari uchun 15.01.2027 (ro'yxatdan o'tish) va 19.01.2027 (hujjatlar)",
+      "when": "2027/28 uchun: 1.02.2027, 14:00 CET gacha. Turkiya fuqarolari uchun vazirlik muddati 1.02.2027, 15:59 (Turkiya vaqti); Qozog'iston fuqarolari uchun 15.01.2027 (ro'yxatdan o'tish) va 19.01.2027 (hujjatlar)",
       "url": "https://apply.stipendiumhungaricum.hu/",
       "how": {
         "steps": [
@@ -635,14 +635,18 @@
           },
           {
             "label": "Turkiya: vazirlik (MEB) e'loni, 2027/28",
-            "url": "https://abdigm.meb.gov.tr/meb_iys_dosyalar/2026_12/6b28edcce2665573067303_Macaristan_Duyuru_27-28.pdf"
+            "url": "https://abdigm.meb.gov.tr/meb_iys_dosyalar/2026_12/6b2d04717d644580383137_Macaristan_Duyuru_27-28.pdf"
+          },
+          {
+            "label": "Qozog'iston: Xalqaro dasturlar markazi, muddatni shu yerdan tekshiring",
+            "url": "https://bolashak.gov.kz/"
           },
           {
             "label": "Qozog'iston: muddatlar haqida xabar (qyzyq.kz, 23.12.2026)",
             "url": "https://qyzyq.kz/news/qazaqstan/24033-vengrija-granty-kazahstancam-stipendium-hungaricum-2027-2028-sroki.html"
           }
         ],
-        "checked": "25.12.2026"
+        "checked": "26.12.2026"
       },
       "_g": [
         {
@@ -654,7 +658,7 @@
           "l": "bmp",
           "k": "full",
           "d": "15.01.2027",
-          "c": "KZ TR",
+          "c": "KZ",
           "own": 1
         }
       ]
@@ -2495,7 +2499,7 @@
     },
     {
       "label": "Turkiya: vazirlik (MEB) e'loni, 2027/28",
-      "url": "https://abdigm.meb.gov.tr/meb_iys_dosyalar/2026_12/6b28edcce2665573067303_Macaristan_Duyuru_27-28.pdf"
+      "url": "https://abdigm.meb.gov.tr/meb_iys_dosyalar/2026_12/6b2d04717d644580383137_Macaristan_Duyuru_27-28.pdf"
     },
     {
       "label": "Qozog'iston: muddatlar haqida xabar (qyzyq.kz, 23.12.2026)",
@@ -2560,7 +2564,7 @@
       "src": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants",
       "by": {
         "TR": {
-          "dl": "15.01.2027, 16:00"
+          "dl": "01.02.2027, 15:59"
         },
         "KZ": {
           "dl": "15.01.2027"

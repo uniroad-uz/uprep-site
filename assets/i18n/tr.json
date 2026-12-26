@@ -2060,16 +2060,23 @@
 "Ingliz tilida yagona sikl": "İngilizce tek kademeli program",
 "Bakalavr va magistratura birlashtirilgan uzluksiz dastur, 5–6 yil.": "Lisans ve yüksek lisansı birleştiren kesintisiz program, 5–6 yıl.",
 "Nimani qidiryapsiz?": "Ne arıyorsunuz?",
-"Tanlangan darajada ingliz tilidagi dasturi bor universitetlar. Mahalliy tildagi dasturlar hisobga olinmagan.": "Bu düzeyde İngilizce programı olan üniversiteler. Yerel dildeki programlar sayılmadı.",
 "Tanlay olmayapsizmi? Bir necha savolga javob bering, mosini ko'rsatamiz.": "Seçemiyor musunuz? Birkaç soruyu yanıtlayın, uygun olanları gösterelim.",
 "Dastur yoki grant": "Program veya burs",
 "Universitet, dastur, grant": "Üniversite, program, burs",
 "Viza uchun moliyaviy isbot": "Vize için mali kanıt",
 "Vizaga ariza bering va joylashing": "Vizeye başvurun ve yerleşin",
 "Stipendiya bilan": "Bursla",
-"Tartib": "Sıra"
+"Tartib": "Sıra",
+"Fuqaroligingizni tanlasangiz, sizga mos grantlarni ko'rsatamiz.": "Vatandaşlığınızı seçin, size uygun bursları gösterelim.",
+"Faqat ingliz tilidagi dasturlar hisobga olingan.": "Yalnızca İngilizce programlar sayıldı.",
+"/ yil": "/ yıl",
+"Davlat bo'yicha umumiy muddat": "Ülke geneli tarih"
 },
 "p": [
+[
+"^Saqlanganlar: (\\d+) ta$",
+"Kaydedilenler: $1"
+],
 [
 "^(£[\\d\\s]+), Londonda (£[\\d\\s]+)$",
 "$1, Londra'da $2"

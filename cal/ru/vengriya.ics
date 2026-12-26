@@ -39,35 +39,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0b9f483ba458fcaa2994@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Венгрия: Stipendium Hungaricum\, граждане Турци
- и: заканчивается подача в министерство (M
- EB) (16:00\, время Турции)
-DESCRIPTION:Stipendium Hungaricum\, граждане Турции: зака
- нчивается подача в министерство (MEB) (16:00\,
-  время Турции) (15.01.2027)\n\nВсе сроки: https://uniro
- ad-uz.github.io/uprep-site/?lang=ru#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Осталась 1 неделя: Венгрия: Stipendium Hun
- garicum\, граждане Турции: заканчивается под
- ача в министерство (MEB) (16:00\, время Турции)
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Завтра: Венгрия: Stipendium Hungaricum\, граж
- дане Турции: заканчивается подача в мини
- стерство (MEB) (16:00\, время Турции)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:7fd685ddcee2e51ccb0d@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270119
@@ -122,6 +93,35 @@ ACTION:DISPLAY
 DESCRIPTION:Завтра: Венгрия: Stipendium Hungaricum 2027/28: п
  риём заявок заканчивается (14:00\, централь
  ноевропейское время)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b7881f0c0fe200ebf7f5@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Венгрия: Stipendium Hungaricum\, граждане Турци
+ и: заканчивается подача в министерство (M
+ EB) (15:59\, время Турции)
+DESCRIPTION:Stipendium Hungaricum\, граждане Турции: зака
+ нчивается подача в министерство (MEB) (15:59\,
+  время Турции) (01.02.2027)\n\nВсе сроки: https://uniro
+ ad-uz.github.io/uprep-site/?lang=ru#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=ru#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осталась 1 неделя: Венгрия: Stipendium Hun
+ garicum\, граждане Турции: заканчивается под
+ ача в министерство (MEB) (15:59\, время Турции)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра: Венгрия: Stipendium Hungaricum\, граж
+ дане Турции: заканчивается подача в мини
+ стерство (MEB) (15:59\, время Турции)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

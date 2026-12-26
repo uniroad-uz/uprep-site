@@ -2056,16 +2056,23 @@
 "Ingliz tilida yagona sikl": "Single-cycle degrees in English",
 "Bakalavr va magistratura birlashtirilgan uzluksiz dastur, 5–6 yil.": "One continuous programme that combines the bachelor's and the master's, 5–6 years.",
 "Nimani qidiryapsiz?": "What are you looking for?",
-"Tanlangan darajada ingliz tilidagi dasturi bor universitetlar. Mahalliy tildagi dasturlar hisobga olinmagan.": "Universities with English-taught programmes at this level. Programmes in the local language are not counted.",
 "Tanlay olmayapsizmi? Bir necha savolga javob bering, mosini ko'rsatamiz.": "Can't decide? Answer a few questions and we'll show what fits.",
 "Dastur yoki grant": "Course or grant",
 "Universitet, dastur, grant": "University, course, grant",
 "Viza uchun moliyaviy isbot": "Proof of funds for the visa",
 "Vizaga ariza bering va joylashing": "Apply for the visa and settle in",
 "Stipendiya bilan": "With the scholarship",
-"Tartib": "Order"
+"Tartib": "Order",
+"Fuqaroligingizni tanlasangiz, sizga mos grantlarni ko'rsatamiz.": "Choose your citizenship and we'll show the grants open to you.",
+"Faqat ingliz tilidagi dasturlar hisobga olingan.": "Only English-taught programmes are counted.",
+"/ yil": "/ year",
+"Davlat bo'yicha umumiy muddat": "General date for the country"
 },
 "p": [
+[
+"^Saqlanganlar: (\\d+) ta$",
+"Saved: $1"
+],
 [
 "^(£[\\d\\s]+), Londonda (£[\\d\\s]+)$",
 "$1, in London $2"

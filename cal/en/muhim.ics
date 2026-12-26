@@ -370,31 +370,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0b9f483ba458fcaa2994@uniroad
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Hungary: Stipendium Hungaricum\, citizens of Turkey: ministry (MEB)
-  applications close (16:00\, Turkey time)
-DESCRIPTION:Stipendium Hungaricum\, citizens of Turkey: ministry (MEB) appl
- ications close (16:00\, Turkey time) (15.01.2027)\n\nAll deadlines: https:
- //uniroad-uz.github.io/uprep-site/?lang=en#kalendar
-URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:1 week left: Hungary: Stipendium Hungaricum\, citizens of Turke
- y: ministry (MEB) applications close (16:00\, Turkey time)
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Hungary: Stipendium Hungaricum\, citizens of Turkey: 
- ministry (MEB) applications close (16:00\, Turkey time)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:7fd685ddcee2e51ccb0d@uniroad
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270119
@@ -603,6 +578,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tomorrow: Hungary: Stipendium Hungaricum 2027/28: applications 
  close (14:00\, Central European Time)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b7881f0c0fe200ebf7f5@uniroad
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Hungary: Stipendium Hungaricum\, citizens of Turkey: ministry (MEB)
+  applications close (15:59\, Turkey time)
+DESCRIPTION:Stipendium Hungaricum\, citizens of Turkey: ministry (MEB) appl
+ ications close (15:59\, Turkey time) (01.02.2027)\n\nAll deadlines: https:
+ //uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#kalendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Hungary: Stipendium Hungaricum\, citizens of Turke
+ y: ministry (MEB) applications close (15:59\, Turkey time)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hungary: Stipendium Hungaricum\, citizens of Turkey: 
+ ministry (MEB) applications close (15:59\, Turkey time)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

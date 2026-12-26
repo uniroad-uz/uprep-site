@@ -2058,16 +2058,23 @@
 "Ingliz tilida yagona sikl": "Единый цикл на английском",
 "Bakalavr va magistratura birlashtirilgan uzluksiz dastur, 5–6 yil.": "Непрерывная программа, объединяющая бакалавриат и магистратуру, 5–6 лет.",
 "Nimani qidiryapsiz?": "Что вы ищете?",
-"Tanlangan darajada ingliz tilidagi dasturi bor universitetlar. Mahalliy tildagi dasturlar hisobga olinmagan.": "Университеты, где на этом уровне есть программы на английском. Программы на местном языке не учтены.",
 "Tanlay olmayapsizmi? Bir necha savolga javob bering, mosini ko'rsatamiz.": "Не можете выбрать? Ответьте на несколько вопросов, и мы покажем подходящие.",
 "Dastur yoki grant": "Курс или грант",
 "Universitet, dastur, grant": "Вуз, программа, грант",
 "Viza uchun moliyaviy isbot": "Финансовое подтверждение для визы",
 "Vizaga ariza bering va joylashing": "Подайте на визу и устройтесь",
 "Stipendiya bilan": "Со стипендией",
-"Tartib": "Порядок"
+"Tartib": "Порядок",
+"Fuqaroligingizni tanlasangiz, sizga mos grantlarni ko'rsatamiz.": "Выберите гражданство, и мы покажем подходящие вам гранты.",
+"Faqat ingliz tilidagi dasturlar hisobga olingan.": "Учтены только программы на английском.",
+"/ yil": "/ год",
+"Davlat bo'yicha umumiy muddat": "Общий срок по стране"
 },
 "p": [
+[
+"^Saqlanganlar: (\\d+) ta$",
+"Сохранённые: $1"
+],
 [
 "^(£[\\d\\s]+), Londonda (£[\\d\\s]+)$",
 "$1, в Лондоне $2"
