@@ -5211,8 +5211,8 @@
     ],
     "programmesNote": "Ro'yxat Italiya ta'lim vazirligining Universitaly bazasidan (2026/27) olingan: ingliz tilida va qisman ingliz tilida o'qitiladigan dasturlar. Italyan tilidagi dasturlar uchun B2 italyan tili kerak.",
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
-    "fee": "20 € (Admission Document arizasi)",
-    "afs": "20 €",
+    "fee": "30 € (Admission Document arizasi, qaytarilmaydi)",
+    "afs": "30 €",
     "deadlineNote": "Chet elda yashovchi non-EU nomzodlar faqat 1- va 2-oqimga topshiradi; 3-oqim (iyun – avgust) ular uchun yopiq. Natijalar mart va may o'rtalarida kutiladi. Italyan tilidagi dasturlar uchun italyan tili testi bor.",
     "sources": [
       {
@@ -5232,7 +5232,7 @@
         "url": "https://apply.unifi.it/news/new/53-admission-intakes-20272028-academic-year"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "28.12.2026",
     "deadlines": [
       {
         "label": "2027/28: 1-oqim",
@@ -5908,7 +5908,7 @@
         "url": "https://apply.unipv.eu/en_GB/courses/course/91-masters-degree-neurobiology"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "28.12.2026",
     "feeShort": "156 € + ISEE bo'yicha",
     "fy": 156,
     "req": "Ingliz tili B2 (IELTS 5.5)",
@@ -6667,7 +6667,7 @@
         "url": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "28.12.2026",
     "deadlines": [
       {
         "label": "Magistratura 2027/28: 1-raund",
@@ -6885,7 +6885,7 @@
     "programmesUrl": "https://www.universitaly.it/it/cerca-corsi",
     "fee": "Oldindan qabul to'lovi 50 € (ro'yxatdan o'tsangiz, o'qish to'lovidan ayiriladi) + 20 € tasdiqlash to'lovi",
     "afs": "50 € + 20 €",
-    "tuition": "2026/27: xalqaro magistratura uchun non-EU talabalarga qat'iy 1 000 € / yil",
+    "tuition": "Talaba vizasi bilan kelganlar uchun davlatga qarab qat'iy to'lov (2026/27): O'zbekiston va Tojikiston 500 €, Qozog'iston va Turkiya 1 000 € yiliga. ISEE parificato'ni muddatida ololmaganlar uchun. Ariza har yili 15-noyabrgacha beriladi.",
     "deadlineNote": "2027/28 chaqirig'i hali e'lon qilinmagan; o'tgan yil tartibi bo'yicha mart oxirigacha kutiladi.",
     "deadlines": [
       {
@@ -6902,11 +6902,15 @@
       {
         "label": "Qabul ma'lumoti (rasmiy sahifa)",
         "url": "https://www.univr.it/en/our-services/international-degree-seeking-students"
+      },
+      {
+        "label": "Verona: davlatga qarab qat'iy to'lov",
+        "url": "https://www.univr.it/it/i-nostri-servizi/futuri-studenti/-/servizi/benefici-borse-di-studio-e-agevolazioni/contributi-universitari-esoneri-e-incentivi/presentazione-della-domanda-per-l-applicazione-della-flat-rate-differenziata"
       }
     ],
-    "admUpdated": "23.12.2026",
-    "feeShort": "1 000 €",
-    "fy": 1000,
+    "admUpdated": "28.12.2026",
+    "feeShort": "500–1 000 €",
+    "fy": 500,
     "req": "Ingliz tili B2",
     "reqNote": "Data Science magistraturasi misolida. Bakalavr diplomi yo'nalishi mos bo'lishi kerak.",
     "qs": "781–790",
@@ -6919,6 +6923,12 @@
           5.5
         ]
       }
+    },
+    "by": {
+      "UZ": "500 €",
+      "KZ": "1 000 €",
+      "TJ": "500 €",
+      "TR": "1 000 €"
     }
   },
   {
@@ -7145,7 +7155,7 @@
     "fee": "40 € (3 tagacha dastur, 2026/27)",
     "afs": "40 €",
     "tuition": "Italiyadan tashqarida yashovchi talaba uchun 600 € / yil + gerb yig'imi va viloyat solig'i (bir dastur sahifasi bo'yicha)",
-    "deadlineNote": "2027/28 raundlari hali e'lon qilinmagan; o'tgan yil tartibi bo'yicha dekabr–yanvar va fevral–aprel kutiladi.",
+    "deadlineNote": "Xalqaro hujjatlarni baholash uchun 2027/28 arizasi tez orada ochiladi, sanalar hali e'lon qilinmagan; o'tgan yil tartibi bo'yicha dekabr–yanvar va fevral–aprel edi. Avval tanlagan dasturingizda viza kerak bo'lganlar uchun joy borligini tekshiring.",
     "deadlines": [
       {
         "label": "2026/27: baholash raundi (o'tgan yil)",
@@ -7166,7 +7176,7 @@
         "url": "https://apply.units.it/news/new/26-2026-2027-intake"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "28.12.2026",
     "feeShort": "600 €",
     "fy": 600,
     "req": "Ingliz tili B2",
@@ -7698,7 +7708,7 @@
         "url": "https://www.unipr.it/en/node/112073"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "28.12.2026",
     "feeShort": "0–2 000 €",
     "fy": 0,
     "req": "IELTS 5.5",
@@ -8279,7 +8289,7 @@
         "url": "https://www.international.unina.it/admission-regulation/"
       }
     ],
-    "admUpdated": "23.12.2026",
+    "admUpdated": "28.12.2026",
     "deadlines": [
       {
         "label": "Universitaly pre-enrollment, 2026/27 (o'tgan yil, mo'ljal uchun)",

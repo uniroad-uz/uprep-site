@@ -487,7 +487,21 @@
       "Stipendiya: DSU Toscana."
     ],
     "pros": [],
-    "cons": []
+    "cons": [],
+    "living": {
+      "year": "2026",
+      "total": "≈ 500 €",
+      "room": "250 – 400 € (kommunalsiz)",
+      "food": "4,50 € (oshxonada bir martalik to'liq ovqat)",
+      "transport": "94,50 € (3 oylik)",
+      "note": "Siena universitetining rasmiy taxmini: oyiga o'rtacha 500 €. Ikki kishilik xonada joy 250 – 300 €, bir kishilik xona 350 – 400 €. Kommunal to'lovlar alohida.",
+      "sources": [
+        {
+          "label": "Università di Siena: Cost of living (rasmiy)",
+          "url": "https://apply.unisi.it/contents/content/8-tuition-fees-and-costs"
+        }
+      ]
+    }
   },
   {
     "id": "trento",
