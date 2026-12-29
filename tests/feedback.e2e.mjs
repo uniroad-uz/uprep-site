@@ -198,3 +198,22 @@ test("dark mode and desktop render without errors or overflow", async () => {
     await ctx.close();
   }
 });
+
+test("a mistake is reported from the page itself: the page and the topic go with the message, nothing personal does", async () => {
+  const { ctx, page, sent, errors } = await open({ relay: (r) => r.fulfill({ status: 200, contentType: "application/json", body: '{"ok":true}' }) });
+  await page.evaluate(() => { location.hash = "germaniya/universitetlar/tum"; }); await page.waitForSelector(".err-b"); await page.click("main .err-b");
+  await page.waitForSelector(".dlg .er-f"); assert.match(await page.innerText(".dlg"), /TUM/);
+  await page.click(".dlg .fb-send"); await page.waitForSelector(".dlg .fb-status.err"); assert.equal(sent.length, 0, "an empty report is not sent");
+  await page.click('.dlg .fb-k[data-v="narx"]'); await page.fill(".dlg textarea", "Magistratura narxi 6 000 € bo'lishi kerak"); await page.click(".dlg .fb-send"); await page.waitForSelector(".dlg .er-ok");
+  assert.equal(sent.length, 1); const b = sent[0].body; assert.equal(b.kind, "xato"); assert.equal(b.meta.page, "#germaniya/universitetlar/tum"); assert.equal(b.contact, "");
+  assert.match(b.text, /Narx/); assert.match(b.text, /TUM/); assert.match(b.text, /6 000 €/); assert.match(b.text, /til: uz/);
+  assert.equal(await page.evaluate(() => location.hash), "#germaniya/universitetlar/tum", "the reader stays on the page"); assert.deepEqual(errors, []); await ctx.close();
+});
+
+test("the report of a mistake is on every page, a topic alone is enough, and a failed one can be sent by hand", async () => {
+  const { ctx, page, sent, errors } = await open({ relay: (r) => r.fulfill({ status: 502, contentType: "application/json", body: '{"ok":false,"error":"telegram_401"}' }) });
+  for (const h of ["", "italiya", "kalendar", "stipendiyalar", "vengriya/viza"]) { await page.evaluate((h) => { location.hash = h; }, h); await page.waitForTimeout(500); assert.equal(await page.locator("footer .err-b").count(), 1, h); }
+  await page.click("footer .err-b"); await page.click('.dlg .fb-k[data-v="havola"]'); await page.click(".dlg .fb-send"); await page.waitForSelector(".dlg .fb-status.err");
+  assert.equal(sent.length, 1); assert.equal(sent[0].body.meta.page, "#vengriya/viza"); assert.match(sent[0].body.text, /Havola/);
+  await page.click(".dlg .fb-status .textbtn"); await page.waitForSelector(".sheet-ta"); assert.match(await page.inputValue(".sheet-ta"), /vengriya\/viza/); assert.deepEqual(errors, []); await ctx.close();
+});

@@ -2094,7 +2094,26 @@
 "Turar joy": "Тұрғын үй",
 "Yashash puli": "Күнкөріс ақысы",
 "Yana": "Тағы",
-"Kontrakt va muddatlar": "Оқу ақысы және мерзімдер"
+"Kontrakt va muddatlar": "Оқу ақысы және мерзімдер",
+"Kontrakti 0 € dan boshlanadigan universitetlar": "Оқу ақысы 0 €-дан басталатын университеттер",
+"Kontrakti eng arzon universitetlar": "Оқу ақысы ең арзан университеттер",
+"Italiyada 0 € faqat oila daromadi past bo'lsa.": "Италияда 0 € тек отбасы табысы төмен болса.",
+"Sertifikatsiz qayerga, qanday shart bilan kirish mumkin": "Сертификатсыз қайда және қандай шартпен түсуге болады",
+"Ariza uchun IELTS odatda shart emas: ball yetmasa, 1 yil tayyorlov": "Өтінімге IELTS әдетте қажет емес: балл жетпесе, 1 жыл дайындық",
+"Xato topdingizmi?": "Қате таптыңыз ба?",
+"Shu sahifada xato topdingizmi?": "Осы бетте қате таптыңыз ба?",
+"Sahifa:": "Бет:",
+"Nima noto'g'ri?": "Не қате?",
+"Havola ochilmaydi": "Сілтеме ашылмайды",
+"Tarjima": "Аударма",
+"To'g'risi qanday? (ixtiyoriy)": "Дұрысы қандай? (қалауыңызша)",
+"Rasmiy sahifa havolasi bo'lsa, qo'shing": "Ресми бет сілтемесі болса, қосыңыз",
+"Nima noto'g'ri ekanini tanlang yoki yozing.": "Не қате екенін таңдаңыз немесе жазыңыз.",
+"Rahmat! Xabaringiz yetib bordi. Rasmiy sahifadan tekshiramiz.": "Рақмет! Хабарыңыз жетті. Ресми беттен тексереміз.",
+"Internet yo'q. Internet qaytgach yana yuboring.": "Интернет жоқ. Интернет қосылғанда қайта жіберіңіз.",
+"Qisqa vaqtda juda ko'p xabar yuborildi. 10 daqiqadan keyin qayta urinib ko'ring.": "Қысқа уақытта тым көп хабар жіберілді. 10 минуттан кейін қайталап көріңіз.",
+"Xatolik: xabar yuborilmadi.": "Қате: хабар жіберілмеді.",
+"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Хабармен бірге тек бет мекенжайы, құрылғы мен браузер түрі және тіл жіберіледі."
 },
 "p": [
 [
@@ -3140,6 +3159,10 @@
 [
 "^Tavsiya etilgan kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
 "Ұсынылған күн: $1"
+],
+[
+"^«(.+)» topilmadi\\. «(.+)» bo'yicha natijalar\\.$",
+"«$1» табылмады. «$2» бойынша нәтижелер."
 ]
 ]
 }

@@ -65,6 +65,8 @@ Brauzer kalitlari `uniroad-*` / `uniroad_state`; sobiq nom ostidagi ma'lumotlar 
 
 ## Kod va xavfsizlik
 - Sayt `assets/app.min.js` va `assets/feedback.min.js` ni yuklaydi. `assets/app.js` yoki `assets/feedback.js` o'zgarsa: `bash scripts/build_min.sh`, so'ng `index.html` dagi `?v=` raqamini oshiring.
+- Birinchi ekran `assets/shell.js` da tayyor HTML bo'lib turadi (6 tilda), shuning uchun dastur yuklanishini kutmaydi. Uni `scripts/build_shell.mjs` yasaydi, `build_min.sh` va `weekly.py finish` o'zi chaqiradi. `index.html` ga yangi skript qo'shilsa, `<head>` dagi `preload` ro'yxatiga ham qo'shing.
+- Yangi universitet rasmi qo'shilsa: `python3 scripts/build_thumbs.py` (kartalar uchun kichik nusxa, `media/uni/s/`).
 - `index.html` da Content-Security-Policy bor: skriptlar faqat saytning o'zidan; ichki (inline) skript yo'q (`assets/boot.js`). Yangi tashqi xizmat qo'shilsa, CSP ro'yxatiga ham qo'shing.
 - `404.html`: noma'lum manzillarni saytning "Sahifa topilmadi" sahifasiga yo'naltiradi.
 

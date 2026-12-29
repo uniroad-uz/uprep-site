@@ -2090,7 +2090,26 @@
 "Turar joy": "Жильё",
 "Yashash puli": "Деньги на жизнь",
 "Yana": "Ещё",
-"Kontrakt va muddatlar": "Обучение и сроки"
+"Kontrakt va muddatlar": "Обучение и сроки",
+"Kontrakti 0 € dan boshlanadigan universitetlar": "Университеты с оплатой от 0 €",
+"Kontrakti eng arzon universitetlar": "Университеты с самой низкой оплатой",
+"Italiyada 0 € faqat oila daromadi past bo'lsa.": "В Италии 0 € только при низком доходе семьи.",
+"Sertifikatsiz qayerga, qanday shart bilan kirish mumkin": "Куда и на каких условиях можно поступить без сертификата",
+"Ariza uchun IELTS odatda shart emas: ball yetmasa, 1 yil tayyorlov": "Для заявки IELTS обычно не нужен: если балла не хватает, 1 год подготовки",
+"Xato topdingizmi?": "Нашли ошибку?",
+"Shu sahifada xato topdingizmi?": "Нашли ошибку на этой странице?",
+"Sahifa:": "Страница:",
+"Nima noto'g'ri?": "Что неверно?",
+"Havola ochilmaydi": "Ссылка не открывается",
+"Tarjima": "Перевод",
+"To'g'risi qanday? (ixtiyoriy)": "Как правильно? (по желанию)",
+"Rasmiy sahifa havolasi bo'lsa, qo'shing": "Если есть ссылка на официальную страницу, добавьте её",
+"Nima noto'g'ri ekanini tanlang yoki yozing.": "Выберите или напишите, что неверно.",
+"Rahmat! Xabaringiz yetib bordi. Rasmiy sahifadan tekshiramiz.": "Спасибо! Ваше сообщение получено. Проверим по официальной странице.",
+"Internet yo'q. Internet qaytgach yana yuboring.": "Нет интернета. Отправьте ещё раз, когда он появится.",
+"Qisqa vaqtda juda ko'p xabar yuborildi. 10 daqiqadan keyin qayta urinib ko'ring.": "Слишком много сообщений за короткое время. Попробуйте снова через 10 минут.",
+"Xatolik: xabar yuborilmadi.": "Ошибка: сообщение не отправлено.",
+"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Вместе с сообщением отправляются только адрес страницы, тип устройства и браузера, а также язык."
 },
 "p": [
 [
@@ -3136,6 +3155,10 @@
 [
 "^Tavsiya etilgan kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
 "Рекомендуемая дата: $1"
+],
+[
+"^«(.+)» topilmadi\\. «(.+)» bo'yicha natijalar\\.$",
+"«$1» не найдено. Показаны результаты по слову «$2»."
 ]
 ]
 }

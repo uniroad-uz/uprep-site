@@ -2094,7 +2094,26 @@
 "Turar joy": "Ҷои зист",
 "Yashash puli": "Пули зиндагӣ",
 "Yana": "Боз",
-"Kontrakt va muddatlar": "Пули таҳсил ва муҳлатҳо"
+"Kontrakt va muddatlar": "Пули таҳсил ва муҳлатҳо",
+"Kontrakti 0 € dan boshlanadigan universitetlar": "Донишгоҳҳое, ки маблағи таҳсил аз 0 € оғоз мешавад",
+"Kontrakti eng arzon universitetlar": "Донишгоҳҳо бо маблағи таҳсили арзонтарин",
+"Italiyada 0 € faqat oila daromadi past bo'lsa.": "Дар Италия 0 € танҳо ҳангоми даромади пасти оила.",
+"Sertifikatsiz qayerga, qanday shart bilan kirish mumkin": "Бе сертификат ба куҷо ва бо кадом шарт дохил шудан мумкин",
+"Ariza uchun IELTS odatda shart emas: ball yetmasa, 1 yil tayyorlov": "Барои дархост IELTS одатан лозим нест: агар бал нарасад, 1 соли тайёрӣ",
+"Xato topdingizmi?": "Хато ёфтед?",
+"Shu sahifada xato topdingizmi?": "Дар ин саҳифа хато ёфтед?",
+"Sahifa:": "Саҳифа:",
+"Nima noto'g'ri?": "Чӣ нодуруст аст?",
+"Havola ochilmaydi": "Пайванд кушода намешавад",
+"Tarjima": "Тарҷума",
+"To'g'risi qanday? (ixtiyoriy)": "Дурусташ чӣ гуна аст? (ихтиёрӣ)",
+"Rasmiy sahifa havolasi bo'lsa, qo'shing": "Агар пайванди саҳифаи расмӣ бошад, илова кунед",
+"Nima noto'g'ri ekanini tanlang yoki yozing.": "Интихоб кунед ё нависед, ки чӣ нодуруст аст.",
+"Rahmat! Xabaringiz yetib bordi. Rasmiy sahifadan tekshiramiz.": "Раҳмат! Паёматон расид. Аз саҳифаи расмӣ месанҷем.",
+"Internet yo'q. Internet qaytgach yana yuboring.": "Интернет нест. Вақте барқарор шуд, боз фиристед.",
+"Qisqa vaqtda juda ko'p xabar yuborildi. 10 daqiqadan keyin qayta urinib ko'ring.": "Дар муддати кӯтоҳ паёмҳои зиёд фиристода шуд. Баъди 10 дақиқа боз кӯшиш кунед.",
+"Xatolik: xabar yuborilmadi.": "Хато: паём фиристода нашуд.",
+"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Бо паём танҳо суроғаи саҳифа, навъи дастгоҳ ва браузер ва забон фиристода мешавад."
 },
 "p": [
 [
@@ -3140,6 +3159,10 @@
 [
 "^Tavsiya etilgan kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
 "Санаи тавсияшуда: $1"
+],
+[
+"^«(.+)» topilmadi\\. «(.+)» bo'yicha natijalar\\.$",
+"«$1» ёфт нашуд. Натиҷаҳо барои «$2»."
 ]
 ]
 }

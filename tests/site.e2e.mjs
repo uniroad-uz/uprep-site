@@ -106,3 +106,36 @@ test("the plan counts to the last day of the saved programme, not to a general d
   if (/15\.01\.2027/.test(r.top)) assert.match(r.top, /bahorda boshlash uchun/); // a day for a start in spring says so
   assert.deepEqual(page.errors, []); await page.context().close();
 });
+
+const found = (page) => page.evaluate(() => { const o = { note: document.querySelector(".fnd-n:not([hidden])")?.innerText || "" }; document.querySelectorAll(".fnd").forEach((s) => { o[s.dataset.k] = { n: +((s.querySelector("h2").innerText.match(/\(([\d\s]+)\)/) || [])[1] || "0").replace(/\s/g, ""), all: s.querySelector(".sec-head > a")?.getAttribute("href") || "", rows: [...s.querySelectorAll(".lrow, .tile")].map((a) => ({ t: a.querySelector("b").innerText, s: a.innerText.replace(/\s+/g, " "), h: a.getAttribute("href") })) }; }); return o; });
+const search = async (page, q) => { await to(page, "izlash?q=" + q.split(" ")[0], ".fpane input"); await page.fill(".fpane input", q); await page.waitForTimeout(350); return found(page); };
+
+test("search: short, everyday and mistyped words lead to what people mean", async () => {
+  const page = await open("izlash"); await page.waitForSelector(".fpane input"); await page.waitForTimeout(800); let r;
+  r = await search(page, "IT"); assert.ok(!r.davlat && !r.uni, "IT is not Italy: " + JSON.stringify(r.uni || r.davlat)); assert.ok(r.dastur.n > 100); r.dastur.rows.forEach((x) => assert.match(x.t, /comput|informat|software|\bIT\b/i));
+  r = await search(page, "tibbiyot"); assert.ok(r.dastur.n > 50 && r.dastur.n < 600, "medicine " + r.dastur.n); r.dastur.rows.forEach((x) => assert.match(x.t, /^(General )?Medicine/i));
+  r = await search(page, "iqtisodiyot"); assert.ok(r.dastur.rows.every((x) => /^Economics( and Econometrics| \W.*)?$/i.test(x.t)), JSON.stringify(r.dastur.rows.map((x) => x.t))); // the plain course before "Health Economics"
+  r = await search(page, "bepul"); assert.ok(r.uni.n >= 30); r.uni.rows.forEach((x) => assert.match(x.s, /(^|\s)0( €|–)/)); const n = r.uni.n, h = r.uni.all; assert.ok(h, "link to all");
+  await to(page, h.slice(1), ".ucard"); assert.equal(parseInt(await page.innerText(".cat-h h2")), n); await to(page, "izlash", ".fpane input");
+  r = await search(page, "arzon universitet"); assert.ok(r.uni.n > 100 && r.sahifa.rows.some((x) => /kalkulyator/.test(x.h)));
+  r = await search(page, "arzon britaniya"); assert.ok(r.uni.rows.every((x) => /buyuk-britaniya/.test(x.h))); const fee = r.uni.rows.map((x) => +(x.s.match(/£ ?([\d ]+)/) || [])[1].replace(/ /g, "")); assert.deepEqual(fee, fee.slice().sort((a, b) => a - b));
+  for (const q of ["IELTSsiz", "IELTS siz", "sertifikatsiz"]) { r = await search(page, q); assert.ok(r.sahifa.rows.some((x) => /mos-universitet/.test(x.h)) && r.sahifa.rows.some((x) => /turkiya/.test(x.h)), q); }
+  r = await search(page, "fondeyshn"); assert.ok(r.sahifa.rows.some((x) => /#foundation/.test(x.h)));
+  r = await search(page, "arxetektura"); assert.match(r.note, /arxitektura/); assert.match(r.dastur.rows[0].t, /architect/i);
+  r = await search(page, "Sapienza kontrakt"); assert.match(r.uni.rows[0].h, /uni-sapienza/); assert.ok(r.sahifa.rows.some((x) => /kalkulyator/.test(x.h)));
+  r = await search(page, "eng yaxshi universitet"); assert.ok(r.uni.n >= 145);
+  r = await search(page, "qwzxqwzx"); assert.match(r.note, /Topilmadi/); assert.ok(!r.uni && !r.dastur);
+  assert.deepEqual(page.errors, []); await page.context().close();
+});
+
+test("search: the same words in the other languages", async () => {
+  const W = { ru: ["ИТ", "бесплатно", "дешевый университет", "без IELTS", "фаундейшн", "медицина"], en: ["AI", "free", "cheap university", "without IELTS", "foundation", "medicine"], kk: ["АЙТИ", "тегін", "арзан университет", "IELTSсіз", "дайындық"], tg: ["айти", "ройгон", "донишгоҳи арзон", "бе IELTS", "тайёрӣ"], tr: ["bilişim", "ücretsiz", "ucuz üniversite", "IELTS olmadan", "hazırlık"] };
+  await Promise.all(Object.keys(W).map(async (lang) => {
+    const page = await open("izlash", { lang }); await page.waitForSelector(".fpane input"); await page.waitForTimeout(900);
+    const [f, z, c, i, y, m] = W[lang]; let r = await search(page, f); assert.ok(r.dastur?.n > 20 && !r.uni, lang + " " + f);
+    r = await search(page, z); assert.ok(r.uni?.n >= 30 && r.uni.n < 60, lang + " " + z); r = await search(page, c); assert.ok(r.uni?.n > 100, lang + " " + c);
+    r = await search(page, i); assert.ok(r.sahifa?.rows.some((x) => /turkiya/.test(x.h)), lang + " " + i); r = await search(page, y); assert.ok(r.sahifa?.rows.some((x) => /#foundation/.test(x.h)), lang + " " + y);
+    if (m) { r = await search(page, m); assert.ok(r.dastur.n < 600 && r.dastur.rows.every((x) => /^(General )?Medicine/i.test(x.t)), lang + " " + m); }
+    assert.deepEqual(page.errors, []); await page.context().close();
+  }));
+});

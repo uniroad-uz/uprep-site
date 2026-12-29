@@ -9,4 +9,6 @@ const rules = {
 export default [
   { files: ["cloudflare-worker/**/*.js", "cloudflare-worker/**/*.mjs"], languageOptions: { ecmaVersion: 2022, sourceType: "module", globals: worker }, rules },
   { files: ["assets/feedback.js", "assets/relay-config.js"], languageOptions: { ecmaVersion: 2017, sourceType: "script", globals: browser }, rules },
+  /* the app is one big function: two things with the same name silently replace each other, so that is an error here */
+  { files: ["assets/app.js"], languageOptions: { ecmaVersion: 2017, sourceType: "script" }, rules: { "no-redeclare": "error", "no-func-assign": "error", "no-dupe-keys": "error", "no-dupe-args": "error", "no-unreachable": "error", "use-isnan": "error", "valid-typeof": "error", "no-const-assign": "error", "no-sparse-arrays": "error" } },
 ];

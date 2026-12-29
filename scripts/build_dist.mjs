@@ -126,8 +126,13 @@ if (which === "public") {
   if (process.env.SITE_URL) html = html.replace("</title>", `</title>\n<link rel="canonical" href="${SITE_URL}">`)
     .replace('content="media/hero-rome.jpg"', `content="${SITE_URL}media/hero-rome.jpg"`);
 }
+// the ready first screen (assets/shell.js) is a copy of what this very build draws; the app opens with its code screen and has none
+const noShell = h => h.replace(/<link rel="preload" as="script" href="assets\/shell\.js[^>]*>\n?/, "").replace(/<script src="assets\/shell\.js[^>]*><\/script>\n?/, "");
+if (which === "app") { html = noShell(html); fs.rmSync(path.join(OUT, "assets", "shell.js"), { force: true }); }
 fs.writeFileSync(idx, html);
 if (which === "public") {
+  const sh = spawnSync(process.execPath, [path.join(ROOT, "scripts", "build_shell.mjs"), OUT], { stdio: "inherit" });
+  if (sh.status !== 0) { console.warn("shell.js was not made (no browser here?): the site works without it"); fs.writeFileSync(idx, noShell(html)); fs.rmSync(path.join(OUT, "assets", "shell.js"), { force: true }); }
   // static pages for Google, sitemap.xml and robots.txt (scripts/build_seo.py, uses SITE_URL)
   const r = spawnSync("python3", [path.join(ROOT, "scripts", "build_seo.py"), OUT], { stdio: "inherit", env: process.env });
   if (r.status !== 0) { console.error("build_seo.py failed"); process.exit(1); }

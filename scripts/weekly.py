@@ -343,6 +343,10 @@ def finish():
         print(r.stdout.strip()[-120:])
         if r.returncode:
             bad.append("build_ics ishlamadi: " + r.stderr[-200:])
+        r = subprocess.run(["node", "scripts/build_shell.mjs"], capture_output=True, text=True)
+        print(r.stdout.strip()[-120:])
+        if r.returncode:
+            bad.append("build_shell ishlamadi: " + r.stderr[-200:])
     (dbad, dold), (hbad, hold), (ibad, iold) = de_progs(), ht_progs(), it_progs()
     bad += grant_dates() + match_numbers() + uni_counts() + fee_examples() + uni_facts() + uk_courses() + dbad + hbad + ibad
     if dold:

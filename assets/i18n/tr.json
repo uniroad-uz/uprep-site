@@ -2092,7 +2092,26 @@
 "Turar joy": "Barınma",
 "Yashash puli": "Yaşam desteği",
 "Yana": "Ayrıca",
-"Kontrakt va muddatlar": "Öğrenim ücreti ve tarihler"
+"Kontrakt va muddatlar": "Öğrenim ücreti ve tarihler",
+"Kontrakti 0 € dan boshlanadigan universitetlar": "Öğrenim ücreti 0 €'dan başlayan üniversiteler",
+"Kontrakti eng arzon universitetlar": "Öğrenim ücreti en düşük üniversiteler",
+"Italiyada 0 € faqat oila daromadi past bo'lsa.": "İtalya'da 0 € yalnızca aile geliri düşükse geçerlidir.",
+"Sertifikatsiz qayerga, qanday shart bilan kirish mumkin": "Sertifikasız nereye, hangi şartla girilebilir",
+"Ariza uchun IELTS odatda shart emas: ball yetmasa, 1 yil tayyorlov": "Başvuru için IELTS genelde gerekmez: puan yetmezse 1 yıl hazırlık",
+"Xato topdingizmi?": "Hata mı buldunuz?",
+"Shu sahifada xato topdingizmi?": "Bu sayfada hata mı buldunuz?",
+"Sahifa:": "Sayfa:",
+"Nima noto'g'ri?": "Ne yanlış?",
+"Havola ochilmaydi": "Bağlantı açılmıyor",
+"Tarjima": "Çeviri",
+"To'g'risi qanday? (ixtiyoriy)": "Doğrusu nedir? (isteğe bağlı)",
+"Rasmiy sahifa havolasi bo'lsa, qo'shing": "Resmî sayfanın bağlantısı varsa ekleyin",
+"Nima noto'g'ri ekanini tanlang yoki yozing.": "Neyin yanlış olduğunu seçin veya yazın.",
+"Rahmat! Xabaringiz yetib bordi. Rasmiy sahifadan tekshiramiz.": "Teşekkürler! Mesajınız ulaştı. Resmî sayfadan kontrol edeceğiz.",
+"Internet yo'q. Internet qaytgach yana yuboring.": "İnternet yok. Bağlantı gelince yeniden gönderin.",
+"Qisqa vaqtda juda ko'p xabar yuborildi. 10 daqiqadan keyin qayta urinib ko'ring.": "Kısa sürede çok fazla mesaj gönderildi. 10 dakika sonra yeniden deneyin.",
+"Xatolik: xabar yuborilmadi.": "Hata: mesaj gönderilemedi.",
+"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Mesajla birlikte yalnızca sayfa adresi, cihaz ve tarayıcı türü ile dil gönderilir."
 },
 "p": [
 [
@@ -3138,6 +3157,10 @@
 [
 "^Tavsiya etilgan kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
 "Tavsiye edilen tarih: $1"
+],
+[
+"^«(.+)» topilmadi\\. «(.+)» bo'yicha natijalar\\.$",
+"«$1» bulunamadı. «$2» için sonuçlar."
 ]
 ]
 }

@@ -2088,7 +2088,26 @@
 "Turar joy": "Housing",
 "Yashash puli": "Money for living",
 "Yana": "Also",
-"Kontrakt va muddatlar": "Tuition and deadlines"
+"Kontrakt va muddatlar": "Tuition and deadlines",
+"Kontrakti 0 € dan boshlanadigan universitetlar": "Universities with tuition from 0 €",
+"Kontrakti eng arzon universitetlar": "Universities with the lowest tuition",
+"Italiyada 0 € faqat oila daromadi past bo'lsa.": "In Italy 0 € is only for a low family income.",
+"Sertifikatsiz qayerga, qanday shart bilan kirish mumkin": "Where you can apply without a certificate, and on what terms",
+"Ariza uchun IELTS odatda shart emas: ball yetmasa, 1 yil tayyorlov": "IELTS is usually not needed to apply: if the score is too low, 1 preparatory year",
+"Xato topdingizmi?": "Found a mistake?",
+"Shu sahifada xato topdingizmi?": "Found a mistake on this page?",
+"Sahifa:": "Page:",
+"Nima noto'g'ri?": "What is wrong?",
+"Havola ochilmaydi": "A link does not open",
+"Tarjima": "Translation",
+"To'g'risi qanday? (ixtiyoriy)": "What is correct? (optional)",
+"Rasmiy sahifa havolasi bo'lsa, qo'shing": "Add a link to the official page if you have one",
+"Nima noto'g'ri ekanini tanlang yoki yozing.": "Choose or write what is wrong.",
+"Rahmat! Xabaringiz yetib bordi. Rasmiy sahifadan tekshiramiz.": "Thank you! Your message has arrived. We will check it against the official page.",
+"Internet yo'q. Internet qaytgach yana yuboring.": "No internet. Send it again when you are back online.",
+"Qisqa vaqtda juda ko'p xabar yuborildi. 10 daqiqadan keyin qayta urinib ko'ring.": "Too many messages in a short time. Try again in 10 minutes.",
+"Xatolik: xabar yuborilmadi.": "Error: the message was not sent.",
+"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Only the page address, the type of device and browser, and the language are sent with the message."
 },
 "p": [
 [
@@ -3138,6 +3157,10 @@
 [
 "^Tavsiya etilgan kun: (\\d\\d\\.\\d\\d\\.\\d{4})$",
 "Advised date: $1"
+],
+[
+"^«(.+)» topilmadi\\. «(.+)» bo'yicha natijalar\\.$",
+"Nothing found for “$1”. Showing results for “$2”."
 ]
 ]
 }
