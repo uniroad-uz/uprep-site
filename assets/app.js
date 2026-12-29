@@ -2370,7 +2370,7 @@
     b.onclick = function(){
       var x = trOf(u.id), s = soonest(p.t), v = s ? s.v : "";
       if(on()){ plSet(u.id, plOf(x).filter(function(y){ return y.n !== p.name; })); toast("Dastur rejadan olib tashlandi"); }
-      else { if(!isFav(u.id)) toggleFav(u.id); plSet(u.id, plOf(x).concat([{n:p.name, d:v}])); toast(v ? "Dastur va muddati «Mening rejam»ga qo'shildi" : "Dastur «Mening rejam»ga qo'shildi"); }
+      else { if(!isFav(u.id)) toggleFav(u.id); plSet(u.id, plOf(x).concat([s && s.ap ? {n:p.name, d:v, ap:1} : {n:p.name, d:v}])); toast(v ? "Dastur va muddati «Mening rejam»ga qo'shildi" : "Dastur «Mening rejam»ga qo'shildi"); }
       all.forEach(function(h){ h.paint(); }); Array.prototype.forEach.call(document.querySelectorAll(".btn.fav"), function(f){ if(f.paint) f.paint(); });
     };
     b.paint(); return b;
@@ -2551,13 +2551,16 @@
     c = CM[c] ? c : planC() || "italiya"; var L = docGroups(c).reduce(function(a, g){ return a.concat(g.items); }, []), all = docsAll(L).length, left = docsLeft(L);
     return {all:all, done:all - left.length, next:left[0] || null, href:"hujjatlarim/" + c};
   }
+  /* the dates of the saved universities. Once every course chosen there has its own last day, only those days count: a general date can be for other courses or another semester */
   function favDeadlines(){
-    var L = []; FAV.map(uniById).filter(Boolean).forEach(function(u){ arr(u.deadlines).forEach(function(d){ var dd = !d.open && deadline(d.date); if(dd && daysLeft(dd) >= 0) L.push({u:u, d:dd, x:d}); }); var m = myDue(u), t = trOf(u.id), ps = arr(t.ps), many = ps.length > 1; if(t.s || t.rej) return;
-      if(many) ps.forEach(function(y, i){
-        var d = y.d && deadline(y.d); if(!d || daysLeft(d) < 0 || ps.some(function(z, j){ return j < i && z.d === y.d; })) return;
-        L.push({u:u, d:d, x:{date:y.d, label:T("Tanlagan dasturimning oxirgi kuni") + ": " + ps.filter(function(z){ return z.d === y.d; }).map(function(z){ return z.n; }).join(", ")}});
-      });
-      if(m && daysLeft(m.d) >= 0 && !(many && ps.some(function(y){ return y.d === m.date; }))) L.push({u:u, d:m.d, x:{date:m.date, label:"Tanlagan dasturimning oxirgi kuni"}}); });
+    var L = [], w = T("Ariza muddati"), sp = ", " + T("bahorda boshlash uchun"); w = " (" + w.charAt(0).toLowerCase() + w.slice(1) + ")"; function nm(y){ return y.n + (y.ap ? sp : ""); } function add(u, v, label){ var d = v && deadline(v); if(d && daysLeft(d) >= 0) L.push({u:u, d:d, x:{date:v, label:label}}); }
+    FAV.map(uniById).filter(Boolean).forEach(function(u){
+      var t = trOf(u.id), m = myDue(u), ps = plOf(t), many = ps.length > 1;
+      if(many ? !ps.every(function(y){ return y.d && deadline(y.d); }) : !m) arr(u.deadlines).forEach(function(d){ if(!d.open) add(u, d.date, d.label); });
+      if(t.s || t.rej) return;
+      if(many) ps.forEach(function(y, i){ if(!ps.some(function(z, j){ return j < i && z.d === y.d; })) add(u, y.d, ps.filter(function(z){ return z.d === y.d; }).map(nm).join(", ") + w); });
+      if(m && !(many && ps.some(function(y){ return y.d === m.date; }))) add(u, m.date, ps.length === 1 ? (ps[0].d === m.date ? nm(ps[0]) : ps[0].n) + w : "Tanlagan dasturimning oxirgi kuni");
+    });
     return L.sort(function(a, b){ return a.d - b.d; });
   }
   function lvlName(v){ return v === "fy" ? "Foundation" : v === "ma" ? "Magistratura" : "Bakalavr"; }

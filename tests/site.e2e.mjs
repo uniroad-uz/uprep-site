@@ -94,3 +94,15 @@ test("nothing found: the filter that is in the way can be removed alone", async 
   await to(page, "buyuk-britaniya/universitetlar?q=qwzx", ".empty"); assert.match(await page.innerText(".empty"), /Boshqa nom/);
   assert.deepEqual(page.errors, []); await page.context().close();
 });
+
+test("the plan counts to the last day of the saved programme, not to a general date of its university", async () => {
+  const page = await open("germaniya/universitetlar/freiburg"); await page.waitForSelector(".pt-r .heart");
+  const plan = async () => { await to(page, "rejam", ".pc-due"); await page.waitForTimeout(300); return page.evaluate(() => ({ top: document.querySelector(".pc-due").innerText, list: [...document.querySelectorAll(".dues li")].map((x) => x.innerText.replace(/\s+/g, " ")) })); };
+  await page.evaluate(() => [...document.querySelectorAll(".btn.fav")][0].click()); let r = await plan(); assert.match(r.top, /08\.04\.2027/); // only the university is saved: its own dates
+  await to(page, "germaniya/universitetlar/freiburg?daraja=Bakalavr&dastur=Liberal%20Arts%20and%20Sciences".split("?")[0], ".pt-r .heart"); await page.click('.pg-t button[data-v="Bakalavr"], .chips button[data-v="Bakalavr"]'); await page.click(".pt-r .heart"); r = await plan();
+  assert.match(r.top, /15\.07\.2027/); assert.match(r.top, /Freiburg: Liberal Arts and Sciences/); assert.equal(r.list.length, 1, JSON.stringify(r.list)); assert.match(r.list[0], /Liberal Arts and Sciences/);
+  await to(page, "germaniya/universitetlar/freiburg", ".pt-r .heart"); await page.click('.chips button[data-v="Magistratura"]'); const second = await page.innerText(".pt-r .pt-n b"); await page.click(".pt-r .heart"); r = await plan();
+  assert.ok(r.list.length <= 2 && r.list.some((x) => x.includes(second)) && r.list.some((x) => x.includes("Liberal Arts")), JSON.stringify(r.list)); assert.doesNotMatch(r.list.join(), /yozgi semestr/);
+  if (/15\.01\.2027/.test(r.top)) assert.match(r.top, /bahorda boshlash uchun/); // a day for a start in spring says so
+  assert.deepEqual(page.errors, []); await page.context().close();
+});
