@@ -811,7 +811,11 @@
         ],
         "note": "Ro'yxatga pullik magistratura dasturlari ham kiradi.",
         "src": "https://uni-freiburg.de/en/studies/degree-programmes/"
-      }
+      },
+      "fs": [
+        1500,
+        1500
+      ]
     },
     {
       "id": "heidelberg",
@@ -888,7 +892,11 @@
             "k": "cut"
           }
         ]
-      }
+      },
+      "fs": [
+        1500,
+        1500
+      ]
     },
     {
       "id": "kit",
@@ -948,7 +956,11 @@
         "v": "Ingliz tili B2",
         "n": "Aniq talab dastur sahifasida.",
         "src": "https://www.sle.kit.edu/english/vorstudium/master-computational-modeling-engineering.php"
-      }
+      },
+      "fs": [
+        1500,
+        1500
+      ]
     },
     {
       "id": "mannheim",
@@ -999,7 +1011,11 @@
         ],
         "note": "Biznes maktabining (MBS) pullik dasturlari hisobga kirmagan.",
         "src": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/"
-      }
+      },
+      "fs": [
+        1500,
+        1500
+      ]
     },
     {
       "id": "stuttgart",
@@ -1057,7 +1073,11 @@
           "Water Resources Engineering and Management (WAREM)"
         ],
         "src": "https://www.uni-stuttgart.de/en/study/study-programs/"
-      }
+      },
+      "fs": [
+        1500,
+        1500
+      ]
     },
     {
       "id": "tuebingen",
@@ -1140,7 +1160,11 @@
         ],
         "note": "Qabul uchun nemis tili so'ralmaydi. Ayrimlarida qo'shimcha til yoki nemis tilidagi tanlov fanlari bor.",
         "src": "https://uni-tuebingen.de/en/international/study-in-tuebingen/degree-seeking-students/programs-and-modules-for-international-students/international-degree-programs/"
-      }
+      },
+      "fs": [
+        1500,
+        1500
+      ]
     },
     {
       "id": "fau",
@@ -1223,7 +1247,11 @@
           "Standards of Decision-Making Across Cultures"
         ],
         "src": "https://www.fau.eu/studying/degree-programs/special-ways-to-study/international-degree-programs/"
-      }
+      },
+      "fs": [
+        1000,
+        6000
+      ]
     },
     {
       "id": "tum",
@@ -1364,7 +1392,11 @@
           }
         ]
       },
-      "applyUrl": "https://www.tum.de/en/studies/application"
+      "applyUrl": "https://www.tum.de/en/studies/application",
+      "fs": [
+        2300,
+        3400
+      ]
     },
     {
       "id": "lmu",
@@ -2986,7 +3018,11 @@
           "Robotics (in Cham)"
         ],
         "src": "https://www.th-deg.de/studying-in-english"
-      }
+      },
+      "fs": [
+        500,
+        500
+      ]
     },
     {
       "id": "hochschule-rhein-waal",

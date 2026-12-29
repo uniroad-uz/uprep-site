@@ -2070,9 +2070,35 @@
 "Fuqaroligingizni tanlasangiz, sizga mos grantlarni ko'rsatamiz.": "Vatandaşlığınızı seçin, size uygun bursları gösterelim.",
 "Faqat ingliz tilidagi dasturlar hisobga olingan.": "Yalnızca İngilizce programlar sayıldı.",
 "/ yil": "/ yıl",
-"Davlat bo'yicha umumiy muddat": "Ülke geneli tarih"
+"Davlat bo'yicha umumiy muddat": "Ülke geneli tarih",
+"Yillik summa ikki semestr uchun hisoblandi:": "Yıllık tutar iki dönem için hesaplandı:",
+"Universitetning umumiy muddatlari": "Üniversitenin genel tarihleri",
+"Kontrakt va yashash uchun yordam": "Öğrenim ücreti ve yaşam desteği",
+"Kontraktning katta qismi": "Öğrenim ücretinin büyük kısmı",
+"Kontrakt qoplanadi": "Öğrenim ücreti karşılanır",
+"Yashash uchun yordam": "Yaşam desteği",
+"Faqat narx chegarasini olib tashlash": "Yalnızca fiyat sınırını kaldır",
+"Faqat joy filtrini olib tashlash": "Yalnızca yer filtresini kaldır",
+"Faqat oliygoh turini olib tashlash": "Yalnızca üniversite türünü kaldır",
+"Faqat ta'lim darajasini olib tashlash": "Yalnızca öğrenim düzeyini kaldır",
+"Faqat qidiruv so'zini o'chirish": "Yalnızca arama kelimesini sil",
+"Mos universitet topilmadi": "Uygun üniversite bulunamadı",
+"Ro'yxatimizda bu narxda tanlovingizga mos universitet yo'q.": "Listemizde seçiminize uygun, bu fiyatta üniversite yok.",
+"Tanlangan filtrlarning hammasiga birdan mos universitet yo'q.": "Seçilen tüm filtrelere aynı anda uyan üniversite yok.",
+"Shu davlat stipendiyalarini ko'rish": "Bu ülkenin bursları",
+"Stipendiyalarni ko'rish": "Burslara bak",
+"Hammasini tozalash": "Hepsini temizle",
+"Ro'yxat va narxlar qanday tuzilgan": "Liste ve fiyatlar nasıl hazırlandı",
+"Turar joy": "Barınma",
+"Yashash puli": "Yaşam desteği",
+"Yana": "Ayrıca",
+"Kontrakt va muddatlar": "Öğrenim ücreti ve tarihler"
 },
 "p": [
+[
+"^2 × (.+) / semestr$",
+"2 × $1 / dönem"
+],
 [
 "^Saqlanganlar: (\\d+) ta$",
 "Kaydedilenler: $1"

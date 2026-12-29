@@ -661,7 +661,26 @@
           "c": "KZ",
           "own": 1
         }
-      ]
+      ],
+      "gives": [
+        [
+          "Kontrakt",
+          "To'liq qoplanadi"
+        ],
+        [
+          "Oylik stipendiya",
+          "43 700 Ft. Doktoranturada 140 000–180 000 Ft"
+        ],
+        [
+          "Turar joy",
+          "Yotoqxona yoki oyiga 40 000 Ft"
+        ],
+        [
+          "Yana",
+          "Tibbiy sug'urta"
+        ]
+      ],
+      "gap": "Yashash xarajatlarining bir qismini o'zingiz to'lashingiz kerak bo'lishi mumkin."
     },
     {
       "name": "Universitetning o'z chegirmalari",
@@ -759,7 +778,11 @@
       },
       "_m": {
         "x": 1
-      }
+      },
+      "fs": [
+        3600,
+        12000
+      ]
     },
     {
       "id": "elte",
@@ -886,7 +909,11 @@
             7
           ]
         }
-      }
+      },
+      "fs": [
+        1990,
+        8000
+      ]
     },
     {
       "id": "bme",
@@ -982,7 +1009,11 @@
           ]
         },
         "x": 1
-      }
+      },
+      "fs": [
+        2200,
+        4000
+      ]
     },
     {
       "id": "corvinus",
@@ -1323,7 +1354,11 @@
           ]
         },
         "x": 2
-      }
+      },
+      "fs": [
+        1600,
+        8000
+      ]
     },
     {
       "id": "pecs",
@@ -1471,7 +1506,11 @@
             6
           ]
         }
-      }
+      },
+      "fs": [
+        2000,
+        5500
+      ]
     },
     {
       "id": "mate",
@@ -1572,7 +1611,11 @@
             6
           ]
         }
-      }
+      },
+      "fs": [
+        1500,
+        3300
+      ]
     },
     {
       "id": "obuda",
@@ -1653,7 +1696,11 @@
             6
           ]
         }
-      }
+      },
+      "fs": [
+        2500,
+        3600
+      ]
     },
     {
       "id": "sze",
@@ -1840,7 +1887,11 @@
             5.5
           ]
         }
-      }
+      },
+      "fs": [
+        1800,
+        3500
+      ]
     },
     {
       "id": "pannon",
@@ -2041,7 +2092,11 @@
             5.5
           ]
         }
-      }
+      },
+      "fs": [
+        3000,
+        3300
+      ]
     },
     {
       "id": "metu",
@@ -2131,7 +2186,11 @@
             6
           ]
         }
-      }
+      },
+      "fs": [
+        3500,
+        4990
+      ]
     },
     {
       "id": "nje",
@@ -2196,7 +2255,11 @@
             5.5
           ]
         }
-      }
+      },
+      "fs": [
+        2750,
+        3600
+      ]
     },
     {
       "id": "sopron",
@@ -2260,7 +2323,12 @@
             5.5
           ]
         }
-      }
+      },
+      "fs": [
+        1850,
+        3000,
+        "$"
+      ]
     },
     {
       "id": "eszterhazy",
@@ -2334,7 +2402,11 @@
             5.5
           ]
         }
-      }
+      },
+      "fs": [
+        2500,
+        5200
+      ]
     },
     {
       "id": "kre",
@@ -2401,7 +2473,11 @@
             5.5
           ]
         }
-      }
+      },
+      "fs": [
+        1200,
+        3600
+      ]
     },
     {
       "id": "ppke",
@@ -2484,7 +2560,12 @@
             5.5
           ]
         }
-      }
+      },
+      "fs": [
+        800000,
+        1700000,
+        "Ft"
+      ]
     }
   ],
   "uniNote": "Ro'yxatda biz tanlagan 20 ta asosiy universitet bor: hammasida ingliz tilida kamida bitta to'liq dastur bor va hammasi Stipendium Hungaricum'da qatnashadi. Bu reyting emas: Vengriyadagi barcha oliygohlar ro'yxati rektorlar konferensiyasi (MRK) saytida. To'lov va muddatlar oliygohlarning o'z portallaridan, imkon bo'lgan joyda O'zbekiston fuqaroligi tanlangan holda olindi: boshqa fuqarolik uchun farq qilishi mumkin. Stipendium Hungaricum'da qaysi dastur borligini stipendiumhungaricum.hu saytidagi Study Finder'da tekshiring: davlatingiz uchun ochiq yo'nalishlargina chiqadi. Stipendiya bilan kirganlar qabul to'lovlarini to'lamaydi. Ayrim oliygohlar 2027/28 narxlarini hali e'lon qilmagan: bunday joyda oxirgi e'lon qilingan yil yozilgan.",

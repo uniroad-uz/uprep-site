@@ -354,7 +354,8 @@
         {
           "l": "m",
           "k": "full",
-          "d": "29.01.2026"
+          "d": "29.01.2026",
+          "p": 1
         }
       ]
     },
@@ -366,7 +367,8 @@
       "_g": [
         {
           "l": "bm",
-          "k": "full"
+          "k": "full",
+          "p": 1
         }
       ]
     },
@@ -1125,6 +1127,20 @@
         "k": "full",
         "x": 1
       }
+    ],
+    "gives": [
+      [
+        "Kontrakt",
+        "0 €"
+      ],
+      [
+        "Stipendiya",
+        "Yiliga kamida 7 171,11 € (boshqa shahardan kelganlarga, 2026/27)"
+      ],
+      [
+        "Yana",
+        "Ko'p viloyatda ovqat yoki yotoqxona"
+      ]
     ]
   }
 }
