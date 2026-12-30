@@ -2109,7 +2109,27 @@
 "Internet yo'q. Internet qaytgach yana yuboring.": "Нет интернета. Отправьте ещё раз, когда он появится.",
 "Qisqa vaqtda juda ko'p xabar yuborildi. 10 daqiqadan keyin qayta urinib ko'ring.": "Слишком много сообщений за короткое время. Попробуйте снова через 10 минут.",
 "Xatolik: xabar yuborilmadi.": "Ошибка: сообщение не отправлено.",
-"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Вместе с сообщением отправляются только адрес страницы, тип устройства и браузера, а также язык."
+"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Вместе с сообщением отправляются только адрес страницы, тип устройства и браузера, а также язык.",
+"Uniroad: chet elda o'qish": "Uniroad: учёба за рубежом",
+"Test yoki suhbat:": "Тест или собеседование:",
+"Kirish imtihonisiz, hujjatlar asosida": "Без вступительного экзамена, по документам",
+"Diplomda kamida shu bahoga teng natija kerak:": "В дипломе нужен результат не ниже эквивалента этой оценки:",
+"Diplom bahosi, nemis shkalasida:": "Оценка диплома по немецкой шкале:",
+"Kontrakt oila daromadi yoki dasturga qarab, sizniki hali aniq emas:": "Оплата зависит от дохода семьи или программы, ваша сумма пока не известна:",
+"Shu yo'nalishdagi dasturlar:": "Программы этого направления:",
+"Tekshirish kerak": "Нужно проверить",
+"Hal qiluvchi bitta shart rasmiy sahifada yozilmagan yoki dasturga bog'liq: avval shuni aniqlang.": "Решающее условие не указано на официальной странице или зависит от программы: сначала уточните его.",
+"Mos kelmaydi": "Не подходит",
+"Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan talablarni solishtiramiz: dastur sahifasida yana boshqa shart bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "Это не гарантия поступления. Мы сравниваем только требования, указанные на официальных страницах: на странице программы могут быть и другие условия. Расходы на жизнь и сумма для визы здесь не учтены.",
+"Hozircha hisoblangan xarajat": "Посчитано на данный момент",
+"Kontrakt kiritilmagan": "Оплата за учёбу не указана",
+"Keyingi har bir yil, kontraktsiz": "Каждый следующий год, без оплаты за учёбу",
+"Yana dastur qo'shish": "Добавить ещё программу",
+"oxirgi kun": "последний день",
+"o'zingiz yozgan sana": "дата, которую указали вы",
+"Ariza muddati tasdiqlanmagan": "Срок подачи не подтверждён",
+"Rasmiy sahifadan tekshirish": "Проверить на официальной странице",
+"Muddat: tanlangan darajaning eng yaqin sanasi. Qaysi dasturga tegishli bo'lsa, ostida yozilgan. Boshqa dasturning sanasi boshqacha bo'lishi mumkin.": "Срок: ближайшая дата выбранного уровня. Под ней указано, к какой программе она относится. У другой программы дата может отличаться."
 },
 "p": [
 [
@@ -3159,6 +3179,30 @@
 [
 "^«(.+)» topilmadi\\. «(.+)» bo'yicha natijalar\\.$",
 "«$1» не найдено. Показаны результаты по слову «$2»."
+],
+[
+"^Mos kelmaydigan dasturlar: (\\d+)$",
+"Не подходят программы: $1"
+],
+[
+"^Boshqa dasturlar: (\\d+)$",
+"Другие программы: $1"
+],
+[
+"^(\\d+) ta javobni ko'rish yoki o'zgartirish$",
+"Посмотреть или изменить ответы: $1"
+],
+[
+"^Muddat o'tgan: (.+)$",
+"Срок прошёл: $1"
+],
+[
+"^(\\d+) ta universitetni taqqoslash$",
+"Сравнить университеты: $1"
+],
+[
+"^(\\d[\\d\\s]*) € gacha$",
+"до $1 €"
 ]
 ]
 }

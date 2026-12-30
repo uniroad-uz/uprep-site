@@ -2107,7 +2107,27 @@
 "Internet yo'q. Internet qaytgach yana yuboring.": "No internet. Send it again when you are back online.",
 "Qisqa vaqtda juda ko'p xabar yuborildi. 10 daqiqadan keyin qayta urinib ko'ring.": "Too many messages in a short time. Try again in 10 minutes.",
 "Xatolik: xabar yuborilmadi.": "Error: the message was not sent.",
-"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Only the page address, the type of device and browser, and the language are sent with the message."
+"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Only the page address, the type of device and browser, and the language are sent with the message.",
+"Uniroad: chet elda o'qish": "Uniroad: study abroad",
+"Test yoki suhbat:": "Test or interview:",
+"Kirish imtihonisiz, hujjatlar asosida": "No entrance exam, decided on documents",
+"Diplomda kamida shu bahoga teng natija kerak:": "Your degree needs a result equal to at least this mark:",
+"Diplom bahosi, nemis shkalasida:": "Degree grade on the German scale:",
+"Kontrakt oila daromadi yoki dasturga qarab, sizniki hali aniq emas:": "The fee depends on family income or the programme, yours is not known yet:",
+"Shu yo'nalishdagi dasturlar:": "Programmes in this field:",
+"Tekshirish kerak": "Needs checking",
+"Hal qiluvchi bitta shart rasmiy sahifada yozilmagan yoki dasturga bog'liq: avval shuni aniqlang.": "A deciding condition is not on the official page or depends on the programme: find that out first.",
+"Mos kelmaydi": "Does not fit",
+"Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan talablarni solishtiramiz: dastur sahifasida yana boshqa shart bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "This is not a guarantee of admission. We only compare the requirements written on official pages: the programme page may have further conditions. Living costs and the money needed for the visa are not counted here.",
+"Hozircha hisoblangan xarajat": "Counted so far",
+"Kontrakt kiritilmagan": "Tuition fee not entered",
+"Keyingi har bir yil, kontraktsiz": "Each following year, without tuition",
+"Yana dastur qo'shish": "Add another programme",
+"oxirgi kun": "last day",
+"o'zingiz yozgan sana": "the date you entered",
+"Ariza muddati tasdiqlanmagan": "Deadline not confirmed",
+"Rasmiy sahifadan tekshirish": "Check the official page",
+"Muddat: tanlangan darajaning eng yaqin sanasi. Qaysi dasturga tegishli bo'lsa, ostida yozilgan. Boshqa dasturning sanasi boshqacha bo'lishi mumkin.": "Deadline: the nearest date for the chosen level. The line under it says which programme it is for. Another programme may have a different date."
 },
 "p": [
 [
@@ -3161,6 +3181,30 @@
 [
 "^«(.+)» topilmadi\\. «(.+)» bo'yicha natijalar\\.$",
 "Nothing found for “$1”. Showing results for “$2”."
+],
+[
+"^Mos kelmaydigan dasturlar: (\\d+)$",
+"Programmes that do not fit: $1"
+],
+[
+"^Boshqa dasturlar: (\\d+)$",
+"Other programmes: $1"
+],
+[
+"^(\\d+) ta javobni ko'rish yoki o'zgartirish$",
+"See or change your $1 answers"
+],
+[
+"^Muddat o'tgan: (.+)$",
+"Deadline passed: $1"
+],
+[
+"^(\\d+) ta universitetni taqqoslash$",
+"Compare $1 universities"
+],
+[
+"^(\\d[\\d\\s]*) € gacha$",
+"up to $1 €"
 ]
 ]
 }

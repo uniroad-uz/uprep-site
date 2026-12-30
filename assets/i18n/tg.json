@@ -2113,7 +2113,27 @@
 "Internet yo'q. Internet qaytgach yana yuboring.": "Интернет нест. Вақте барқарор шуд, боз фиристед.",
 "Qisqa vaqtda juda ko'p xabar yuborildi. 10 daqiqadan keyin qayta urinib ko'ring.": "Дар муддати кӯтоҳ паёмҳои зиёд фиристода шуд. Баъди 10 дақиқа боз кӯшиш кунед.",
 "Xatolik: xabar yuborilmadi.": "Хато: паём фиристода нашуд.",
-"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Бо паём танҳо суроғаи саҳифа, навъи дастгоҳ ва браузер ва забон фиристода мешавад."
+"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Бо паём танҳо суроғаи саҳифа, навъи дастгоҳ ва браузер ва забон фиристода мешавад.",
+"Uniroad: chet elda o'qish": "Uniroad: таҳсил дар хориҷа",
+"Test yoki suhbat:": "Тест ё суҳбат:",
+"Kirish imtihonisiz, hujjatlar asosida": "Бе имтиҳони қабул, аз рӯи ҳуҷҷатҳо",
+"Diplomda kamida shu bahoga teng natija kerak:": "Дар диплом натиҷаи камаш ба ин баҳо баробар лозим:",
+"Diplom bahosi, nemis shkalasida:": "Баҳои диплом аз рӯи ҷадвали олмонӣ:",
+"Kontrakt oila daromadi yoki dasturga qarab, sizniki hali aniq emas:": "Пардохт ба даромади оила ё барнома вобаста аст, маблағи шумо ҳоло маълум нест:",
+"Shu yo'nalishdagi dasturlar:": "Барномаҳои ин самт:",
+"Tekshirish kerak": "Санҷидан лозим",
+"Hal qiluvchi bitta shart rasmiy sahifada yozilmagan yoki dasturga bog'liq: avval shuni aniqlang.": "Шарти ҳалкунанда дар саҳифаи расмӣ навишта нашудааст ё ба барнома вобаста аст: аввал ҳаминро аниқ кунед.",
+"Mos kelmaydi": "Мувофиқ нест",
+"Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan talablarni solishtiramiz: dastur sahifasida yana boshqa shart bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "Ин кафолати қабул нест. Мо танҳо талаботи дар саҳифаҳои расмӣ навишташударо муқоиса мекунем: дар саҳифаи барнома боз шартҳои дигар буда метавонанд. Хароҷоти зиндагӣ ва маблағи барои виза лозима дар ин ҷо ҳисоб нашудааст.",
+"Hozircha hisoblangan xarajat": "Хароҷоти то ҳол ҳисобшуда",
+"Kontrakt kiritilmagan": "Пардохти таҳсил ворид нашудааст",
+"Keyingi har bir yil, kontraktsiz": "Ҳар соли баъдӣ, бе пардохти таҳсил",
+"Yana dastur qo'shish": "Боз барнома илова кардан",
+"oxirgi kun": "рӯзи охирин",
+"o'zingiz yozgan sana": "санае, ки худатон навиштед",
+"Ariza muddati tasdiqlanmagan": "Мӯҳлати ариза тасдиқ нашудааст",
+"Rasmiy sahifadan tekshirish": "Аз саҳифаи расмӣ санҷидан",
+"Muddat: tanlangan darajaning eng yaqin sanasi. Qaysi dasturga tegishli bo'lsa, ostida yozilgan. Boshqa dasturning sanasi boshqacha bo'lishi mumkin.": "Мӯҳлат: наздиктарин санаи дараҷаи интихобшуда. Ба кадом барнома тааллуқ доштанаш дар зераш навишта шудааст. Санаи барномаи дигар метавонад дигар бошад."
 },
 "p": [
 [
@@ -3163,6 +3183,30 @@
 [
 "^«(.+)» topilmadi\\. «(.+)» bo'yicha natijalar\\.$",
 "«$1» ёфт нашуд. Натиҷаҳо барои «$2»."
+],
+[
+"^Mos kelmaydigan dasturlar: (\\d+)$",
+"Барномаҳои номувофиқ: $1"
+],
+[
+"^Boshqa dasturlar: (\\d+)$",
+"Барномаҳои дигар: $1"
+],
+[
+"^(\\d+) ta javobni ko'rish yoki o'zgartirish$",
+"Дидан ё тағйир додани $1 ҷавоб"
+],
+[
+"^Muddat o'tgan: (.+)$",
+"Мӯҳлат гузашт: $1"
+],
+[
+"^(\\d+) ta universitetni taqqoslash$",
+"Муқоисаи $1 донишгоҳ"
+],
+[
+"^(\\d[\\d\\s]*) € gacha$",
+"то $1 €"
 ]
 ]
 }

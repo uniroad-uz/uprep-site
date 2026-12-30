@@ -2111,7 +2111,27 @@
 "Internet yo'q. Internet qaytgach yana yuboring.": "İnternet yok. Bağlantı gelince yeniden gönderin.",
 "Qisqa vaqtda juda ko'p xabar yuborildi. 10 daqiqadan keyin qayta urinib ko'ring.": "Kısa sürede çok fazla mesaj gönderildi. 10 dakika sonra yeniden deneyin.",
 "Xatolik: xabar yuborilmadi.": "Hata: mesaj gönderilemedi.",
-"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Mesajla birlikte yalnızca sayfa adresi, cihaz ve tarayıcı türü ile dil gönderilir."
+"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Mesajla birlikte yalnızca sayfa adresi, cihaz ve tarayıcı türü ile dil gönderilir.",
+"Uniroad: chet elda o'qish": "Uniroad: yurt dışında eğitim",
+"Test yoki suhbat:": "Sınav veya mülakat:",
+"Kirish imtihonisiz, hujjatlar asosida": "Giriş sınavı yok, belgelere göre",
+"Diplomda kamida shu bahoga teng natija kerak:": "Diplomada en az bu nota denk sonuç gerekir:",
+"Diplom bahosi, nemis shkalasida:": "Diploma notu, Alman sistemine göre:",
+"Kontrakt oila daromadi yoki dasturga qarab, sizniki hali aniq emas:": "Ücret aile gelirine veya programa bağlı, sizinki henüz belli değil:",
+"Shu yo'nalishdagi dasturlar:": "Bu alandaki programlar:",
+"Tekshirish kerak": "Kontrol gerekli",
+"Hal qiluvchi bitta shart rasmiy sahifada yozilmagan yoki dasturga bog'liq: avval shuni aniqlang.": "Belirleyici bir şart resmî sayfada yazmıyor veya programa bağlı: önce onu öğrenin.",
+"Mos kelmaydi": "Uygun değil",
+"Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan talablarni solishtiramiz: dastur sahifasida yana boshqa shart bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "Bu bir kabul garantisi değildir. Yalnızca resmî sayfalarda yazan şartları karşılaştırıyoruz: program sayfasında başka şartlar da olabilir. Yaşam gideri ve vize için gereken tutar burada hesaba katılmadı.",
+"Hozircha hisoblangan xarajat": "Şimdilik hesaplanan gider",
+"Kontrakt kiritilmagan": "Öğrenim ücreti girilmedi",
+"Keyingi har bir yil, kontraktsiz": "Sonraki her yıl, öğrenim ücreti hariç",
+"Yana dastur qo'shish": "Başka program ekle",
+"oxirgi kun": "son gün",
+"o'zingiz yozgan sana": "sizin yazdığınız tarih",
+"Ariza muddati tasdiqlanmagan": "Başvuru tarihi doğrulanmadı",
+"Rasmiy sahifadan tekshirish": "Resmî sayfadan kontrol et",
+"Muddat: tanlangan darajaning eng yaqin sanasi. Qaysi dasturga tegishli bo'lsa, ostida yozilgan. Boshqa dasturning sanasi boshqacha bo'lishi mumkin.": "Tarih: seçilen düzeyin en yakın tarihi. Hangi programa ait olduğu altında yazar. Başka bir programın tarihi farklı olabilir."
 },
 "p": [
 [
@@ -3161,6 +3181,30 @@
 [
 "^«(.+)» topilmadi\\. «(.+)» bo'yicha natijalar\\.$",
 "«$1» bulunamadı. «$2» için sonuçlar."
+],
+[
+"^Mos kelmaydigan dasturlar: (\\d+)$",
+"Uygun olmayan programlar: $1"
+],
+[
+"^Boshqa dasturlar: (\\d+)$",
+"Diğer programlar: $1"
+],
+[
+"^(\\d+) ta javobni ko'rish yoki o'zgartirish$",
+"$1 cevabı gör veya değiştir"
+],
+[
+"^Muddat o'tgan: (.+)$",
+"Süresi geçti: $1"
+],
+[
+"^(\\d+) ta universitetni taqqoslash$",
+"$1 üniversiteyi karşılaştır"
+],
+[
+"^(\\d[\\d\\s]*) € gacha$",
+"en fazla $1 €"
 ]
 ]
 }

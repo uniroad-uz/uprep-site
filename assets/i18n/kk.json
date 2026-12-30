@@ -2113,7 +2113,27 @@
 "Internet yo'q. Internet qaytgach yana yuboring.": "Интернет жоқ. Интернет қосылғанда қайта жіберіңіз.",
 "Qisqa vaqtda juda ko'p xabar yuborildi. 10 daqiqadan keyin qayta urinib ko'ring.": "Қысқа уақытта тым көп хабар жіберілді. 10 минуттан кейін қайталап көріңіз.",
 "Xatolik: xabar yuborilmadi.": "Қате: хабар жіберілмеді.",
-"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Хабармен бірге тек бет мекенжайы, құрылғы мен браузер түрі және тіл жіберіледі."
+"Xabar bilan faqat sahifa manzili, qurilma va brauzer turi hamda til yuboriladi.": "Хабармен бірге тек бет мекенжайы, құрылғы мен браузер түрі және тіл жіберіледі.",
+"Uniroad: chet elda o'qish": "Uniroad: шетелде оқу",
+"Test yoki suhbat:": "Тест немесе сұхбат:",
+"Kirish imtihonisiz, hujjatlar asosida": "Кіру емтиханынсыз, құжаттар бойынша",
+"Diplomda kamida shu bahoga teng natija kerak:": "Дипломда кемінде осы бағаға тең нәтиже керек:",
+"Diplom bahosi, nemis shkalasida:": "Диплом бағасы, неміс шкаласы бойынша:",
+"Kontrakt oila daromadi yoki dasturga qarab, sizniki hali aniq emas:": "Төлем отбасы табысына немесе бағдарламаға байланысты, сіздікі әлі белгісіз:",
+"Shu yo'nalishdagi dasturlar:": "Осы бағыттағы бағдарламалар:",
+"Tekshirish kerak": "Тексеру керек",
+"Hal qiluvchi bitta shart rasmiy sahifada yozilmagan yoki dasturga bog'liq: avval shuni aniqlang.": "Шешуші шарт ресми бетте жазылмаған немесе бағдарламаға байланысты: алдымен соны анықтаңыз.",
+"Mos kelmaydi": "Сәйкес келмейді",
+"Bu qabul kafolati emas. Biz faqat rasmiy sahifalarda yozilgan talablarni solishtiramiz: dastur sahifasida yana boshqa shart bo'lishi mumkin. Yashash puli va viza uchun kerakli summa bu yerda hisobga olinmagan.": "Бұл қабылдауға кепілдік емес. Біз тек ресми беттерде жазылған талаптарды салыстырамыз: бағдарлама бетінде тағы басқа шарт болуы мүмкін. Тұру шығыны мен визаға керек сома мұнда есептелмеген.",
+"Hozircha hisoblangan xarajat": "Әзірге есептелген шығын",
+"Kontrakt kiritilmagan": "Оқу ақысы енгізілмеген",
+"Keyingi har bir yil, kontraktsiz": "Келесі әр жыл, оқу ақысынсыз",
+"Yana dastur qo'shish": "Тағы бағдарлама қосу",
+"oxirgi kun": "соңғы күн",
+"o'zingiz yozgan sana": "өзіңіз жазған күн",
+"Ariza muddati tasdiqlanmagan": "Өтініш мерзімі расталмаған",
+"Rasmiy sahifadan tekshirish": "Ресми беттен тексеру",
+"Muddat: tanlangan darajaning eng yaqin sanasi. Qaysi dasturga tegishli bo'lsa, ostida yozilgan. Boshqa dasturning sanasi boshqacha bo'lishi mumkin.": "Мерзім: таңдалған деңгейдің ең жақын күні. Қай бағдарламаға қатысты екені астында жазылған. Басқа бағдарламаның күні өзгеше болуы мүмкін."
 },
 "p": [
 [
@@ -3163,6 +3183,30 @@
 [
 "^«(.+)» topilmadi\\. «(.+)» bo'yicha natijalar\\.$",
 "«$1» табылмады. «$2» бойынша нәтижелер."
+],
+[
+"^Mos kelmaydigan dasturlar: (\\d+)$",
+"Сәйкес келмейтін бағдарламалар: $1"
+],
+[
+"^Boshqa dasturlar: (\\d+)$",
+"Басқа бағдарламалар: $1"
+],
+[
+"^(\\d+) ta javobni ko'rish yoki o'zgartirish$",
+"$1 жауапты көру немесе өзгерту"
+],
+[
+"^Muddat o'tgan: (.+)$",
+"Мерзімі өткен: $1"
+],
+[
+"^(\\d+) ta universitetni taqqoslash$",
+"$1 университетті салыстыру"
+],
+[
+"^(\\d[\\d\\s]*) € gacha$",
+"$1 € дейін"
 ]
 ]
 }
