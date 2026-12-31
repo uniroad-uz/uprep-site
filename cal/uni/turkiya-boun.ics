@@ -8,4 +8,49 @@ X-WR-CALDESC:Boğaziçi: ariza muddatlari. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7cab8f5e4e154d975266@uniroad
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Boğaziçi: bakalavr
+DESCRIPTION:bakalavr (04.06.2027)\nAriza: https://globalstudents.bogazici.e
+ du.tr/en/pages/recognized-examinations-diplomas/3017\n\nTalablar va hujjat
+ lar: https://uniroad-uz.github.io/uprep-site/#turkiya/universitetlar/boun
+URL:https://uniroad-uz.github.io/uprep-site/#turkiya/universitetlar/boun
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Boğaziçi: bakalavr
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Boğaziçi: bakalavr
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b65a4ca84084409777bf@uniroad
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Boğaziçi: magistratura
+DESCRIPTION:magistratura (10.06.2027)\nAriza: https://globalstudents.bogazi
+ ci.edu.tr/en/pages/recognized-examinations-diplomas/3017\n\nTalablar va hu
+ jjatlar: https://uniroad-uz.github.io/uprep-site/#turkiya/universitetlar/b
+ oun
+URL:https://uniroad-uz.github.io/uprep-site/#turkiya/universitetlar/boun
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Boğaziçi: magistratura
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Boğaziçi: magistratura
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
