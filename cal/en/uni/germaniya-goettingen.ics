@@ -9,48 +9,72 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:d59f7b32dd3ce41a193f@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Göttingen: summer semester
-DESCRIPTION:summer semester (15.01.2027)\n\nRequirements and documents: htt
- ps://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetlar/goe
- ttingen
+UID:e6bf923c92897da3956a@uniroad
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Göttingen: summer semester\, open admission
+DESCRIPTION:summer semester\, open admission (31.03.2027)\n\nRequirements a
+ nd documents: https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/u
+ niversitetlar/goettingen
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
  ar/goettingen
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Göttingen: summer semester
+DESCRIPTION:1 week left: Göttingen: summer semester\, open admission
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Göttingen: summer semester
+DESCRIPTION:Tomorrow: Göttingen: summer semester\, open admission
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:051dda5e50849eb4867a@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270715
-DTEND;VALUE=DATE:20270716
-SUMMARY:Göttingen: winter semester
-DESCRIPTION:winter semester (15.07.2027)\n\nRequirements and documents: htt
- ps://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetlar/goe
- ttingen
+UID:13a34819927320b8187b@uniroad
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Göttingen: winter semester\, restricted admission
+DESCRIPTION:winter semester\, restricted admission (30.04.2027)\n\nRequirem
+ ents and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#germa
+ niya/universitetlar/goettingen
 URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
  ar/goettingen
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 week left: Göttingen: winter semester
+DESCRIPTION:1 week left: Göttingen: winter semester\, restricted admission
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Göttingen: winter semester
+DESCRIPTION:Tomorrow: Göttingen: winter semester\, restricted admission
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:96e998a4353a6525ddc0@uniroad
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Göttingen: winter semester\, unrestricted admission
+DESCRIPTION:winter semester\, unrestricted admission (30.09.2027)\n\nRequir
+ ements and documents: https://uniroad-uz.github.io/uprep-site/?lang=en#ger
+ maniya/universitetlar/goettingen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#germaniya/universitetl
+ ar/goettingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Göttingen: winter semester\, unrestricted admissi
+ on
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Göttingen: winter semester\, unrestricted admission
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

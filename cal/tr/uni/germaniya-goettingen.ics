@@ -9,46 +9,72 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:d59f7b32dd3ce41a193f@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Göttingen: yaz dönemi
-DESCRIPTION:yaz dönemi (15.01.2027)\n\nŞartlar ve belgeler: https://uniro
- ad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetlar/goettingen
+UID:e6bf923c92897da3956a@uniroad
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Göttingen: yaz dönemi\, kontenjan sınırı yok
+DESCRIPTION:yaz dönemi\, kontenjan sınırı yok (31.03.2027)\n\nŞartlar 
+ ve belgeler: https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/un
+ iversitetlar/goettingen
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetl
  ar/goettingen
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Göttingen: yaz dönemi
+DESCRIPTION:1 hafta kaldı: Göttingen: yaz dönemi\, kontenjan sınırı y
+ ok
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Göttingen: yaz dönemi
+DESCRIPTION:Yarın: Göttingen: yaz dönemi\, kontenjan sınırı yok
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:051dda5e50849eb4867a@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270715
-DTEND;VALUE=DATE:20270716
-SUMMARY:Göttingen: kış dönemi
-DESCRIPTION:kış dönemi (15.07.2027)\n\nŞartlar ve belgeler: https://uni
- road-uz.github.io/uprep-site/?lang=tr#germaniya/universitetlar/goettingen
+UID:13a34819927320b8187b@uniroad
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Göttingen: kış dönemi\, kontenjanlı
+DESCRIPTION:kış dönemi\, kontenjanlı (30.04.2027)\n\nŞartlar ve belgel
+ er: https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitet
+ lar/goettingen
 URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetl
  ar/goettingen
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta kaldı: Göttingen: kış dönemi
+DESCRIPTION:1 hafta kaldı: Göttingen: kış dönemi\, kontenjanlı
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yarın: Göttingen: kış dönemi
+DESCRIPTION:Yarın: Göttingen: kış dönemi\, kontenjanlı
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:96e998a4353a6525ddc0@uniroad
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Göttingen: kış dönemi\, kontenjansız
+DESCRIPTION:kış dönemi\, kontenjansız (30.09.2027)\n\nŞartlar ve belge
+ ler: https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universite
+ tlar/goettingen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tr#germaniya/universitetl
+ ar/goettingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta kaldı: Göttingen: kış dönemi\, kontenjansız
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yarın: Göttingen: kış dönemi\, kontenjansız
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

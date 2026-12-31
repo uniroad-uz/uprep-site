@@ -9,46 +9,71 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:d59f7b32dd3ce41a193f@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Göttingen: yozgi semestr
-DESCRIPTION:yozgi semestr (15.01.2027)\n\nTalablar va hujjatlar: https://un
- iroad-uz.github.io/uprep-site/#germaniya/universitetlar/goettingen
+UID:e6bf923c92897da3956a@uniroad
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Göttingen: yozgi semestr\, cheklovsiz
+DESCRIPTION:yozgi semestr\, cheklovsiz (31.03.2027)\n\nTalablar va hujjatla
+ r: https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/goett
+ ingen
 URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/goett
  ingen
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Göttingen: yozgi semestr
+DESCRIPTION:1 hafta qoldi: Göttingen: yozgi semestr\, cheklovsiz
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Göttingen: yozgi semestr
+DESCRIPTION:Ertaga: Göttingen: yozgi semestr\, cheklovsiz
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:051dda5e50849eb4867a@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270715
-DTEND;VALUE=DATE:20270716
-SUMMARY:Göttingen: qishki semestr
-DESCRIPTION:qishki semestr (15.07.2027)\n\nTalablar va hujjatlar: https://u
- niroad-uz.github.io/uprep-site/#germaniya/universitetlar/goettingen
+UID:13a34819927320b8187b@uniroad
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Göttingen: qishki semestr\, cheklovli
+DESCRIPTION:qishki semestr\, cheklovli (30.04.2027)\n\nTalablar va hujjatla
+ r: https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/goett
+ ingen
 URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/goett
  ingen
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 hafta qoldi: Göttingen: qishki semestr
+DESCRIPTION:1 hafta qoldi: Göttingen: qishki semestr\, cheklovli
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ertaga: Göttingen: qishki semestr
+DESCRIPTION:Ertaga: Göttingen: qishki semestr\, cheklovli
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:96e998a4353a6525ddc0@uniroad
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Göttingen: qishki semestr\, cheklovsiz
+DESCRIPTION:qishki semestr\, cheklovsiz (30.09.2027)\n\nTalablar va hujjatl
+ ar: https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/goet
+ tingen
+URL:https://uniroad-uz.github.io/uprep-site/#germaniya/universitetlar/goett
+ ingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 hafta qoldi: Göttingen: qishki semestr\, cheklovsiz
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ertaga: Göttingen: qishki semestr\, cheklovsiz
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

@@ -9,48 +9,77 @@ X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:d59f7b32dd3ce41a193f@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Göttingen: жазғы семестр
-DESCRIPTION:жазғы семестр (15.01.2027)\n\nТалаптар ме
- н құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#germ
- aniya/universitetlar/goettingen
+UID:e6bf923c92897da3956a@uniroad
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Göttingen: жазғы семестр\, шектеусіз
+DESCRIPTION:жазғы семестр\, шектеусіз (31.03.2027)\n\n
+ Талаптар мен құжаттар: https://uniroad-uz.github.io/upr
+ ep-site/?lang=kk#germaniya/universitetlar/goettingen
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#germaniya/universitetl
  ar/goettingen
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Göttingen: жазғы семестр
+DESCRIPTION:1 апта қалды: Göttingen: жазғы семестр\, 
+ шектеусіз
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Göttingen: жазғы семестр
+DESCRIPTION:Ертең: Göttingen: жазғы семестр\, шекте
+ усіз
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:051dda5e50849eb4867a@uniroad
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270715
-DTEND;VALUE=DATE:20270716
-SUMMARY:Göttingen: қысқы семестр
-DESCRIPTION:қысқы семестр (15.07.2027)\n\nТалаптар ме
- н құжаттар: https://uniroad-uz.github.io/uprep-site/?lang=kk#germ
- aniya/universitetlar/goettingen
+UID:13a34819927320b8187b@uniroad
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Göttingen: қысқы семестр\, орын шектеулі
+DESCRIPTION:қысқы семестр\, орын шектеулі (30.04.20
+ 27)\n\nТалаптар мен құжаттар: https://uniroad-uz.github
+ .io/uprep-site/?lang=kk#germaniya/universitetlar/goettingen
 URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#germaniya/universitetl
  ar/goettingen
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:1 апта қалды: Göttingen: қысқы семестр
+DESCRIPTION:1 апта қалды: Göttingen: қысқы семестр\, 
+ орын шектеулі
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ертең: Göttingen: қысқы семестр
+DESCRIPTION:Ертең: Göttingen: қысқы семестр\, орын ш
+ ектеулі
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:96e998a4353a6525ddc0@uniroad
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Göttingen: қысқы семестр\, орын шектеусіз
+DESCRIPTION:қысқы семестр\, орын шектеусіз (30.09.
+ 2027)\n\nТалаптар мен құжаттар: https://uniroad-uz.gith
+ ub.io/uprep-site/?lang=kk#germaniya/universitetlar/goettingen
+URL:https://uniroad-uz.github.io/uprep-site/?lang=kk#germaniya/universitetl
+ ar/goettingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 апта қалды: Göttingen: қысқы семестр\, 
+ орын шектеусіз
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ертең: Göttingen: қысқы семестр\, орын ш
+ ектеусіз
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
