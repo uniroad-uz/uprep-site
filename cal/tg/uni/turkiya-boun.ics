@@ -8,4 +8,52 @@ X-WR-CALDESC:Boğaziçi: мӯҳлатҳои ариза. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7cab8f5e4e154d975266@uniroad
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Boğaziçi: бакалавриат
+DESCRIPTION:бакалавриат (04.06.2027)\nАриза: https://global
+ students.bogazici.edu.tr/en/pages/recognized-examinations-diplomas/3017\n\
+ nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/uprep-
+ site/?lang=tg#turkiya/universitetlar/boun
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#turkiya/universitetlar
+ /boun
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Boğaziçi: бакалавриат
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Boğaziçi: бакалавриат
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b65a4ca84084409777bf@uniroad
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Boğaziçi: магистратура
+DESCRIPTION:магистратура (10.06.2027)\nАриза: https://glob
+ alstudents.bogazici.edu.tr/en/pages/recognized-examinations-diplomas/3017\
+ n\nТалабот ва ҳуҷҷатҳо: https://uniroad-uz.github.io/upre
+ p-site/?lang=tg#turkiya/universitetlar/boun
+URL:https://uniroad-uz.github.io/uprep-site/?lang=tg#turkiya/universitetlar
+ /boun
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 ҳафта монд: Boğaziçi: магистратура
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фардо: Boğaziçi: магистратура
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

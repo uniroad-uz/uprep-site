@@ -200,7 +200,7 @@
    "Ball eng past chegara: o'rinlar yuqori balldan boshlab to'ladi.",
    "Attestati 90% dan yuqori bo'lsa, METU'ga imtihonsiz ham topshiring."
   ],
-  "note": "Kontrakt muhandislik uchun, bir yilga (2026/27). Oynalar 2026-yilniki: 2027-yil sanalari hali e'lon qilinmagan."
+  "note": "Kontrakt muhandislik uchun, bir yilga (2026/27). Oynalar 2026-yilniki. Boğaziçi 2027-yil sanasini e'lon qildi: 5.04–4.06.2027."
  },
  "steps": [
   {
@@ -960,7 +960,7 @@
    "fy": 1600,
    "feeShort": "1 600–2 400 $",
    "fee": "2026/27: muhandislik, arxitektura va tabiiy fanlar semestriga 1 200 $ (yiliga 2 400 $), ijtimoiy fanlar, iqtisod va ta'lim semestriga 800 $ (yiliga 1 600 $).",
-   "deadline": "2026-yilda ariza 1.06–12.07.2026 da qabul qilindi. 2027/28 sanalari hali e'lon qilinmagan.",
+   "deadline": "2026-yilda bakalavr arizasi 1.06–12.07.2026 da qabul qilindi. 2027/28 bakalavr sanalari hali e'lon qilinmagan.",
    "dueNote": "Iyun–iyul (2026 holati)",
    "apply": "METU'ning xalqaro talabalar bo'limi sayti (iso.metu.edu.tr).",
    "src": [
@@ -989,11 +989,12 @@
     "sum": "750 $",
     "cur": "USD",
     "fee": "Semestriga 375 $, yiliga 750 $ (2026/27). O'rtacha bahoga qarab 50–100% chegirma bo'lishi mumkin.",
-    "dl": "Bahorgi semestr uchun noyabr–dekabr 2026. Kuzgi sanalar keyin e'lon qilinadi.",
+    "dl": "2027/28 kuzgi semestri uchun 1–26.03.2027. Executive MBA hozir ariza qabul qilmayapti, Shimoliy Kipr kampusining o'z tartibi bor.",
     "req": "Bakalavr diplomi, TOEFL yoki PTE; ko'p dasturda GRE 149–155.",
     "src": [
      "https://iso.metu.edu.tr/tr/system/files/2026-2027_ogrenim_ucretleri_14092026.pdf",
-     "https://iso.metu.edu.tr/en/system/files/grad-handout-eng.pdf"
+     "https://iso.metu.edu.tr/en/system/files/grad-handout-eng.pdf",
+     "https://oidb.metu.edu.tr/en/metu-ankara-and-erdemli-campuses-2026-2027-academic-year-calendar"
     ]
    },
    "live": {
@@ -1195,12 +1196,13 @@
    "fy": 8000,
    "feeShort": "8 000–10 000 $",
    "fee": "2026/27 da kirganlar uchun, bir yilga: muhandislik va iqtisod 10 000 $, qolgan fakultetlar 8 000 $. Ingliz tili tayyorlov yili ham 10 000 $.",
-   "deadline": "2026-yilda ariza 6.04–5.06.2026 (17:00) da qabul qilindi. 2027/28 sanalari hali e'lon qilinmagan.",
-   "dueNote": "Aprel–iyun (2026 holati)",
+   "deadline": "2027/28 uchun bakalavr arizasi: 5.04–4.06.2027 (Boğaziçi akademik taqvimi, 31.12.2026 da tekshirilgan).",
+   "dueNote": "4.06.2027 gacha",
    "apply": "Boğaziçi'ning onlayn tizimi (globalstudents.bogazici.edu.tr).",
    "src": [
     "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/T121621-tuition_fees_for_international_undergraduate_and_graduate_students_2026-2027_intake(1).pdf",
-    "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022"
+    "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022",
+    "https://mediastore.cc.bogazici.edu.tr/web/upload/sayfalar/1582-20262027-20260824-113607.pdf"
    ],
    "req": "SAT 1350 yoki TR-YÖS 450",
    "reqNote": "O'zbekiston, Qozog'iston va Tojikiston attestati ro'yxatda yo'q: imtihon yoki xalqaro diplomlardan bittasi kerak.",
@@ -1224,12 +1226,13 @@
     "sum": "600 $",
     "cur": "USD",
     "fee": "2026/27 da kirganlar uchun semestriga 300 $, yiliga 600 $. Qabul sahifasida esa 500 $ yozilgan: to'lovdan oldin so'rang.",
-    "dl": "Kuzgi semestr uchun 2026-yilda 15.04–11.06 edi. Bahorgi qabul 21.12.2026 da yopildi.",
+    "dl": "Kuzgi semestr uchun 14.04–10.06.2027 (2027/28). Bahorgi qabul 21.12.2026 da yopildi.",
     "req": "Bakalavr diplomi. ALES/GRE va ingliz tili balisiz ham topshirsa bo'ladi, lekin ro'yxatdan o'tishgacha kerak.",
     "src": [
      "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/T121621-tuition_fees_for_international_undergraduate_and_graduate_students_2026-2027_intake(1).pdf",
      "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022",
-     "https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/All"
+     "https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/All",
+     "https://mediastore.cc.bogazici.edu.tr/web/upload/sayfalar/1582-20262027-20260824-113607.pdf"
     ]
    },
    "sch": {
@@ -1341,7 +1344,20 @@
     ],
     "s": 1350
    },
-   "applyUrl": "https://globalstudents.bogazici.edu.tr/en/pages/recognized-examinations-diplomas/3017"
+   "applyUrl": "https://globalstudents.bogazici.edu.tr/en/pages/recognized-examinations-diplomas/3017",
+   "due": [
+    {
+     "date": "04.06.2027",
+     "label": "bakalavr",
+     "lv": "ba"
+    },
+    {
+     "date": "10.06.2027",
+     "label": "magistratura",
+     "lv": "ma",
+     "pg": true
+    }
+   ]
   },
   {
    "id": "ytu",

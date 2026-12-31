@@ -8,4 +8,52 @@ X-WR-CALDESC:Boğaziçi: application deadlines. Uniroad.
 X-WR-TIMEZONE:Asia/Tashkent
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:7cab8f5e4e154d975266@uniroad
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Boğaziçi: bachelor's
+DESCRIPTION:bachelor's (04.06.2027)\nApply: https://globalstudents.bogazici
+ .edu.tr/en/pages/recognized-examinations-diplomas/3017\n\nRequirements and
+  documents: https://uniroad-uz.github.io/uprep-site/?lang=en#turkiya/unive
+ rsitetlar/boun
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#turkiya/universitetlar
+ /boun
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Boğaziçi: bachelor's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Boğaziçi: bachelor's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b65a4ca84084409777bf@uniroad
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Boğaziçi: master's
+DESCRIPTION:master's (10.06.2027)\nApply: https://globalstudents.bogazici.e
+ du.tr/en/pages/recognized-examinations-diplomas/3017\n\nRequirements and d
+ ocuments: https://uniroad-uz.github.io/uprep-site/?lang=en#turkiya/univers
+ itetlar/boun
+URL:https://uniroad-uz.github.io/uprep-site/?lang=en#turkiya/universitetlar
+ /boun
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1 week left: Boğaziçi: master's
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Boğaziçi: master's
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
